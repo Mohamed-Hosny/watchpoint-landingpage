@@ -167,8 +167,10 @@
       const aFeat = a.featured ? 1 : 0;
       const bFeat = b.featured ? 1 : 0;
       if (aFeat !== bFeat) return bFeat - aFeat;
-      const aPriced = a.price !== null && a.price !== undefined && a.price !== "" ? 1 : 0;
-      const bPriced = b.price !== null && b.price !== undefined && b.price !== "" ? 1 : 0;
+      const aNum = Number(a.price);
+      const bNum = Number(b.price);
+      const aPriced = a.price !== null && a.price !== undefined && a.price !== "" && Number.isFinite(aNum) && aNum > 0 ? 1 : 0;
+      const bPriced = b.price !== null && b.price !== undefined && b.price !== "" && Number.isFinite(bNum) && bNum > 0 ? 1 : 0;
       if (aPriced !== bPriced) return bPriced - aPriced;
       return 0;
     });
@@ -177,7 +179,7 @@
   function formatPrice(price, currency) {
     if (price === null || price === undefined || price === "") return null;
     const numeric = Number(price);
-    if (!Number.isFinite(numeric)) return null;
+    if (!Number.isFinite(numeric) || numeric <= 0) return null;
     try {
       return new Intl.NumberFormat("ar-EG", {
         style: "currency",
@@ -190,8 +192,8 @@
   }
 
   function renderPriceBox(rawPrice, currency, isPackage) {
-    if (rawPrice !== null && rawPrice !== undefined && rawPrice !== "" && Number.isFinite(Number(rawPrice))) {
-      const num = Number(rawPrice);
+    const num = Number(rawPrice);
+    if (rawPrice !== null && rawPrice !== undefined && rawPrice !== "" && Number.isFinite(num) && num > 0) {
       const formattedNum = num.toLocaleString("en-US", {
         minimumFractionDigits: 0,
         maximumFractionDigits: 2
@@ -208,6 +210,69 @@
     return `
       <div class="price-clean price-clean--quote">
         <span class="price-clean-quote">${isPackage ? "يُحدد بعد المعاينة" : "اطلب السعر"}</span>
+      </div>
+    `;
+  }
+
+  function getProductImages(product) {
+    if (!product) return [];
+    const list = [];
+    const seen = new Set();
+    const push = (src) => {
+      const cleaned = String(src || "").trim();
+      if (!cleaned) return;
+      const resolved = resolveImage(cleaned);
+      if (!resolved || seen.has(resolved)) return;
+      seen.add(resolved);
+      list.push(resolved);
+    };
+    if (product.image) push(product.image);
+    if (Array.isArray(product.images)) {
+      product.images.forEach(push);
+    }
+    if (!list.length) push(productFallbackImage(product));
+    return list;
+  }
+
+  function renderProductGalleryHtml(images, altText, fallbackUrl) {
+    const list = Array.isArray(images) && images.length ? images : [fallbackUrl];
+    const hasMany = list.length > 1;
+    const safeAlt = escapeHtml(altText || "Watch Point");
+    const safeFallback = escapeHtml(fallbackUrl || "assets/images/brand-mark.webp");
+
+    return `
+      <div class="product-gallery" data-product-gallery data-active-index="0" data-images="${escapeHtml(JSON.stringify(list))}">
+        <div class="pg-stage" data-pg-stage title="اضغط للتكبير">
+          <img class="pg-main-img" src="${escapeHtml(list[0])}" alt="${safeAlt}" width="600" height="450" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${safeFallback}'">
+          ${
+            hasMany
+              ? `<button type="button" class="pg-nav pg-nav--prev" data-pg-dir="-1" aria-label="الصورة السابقة">
+                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                 </button>
+                 <button type="button" class="pg-nav pg-nav--next" data-pg-dir="1" aria-label="الصورة التالية">
+                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                 </button>
+                 <span class="pg-counter" data-pg-counter>1 / ${list.length}</span>`
+              : ""
+          }
+          <span class="pg-zoom-hint" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+          </span>
+        </div>
+        ${
+          hasMany
+            ? `<div class="pg-thumbs" role="tablist" aria-label="صور المنتج">
+                 ${list
+                   .map(
+                     (src, i) => `
+                       <button type="button" class="pg-thumb${i === 0 ? " is-active" : ""}" data-pg-thumb="${i}" aria-label="صورة ${i + 1}" aria-selected="${i === 0 ? "true" : "false"}">
+                         <img src="${escapeHtml(src)}" alt="${safeAlt} — ${i + 1}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${safeFallback}'">
+                       </button>`
+                   )
+                   .join("")}
+               </div>`
+            : ""
+        }
       </div>
     `;
   }
@@ -749,10 +814,30 @@
             </button>
           </div>
           <a class="product-media" href="${escapeHtml(detailsUrl)}" aria-label="عرض تفاصيل ${escapeHtml(product.name)}">
-            <img src="${escapeHtml(resolveImage(product.image))}"
-              alt="${escapeHtml(product.imageAlt || product.name)}"
-              width="600" height="450" loading="lazy" decoding="async"
-              onerror="this.onerror=null;this.src='${escapeHtml(productFallbackImage(product))}'">
+            ${(() => {
+              const galleryImgs = getProductImages(product);
+              const primaryImg = galleryImgs[0] || resolveImage(product.image);
+              const secondImg = galleryImgs.length > 1 ? galleryImgs[1] : "";
+              const fallback = escapeHtml(productFallbackImage(product));
+              return `
+                <img src="${escapeHtml(primaryImg)}"
+                  alt="${escapeHtml(product.imageAlt || product.name)}"
+                  width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                  onerror="this.onerror=null;this.src='${fallback}'">
+                ${
+                  secondImg
+                    ? `<img class="product-media-alt" src="${escapeHtml(secondImg)}" alt="" width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer" aria-hidden="true" onerror="this.remove()">`
+                    : ""
+                }
+                ${
+                  galleryImgs.length > 1
+                    ? `<span class="product-multi-badge" aria-label="${galleryImgs.length} صور">
+                         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                         <span>${galleryImgs.length}</span>
+                       </span>`
+                    : ""
+                }`;
+            })()}
           </a>
         </div>
         <div class="product-body">
@@ -2106,6 +2191,7 @@
     initProjectsFilter();
     initStickyCategoryBar();
     initQuickViewModal();
+    initProductGalleries();
     initMobileActionDock();
     renderPackages();
     renderBrands();
@@ -2194,8 +2280,9 @@
   }
 
   function formatCleanCardPrice(rawPrice, currency) {
-    if (rawPrice !== null && rawPrice !== undefined && rawPrice !== "" && Number.isFinite(Number(rawPrice))) {
-      const formatted = Number(rawPrice).toLocaleString("en-US", {
+    const num = Number(rawPrice);
+    if (rawPrice !== null && rawPrice !== undefined && rawPrice !== "" && Number.isFinite(num) && num > 0) {
+      const formatted = num.toLocaleString("en-US", {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2
       });
@@ -2802,10 +2889,11 @@
       .replace(/^-|-$/g, "");
     const detailsUrl = cleanSlug ? "catalog/product-" + cleanSlug + ".html" : "product.html?id=" + encodeURIComponent(product.id);
 
+    const qvImages = getProductImages(product);
     content.innerHTML = `
       <div class="qv-grid">
-        <div class="qv-media-box">
-          <img src="${escapeHtml(resolveImage(product.image))}" alt="${escapeHtml(product.imageAlt || product.name)}" width="600" height="450" onerror="this.onerror=null;this.src='${escapeHtml(productFallbackImage(product))}'">
+        <div class="qv-media-box has-gallery">
+          ${renderProductGalleryHtml(qvImages, product.imageAlt || product.name, productFallbackImage(product))}
         </div>
         <div class="qv-info">
           <span class="qv-cat-badge">
@@ -2858,6 +2946,217 @@
     if (!modal || modal.hidden) return;
     modal.hidden = true;
     doc.body.style.overflow = "";
+  }
+
+  function initProductGalleries() {
+    let lightbox = null;
+    let lbImages = [];
+    let lbIndex = 0;
+    let lbAlt = "";
+
+    function parseGalleryImages(galleryEl) {
+      try {
+        const parsed = JSON.parse(galleryEl.getAttribute("data-images") || "[]");
+        if (Array.isArray(parsed) && parsed.length) return parsed;
+      } catch (e) {}
+      const mainImg = galleryEl.querySelector(".pg-main-img");
+      return mainImg && mainImg.src ? [mainImg.src] : [];
+    }
+
+    function setGalleryIndex(galleryEl, nextIndex) {
+      const images = parseGalleryImages(galleryEl);
+      if (!images.length) return;
+      const idx = ((nextIndex % images.length) + images.length) % images.length;
+      galleryEl.setAttribute("data-active-index", String(idx));
+
+      const mainImg = galleryEl.querySelector(".pg-main-img");
+      if (mainImg) {
+        mainImg.src = images[idx];
+      }
+
+      const counter = galleryEl.querySelector("[data-pg-counter]");
+      if (counter) {
+        counter.textContent = `${idx + 1} / ${images.length}`;
+      }
+
+      const thumbs = galleryEl.querySelectorAll("[data-pg-thumb]");
+      thumbs.forEach((btn, i) => {
+        const active = i === idx;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-selected", String(active));
+        if (active && typeof btn.scrollIntoView === "function") {
+          btn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+        }
+      });
+    }
+
+    function ensureLightbox() {
+      if (lightbox) return lightbox;
+      lightbox = doc.createElement("div");
+      lightbox.className = "pg-lightbox";
+      lightbox.hidden = true;
+      lightbox.setAttribute("role", "dialog");
+      lightbox.setAttribute("aria-modal", "true");
+      lightbox.setAttribute("aria-label", "عرض صور المنتج");
+      lightbox.innerHTML = `
+        <button type="button" class="pg-lightbox-close" data-lb-close aria-label="إغلاق">×</button>
+        <div class="pg-lightbox-stage">
+          <button type="button" class="pg-nav pg-nav--prev" data-lb-dir="-1" aria-label="الصورة السابقة">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <img class="pg-lightbox-img" data-lb-img src="" alt="" referrerpolicy="no-referrer">
+          <button type="button" class="pg-nav pg-nav--next" data-lb-dir="1" aria-label="الصورة التالية">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="pg-lightbox-counter" data-lb-counter></div>
+        <div class="pg-lightbox-thumbs" data-lb-thumbs></div>
+      `;
+      doc.body.appendChild(lightbox);
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox || event.target.closest("[data-lb-close]")) {
+          closeLightbox();
+          return;
+        }
+        const dirBtn = event.target.closest("[data-lb-dir]");
+        if (dirBtn) {
+          renderLightbox(lbIndex + Number(dirBtn.getAttribute("data-lb-dir")));
+          return;
+        }
+        const tBtn = event.target.closest("[data-lb-thumb]");
+        if (tBtn) {
+          renderLightbox(Number(tBtn.getAttribute("data-lb-thumb")));
+        }
+      });
+
+      return lightbox;
+    }
+
+    function renderLightbox(nextIdx) {
+      if (!lightbox || !lbImages.length) return;
+      lbIndex = ((nextIdx % lbImages.length) + lbImages.length) % lbImages.length;
+      const img = lightbox.querySelector("[data-lb-img]");
+      const counter = lightbox.querySelector("[data-lb-counter]");
+      const thumbsWrap = lightbox.querySelector("[data-lb-thumbs]");
+      const navBtns = lightbox.querySelectorAll("[data-lb-dir]");
+
+      if (img) {
+        img.src = lbImages[lbIndex];
+        img.alt = lbAlt;
+      }
+      if (counter) {
+        counter.textContent = lbImages.length > 1 ? `${lbIndex + 1} / ${lbImages.length}` : "";
+      }
+      navBtns.forEach((b) => {
+        b.hidden = lbImages.length <= 1;
+      });
+      if (thumbsWrap) {
+        if (lbImages.length > 1) {
+          thumbsWrap.hidden = false;
+          thumbsWrap.innerHTML = lbImages
+            .map(
+              (src, i) => `
+                <button type="button" class="pg-thumb${i === lbIndex ? " is-active" : ""}" data-lb-thumb="${i}" aria-label="صورة ${i + 1}">
+                  <img src="${escapeHtml(src)}" alt="" referrerpolicy="no-referrer">
+                </button>`
+            )
+            .join("");
+        } else {
+          thumbsWrap.hidden = true;
+          thumbsWrap.innerHTML = "";
+        }
+      }
+    }
+
+    function openLightbox(images, startIdx, altText) {
+      if (!images.length) return;
+      ensureLightbox();
+      lbImages = images;
+      lbAlt = altText || "";
+      lightbox.hidden = false;
+      doc.body.style.overflow = "hidden";
+      renderLightbox(startIdx || 0);
+    }
+
+    function closeLightbox() {
+      if (!lightbox || lightbox.hidden) return;
+      lightbox.hidden = true;
+      const qv = $("#quick-view-modal");
+      if (!qv || qv.hidden) doc.body.style.overflow = "";
+    }
+
+    // Delegated clicks for all galleries on page (static product pages, product.html, quick view)
+    doc.addEventListener("click", (event) => {
+      const thumb = event.target.closest("[data-pg-thumb]");
+      if (thumb) {
+        const gallery = thumb.closest("[data-product-gallery]");
+        if (gallery) {
+          event.preventDefault();
+          event.stopPropagation();
+          setGalleryIndex(gallery, Number(thumb.getAttribute("data-pg-thumb")));
+        }
+        return;
+      }
+
+      const dirBtn = event.target.closest("[data-pg-dir]");
+      if (dirBtn) {
+        const gallery = dirBtn.closest("[data-product-gallery]");
+        if (gallery) {
+          event.preventDefault();
+          event.stopPropagation();
+          const cur = Number(gallery.getAttribute("data-active-index") || 0);
+          setGalleryIndex(gallery, cur + Number(dirBtn.getAttribute("data-pg-dir")));
+        }
+        return;
+      }
+
+      const stage = event.target.closest("[data-pg-stage]");
+      if (stage && !event.target.closest("button")) {
+        const gallery = stage.closest("[data-product-gallery]");
+        if (gallery) {
+          const images = parseGalleryImages(gallery);
+          const cur = Number(gallery.getAttribute("data-active-index") || 0);
+          const mainImg = gallery.querySelector(".pg-main-img");
+          openLightbox(images, cur, mainImg ? mainImg.alt : "");
+        }
+      }
+    });
+
+    // Touch swipe on mobile gallery stage
+    let touchStartX = 0;
+    let touchGallery = null;
+    doc.addEventListener(
+      "touchstart",
+      (event) => {
+        const stage = event.target.closest("[data-pg-stage]");
+        if (!stage || !event.touches || event.touches.length !== 1) return;
+        touchGallery = stage.closest("[data-product-gallery]");
+        touchStartX = event.touches[0].clientX;
+      },
+      { passive: true }
+    );
+    doc.addEventListener(
+      "touchend",
+      (event) => {
+        if (!touchGallery || !event.changedTouches || !event.changedTouches.length) return;
+        const dx = event.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 40) {
+          const cur = Number(touchGallery.getAttribute("data-active-index") || 0);
+          setGalleryIndex(touchGallery, cur + (dx > 0 ? -1 : 1));
+        }
+        touchGallery = null;
+      },
+      { passive: true }
+    );
+
+    // Keyboard navigation when lightbox is open
+    doc.addEventListener("keydown", (event) => {
+      if (!lightbox || lightbox.hidden) return;
+      if (event.key === "Escape") closeLightbox();
+      else if (event.key === "ArrowLeft") renderLightbox(lbIndex + 1);
+      else if (event.key === "ArrowRight") renderLightbox(lbIndex - 1);
+    });
   }
 
   function initQuickViewModal() {

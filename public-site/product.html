@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=80252033d2">
+  <link rel="stylesheet" href="css/style.css?v=2b84c17ff7">
 </head>
 <body class="subpage">
   <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
@@ -155,7 +155,7 @@
   </div>
 </footer>
   <script src="js/config.js"></script>
-  <script src="js/data.js?v=366f62a803"></script>
+  <script src="js/data.js?v=1c50b35fa3"></script>
   <script>
     (function() {
       var params = new URLSearchParams(window.location.search);
@@ -192,8 +192,9 @@
       }
 
       var priceBoxHtml = "";
-      if (product.price !== null && product.price !== undefined && product.price !== "" && Number.isFinite(Number(product.price))) {
-        var amount = Number(product.price).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+      var numPrice = Number(product.price);
+      if (product.price !== null && product.price !== undefined && product.price !== "" && Number.isFinite(numPrice) && numPrice > 0) {
+        var amount = numPrice.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
         var curr = product.priceCurrency === "USD" ? "USD" : "ج.م";
         priceBoxHtml = '<div class="price-clean"><span class="price-clean-amount">' + escHtml(amount) + '</span> <span class="price-clean-unit">' + escHtml(curr) + '</span></div>';
       } else {
@@ -207,7 +208,34 @@
 
       var quoteUrl = "index.html?product=" + encodeURIComponent(product.id) + "#contact";
       var categoryUrl = category.slug ? "catalog/" + category.slug + ".html" : "catalog/index.html";
-      var imgPath = String(product.image || "assets/images/brand-mark.webp").replace(/^\.?\//, "");
+      var galleryList = [];
+      function pushGal(u) {
+        var s = String(u || "").trim();
+        if (!s) return;
+        if (!/^(https?:)?\/\//i.test(s) && !s.startsWith("/")) s = s.replace(/^\.?\//, "");
+        if (galleryList.indexOf(s) === -1) galleryList.push(s);
+      }
+      pushGal(product.image);
+      if (Array.isArray(product.images)) product.images.forEach(pushGal);
+      if (!galleryList.length) pushGal("assets/images/brand-mark.webp");
+
+      var galleryHtml = '<div class="product-gallery" data-product-gallery data-active-index="0" data-images="' + escHtml(JSON.stringify(galleryList)) + '">' +
+        '<div class="pg-stage" data-pg-stage title="اضغط للتكبير">' +
+          '<img class="pg-main-img" src="' + escHtml(galleryList[0]) + '" alt="' + escHtml(product.imageAlt || product.name) + '" width="800" height="600" loading="eager" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'assets/images/brand-mark.webp\'">' +
+          (galleryList.length > 1
+            ? '<button type="button" class="pg-nav pg-nav--prev" data-pg-dir="-1" aria-label="الصورة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>' +
+              '<button type="button" class="pg-nav pg-nav--next" data-pg-dir="1" aria-label="الصورة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>' +
+              '<span class="pg-counter" data-pg-counter>1 / ' + galleryList.length + '</span>'
+            : '') +
+        '</div>' +
+        (galleryList.length > 1
+          ? '<div class="pg-thumbs" role="tablist" aria-label="صور المنتج">' +
+              galleryList.map(function(src, idx) {
+                return '<button type="button" class="pg-thumb' + (idx === 0 ? ' is-active' : '') + '" data-pg-thumb="' + idx + '" aria-label="صورة ' + (idx + 1) + '"><img src="' + escHtml(src) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'assets/images/brand-mark.webp\'"></button>';
+              }).join("") +
+            '</div>'
+          : '') +
+      '</div>';
 
       var shortDesc = (product.shortName && product.shortName !== product.name) ? product.shortName : (product.description || "");
       root.innerHTML =
@@ -228,7 +256,7 @@
         '</div></section>' +
         '<section class="page-body"><div class="container page-layout"><article class="prose">' +
           '<div class="category-product">' +
-            '<div class="category-product-media"><img src="' + escHtml(imgPath) + '" alt="' + escHtml(product.imageAlt || product.name) + '" width="800" height="600" loading="eager" onerror="this.onerror=null;this.src=\'assets/images/brand-mark.webp\'"></div>' +
+            '<div class="category-product-media has-gallery">' + galleryHtml + '</div>' +
             '<div class="category-product-body">' +
               '<h3>' + escHtml(product.name) + '</h3>' +
               '<p>' + escHtml(shortDesc) + '</p>' +
@@ -291,6 +319,6 @@
   </div>
 </div>
 <script src="js/config.js"></script>
-<script src="js/main.js?v=a958549b6d" defer></script>
+<script src="js/main.js?v=79a03e7b33" defer></script>
 </body>
 </html>
