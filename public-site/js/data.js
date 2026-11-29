@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-25T15:31:57.660Z
+   آخر تحديث: 2026-11-29T19:40:04.194Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -13717,25 +13717,25 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-fe-4973",
     "slug": "wd-purple-8t-3years-4973",
+    "categoryId": "cctv-storage",
+    "mainCategoryId": "cctv",
+    "brandId": "brand-wd",
     "name": "WD Purple 8T (3years)",
     "shortName": "هارد ديسك ويسترن ديجيتال بيربل مخصص لكاميرات المراقبة 24/7 — WD Purple 8T (3years)",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-storage",
-    "brandId": "brand-wd",
-    "price": 29400,
-    "priceCurrency": "EGP",
-    "availability": "available",
-    "featured": false,
-    "demo": false,
+    "description": "الماركة: Western Digital Purple، الموديل: WD Purple 8T (3years)، مخصص للعمل المتواصل 24/7 في أنظمة كاميرات المراقبة DVR وNVR، تقنية AllFrame لمنع فقدان الإطارات وضمان معتمد لمدة 3 سنوات",
     "image": "https://www.fastegy.net/web/image/product.template/4973/image_512",
     "imageAlt": "WD Purple 8T (3years) — هارد ديسك ويسترن ديجيتال بيربل مخصص لكاميرات المراقبة 24/7 — WD Purple 8T (3years)",
-    "description": "قرص صلب Western Digital Purple موديل WD Purple 8T (3years) مصمم خصيصاً لأجهزة تسجيل كاميرات المراقبة للعمل المتواصل على مدار الساعة.",
     "specs": [
       "الماركة: Western Digital Purple",
       "الموديل: WD Purple 8T (3years)",
       "مخصص للعمل المتواصل 24/7 في أنظمة كاميرات المراقبة DVR وNVR",
       "تقنية AllFrame لمنع فقدان الإطارات وضمان معتمد لمدة 3 سنوات"
     ],
+    "price": 0,
+    "priceCurrency": "EGP",
+    "availability": "quote",
+    "featured": false,
+    "demo": false,
     "keywords": [
       "Western Digital Purple",
       "WD Purple 8T (3years)",
