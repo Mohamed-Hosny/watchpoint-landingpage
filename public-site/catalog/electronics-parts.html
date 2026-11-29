@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,6 +134,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -372,10 +379,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -408,7 +416,7 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
   
 <script>
 (function () {
@@ -488,17 +496,38 @@
     });
   }
 
+  var minPriceEl = document.getElementById("cat-price-min");
+  var maxPriceEl = document.getElementById("cat-price-max");
+
   function apply() {
     var subs = checkedValues("subcategory");
     var prices = checkedValues("price");
     var brandList = checkedValues("brand");
+    var resList = checkedValues("res");
+    var chList = checkedValues("ch");
+    var portList = checkedValues("ports");
+    var techList = checkedValues("tech");
+    var minP = minPriceEl && minPriceEl.value !== "" ? parseFloat(minPriceEl.value) : NaN;
+    var maxP = maxPriceEl && maxPriceEl.value !== "" ? parseFloat(maxPriceEl.value) : NaN;
     syncSubcards(subs);
     var visible = 0;
     items.forEach(function (item) {
       var ok = true;
+      var rawP = item.getAttribute("data-price");
+      var numP = parseFloat(rawP);
       if (subs.length && subs.indexOf(item.getAttribute("data-subcategory")) === -1) ok = false;
-      if (ok && prices.length && prices.indexOf(bucketOf(item.getAttribute("data-price"))) === -1) ok = false;
+      if (ok && prices.length && prices.indexOf(bucketOf(rawP)) === -1) ok = false;
+      if (ok && isFinite(minP) && (!isFinite(numP) || numP < minP)) ok = false;
+      if (ok && isFinite(maxP) && (!isFinite(numP) || numP > maxP)) ok = false;
       if (ok && brandList.length && brandList.indexOf(item.getAttribute("data-brand")) === -1) ok = false;
+      if (ok && resList.length && resList.indexOf(item.getAttribute("data-res")) === -1) ok = false;
+      if (ok && chList.length && chList.indexOf(item.getAttribute("data-ch")) === -1) ok = false;
+      if (ok && portList.length && portList.indexOf(item.getAttribute("data-ports")) === -1) ok = false;
+      if (ok && techList.length) {
+        var itemTech = String(item.getAttribute("data-tech") || "").split(",");
+        var hasAllTech = techList.every(function (t) { return itemTech.indexOf(t) !== -1; });
+        if (!hasAllTech) ok = false;
+      }
       item.hidden = !ok;
       if (ok) visible += 1;
     });
@@ -552,14 +581,21 @@
     }
   });
 
+  if (minPriceEl) minPriceEl.addEventListener("input", apply);
+  if (maxPriceEl) maxPriceEl.addEventListener("input", apply);
+
   if (sortEl) sortEl.addEventListener("change", sortGrid);
 
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
-      inputs("subcategory").concat(inputs("price"), inputs("brand")).forEach(function (input) {
-        input.checked = false;
-        syncChip(input);
-      });
+      inputs("subcategory")
+        .concat(inputs("price"), inputs("brand"), inputs("res"), inputs("ch"), inputs("ports"), inputs("tech"))
+        .forEach(function (input) {
+          input.checked = false;
+          syncChip(input);
+        });
+      if (minPriceEl) minPriceEl.value = "";
+      if (maxPriceEl) maxPriceEl.value = "";
       if (sortEl) sortEl.value = "default";
       sortGrid();
       apply();

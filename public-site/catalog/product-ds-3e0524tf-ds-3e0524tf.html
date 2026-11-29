@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -136,6 +136,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -245,24 +252,42 @@
             </div>
             <div class="category-product-body">
               
+              <button type="button" class="product-sku-pill product-sku-pill--lg" data-copy-sku="DS-3E0524TF" title="اضغط لنسخ كود الموديل">SKU: DS-3E0524TF</button>
               <h3>DS-3E0524TF</h3>
               <p>سويتش Unmanaged بـ 24 منفذ جيجابت</p>
+              
               <ul class="spec-list" aria-label="أبرز مواصفات ومزايا المنتج">
-                <li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>البراند: هيكفيجن</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الموديل: DS-3E0524TF</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>منافذ RJ45: 12 منفذًا بسرعة 10/100/1000 ميجابت في الثانية (جيجابت)</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>منافذ SFP: 12 منفذًا بسرعة 10/100/1000 ميجابت في الثانية (جيجابت) (ألياف ضوئية)</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>سعة التحويل: 48 جيجابت في الثانية</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الأبعاد: 440 × 44.5 × 186.5 ملم</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الضمان: سنة</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>محتويات العلبة: سويتش DS-3E0524TF، دليل المستخدم، محول الطاقة، أقواس التثبيت على الرف، البراغي</span></li>
+                <li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>البراند: هيكفيجن</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الموديل: DS-3E0524TF</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>منافذ RJ45: 12 منفذًا بسرعة 10/100/1000 ميجابت في الثانية (جيجابت)</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>منافذ SFP: 12 منفذًا بسرعة 10/100/1000 ميجابت في الثانية (جيجابت) (ألياف ضوئية)</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>سعة التحويل: 48 جيجابت في الثانية</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الأبعاد: 440 × 44.5 × 186.5 ملم</span></li>
               </ul>
               <div class="price-row">
                 
       <div class="price-clean">
         <span class="price-clean-amount">12,520</span>
         <span class="price-clean-unit">ج.م</span>
+        
+        
       </div>
               </div>
-              <a class="btn btn--primary btn--block" href="../index.html?product=prod-meg-bb2944#contact">
-                اطلب عرض سعر
-                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
-              </a>
+              <div class="product-media-extras">
+                <button type="button" class="btn btn--cart-add btn--block"
+                  data-add-cart="prod-meg-bb2944"
+                  data-cart-name="DS-3E0524TF"
+                  data-cart-price="12520"
+                  data-cart-currency="EGP"
+                  data-cart-image="https://api.megatop.com.eg/api/v1/uploads/1789505956970-Hikvision_DS-3E0524TF.webp"
+                  data-cart-url="./product-ds-3e0524tf-ds-3e0524tf.html">
+                  ＋ أضف لسلة عرض السعر المجمّع
+                </button>
+                <a class="btn btn--primary btn--block" href="../index.html?product=prod-meg-bb2944#contact">
+                  اطلب عرض سعر لهذا المنتج
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+                </a>
+                
+              </div>
             </div>
           </div>
+
+          
 
           <h2>أبرز المواصفات والمميزات</h2>
           <ul class="spec-list" aria-label="قائمة المواصفات التفصيلية">
@@ -302,6 +327,15 @@
           <div class="sidebar-card">
             <h2>اطلب عرض سعر</h2>
             <p>السعر النهائي يعتمد على الموديل والكمية وطريقة التركيب. أرسل التفاصيل وسنراجعها معك.</p>
+            <button type="button" class="btn btn--cart-add btn--block"
+              data-add-cart="prod-meg-bb2944"
+              data-cart-name="DS-3E0524TF"
+              data-cart-price="12520"
+              data-cart-currency="EGP"
+              data-cart-image="https://api.megatop.com.eg/api/v1/uploads/1789505956970-Hikvision_DS-3E0524TF.webp"
+              data-cart-url="./product-ds-3e0524tf-ds-3e0524tf.html">
+              ＋ أضف لسلة عرض السعر
+            </button>
             <a class="btn btn--primary btn--block" href="../index.html?product=prod-meg-bb2944#contact">اطلب عرض سعر</a>
             <a class="btn btn--whatsapp btn--block" href="../index.html#contact" data-wa-message="مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:
 
@@ -404,10 +438,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -440,6 +475,6 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>

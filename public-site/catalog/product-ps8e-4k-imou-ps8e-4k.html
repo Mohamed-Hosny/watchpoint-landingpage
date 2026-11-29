@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -124,6 +124,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -213,8 +220,10 @@
             </div>
             <div class="category-product-body">
               
+              
               <h3>IMOU PS8E 4K</h3>
               <p>كاميرا مراقبة شبكية PoE احترافية من IMOU</p>
+              <div class="product-feature-pills" aria-label="أبرز المواصفات السريعة"><span class="feature-pill feature-pill--accent">4K / 8MP</span><span class="feature-pill">PoE</span></div>
               <ul class="spec-list" aria-label="أبرز مواصفات ومزايا المنتج">
                 <li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>كاميرا مراقبة شبكية PoE احترافية من IMOU</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الموديل: PS8E 4K</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>ضمان ومواصفات IMOU الأصلية</span></li>
               </ul>
@@ -224,12 +233,26 @@
       <span class="price-clean-quote">اطلب السعر</span>
     </div>
               </div>
-              <a class="btn btn--primary btn--block" href="../index.html?product=prod-imo-f1f52a#contact">
-                اطلب عرض سعر
-                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
-              </a>
+              <div class="product-media-extras">
+                <button type="button" class="btn btn--cart-add btn--block"
+                  data-add-cart="prod-imo-f1f52a"
+                  data-cart-name="IMOU PS8E 4K"
+                  data-cart-price="0"
+                  data-cart-currency="EGP"
+                  data-cart-image="https://static-website.imou.com/fed8ac06-6f59-498d-b36e-c7766e7ed919.png"
+                  data-cart-url="./product-ps8e-4k-imou-ps8e-4k.html">
+                  ＋ أضف لسلة عرض السعر المجمّع
+                </button>
+                <a class="btn btn--primary btn--block" href="../index.html?product=prod-imo-f1f52a#contact">
+                  اطلب عرض سعر لهذا المنتج
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+                </a>
+                
+              </div>
             </div>
           </div>
+
+          
 
           <h2>أبرز المواصفات والمميزات</h2>
           <ul class="spec-list" aria-label="قائمة المواصفات التفصيلية">
@@ -240,16 +263,16 @@
                   <h2>منتجات أخرى في كاميرات المراقبة وأجهزة التسجيل</h2>
                   <div class="related-grid">
                     
-                          <a class="related-card" href="./product-eb5-4k-ezviz-eb5-4k.html">
-                            <strong>EZVIZ EB5 4K</strong>
+                          <a class="related-card" href="./product-avatto-089-avatto-smart-outdoor-surveillance-camera.html">
+                            <strong>Avatto Smart Outdoor Surveillance Camera</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
-                          <a class="related-card" href="./product-c1c-b-ezviz-c1c-b.html">
-                            <strong>EZVIZ C1C-B</strong>
+                          <a class="related-card" href="./product-avatto-087-avatto-smart-indoor-security-camera.html">
+                            <strong>Avatto Smart Indoor Security Camera</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
-                          <a class="related-card" href="./product-c6n-4mp-ezviz-c6n-4mp.html">
-                            <strong>EZVIZ C6N 4MP</strong>
+                          <a class="related-card" href="./product-avatto-086-avatto-camera-outdoor.html">
+                            <strong>Avatto Camera Outdoor</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
                   </div>
@@ -269,6 +292,15 @@
           <div class="sidebar-card">
             <h2>اطلب عرض سعر</h2>
             <p>السعر النهائي يعتمد على الموديل والكمية وطريقة التركيب. أرسل التفاصيل وسنراجعها معك.</p>
+            <button type="button" class="btn btn--cart-add btn--block"
+              data-add-cart="prod-imo-f1f52a"
+              data-cart-name="IMOU PS8E 4K"
+              data-cart-price="0"
+              data-cart-currency="EGP"
+              data-cart-image="https://static-website.imou.com/fed8ac06-6f59-498d-b36e-c7766e7ed919.png"
+              data-cart-url="./product-ps8e-4k-imou-ps8e-4k.html">
+              ＋ أضف لسلة عرض السعر
+            </button>
             <a class="btn btn--primary btn--block" href="../index.html?product=prod-imo-f1f52a#contact">اطلب عرض سعر</a>
             <a class="btn btn--whatsapp btn--block" href="../index.html#contact" data-wa-message="مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:
 
@@ -283,18 +315,18 @@
             <h2>كاميرات المراقبة وأجهزة التسجيل</h2>
             <ul class="sidebar-list">
               
+                    <li><a href="./product-avatto-089-avatto-smart-outdoor-surveillance-camera.html">Avatto Smart Outdoor Surveillance Camera<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-avatto-087-avatto-smart-indoor-security-camera.html">Avatto Smart Indoor Security Camera<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-avatto-086-avatto-camera-outdoor.html">Avatto Camera Outdoor<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-avatto-085-avatto-baby-monitor.html">Avatto Baby Monitor<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-eb5-4k-ezviz-eb5-4k.html">EZVIZ EB5 4K<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-c1c-b-ezviz-c1c-b.html">EZVIZ C1C-B<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-c6n-4mp-ezviz-c6n-4mp.html">EZVIZ C6N 4MP<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-c8pf-ezviz-c8pf.html">EZVIZ C8PF<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-c6c-4k-ezviz-c6c-4k.html">EZVIZ C6c 4K<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-bc1-b1-ezviz-bc1-b1.html">EZVIZ BC1-B1<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-lc3-ezviz-lc3.html">EZVIZ LC3<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
                     <li><a href="./product-hb90x-dual-4g-kit-ezviz-hb90x-dual-4g-kit.html">EZVIZ HB90x Dual 4G Kit<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-c8w-ezviz-c8w.html">EZVIZ C8W<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ty1-ezviz-ty1.html">EZVIZ TY1<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-c6w-ezviz-c6w.html">EZVIZ C6W<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-c8c-ezviz-c8c.html">EZVIZ C8C<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ezviz-elife-2k-ezviz-elife-2k.html">EZVIZ eLife 2K+<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
               <li><a href="./cctv-surveillance.html">عرض كل منتجات القسم<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
             </ul>
           </div>
@@ -371,10 +403,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -407,6 +440,6 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>

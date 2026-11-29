@@ -191,7 +191,7 @@
     }
   }
 
-  function renderPriceBox(rawPrice, currency, isPackage) {
+  function renderPriceBox(rawPrice, currency, isPackage, rawOldPrice) {
     const num = Number(rawPrice);
     if (rawPrice !== null && rawPrice !== undefined && rawPrice !== "" && Number.isFinite(num) && num > 0) {
       const formattedNum = num.toLocaleString("en-US", {
@@ -199,10 +199,18 @@
         maximumFractionDigits: 2
       });
       const currLabel = currency === "USD" ? "USD" : "ج.م";
+      const oldNum = Number(rawOldPrice);
+      const hasDiscount = Number.isFinite(oldNum) && oldNum > num;
+      const pct = hasDiscount ? Math.round(((oldNum - num) / oldNum) * 100) : 0;
+      const formattedOld = hasDiscount
+        ? oldNum.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })
+        : "";
       return `
-        <div class="price-clean">
+        <div class="price-clean${hasDiscount ? " price-clean--discounted" : ""}">
           <span class="price-clean-amount">${escapeHtml(formattedNum)}</span>
           <span class="price-clean-unit">${escapeHtml(currLabel)}</span>
+          ${hasDiscount ? `<s class="price-old">${escapeHtml(formattedOld)} ${escapeHtml(currLabel)}</s>` : ""}
+          ${hasDiscount && pct >= 3 ? `<span class="price-save-tag">وفر ${pct}%</span>` : ""}
         </div>
       `;
     }
@@ -212,6 +220,64 @@
         <span class="price-clean-quote">${isPackage ? "يُحدد بعد المعاينة" : "اطلب السعر"}</span>
       </div>
     `;
+  }
+
+  function extractProductSku(product) {
+    if (!product) return "";
+    if (product.sku && String(product.sku).trim()) return String(product.sku).trim();
+    const hay = `${product.name || ""} ${product.shortName || ""}`;
+    const m = hay.match(/\b(?:i?DS|DH|DHI|HAC|IPC|THC|UAC|RG|CS|TC|TL|CDV|VTO|VTH|VDP|DRC|PFS|PFL|PFA|DVR|NVR|XVR|PTZ|SKH|CL-|GL\d|EWK\d|OM-RK|MT-|DSP\d|SD\d|EB\d|HB\d|CB\d|H\d[A-Z]?|C\d[A-Z]|DL\d|HP\d|DP\d|DB\d|CP\d|TY\d)[-_A-Z0-9]{1,22}\b/i);
+    return m && /[0-9]/.test(m[0]) ? m[0].toUpperCase() : "";
+  }
+
+  function renderStatusBadges(product) {
+    if (!product) return "";
+    const pills = [];
+    const price = Number(product.price);
+    const oldPrice = Number(product.oldPrice);
+    if (Number.isFinite(price) && price > 0 && Number.isFinite(oldPrice) && oldPrice > price) {
+      const pct = Math.round(((oldPrice - price) / oldPrice) * 100);
+      if (pct >= 3) pills.push(`<span class="p-badge p-badge--discount">خصم ${pct}%</span>`);
+    }
+    if (product.badge === "hot") pills.push(`<span class="p-badge p-badge--hot">الأكثر مبيعًا</span>`);
+    else if (product.badge === "new") pills.push(`<span class="p-badge p-badge--new">جديد</span>`);
+    else if (product.badge === "offer") pills.push(`<span class="p-badge p-badge--offer">عرض خاص</span>`);
+    return pills.length ? `<div class="product-status-stack">${pills.join("")}</div>` : "";
+  }
+
+  function extractFeaturePills(product) {
+    if (!product) return [];
+    const text = `${product.name || ""} ${product.shortName || ""} ${product.description || ""} ${(product.specs || []).join(" ")}`;
+    const pills = [];
+    const add = (label, tone = "") => {
+      if (!pills.some((p) => p.label === label)) pills.push({ label, tone });
+    };
+    if (/\b(?:8\s*mp|8\s*ميجا|4k)\b/i.test(text)) add("4K / 8MP", "accent");
+    else if (/\b(?:6\s*mp|6\s*ميجا)\b/i.test(text)) add("6MP", "accent");
+    else if (/\b(?:5\s*mp|5\s*ميجا|3k)\b/i.test(text)) add("5MP / 3K", "accent");
+    else if (/\b(?:4\s*mp|4\s*ميجا|2k\+)\b/i.test(text)) add("4MP / 2K+", "accent");
+    else if (/\b(?:3\s*mp|3\s*ميجا|2k)\b/i.test(text)) add("3MP / 2K", "accent");
+    else if (/\b(?:2\s*mp|2\s*ميجا|1080p)\b/i.test(text)) add("2MP Full HD");
+    if (/colorvu|full-?color|ملون|ألوان ليلية/i.test(text)) add("رؤية ليلية ملونة", "accent");
+    if (/acusense|ذكاء اصطناعي|\bai\b|human detection|كشف الإنسان/i.test(text)) add("ذكاء اصطناعي AI");
+    if (/\bpoe\b/i.test(text)) add("PoE");
+    if (/wi-?fi|واي فاي|واى فاى/i.test(text)) add("Wi-Fi");
+    if (/\b4g\b|شريحة اتصال/i.test(text)) add("4G شريحة", "accent");
+    if (/طاقة شمسية|solar|بطارية|battery/i.test(text)) add("بطارية / شمسية", "green");
+    if (/zigbee/i.test(text)) add("Zigbee 3.0", "green");
+    if (/alexa|google home|tuya|smart life/i.test(text)) add("Alexa & Google Home", "green");
+    if (/\bip6[5678]\b|مقاوم للماء|مقاومة الماء/i.test(text)) add("مقاوم للعوامل الجوية IP67");
+    if (/two-?way|صوت ثنائي|built-in mic|ميكروفون مدمج/i.test(text) && !/بدون ميكروفون/i.test(text)) add("صوت وميكروفون مدمج");
+    const chM = text.match(/\b(4|8|16|32|64)\s*(?:-?ch|قناة|قنوات)\b/i);
+    if (chM) add(`${chM[1]} قناة`, "accent");
+    return pills.slice(0, 6);
+  }
+
+  function parseYouTubeEmbedUrl(url) {
+    const raw = String(url || "").trim();
+    if (!raw) return "";
+    const m = raw.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+    return m ? `https://www.youtube-nocookie.com/embed/${m[1]}?rel=0` : "";
   }
 
   function getProductImages(product) {
@@ -781,10 +847,16 @@
     const isWishlisted = state.wishlist.includes(product.id);
     const isCompared = state.compareList.includes(product.id);
     const shortSubtitle = productShortDesc(product);
+    const skuCode = extractProductSku(product);
+    const galleryImgs = getProductImages(product);
+    const primaryImg = galleryImgs[0] || resolveImage(product.image);
+    const secondImg = galleryImgs.length > 1 ? galleryImgs[1] : "";
+    const fallback = escapeHtml(productFallbackImage(product));
 
     return `
       <article class="product-card product-card--luxury" data-product-id="${escapeHtml(product.id)}" data-url="${escapeHtml(detailsUrl)}">
         <div class="product-media-wrap">
+          ${renderStatusBadges(product)}
           <div class="product-card-tools" aria-label="أدوات المنتج">
             <button type="button"
               class="card-tool-btn ${isWishlisted ? "is-active" : ""}"
@@ -814,42 +886,36 @@
             </button>
           </div>
           <a class="product-media" href="${escapeHtml(detailsUrl)}" aria-label="عرض تفاصيل ${escapeHtml(product.name)}">
-            ${(() => {
-              const galleryImgs = getProductImages(product);
-              const primaryImg = galleryImgs[0] || resolveImage(product.image);
-              const secondImg = galleryImgs.length > 1 ? galleryImgs[1] : "";
-              const fallback = escapeHtml(productFallbackImage(product));
-              return `
-                <img src="${escapeHtml(primaryImg)}"
-                  alt="${escapeHtml(product.imageAlt || product.name)}"
-                  width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer"
-                  onerror="this.onerror=null;this.src='${fallback}'">
-                ${
-                  secondImg
-                    ? `<img class="product-media-alt" src="${escapeHtml(secondImg)}" alt="" width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer" aria-hidden="true" onerror="this.remove()">`
-                    : ""
-                }
-                ${
-                  galleryImgs.length > 1
-                    ? `<span class="product-multi-badge" aria-label="${galleryImgs.length} صور">
-                         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-                         <span>${galleryImgs.length}</span>
-                       </span>`
-                    : ""
-                }`;
-            })()}
+            <img src="${escapeHtml(primaryImg)}"
+              alt="${escapeHtml(product.imageAlt || product.name)}"
+              width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+              onerror="this.onerror=null;this.src='${fallback}'">
+            ${
+              secondImg
+                ? `<img class="product-media-alt" src="${escapeHtml(secondImg)}" alt="" width="600" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer" aria-hidden="true" onerror="this.remove()">`
+                : ""
+            }
+            ${
+              galleryImgs.length > 1
+                ? `<span class="product-multi-badge" aria-label="${galleryImgs.length} صور">
+                     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                     <span>${galleryImgs.length}</span>
+                   </span>`
+                : ""
+            }
           </a>
         </div>
         <div class="product-body">
+          ${skuCode ? `<span class="product-sku-pill" title="كود الموديل">${escapeHtml(skuCode)}</span>` : ""}
           <h3 class="product-title">
             <a href="${escapeHtml(detailsUrl)}">${escapeHtml(product.name)}</a>
           </h3>
           <p class="product-desc">${escapeHtml(shortSubtitle)}</p>
           <div class="product-foot">
             <div class="price-row">
-              ${renderPriceBox(product.price, product.priceCurrency, false)}
+              ${renderPriceBox(product.price, product.priceCurrency, false, product.oldPrice)}
             </div>
-            <div class="product-actions">
+            <div class="product-actions product-actions--dual">
               <a class="btn btn--primary btn--card"
                 href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer"
                 data-wa-message="${escapeHtml(waMessage)}"
@@ -857,8 +923,20 @@
                 data-analytics="product_quote"
                 aria-label="اطلب عرض سعر ${escapeHtml(product.name)}">
                 <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
-                <span>اطلب عرض سعر</span>
+                <span>واتساب</span>
               </a>
+              <button type="button"
+                class="btn btn--cart-add btn--card btn--cart-icon"
+                data-add-cart="${escapeHtml(product.id)}"
+                data-cart-name="${escapeHtml(product.name)}"
+                data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
+                data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
+                data-cart-image="${escapeHtml(primaryImg)}"
+                data-cart-url="${escapeHtml(detailsUrl)}"
+                title="أضف لسلة عرض السعر المجمّع"
+                aria-label="أضف ${escapeHtml(product.name)} لسلة عرض السعر">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
             </div>
           </div>
         </div>
@@ -1468,8 +1546,8 @@
       const card = event.target.closest(".product-card");
       if (!card) return;
 
-      // Don't navigate if clicking WhatsApp button
-      if (event.target.closest(".btn--card")) return;
+      // Don't navigate if clicking WhatsApp or Add-to-Cart button
+      if (event.target.closest(".btn--card") || event.target.closest("[data-add-cart]")) return;
 
       // Don't navigate if selecting text
       const sel = window.getSelection();
@@ -1502,6 +1580,47 @@
           });
       }
     });
+
+    const dealsGrid = $("#deals-grid");
+    if (dealsGrid) {
+      dealsGrid.addEventListener("click", (event) => {
+        const toolBtn = event.target.closest("[data-card-tool]");
+        if (toolBtn) {
+          event.preventDefault();
+          event.stopPropagation();
+          const action = toolBtn.dataset.cardTool;
+          const pid = toolBtn.dataset.productId;
+          if (action === "wishlist") toggleWishlist(pid, toolBtn);
+          else if (action === "compare") toggleCompare(pid, toolBtn);
+          else if (action === "similar") openSimilarDrawer(pid);
+          return;
+        }
+        const qvBtn = event.target.closest("[data-quick-view]");
+        if (qvBtn) {
+          event.preventDefault();
+          event.stopPropagation();
+          openQuickView(qvBtn.dataset.quickView);
+          return;
+        }
+        const card = event.target.closest(".product-card");
+        if (!card) return;
+        if (event.target.closest(".btn--card") || event.target.closest("[data-add-cart]")) return;
+        const sel = window.getSelection();
+        if (sel && sel.toString().trim().length > 0) return;
+        const url = card.dataset.url;
+        const productId = card.dataset.productId;
+        if (url) {
+          event.preventDefault();
+          if (url.startsWith("#") || url.startsWith("product.html")) {
+            window.location.href = url;
+            return;
+          }
+          window.location.href = url;
+        } else if (productId) {
+          window.location.href = "product.html?id=" + encodeURIComponent(productId);
+        }
+      });
+    }
 
     const subcatsBar = $("#fes-subcats-bar");
     if (subcatsBar) {
@@ -2192,6 +2311,11 @@
     initStickyCategoryBar();
     initQuickViewModal();
     initProductGalleries();
+    initQuoteCart();
+    initLiveSearchAndGlobalSearch();
+    renderDealsSection();
+    renderTrustAndReviews();
+    initSkuCopy();
     initMobileActionDock();
     renderPackages();
     renderBrands();
@@ -2919,19 +3043,30 @@
               : ""
           }
           <div class="price-row" style="margin-bottom:0.75rem;">
-            ${renderPriceBox(product.price, product.priceCurrency, false)}
+            ${renderPriceBox(product.price, product.priceCurrency, false, product.oldPrice)}
           </div>
           <div class="qv-actions">
             <a class="btn btn--whatsapp" href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
               اطلب عرض سعر عبر واتساب
             </a>
-            <a class="btn btn--primary" href="#contact" data-qv-select="${escapeHtml(product.id)}">
-              طلب معاينة لهذا المنتج
-            </a>
+            <button type="button" class="btn btn--cart-add"
+              data-add-cart="${escapeHtml(product.id)}"
+              data-cart-name="${escapeHtml(product.name)}"
+              data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
+              data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
+              data-cart-image="${escapeHtml(qvImages[0] || resolveImage(product.image))}"
+              data-cart-url="${escapeHtml(detailsUrl)}">
+              + أضف لسلة عرض السعر
+            </button>
             <a class="btn btn--outline" href="${escapeHtml(detailsUrl)}" data-qv-fullpage="${escapeHtml(detailsUrl)}" data-qv-pid="${escapeHtml(product.id)}">
               صفحة المنتج الكاملة ↗
             </a>
+            ${
+              product.datasheetUrl
+                ? `<a class="btn btn--datasheet" href="${escapeHtml(resolveImage(product.datasheetUrl))}" target="_blank" rel="noopener noreferrer">📄 ملف المواصفات PDF</a>`
+                : ""
+            }
           </div>
         </div>
       </div>
@@ -3704,5 +3839,730 @@
     doc.addEventListener("DOMContentLoaded", init);
   } else {
     init();
+  }
+
+  /* ========================================================================
+     #1 WhatsApp Quote Cart (Persistent across ALL pages)
+     ======================================================================== */
+  function initQuoteCart() {
+    const STORAGE_KEY = "wp_quote_cart_v1";
+    const isSubdir = /\/catalog\//i.test(window.location.pathname);
+    const rootPrefix = isSubdir ? "../" : "";
+    let cart = [];
+
+    function canonicalAssetPath(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return "assets/images/brand-mark.webp";
+      if (/^(https?:)?\/\//i.test(s) || s.startsWith("data:")) return s;
+      return s.replace(/^(\.\.\/|\.\/|\/)+/, "");
+    }
+
+    function canonicalProductUrl(raw) {
+      const s = String(raw || "").trim();
+      if (!s || s === "#") return "index.html#store";
+      if (/^https?:\/\//i.test(s)) {
+        try {
+          const parsed = new URL(s);
+          if (parsed.origin === window.location.origin) {
+            return (parsed.pathname + parsed.search + parsed.hash).replace(/^\/+/, "");
+          }
+        } catch (e) {}
+        return s;
+      }
+      if (s.startsWith("#")) return isSubdir ? "index.html" + s : s;
+      if (s.startsWith("../")) return s.replace(/^(\.\.\/)+/, "");
+      if (isSubdir && !s.startsWith("catalog/") && !s.startsWith("/")) {
+        return "catalog/" + s.replace(/^\.\//, "");
+      }
+      return s.replace(/^(\.\/|\/)+/, "");
+    }
+
+    function resolveCartPath(raw, fallback) {
+      const s = String(raw || fallback || "").trim();
+      if (!s) return rootPrefix + (fallback || "");
+      if (/^(https?:)?\/\//i.test(s) || s.startsWith("data:") || s.startsWith("/") || s.startsWith("#")) return s;
+      return rootPrefix + s.replace(/^(\.\.\/|\.\/)+/, "");
+    }
+
+    function loadCart() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+        if (Array.isArray(parsed)) cart = parsed.filter((x) => x && x.id && x.name);
+      } catch (e) {
+        cart = [];
+      }
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+      } catch (e) {}
+    }
+
+    function totalUnits() {
+      return cart.reduce((sum, item) => sum + (Number(item.qty) || 1), 0);
+    }
+
+    // Inject Quote Cart Drawer & Floating Pill once
+    let drawer = $("#quote-cart-drawer");
+    if (!drawer) {
+      drawer = doc.createElement("div");
+      drawer.className = "side-drawer side-drawer--left cart-drawer";
+      drawer.id = "quote-cart-drawer";
+      drawer.setAttribute("role", "dialog");
+      drawer.setAttribute("aria-modal", "true");
+      drawer.setAttribute("aria-labelledby", "cart-drawer-title");
+      drawer.hidden = true;
+      drawer.innerHTML = `
+        <div class="side-drawer-backdrop" data-cart-close></div>
+        <aside class="side-drawer-panel">
+          <header class="side-drawer-head">
+            <button type="button" class="side-drawer-close" data-cart-close aria-label="إغلاق السلة">
+              <svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>
+            </button>
+            <div class="side-drawer-title-wrap">
+              <div class="side-drawer-titles">
+                <h3 id="cart-drawer-title">سلة عرض السعر المجمّع</h3>
+                <span class="side-drawer-sub-en">أضف منتجاتك وأرسلها كلها برسالة واحدة على واتساب</span>
+              </div>
+            </div>
+          </header>
+          <div class="side-drawer-body" id="cart-drawer-list"></div>
+          <footer class="side-drawer-foot" id="cart-drawer-foot" hidden>
+            <div class="cart-meta-form">
+              <input type="text" id="cart-customer-name" placeholder="اسمك (اختياري)" maxlength="80">
+              <select id="cart-service-type" aria-label="نوع الخدمة">
+                <option value="توريد وتركيب ومعاينة">توريد + تركيب ومعاينة</option>
+                <option value="توريد فقط (شحن)">توريد فقط (بدون تركيب)</option>
+              </select>
+            </div>
+            <div class="cart-summary-bar" id="cart-summary-bar">
+              <span>الإجمالي التقديري:</span>
+              <strong id="cart-total-val">0 ج.م</strong>
+            </div>
+            <p class="cart-unpriced-note" id="cart-unpriced-note" hidden>يشمل منتجات «اطلب السعر» — سيُضاف سعرها الرسمي في ردنا على واتساب.</p>
+            <a href="#contact" class="btn btn--whatsapp btn--block" id="cart-wa-send-btn" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <span>إرسال القائمة كلها عبر واتساب</span>
+            </a>
+            <div class="cart-foot-actions" style="margin-top:0.45rem;">
+              <button type="button" class="btn btn--outline btn--sm" id="cart-copy-btn">نسخ القائمة</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="cart-clear-btn">إفراغ السلة</button>
+            </div>
+          </footer>
+        </aside>
+      `;
+      doc.body.appendChild(drawer);
+    }
+
+    let floatPill = $("#cart-float-pill");
+    if (!floatPill) {
+      floatPill = doc.createElement("button");
+      floatPill.type = "button";
+      floatPill.id = "cart-float-pill";
+      floatPill.className = "cart-float-pill";
+      floatPill.setAttribute("data-open-cart", "");
+      floatPill.hidden = true;
+      floatPill.innerHTML = `<span>سلة عرض السعر</span><span class="cfp-count" data-cart-badge>0</span>`;
+      doc.body.appendChild(floatPill);
+    }
+
+    function buildCartMessage() {
+      const custName = ($("#cart-customer-name") && $("#cart-customer-name").value.trim()) || "";
+      const svcType = ($("#cart-service-type") && $("#cart-service-type").value) || "توريد وتركيب ومعاينة";
+      let total = 0;
+      let unpriced = 0;
+
+      const lines = [
+        "مرحبًا Watch Point، أرغب في طلب عرض سعر مجمّع للمنتجات التالية:",
+        ""
+      ];
+      if (custName) lines.push("الاسم: " + custName);
+      lines.push("نوع الطلب: " + svcType);
+      lines.push("");
+
+      cart.forEach((item, i) => {
+        const qty = Number(item.qty) || 1;
+        const unit = Number(item.price);
+        if (Number.isFinite(unit) && unit > 0) {
+          const lineTotal = unit * qty;
+          total += lineTotal;
+          lines.push(
+            `${i + 1}) ${item.name} × ${qty} — ${unit.toLocaleString("en-US")} ج.م (الإجمالي: ${lineTotal.toLocaleString("en-US")} ج.م)`
+          );
+        } else {
+          unpriced++;
+          lines.push(`${i + 1}) ${item.name} × ${qty} — (اطلب السعر)`);
+        }
+      });
+
+      lines.push("");
+      if (total > 0) {
+        lines.push(`الإجمالي التقديري للمنتجات المسعّرة: ${total.toLocaleString("en-US")} ج.م`);
+      }
+      if (unpriced > 0) {
+        lines.push(`(+ ${unpriced} منتج بانتظار تسعير Watch Point)`);
+      }
+      lines.push("أرسلت من سلة عرض السعر بموقع Watch Point.");
+      return lines.join("\n");
+    }
+
+    function syncCartUi() {
+      const count = totalUnits();
+      $$("#cart-count-badge, [data-cart-badge]").forEach((el) => {
+        el.textContent = String(count);
+        el.hidden = count === 0;
+      });
+      if (floatPill) {
+        const hasHeaderCart = Boolean($("#header-cart-btn"));
+        floatPill.hidden = count === 0 || hasHeaderCart;
+      }
+
+      const listEl = $("#cart-drawer-list");
+      const footEl = $("#cart-drawer-foot");
+      if (!listEl || !footEl) return;
+
+      if (!cart.length) {
+        listEl.innerHTML = `
+          <div style="text-align:center;padding:2.5rem 1rem;color:#64748b;">
+            <p style="font-weight:700;color:#0b1b33;margin:0 0 0.4rem;">سلة عرض السعر فارغة حاليًا</p>
+            <p style="font-size:0.84rem;margin:0;">اضغط على زر السلة بجانب أي منتج لتجميع طلبك وإرساله دفعة واحدة على واتساب.</p>
+          </div>`;
+        footEl.hidden = true;
+        return;
+      }
+
+      footEl.hidden = false;
+      let pricedTotal = 0;
+      let hasUnpriced = false;
+
+      listEl.innerHTML = cart
+        .map((item) => {
+          const qty = Number(item.qty) || 1;
+          const unit = Number(item.price);
+          const hasPrice = Number.isFinite(unit) && unit > 0;
+          if (hasPrice) pricedTotal += unit * qty;
+          else hasUnpriced = true;
+          const unitStr = hasPrice
+            ? `${unit.toLocaleString("en-US")} ج.م`
+            : "اطلب السعر";
+          const img = resolveCartPath(item.image, "assets/images/brand-mark.webp");
+          const itemUrl = resolveCartPath(item.url, "index.html#store");
+          return `
+            <div class="cart-item" data-cart-row="${escapeHtml(item.id)}">
+              <img class="cart-item-img" src="${escapeHtml(img)}" alt="${escapeHtml(item.name)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${rootPrefix}assets/images/brand-mark.webp'">
+              <div class="cart-item-info">
+                <a class="cart-item-name" href="${escapeHtml(itemUrl)}">${escapeHtml(item.name)}</a>
+                <span class="cart-item-price${hasPrice ? "" : " cart-item-price--quote"}">${escapeHtml(unitStr)}</span>
+              </div>
+              <div class="cart-item-controls">
+                <div class="cart-qty">
+                  <button type="button" data-cart-qty="${escapeHtml(item.id)}" data-delta="-1" aria-label="إنقاص الكمية">−</button>
+                  <span>${qty}</span>
+                  <button type="button" data-cart-qty="${escapeHtml(item.id)}" data-delta="1" aria-label="زيادة الكمية">+</button>
+                </div>
+                <button type="button" class="cart-remove-btn" data-cart-remove="${escapeHtml(item.id)}">حذف</button>
+              </div>
+            </div>`;
+        })
+        .join("");
+
+      const totalVal = $("#cart-total-val");
+      const unpricedNote = $("#cart-unpriced-note");
+      if (totalVal) {
+        totalVal.textContent =
+          pricedTotal > 0 ? `${pricedTotal.toLocaleString("en-US")} ج.م` : "يُحدد في عرض السعر";
+      }
+      if (unpricedNote) unpricedNote.hidden = !hasUnpriced;
+
+      const waSendBtn = $("#cart-wa-send-btn");
+      if (waSendBtn) waSendBtn.href = buildWhatsAppUrl(buildCartMessage());
+    }
+
+    function openCart() {
+      syncCartUi();
+      drawer.hidden = false;
+      doc.body.style.overflow = "hidden";
+    }
+
+    function closeCart() {
+      if (drawer.hidden) return;
+      drawer.hidden = true;
+      doc.body.style.overflow = "";
+    }
+
+    function addToCart(payload, btnEl) {
+      if (!payload || !payload.id) return;
+      const existing = cart.find((i) => i.id === payload.id);
+      if (existing) {
+        existing.qty = Math.min(99, (Number(existing.qty) || 1) + 1);
+      } else {
+        cart.push({
+          id: payload.id,
+          name: payload.name || "منتج Watch Point",
+          price: payload.price !== "" && payload.price != null ? Number(payload.price) : 0,
+          priceCurrency: payload.priceCurrency || "EGP",
+          image: canonicalAssetPath(payload.image),
+          url: canonicalProductUrl(payload.url || window.location.href),
+          qty: 1
+        });
+      }
+      saveCart();
+      syncCartUi();
+      if (btnEl) {
+        btnEl.classList.add("is-added");
+        setTimeout(() => btnEl.classList.remove("is-added"), 900);
+      }
+      showToast(`تمت إضافة «${payload.name}» لسلة عرض السعر (${totalUnits()})`);
+      trackEvent("add_to_quote_cart", { item: payload.name });
+    }
+
+    doc.addEventListener("click", (event) => {
+      const addBtn = event.target.closest("[data-add-cart]");
+      if (addBtn) {
+        event.preventDefault();
+        event.stopPropagation();
+        const pid = addBtn.getAttribute("data-add-cart");
+        const fromCat = (state.catalog.products || []).find((p) => p.id === pid);
+        const payload = {
+          id: pid,
+          name: addBtn.getAttribute("data-cart-name") || (fromCat && fromCat.name) || "",
+          price: addBtn.getAttribute("data-cart-price") !== null
+            ? addBtn.getAttribute("data-cart-price")
+            : fromCat && fromCat.price,
+          priceCurrency: addBtn.getAttribute("data-cart-currency") || (fromCat && fromCat.priceCurrency) || "EGP",
+          image: addBtn.getAttribute("data-cart-image") || (fromCat && resolveImage(fromCat.image)) || "",
+          url: addBtn.getAttribute("data-cart-url") || window.location.href
+        };
+        addToCart(payload, addBtn);
+        return;
+      }
+
+      if (event.target.closest("[data-open-cart]")) {
+        event.preventDefault();
+        openCart();
+        return;
+      }
+
+      if (event.target.closest("[data-cart-close]")) {
+        event.preventDefault();
+        closeCart();
+        return;
+      }
+
+      const qtyBtn = event.target.closest("[data-cart-qty]");
+      if (qtyBtn) {
+        const id = qtyBtn.getAttribute("data-cart-qty");
+        const delta = Number(qtyBtn.getAttribute("data-delta") || 0);
+        const item = cart.find((i) => i.id === id);
+        if (item) {
+          item.qty = (Number(item.qty) || 1) + delta;
+          if (item.qty <= 0) cart = cart.filter((i) => i.id !== id);
+          saveCart();
+          syncCartUi();
+        }
+        return;
+      }
+
+      const rmBtn = event.target.closest("[data-cart-remove]");
+      if (rmBtn) {
+        const id = rmBtn.getAttribute("data-cart-remove");
+        cart = cart.filter((i) => i.id !== id);
+        saveCart();
+        syncCartUi();
+        return;
+      }
+
+      if (event.target.closest("#cart-clear-btn")) {
+        cart = [];
+        saveCart();
+        syncCartUi();
+        showToast("تم إفراغ سلة عرض السعر.");
+        return;
+      }
+
+      if (event.target.closest("#cart-copy-btn")) {
+        copyText(buildCartMessage()).then((ok) => {
+          showToast(ok ? "تم نسخ قائمة عرض السعر بنجاح." : "تعذّر النسخ تلقائيًا.");
+        });
+        return;
+      }
+
+      if (event.target.closest("#cart-wa-send-btn")) {
+        const waBtn = $("#cart-wa-send-btn");
+        if (waBtn) waBtn.href = buildWhatsAppUrl(buildCartMessage());
+        trackEvent("quote_cart_whatsapp", { count: totalUnits() });
+      }
+    });
+
+    drawer.addEventListener("input", () => {
+      const waBtn = $("#cart-wa-send-btn");
+      if (waBtn && cart.length) waBtn.href = buildWhatsAppUrl(buildCartMessage());
+    });
+    drawer.addEventListener("change", () => {
+      const waBtn = $("#cart-wa-send-btn");
+      if (waBtn && cart.length) waBtn.href = buildWhatsAppUrl(buildCartMessage());
+    });
+    doc.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !drawer.hidden) closeCart();
+    });
+
+    loadCart();
+    syncCartUi();
+  }
+
+  /* ========================================================================
+     #2 Live Search Autocomplete + Global Quick Search Overlay (Subpages)
+     ======================================================================== */
+  function initLiveSearchAndGlobalSearch() {
+    const isSubdir = /\/catalog\//i.test(window.location.pathname);
+    const rootPrefix = isSubdir ? "../" : "";
+
+    function productUrl(p) {
+      const cleanSlug = String(p.slug || p.id || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9-]/gi, "-")
+        .replace(/-+/g, "-")
+        .replace(/^-|-$/g, "");
+      return cleanSlug
+        ? `${rootPrefix}catalog/product-${cleanSlug}.html`
+        : `${rootPrefix}product.html?id=${encodeURIComponent(p.id)}`;
+    }
+
+    function imgForSearch(p) {
+      const src = String(p.image || "assets/images/brand-mark.webp");
+      if (/^(https?:)?\/\//i.test(src) || src.startsWith("/") || src.startsWith("data:")) return src;
+      return rootPrefix + src.replace(/^\.?\//, "");
+    }
+
+    function searchCatalog(products, categories, rawQuery) {
+      const q = normaliseSearch(rawQuery);
+      if (!q || q.length < 2) return [];
+      const tokens = q.split(/\s+/).filter(Boolean);
+      const catMap = new Map();
+      (categories || []).forEach((c) => {
+        catMap.set(c.id, c.name);
+        (c.subcategories || []).forEach((s) => catMap.set(s.id, s.name));
+      });
+
+      const scored = [];
+      for (const p of products || []) {
+        const hay = normaliseSearch(
+          `${p.name || ""} ${p.sku || ""} ${p.shortName || ""} ${catMap.get(p.categoryId) || ""} ${catMap.get(p.mainCategoryId) || ""}`
+        );
+        if (!tokens.every((t) => hay.includes(t))) continue;
+        const nameNorm = normaliseSearch(p.name || "");
+        let score = 0;
+        if (nameNorm.startsWith(q)) score += 30;
+        else if (nameNorm.includes(q)) score += 18;
+        if (Number(p.price) > 0) score += 5;
+        if (p.featured) score += 3;
+        scored.push({ p, score, catName: catMap.get(p.categoryId) || catMap.get(p.mainCategoryId) || "" });
+      }
+      scored.sort((a, b) => b.score - a.score);
+      return scored;
+    }
+
+    function renderDropdownHtml(matches, query, showFooterBtn) {
+      if (!matches.length) {
+        return `<div class="ls-empty">لا توجد نتائج مطابقة لـ «${escapeHtml(query)}»</div>`;
+      }
+      const top = matches.slice(0, 8);
+      const rows = top
+        .map(({ p, catName }) => {
+          const price = Number(p.price);
+          const oldPrice = Number(p.oldPrice);
+          const hasPrice = Number.isFinite(price) && price > 0;
+          const hasOld = hasPrice && Number.isFinite(oldPrice) && oldPrice > price;
+          const sku = extractProductSku(p);
+          return `
+            <a class="ls-item" href="${escapeHtml(productUrl(p))}" role="option">
+              <img src="${escapeHtml(imgForSearch(p))}" alt="${escapeHtml(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${rootPrefix}assets/images/brand-mark.webp'">
+              <span class="ls-info">
+                <span class="ls-title">${escapeHtml(p.name)}</span>
+                <span class="ls-meta">
+                  ${catName ? `<span class="ls-cat">${escapeHtml(catName)}</span>` : ""}
+                  ${sku ? `<span class="ls-sku">${escapeHtml(sku)}</span>` : ""}
+                </span>
+              </span>
+              <span class="ls-price${hasPrice ? "" : " ls-price--quote"}">
+                <strong>${hasPrice ? `${price.toLocaleString("en-US")} ج.م` : "اطلب السعر"}</strong>
+                ${hasOld ? `<s>${oldPrice.toLocaleString("en-US")} ج.م</s>` : ""}
+              </span>
+            </a>`;
+        })
+        .join("");
+
+      const foot =
+        showFooterBtn && matches.length > 8
+          ? `<button type="button" class="ls-foot" data-ls-show-all>عرض كل النتائج (${matches.length} منتج) ←</button>`
+          : "";
+      return rows + foot;
+    }
+
+    // A) Attach live dropdown to #product-search on index.html
+    const searchInput = $("#product-search");
+    const dropdown = $("#live-search-dropdown");
+    if (searchInput && dropdown) {
+      let activeIdx = -1;
+      let timer = null;
+
+      function hideDropdown() {
+        dropdown.hidden = true;
+        activeIdx = -1;
+      }
+
+      searchInput.addEventListener("input", () => {
+        const val = searchInput.value.trim();
+        if (timer) window.clearTimeout(timer);
+        if (val.length < 2) {
+          hideDropdown();
+          return;
+        }
+        timer = window.setTimeout(() => {
+          const matches = searchCatalog(state.catalog.products, state.catalog.categories, val);
+          dropdown.innerHTML = renderDropdownHtml(matches, val, true);
+          dropdown.hidden = false;
+          activeIdx = -1;
+        }, 100);
+      });
+
+      searchInput.addEventListener("focus", () => {
+        if (searchInput.value.trim().length >= 2 && dropdown.innerHTML) {
+          dropdown.hidden = false;
+        }
+      });
+
+      searchInput.addEventListener("keydown", (event) => {
+        if (dropdown.hidden) return;
+        const items = Array.from(dropdown.querySelectorAll(".ls-item"));
+        if (event.key === "Escape") {
+          hideDropdown();
+        } else if (event.key === "ArrowDown" && items.length) {
+          event.preventDefault();
+          activeIdx = (activeIdx + 1) % items.length;
+          items.forEach((el, i) => el.classList.toggle("is-active", i === activeIdx));
+          items[activeIdx].scrollIntoView({ block: "nearest" });
+        } else if (event.key === "ArrowUp" && items.length) {
+          event.preventDefault();
+          activeIdx = (activeIdx - 1 + items.length) % items.length;
+          items.forEach((el, i) => el.classList.toggle("is-active", i === activeIdx));
+          items[activeIdx].scrollIntoView({ block: "nearest" });
+        } else if (event.key === "Enter" && activeIdx >= 0 && items[activeIdx]) {
+          event.preventDefault();
+          window.location.href = items[activeIdx].href;
+        } else if (event.key === "Enter") {
+          hideDropdown();
+        }
+      });
+
+      dropdown.addEventListener("click", (event) => {
+        if (event.target.closest("[data-ls-show-all]")) {
+          hideDropdown();
+          const grid = $("#product-grid");
+          if (grid) grid.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      doc.addEventListener("click", (event) => {
+        if (!event.target.closest(".search-field--live")) hideDropdown();
+      });
+    }
+
+    // B) Global Search Overlay on subpages (lazy-loads catalog/catalog.json once!)
+    let globalCatalog = null;
+    let globalModal = null;
+
+    async function ensureGlobalCatalog() {
+      if (globalCatalog) return globalCatalog;
+      if (state.catalog && state.catalog.products && state.catalog.products.length) {
+        globalCatalog = state.catalog;
+        return globalCatalog;
+      }
+      try {
+        const res = await fetch(`${rootPrefix}catalog/catalog.json`);
+        if (res.ok) {
+          globalCatalog = await res.json();
+          return globalCatalog;
+        }
+      } catch (e) {}
+      return { products: [], categories: [] };
+    }
+
+    function openGlobalSearch() {
+      if (!globalModal) {
+        globalModal = doc.createElement("div");
+        globalModal.className = "global-search-modal";
+        globalModal.id = "global-search-modal";
+        globalModal.setAttribute("role", "dialog");
+        globalModal.setAttribute("aria-modal", "true");
+        globalModal.setAttribute("aria-label", "البحث الفوري في Watch Point");
+        globalModal.hidden = true;
+        globalModal.innerHTML = `
+          <div class="global-search-box">
+            <div class="global-search-head">
+              <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+              <input type="search" id="global-search-input" placeholder="ابحث بالموديل أو النوع (DS-2CD، H8c، NVR، Avatto، سويتش...)" autocomplete="off">
+              <button type="button" class="global-search-close" data-gs-close aria-label="إغلاق">×</button>
+            </div>
+            <div class="global-search-results" id="global-search-results">
+              <div class="ls-empty">اكتب اسم المنتج أو الموديل للبحث الفوري في جميع منتجات Watch Point…</div>
+            </div>
+          </div>
+        `;
+        doc.body.appendChild(globalModal);
+
+        const gInput = $("#global-search-input");
+        const gResults = $("#global-search-results");
+        let gTimer = null;
+
+        gInput.addEventListener("input", () => {
+          const val = gInput.value.trim();
+          if (gTimer) window.clearTimeout(gTimer);
+          if (val.length < 2) {
+            gResults.innerHTML = `<div class="ls-empty">اكتب حرفين على الأقل للبحث الفوري…</div>`;
+            return;
+          }
+          gTimer = window.setTimeout(async () => {
+            gResults.innerHTML = `<div class="ls-empty">جارٍ البحث…</div>`;
+            const data = await ensureGlobalCatalog();
+            const matches = searchCatalog(data.products, data.categories, val);
+            gResults.innerHTML = renderDropdownHtml(matches, val, false);
+          }, 100);
+        });
+
+        globalModal.addEventListener("click", (event) => {
+          if (event.target === globalModal || event.target.closest("[data-gs-close]")) {
+            globalModal.hidden = true;
+            doc.body.style.overflow = "";
+          }
+        });
+        doc.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && globalModal && !globalModal.hidden) {
+            globalModal.hidden = true;
+            doc.body.style.overflow = "";
+          }
+        });
+      }
+
+      globalModal.hidden = false;
+      doc.body.style.overflow = "hidden";
+      ensureGlobalCatalog();
+      const inp = $("#global-search-input");
+      if (inp) setTimeout(() => inp.focus(), 50);
+    }
+
+    doc.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-open-global-search]");
+      if (btn) {
+        event.preventDefault();
+        openGlobalSearch();
+        return;
+      }
+      // On subpages without #product-search, dock search opens global live search overlay!
+      const dockSearch = event.target.closest('[data-dock-action="search"]');
+      if (dockSearch && !$("#product-search")) {
+        event.preventDefault();
+        openGlobalSearch();
+      }
+    });
+  }
+
+  /* ========================================================================
+     #8 Deals & Discounts Showcase Section on index.html
+     ======================================================================== */
+  function renderDealsSection() {
+    const sec = $("#deals");
+    const grid = $("#deals-grid");
+    const countPill = $("#deals-count-pill");
+    if (!sec || !grid) return;
+
+    const discounted = (state.catalog.products || [])
+      .filter((p) => {
+        const price = Number(p.price);
+        const oldPrice = Number(p.oldPrice);
+        return Number.isFinite(price) && price > 0 && Number.isFinite(oldPrice) && oldPrice > price;
+      })
+      .sort((a, b) => {
+        const pctA = (Number(a.oldPrice) - Number(a.price)) / Number(a.oldPrice);
+        const pctB = (Number(b.oldPrice) - Number(b.price)) / Number(b.oldPrice);
+        return pctB - pctA;
+      });
+
+    if (!discounted.length) {
+      sec.hidden = true;
+      return;
+    }
+
+    sec.hidden = false;
+    if (countPill) countPill.textContent = `${discounted.length} عرض فعّال الآن`;
+    grid.innerHTML = discounted.slice(0, 8).map(renderProductCard).join("");
+  }
+
+  /* ========================================================================
+     #11 Clients Logos & Customer Reviews Section on index.html
+     ======================================================================== */
+  function renderTrustAndReviews() {
+    const reviewsGrid = $("#reviews-grid");
+    const clientsWrap = $("#clients-logos-wrap");
+    const clientsGrid = $("#clients-logos-grid");
+
+    const clients = window.WP_CLIENTS || [];
+    if (clientsWrap && clientsGrid && clients.length) {
+      clientsWrap.hidden = false;
+      clientsGrid.innerHTML = clients
+        .map(
+          (cl) => `
+          <div class="client-logo-tile">
+            <img src="${escapeHtml(resolveImage(cl.logo))}" alt="${escapeHtml(cl.name)}" loading="lazy" decoding="async">
+            <span>${escapeHtml(cl.name)}</span>
+          </div>`
+        )
+        .join("");
+    }
+
+    const reviews = window.WP_REVIEWS || [];
+    if (reviewsGrid && reviews.length) {
+      const avg =
+        reviews.reduce((sum, r) => sum + Math.max(1, Math.min(5, Number(r.rating) || 5)), 0) /
+        reviews.length;
+      const summary = $("#reviews-rating-summary");
+      if (summary) {
+        const strong = summary.querySelector("strong");
+        const small = summary.querySelector("small");
+        if (strong) strong.textContent = `${avg.toFixed(1)} / 5`;
+        if (small) small.textContent = `بناءً على ${reviews.length} تقييمات`;
+      }
+
+      reviewsGrid.innerHTML = reviews
+        .map((r) => {
+          const stars = "★".repeat(Math.max(1, Math.min(5, Number(r.rating) || 5)));
+          return `
+            <article class="review-card">
+              <div class="review-card-head">
+                <div class="review-author">
+                  <strong>${escapeHtml(r.author)}</strong>
+                  ${r.role ? `<span>${escapeHtml(r.role)}</span>` : ""}
+                </div>
+                <span class="review-stars" aria-label="تقييم ${Number(r.rating) || 5} من 5">${stars}</span>
+              </div>
+              <p class="review-comment">«${escapeHtml(r.comment)}»</p>
+              ${r.service ? `<span class="review-service-tag">${escapeHtml(r.service)}</span>` : ""}
+            </article>`;
+        })
+        .join("");
+    }
+  }
+
+  function initSkuCopy() {
+    doc.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-copy-sku]");
+      if (!btn) return;
+      const sku = btn.getAttribute("data-copy-sku");
+      if (!sku) return;
+      copyText(sku).then((ok) => {
+        if (ok) showToast(`تم نسخ كود الموديل: ${sku}`);
+      });
+    });
   }
 })();

@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="css/style.css?v=2ffddad624">
 </head>
 <body class="subpage">
   <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
@@ -61,6 +61,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -155,7 +162,7 @@
   </div>
 </footer>
   <script src="js/config.js"></script>
-  <script src="js/data.js?v=1c50b35fa3"></script>
+  <script src="js/data.js?v=7582293010"></script>
   <script>
     (function() {
       var params = new URLSearchParams(window.location.search);
@@ -193,13 +200,42 @@
 
       var priceBoxHtml = "";
       var numPrice = Number(product.price);
+      var numOld = Number(product.oldPrice);
       if (product.price !== null && product.price !== undefined && product.price !== "" && Number.isFinite(numPrice) && numPrice > 0) {
         var amount = numPrice.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
         var curr = product.priceCurrency === "USD" ? "USD" : "ج.م";
-        priceBoxHtml = '<div class="price-clean"><span class="price-clean-amount">' + escHtml(amount) + '</span> <span class="price-clean-unit">' + escHtml(curr) + '</span></div>';
+        var oldHtml = "";
+        if (Number.isFinite(numOld) && numOld > numPrice) {
+          var pct = Math.round(((numOld - numPrice) / numOld) * 100);
+          oldHtml = '<span class="price-clean-old">' + escHtml(numOld.toLocaleString("en-US")) + ' ' + escHtml(curr) + '</span>' +
+            (pct >= 3 ? '<span class="price-save-tag">وفر ' + pct + '%</span>' : '');
+        }
+        priceBoxHtml = '<div class="price-clean' + (oldHtml ? ' price-clean--discount' : '') + '"><div class="price-clean-current"><span class="price-clean-amount">' + escHtml(amount) + '</span> <span class="price-clean-unit">' + escHtml(curr) + '</span></div>' + (oldHtml ? '<div class="price-clean-was">' + oldHtml + '</div>' : '') + '</div>';
       } else {
         priceBoxHtml = '<div class="price-clean price-clean--quote"><span class="price-clean-quote">اطلب السعر</span></div>';
       }
+
+      var skuCode = String(product.sku || "").trim();
+      if (!skuCode) {
+        var mSku = String(product.name || "").match(/\b((?:DS|DH|HAC|IPC|XVR|NVR|CS|H[0-9][A-Z]?|C[0-9][A-Z]?|TL|RG|GS|LS|WR|EAP|S[0-9]{2}|U[0-9]|MV|TC|TI|TY|TD|TR|KV|KH|K1T|DL)[A-Z0-9-]{2,20})\b/i);
+        if (mSku && /[0-9]/.test(mSku[1])) skuCode = mSku[1].toUpperCase();
+      }
+      var skuHtml = skuCode
+        ? '<button type="button" class="product-sku-pill product-sku-pill--copy" data-copy-sku="' + escHtml(skuCode) + '" title="اضغط لنسخ كود الموديل">كود الموديل: <strong>' + escHtml(skuCode) + '</strong></button>'
+        : '';
+
+      var ytEmbed = "";
+      if (product.videoUrl) {
+        var vm = String(product.videoUrl).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
+        if (vm) ytEmbed = "https://www.youtube-nocookie.com/embed/" + vm[1] + "?rel=0";
+      }
+      var videoHtml = ytEmbed
+        ? '<section class="product-video-section"><h2>فيديو استعراض المنتج</h2><div class="product-video-wrap"><iframe src="' + escHtml(ytEmbed) + '" title="' + escHtml(product.name) + '" loading="lazy" allowfullscreen></iframe></div></section>'
+        : '';
+
+      var datasheetBtn = product.datasheetUrl
+        ? '<a class="btn btn--outline btn--datasheet btn--block" href="' + escHtml(product.datasheetUrl) + '" target="_blank" rel="noopener noreferrer">تحميل الداتا شيت (PDF)</a>'
+        : '';
 
       var specs = Array.isArray(product.specs) ? product.specs : [];
       var specsHtml = specs.length
@@ -251,20 +287,26 @@
           '<p>' + escHtml(shortDesc) + '</p>' +
           '<div class="page-hero-actions">' +
             '<a class="btn btn--primary btn--lg" href="' + escHtml(quoteUrl) + '">اطلب عرض سعر لهذا المنتج <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
-            '<a class="btn btn--ghost btn--lg" href="index.html#products">العودة للمتجر</a>' +
+            '<button type="button" class="btn btn--cart-add btn--lg" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر</button>' +
           '</div>' +
         '</div></section>' +
         '<section class="page-body"><div class="container page-layout"><article class="prose">' +
           '<div class="category-product">' +
             '<div class="category-product-media has-gallery">' + galleryHtml + '</div>' +
             '<div class="category-product-body">' +
+              skuHtml +
               '<h3>' + escHtml(product.name) + '</h3>' +
               '<p>' + escHtml(shortDesc) + '</p>' +
               specsHtml +
               '<div class="price-row">' + priceBoxHtml + '</div>' +
-              '<a class="btn btn--primary btn--block" href="' + escHtml(quoteUrl) + '">اطلب عرض سعر <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
+              '<div class="product-page-cta-stack">' +
+                '<a class="btn btn--primary btn--block" href="' + escHtml(quoteUrl) + '">اطلب عرض سعر <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
+                '<button type="button" class="btn btn--cart-add btn--block" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر المجمّع</button>' +
+                datasheetBtn +
+              '</div>' +
             '</div>' +
           '</div>' +
+          videoHtml +
           '<h2>أبرز المواصفات والمميزات</h2>' +
           specsHtml +
         '</article></div></section>';
@@ -283,10 +325,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -319,6 +362,6 @@
   </div>
 </div>
 <script src="js/config.js"></script>
-<script src="js/main.js?v=79a03e7b33" defer></script>
+<script src="js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>

@@ -46,7 +46,7 @@
   <link rel="preload" href="assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Dubai-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/images/hero-showcase.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="css/style.css?v=2ffddad624">
 
   <script type="application/ld+json">
   {
@@ -407,6 +407,10 @@
       </nav>
 
       <div class="header-actions">
+        <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+        </button>
         <button type="button" class="header-tool-btn" id="header-wishlist-btn" aria-label="سلة المفضلة" title="سلة المفضلة">
           <svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg>
           <span class="header-tool-badge" id="wishlist-count-badge" hidden>0</span>
@@ -534,6 +538,27 @@
       </div>
     </section>
 
+    <!-- Deals & Discounts Showcase (#8) — auto-populated from discounted products -->
+    <section class="section section--deals" id="deals" aria-labelledby="deals-title" hidden>
+      <div class="container">
+        <div class="deals-head">
+          <div class="deals-head-copy">
+            <span class="deals-kick">🔥 عروض وتخفيضات حصرية · SPECIAL DEALS</span>
+            <h2 id="deals-title">أقوى عروض <span class="text-brand">Watch Point</span></h2>
+            <p class="deals-sub">أسعار مخفّضة حقيقية مقارنة بالسوق على أحدث الموديلات الأصلية بالضمان المعتمد.</p>
+          </div>
+          <div class="deals-head-actions">
+            <span class="deals-count-pill" id="deals-count-pill"></span>
+            <a href="catalog/index.html" class="btn btn--outline btn--sm">
+              تصفح كل الأقسام
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="deals-grid" id="deals-grid"></div>
+      </div>
+    </section>
+
     <section class="section section--products" id="store" aria-labelledby="products-title">
       <span id="fes-cats" class="scroll-target" aria-hidden="true"></span>
       <span id="products" class="scroll-target" aria-hidden="true"></span>
@@ -566,13 +591,14 @@
 
         <!-- Search & Mobile Grid Density Toolbar -->
         <div class="catalog-toolbar">
-          <div class="search-field">
+          <div class="search-field search-field--live">
             <svg class="icon search-icon" aria-hidden="true"><use href="#icon-search"/></svg>
             <label class="visually-hidden" for="product-search">ابحث في المنتجات والأقسام</label>
-            <input id="product-search" type="search" placeholder="ابحث عن كاميرا، DVR، إنتركم، هارد..." autocomplete="off" aria-controls="product-grid" aria-describedby="results-count">
+            <input id="product-search" type="search" placeholder="ابحث بالموديل أو النوع: DS-2CD، H8c، NVR، سويتش، Avatto..." autocomplete="off" aria-controls="product-grid" aria-describedby="results-count">
             <button class="search-clear" id="search-clear" type="button" aria-label="مسح البحث" hidden>
               <svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>
             </button>
+            <div class="live-search-dropdown" id="live-search-dropdown" role="listbox" aria-label="نتائج البحث الفوري" hidden></div>
           </div>
           <div class="catalog-toolbar-meta">
             <p class="results-meta" id="results-count" role="status" aria-live="polite">جارٍ تحميل المنتجات…</p>
@@ -941,6 +967,66 @@
               <small>متابعة وصيانة وضمان تشغيل مستقر للنظام</small>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients, Sectors Trust Bar & Customer Reviews (#11) -->
+    <section class="section section--trust-reviews" id="clients-reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="trust-stats-strip" aria-label="أرقام ومؤشرات ثقة Watch Point">
+          <div class="trust-stat-card">
+            <strong>+14</strong>
+            <span>سنة خبرة منذ 2012</span>
+          </div>
+          <div class="trust-stat-card">
+            <strong>+1,800</strong>
+            <span>منتج أصلي معتمد</span>
+          </div>
+          <div class="trust-stat-card">
+            <strong>18</strong>
+            <span>علامة تجارية عالمية</span>
+          </div>
+          <div class="trust-stat-card">
+            <strong>24/7</strong>
+            <span>دعم فني وعقود صيانة</span>
+          </div>
+        </div>
+
+        <div class="served-sectors-bar" aria-label="القطاعات التي نخدمها">
+          <span class="served-sectors-label">نخدم بنجاح:</span>
+          <div class="served-sectors-pills">
+            <span class="sector-pill">🏡 المنازل والفيلات</span>
+            <span class="sector-pill">🏬 المحلات والمعارض</span>
+            <span class="sector-pill">🏢 الشركات والمكاتب</span>
+            <span class="sector-pill">🏭 المصانع والمخازن</span>
+            <span class="sector-pill">🏥 العيادات والمستشفيات</span>
+            <span class="sector-pill">🌿 البيوت الذكية والصوب</span>
+          </div>
+        </div>
+
+        <div class="clients-logos-wrap" id="clients-logos-wrap" hidden>
+          <p class="clients-logos-title">من عملائنا وشركاء التنفيذ</p>
+          <div class="clients-logos-grid" id="clients-logos-grid"></div>
+        </div>
+
+        <div class="section-head" style="margin-top:2.2rem;">
+          <div class="section-head-copy">
+            <p class="eyebrow">ثقة عملائنا</p>
+            <h2 id="reviews-title">آراء وتقييمات <span class="text-brand">عملاء Watch Point</span></h2>
+            <p class="section-lead">تجارب حقيقية لعملاء وثقوا بنا في توريد وتركيب أنظمة المراقبة والشبكات والمنزل الذكي.</p>
+          </div>
+          <div class="section-head-aside">
+            <div class="reviews-rating-summary" id="reviews-rating-summary">
+              <span class="reviews-stars" aria-hidden="true">★★★★★</span>
+              <strong>5.0 / 5</strong>
+              <small>تقييم العملاء</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Rendered dynamically from window.WP_REVIEWS -->
         </div>
       </div>
     </section>
@@ -1327,10 +1413,11 @@
       <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
       <span>بحث</span>
     </button>
-    <a href="#contact" class="dock-item" data-dock-action="quote">
-      <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-      <span>عرض سعر</span>
-    </a>
+    <button type="button" class="dock-item dock-item--cart" data-open-cart>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>السلة</span>
+      <em class="dock-badge" data-cart-badge hidden>0</em>
+    </button>
     <a href="#contact" class="dock-item" id="mobile-dock-phone">
       <svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg>
       <span>اتصال</span>
@@ -1379,7 +1466,7 @@
   </noscript>
 
   <script src="js/config.js"></script>
-  <script src="js/data.js?v=1c50b35fa3"></script>
-  <script src="js/main.js?v=79a03e7b33" defer></script>
+  <script src="js/data.js?v=7582293010"></script>
+  <script src="js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>

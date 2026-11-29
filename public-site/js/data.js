@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-29T21:00:18.083Z
+   آخر تحديث: 2026-11-29T21:34:14.985Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -727,7 +727,8 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788910154944-ezviz_wifi_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788910158824-home_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788910162650-Cloud_camera.webp"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-mw6voemv-252a5a",
@@ -924,7 +925,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1786315722157-Megatop_Hikvision_DS-KIS611-S_IP_Intercom.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786315724736-Megatop_Hikvision_DS-KIS611-S_Intercom.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786315729092-Megatop_Hikvision_DS-KIS611-S_intercom_system.webp"
-    ]
+    ],
+    "oldPrice": 14560,
+    "badge": "offer"
   },
   {
     "id": "prod-mw5h63i1-7a8b4a",
@@ -1019,7 +1022,8 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784606352682-Hikvision_DS-2CD1163G2-LIU.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784606368836-hikvision_2mp_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784606375427-ip_camera_hikvision.webp"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-mw5gzpdz-bf676b",
@@ -1052,7 +1056,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788898388965-Ezviz_H9C_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788898392191-Ezviz_H9C_outdoor_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788898395819-Ezviz_H9C_Cloud_Camera.webp"
-    ]
+    ],
+    "oldPrice": 5735,
+    "badge": "offer"
   },
   {
     "id": "prod-mw5gt0ia-ab4321",
@@ -1418,12 +1424,13 @@ window.WP_PRODUCTS = [
     "images": [
       "assets/images/uploads/1793913290334-28f57733.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1785613532834-Hikvision_DS-7616NXI-K2.webp"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "wp-smartlock-accesscontrol",
     "slug": "smartlock-accesscontrol",
-    "categoryId": "access-attendance",
+    "categoryId": "access-smartlock",
     "mainCategoryId": "access-control",
     "brandId": "brand-ezviz",
     "name": "EZVIZ DL50FVS",
@@ -1457,7 +1464,8 @@ window.WP_PRODUCTS = [
       "https://mfs.ezvizlife.com/22774e1c5fd527be3127ba20debcb3f5.png",
       "https://mfs.ezvizlife.com/80ecf29e7ea52842d89fdce07bc7141c.jpg",
       "https://mfs.ezvizlife.com/f70da3ace48a25612f07c63a558d6d9c.png"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-reye-gigabit-switch",
@@ -1532,7 +1540,8 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1787320567508-Megatop_DS-KIS603-P_IP_Video_Intercom.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787320570709-Megatop_Hikvision_DS-KIS603-P_Video_Intercom.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787320573591-Megatop_Hikvision_DS-KIS603-P_IP_Intercom.webp"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-dsppa-ceiling-speaker",
@@ -2379,7 +2388,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788651098890-Megatop_Ezviz_DP2C_Wireless_Doorbell.webp",
       "https://mfs.ezvizlife.com/08d17da5be234102c51bfd45fc57fccf_middle.png",
       "https://mfs.ezvizlife.com/c6979f3ee5e33fa43a7c3fbebcd033ca_middle.png"
-    ]
+    ],
+    "oldPrice": 7295,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-7475",
@@ -3367,7 +3378,8 @@ window.WP_PRODUCTS = [
     ],
     "images": [
       "https://www.fastegy.net/web/image/product.template/7140/image_512"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-fe-7131",
@@ -3442,7 +3454,7 @@ window.WP_PRODUCTS = [
     "name": "DS-KAB6-W1",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1200,
     "priceCurrency": "EGP",
@@ -3945,8 +3957,8 @@ window.WP_PRODUCTS = [
     "slug": "ds-3wru3x-h-high-gain-6989",
     "name": "DS-3WRU3X-H (High Gain)",
     "shortName": "أدابتر ومستقبل واي فاي USB فائق السرعة — USB Wireless Adapter",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-cables",
+    "mainCategoryId": "networks",
+    "categoryId": "net-adapters",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 700,
     "priceCurrency": "EGP",
@@ -5004,7 +5016,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784830698978-Megatop_Hikvision_iDS-7108HQHI-M1-T_DVR.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784830701567-Megatop_DVR_iDS-7108HQHI-M1-T.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784830706630-Megatop_iDS-7108HQHI-M1-T_DVR.webp"
-    ]
+    ],
+    "oldPrice": 5695,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-6819",
@@ -5157,7 +5171,7 @@ window.WP_PRODUCTS = [
     "name": "DS-QAZ1MP7G1",
     "shortName": "ميكروفون نداء والتقاط صوتي احترافي — Paging & Audio Microphone",
     "mainCategoryId": "audio",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-mics",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 11295,
     "priceCurrency": "EGP",
@@ -5218,7 +5232,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1790122578474-Hikvision_DS-QAZ1A1000G1-VB4.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1790122587744-Hikvision_DS-QAZ1A1000G1-VB4_AmplifierAmplifier.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1790122590909-Hikvision_DS-QAZ1A1000G1-VB4_sound_system_with_amplifier.webp"
-    ]
+    ],
+    "oldPrice": 31215,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-6795",
@@ -5386,7 +5402,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1783887257553-Megatop_Hikvision_DS-QAZ0610G1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1783887260828-Megatop_DS-QAZ0610G1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1783887263646-Megatop_DS-QAZ0610G1_sound_system.webp"
-    ]
+    ],
+    "oldPrice": 2450,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-6790",
@@ -5422,7 +5440,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784145844632-Megatop_Hikvision_DS-QAZ0510G1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784145850795-Megatop_DS-QAZ0510G1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784145853362-Megatop_Hikvision_DS-QAZ0510G1_Speaker.webp"
-    ]
+    ],
+    "oldPrice": 3270,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-6789",
@@ -5595,8 +5615,8 @@ window.WP_PRODUCTS = [
     "slug": "ds-3wru3x-nano-6784",
     "name": "DS-3WRU3X (Nano)",
     "shortName": "أدابتر ومستقبل واي فاي USB فائق السرعة — USB Wireless Adapter",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-cables",
+    "mainCategoryId": "networks",
+    "categoryId": "net-adapters",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 435,
     "priceCurrency": "EGP",
@@ -5726,7 +5746,8 @@ window.WP_PRODUCTS = [
       "https://mfs.ezvizlife.com/f313f2091cb65f572556e644cc6729d2.jpg",
       "https://mfs.ezvizlife.com/bfead12e0f03a0f90a4a919ee0c6ea93.jpg",
       "https://mfs.ezvizlife.com/6125cd69f076275f0cd84ca2e4c66f1a.jpg"
-    ]
+    ],
+    "badge": "new"
   },
   {
     "id": "prod-fe-6777",
@@ -5764,7 +5785,8 @@ window.WP_PRODUCTS = [
       "https://mfs.ezvizlife.com/75b5186448fa0380f1c645744a3c63a0.jpg",
       "https://mfs.ezvizlife.com/4b7ea9e097f4ed570105d7b64b43433f.jpg",
       "https://mfs.ezvizlife.com/6c9ef202decbbaa8215c4d681ccbcdf5.jpg"
-    ]
+    ],
+    "badge": "new"
   },
   {
     "id": "prod-fe-6776",
@@ -6323,7 +6345,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/6217/image_512",
       "https://www.tohamashop.com/public/uploads/all/nDPOI7rxCi3bdmHnb3t0yyAWQEK63NsYJqZfeuSy.webp"
-    ]
+    ],
+    "oldPrice": 495,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-6216",
@@ -6563,7 +6587,8 @@ window.WP_PRODUCTS = [
     ],
     "images": [
       "https://www.fastegy.net/web/image/product.template/6105/image_512"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-fe-6104",
@@ -7168,8 +7193,8 @@ window.WP_PRODUCTS = [
     "slug": "hk-sfp-1-25g-20-1310-6018",
     "name": "HK-SFP-1.25G-20-1310",
     "shortName": "وحدة ربط فايبر أوبتيك SFP بسرعة 1.25G — HK-SFP-1.25G-20-1310",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-ip",
+    "mainCategoryId": "networks",
+    "categoryId": "net-adapters",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1580,
     "priceCurrency": "EGP",
@@ -7310,7 +7335,7 @@ window.WP_PRODUCTS = [
     "name": "DS-QAZ1C00G1",
     "shortName": "ميكروفون نداء والتقاط صوتي احترافي — Paging & Audio Microphone",
     "mainCategoryId": "audio",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-mics",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1580,
     "priceCurrency": "EGP",
@@ -7507,7 +7532,8 @@ window.WP_PRODUCTS = [
     ],
     "images": [
       "https://www.fastegy.net/web/image/product.template/5997/image_512"
-    ]
+    ],
+    "badge": "hot"
   },
   {
     "id": "prod-fe-5996",
@@ -7646,7 +7672,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788907089681-ezviz_wifi_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788907093241-home_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788907097975-Cloud_camera.webp"
-    ]
+    ],
+    "oldPrice": 1475,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5983",
@@ -7719,7 +7747,8 @@ window.WP_PRODUCTS = [
       "https://mfs.ezvizlife.com/57736f466c7f355699baa22839d3c926.jpg",
       "https://mfs.ezvizlife.com/595b2d94cf186052888b1da922c7c155.png",
       "https://mfs.ezvizlife.com/4be44914e78809de835da7fb008b38a7.png"
-    ]
+    ],
+    "badge": "new"
   },
   {
     "id": "prod-fe-5977",
@@ -7727,7 +7756,7 @@ window.WP_PRODUCTS = [
     "name": "Ezviz DL05",
     "shortName": "قفل باب ذكي إيزفيز بالبصمة والتطبيق — EZVIZ Smart Door Lock",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-smartlock",
     "brandId": "brand-ezviz",
     "price": 11485,
     "priceCurrency": "EGP",
@@ -7765,7 +7794,7 @@ window.WP_PRODUCTS = [
     "name": "Ezviz DL03 Pro",
     "shortName": "قفل باب ذكي إيزفيز بالبصمة والتطبيق — EZVIZ Smart Door Lock",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-smartlock",
     "brandId": "brand-ezviz",
     "price": 6545,
     "priceCurrency": "EGP",
@@ -7827,7 +7856,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788818413106-Ezviz_CB1_Camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788818416303-Ezviz_CB1_wifi_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788818419700-Ezviz_CB1_camera_home.webp"
-    ]
+    ],
+    "oldPrice": 3180,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5974",
@@ -8203,7 +8234,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1790756061560-Cabinet_Speaker.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1790713660294-Hikvision_DS-QAZ1120G1R-B.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784049215523-sound_system.webp"
-    ]
+    ],
+    "oldPrice": 9080,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5962",
@@ -8635,7 +8668,7 @@ window.WP_PRODUCTS = [
     "name": "DS-QAE0MG0G1",
     "shortName": "ميكروفون نداء والتقاط صوتي احترافي — Paging & Audio Microphone",
     "mainCategoryId": "audio",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-mics",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 3230,
     "priceCurrency": "EGP",
@@ -9562,7 +9595,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2FP2061",
     "shortName": "ميكروفون نداء والتقاط صوتي احترافي — Paging & Audio Microphone",
     "mainCategoryId": "audio",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-mics",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1100,
     "priceCurrency": "EGP",
@@ -9909,7 +9942,7 @@ window.WP_PRODUCTS = [
     "name": "DS-KD3003-E6",
     "shortName": "وحدة إنتركم واتصال صوتي داخلي احترافي — Audio / SIP Intercom",
     "mainCategoryId": "intercom",
-    "categoryId": "intercom-audio",
+    "categoryId": "intercom-video",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 13005,
     "priceCurrency": "EGP",
@@ -10003,7 +10036,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1786398294551-Megatop_Hikvision_DS-KH6000-E1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786398296970-Megatop_Hikvision_DS-KH6000-E1_Intercom.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786398300366-Megatop_Hikvision_DS-KH6000-E1_Indoor_Station.webp"
-    ]
+    ],
+    "oldPrice": 1720,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5766",
@@ -10878,7 +10913,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788822181166-Ezviz_HP4_video_doorbell.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788822184075-Ezviz_HP4_Doorbell.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788822186398-Ezviz_HP4_doorbell_camera.webp"
-    ]
+    ],
+    "oldPrice": 5695,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5696",
@@ -11049,7 +11086,7 @@ window.WP_PRODUCTS = [
     "name": "DS-KAB673-P",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 3000,
     "priceCurrency": "EGP",
@@ -11152,7 +11189,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2CV2141G2-IDW (2.8mm)",
     "shortName": "كاميرا مراقبة واي فاي ذكية بالصوت — Wi-Fi Network Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 4030,
     "priceCurrency": "EGP",
@@ -11184,7 +11221,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2CV2121G2-IDW 2.8MM",
     "shortName": "كاميرا مراقبة واي فاي ذكية بالصوت — Wi-Fi Network Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 3055,
     "priceCurrency": "EGP",
@@ -11286,7 +11323,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2CV2Q21G1-IDW 4MM",
     "shortName": "كاميرا مراقبة واي فاي ذكية بالصوت — Wi-Fi Network Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1430,
     "priceCurrency": "EGP",
@@ -11318,7 +11355,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2CV2041G2-IDW 4MM",
     "shortName": "كاميرا مراقبة واي فاي ذكية بالصوت — Wi-Fi Network Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 2650,
     "priceCurrency": "EGP",
@@ -11350,7 +11387,7 @@ window.WP_PRODUCTS = [
     "name": "DS-2CV2021G2-IDW (4mm)",
     "shortName": "كاميرا مراقبة واي فاي ذكية بالصوت — Wi-Fi Network Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 2320,
     "priceCurrency": "EGP",
@@ -11590,7 +11627,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784321595166-Megatop_Hikvision_DS-2CE10DF0T-LPFS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784321599094-Megatop_DS-2CE10DF0T-LPFS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784321601426-Hikvision_DS-2CE10DF0T-LPFS.webp"
-    ]
+    ],
+    "oldPrice": 1500,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5670",
@@ -11703,7 +11742,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784152219060-Hikvision_DS-2CD1321G0-i.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784152234856-ip_camera_hikvision.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784152247290-hikvision_2mp_camera.webp"
-    ]
+    ],
+    "oldPrice": 1640,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5667",
@@ -11934,7 +11975,9 @@ window.WP_PRODUCTS = [
       "https://www.fastegy.net/web/image/product.template/5660/image_512",
       "https://api.megatop.com.eg/api/v1/uploads/1784489903472-Megatop_Hikvision_DS-2CE16K0T-LPTS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784489907529-Megatop_DS-2CE16K0T-LPTS.webp"
-    ]
+    ],
+    "oldPrice": 1750,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5659",
@@ -12124,7 +12167,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788735548620-Megatop_Ezviz_H1C_home_camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788735552528-Megatop_Ezviz_H1C_camera_home.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788735555425-Megatop_Ezviz_H1C_Camera.webp"
-    ]
+    ],
+    "oldPrice": 1460,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5638",
@@ -12488,8 +12533,8 @@ window.WP_PRODUCTS = [
     "slug": "ds-u18-5449",
     "name": "DS-U18",
     "shortName": "كاميرا ويب احترافية بدقة 4K USB — 4K USB Webcam",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-hd",
+    "mainCategoryId": "general-electronics",
+    "categoryId": "gen-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1495,
     "priceCurrency": "EGP",
@@ -12799,7 +12844,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1789340658565-Hikvision_DS-3E0516-E(B).webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789340661629-Hikvision_DS-3E0516-E(B)_switch_16_port.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789340665340-Hikvision_DS-3E0516-E(B)_switch.webp"
-    ]
+    ],
+    "oldPrice": 2770,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5434",
@@ -13205,7 +13252,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1788477515623-Megatop_Ezviz_EB3_outdoor_camera_wifi.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788477520522-Megatop_Ezviz_EB3_Cloud_Camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1788477523564-Megatop_Ezviz_EB3_outdoor_camera.webp"
-    ]
+    ],
+    "oldPrice": 5085,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-5385",
@@ -14062,7 +14111,7 @@ window.WP_PRODUCTS = [
     "name": "FM11RF08-M1",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 70,
     "priceCurrency": "EGP",
@@ -15327,7 +15376,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-fe-4973",
     "slug": "wd-purple-8t-3years-4973",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-storage",
     "mainCategoryId": "cctv",
     "brandId": "brand-wd",
     "name": "WD Purple 8T (3years)",
@@ -15682,7 +15731,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/4909/image_512",
       "https://www.tohamashop.com/public/uploads/all/U0K1g4ByjKgIiOqaLTa2juDXTlyy9fsqgEJ36p13.webp"
-    ]
+    ],
+    "oldPrice": 1400,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4908",
@@ -15829,7 +15880,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/4683/image_512",
       "https://www.tohamashop.com/public/uploads/all/hOePYtHdcVlkHm1P7FLyrOFCFsD2zHEzCfBw4sVH.webp"
-    ]
+    ],
+    "oldPrice": 14000,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4682",
@@ -15969,7 +16022,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/4679/image_512",
       "https://www.tohamashop.com/public/uploads/all/XGJY9YnOeFKgnDsWXNIfXA2DU2SGenuQwnXnx8p4.webp"
-    ]
+    ],
+    "oldPrice": 6475,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4678",
@@ -16074,7 +16129,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/4676/image_512",
       "https://www.tohamashop.com/public/uploads/all/XKoLM2Q7EIfydR5NeH2F1heffTUVb1nbCxy0xDEH.webp"
-    ]
+    ],
+    "oldPrice": 4080,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4675",
@@ -16179,7 +16236,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1786825901319-Megatop_Hikvision_DS-K1T320MWX.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786825903741-Megatop_Hikvision_DS-K1T320MWX_access_control.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786825906389-Megatop_DS-K1T320MWX_access_control.webp"
-    ]
+    ],
+    "oldPrice": 4395,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4620",
@@ -17304,8 +17363,8 @@ window.WP_PRODUCTS = [
     "slug": "ezviz-ty2-4529",
     "name": "Ezviz TY2",
     "shortName": "حساس وجهاز إنذار ذكي لاسلكي للمنزل الذكي — EZVIZ Smart Home Sensor",
-    "mainCategoryId": "smart-home",
-    "categoryId": "smart-sensors",
+    "mainCategoryId": "cctv",
+    "categoryId": "cctv-wifi",
     "brandId": "brand-ezviz",
     "price": 1445,
     "priceCurrency": "EGP",
@@ -17335,7 +17394,8 @@ window.WP_PRODUCTS = [
       "https://mfs.ezvizlife.com/b55a113f76e054c7896233d580ccfb5e.jpg",
       "https://mfs.ezvizlife.com/dfba8b600cb03a3797066d6f9a7bb127.jpg",
       "https://mfs.ezvizlife.com/788ad47498f99d3da962714490da686e.jpg"
-    ]
+    ],
+    "badge": "new"
   },
   {
     "id": "prod-fe-4520",
@@ -17343,7 +17403,7 @@ window.WP_PRODUCTS = [
     "name": "EZVIZ H4 POE 3MP",
     "shortName": "كاميرا مراقبة ذكية واي فاي من إيزفيز — EZVIZ Smart Wi-Fi Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "brandId": "brand-ezviz",
     "price": 2995,
     "priceCurrency": "EGP",
@@ -17480,7 +17540,7 @@ window.WP_PRODUCTS = [
     "name": "Ezviz C8PF 2M",
     "shortName": "كاميرا مراقبة ذكية واي فاي من إيزفيز — EZVIZ Smart Wi-Fi Camera",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ptz",
     "brandId": "brand-ezviz",
     "price": 6955,
     "priceCurrency": "EGP",
@@ -17513,7 +17573,7 @@ window.WP_PRODUCTS = [
     "name": "Extender Lan To Usb",
     "shortName": "ممدد إشارة وطاقة PoE للكاميرات والشبكات — Extender Lan To Usb",
     "mainCategoryId": "networks",
-    "categoryId": "net-extenders",
+    "categoryId": "net-adapters",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 330,
     "priceCurrency": "EGP",
@@ -18150,7 +18210,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784154569570-Megatop_Hikvision_DS-QAE1A80G1-VB_Amplifier.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784154572170-Megatop_DS-QAE1A80G1-VB_Amplifier.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784154574627-Megatop_DS-QAE1A80G1-VB.webp"
-    ]
+    ],
+    "oldPrice": 7265,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4451",
@@ -18187,7 +18249,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784150071995-Megatop_DS-QAE0A60G1-VB.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784150075145-Megatop_Hikvision_DS-QAE0A60G1-VB.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784150077925-Megatop_DS-QAE0A60G1-VB_amplfier.webp"
-    ]
+    ],
+    "oldPrice": 4395,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4449",
@@ -18611,7 +18675,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1786224082010-Megatop_Hikvision_DS-KIS302-P.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786224085327-Megatop_DS-KIS302-P.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1786224088382-Megatop_Hikvision_DS-KIS302-P_Intercom.webp"
-    ]
+    ],
+    "oldPrice": 6920,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4434",
@@ -18827,7 +18893,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1787314505630-Megatop_Hikvision_DS-KH6320-WTE1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787314508882-Megatop_DS-KH6320-WTE1.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787314511442-Megatop_Hikvision_DS-KH6320-WTE1_Intercom.webp"
-    ]
+    ],
+    "oldPrice": 5845,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-4426",
@@ -19297,7 +19365,7 @@ window.WP_PRODUCTS = [
     "name": "DS-KAW50-1",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 955,
     "priceCurrency": "EGP",
@@ -19363,7 +19431,7 @@ window.WP_PRODUCTS = [
     "name": "DS-KAB6-ZU1",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 2205,
     "priceCurrency": "EGP",
@@ -19594,7 +19662,7 @@ window.WP_PRODUCTS = [
     "name": "DS-K7M102-M",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 115,
     "priceCurrency": "EGP",
@@ -19627,7 +19695,7 @@ window.WP_PRODUCTS = [
     "name": "DS-K7M101-E0",
     "shortName": "قارئ كروت وملحقات أنظمة التحكم في الدخول — Access Control Reader & Accessory",
     "mainCategoryId": "access-control",
-    "categoryId": "access-attendance",
+    "categoryId": "access-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 65,
     "priceCurrency": "EGP",
@@ -21255,7 +21323,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1787167984597-Megatop_Hikvision_DS-K1T342EFWX.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787167988745-Megatop_Hikvision_DS-K1T342EFWX_face_recognition.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1787167992141-Megatop_Hikvision_DS-K1T342EFWX_Access_Control.webp"
-    ]
+    ],
+    "oldPrice": 10700,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2380",
@@ -23096,7 +23166,9 @@ window.WP_PRODUCTS = [
     "images": [
       "https://www.fastegy.net/web/image/product.template/2296/image_512",
       "https://api.megatop.com.eg/api/v1/uploads/1785198570976-Hikvision_DS-7608NI-Q1.webp"
-    ]
+    ],
+    "oldPrice": 5735,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2291",
@@ -23701,7 +23773,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1789170990080-Hikvision_DS-3E1526P-SI_Switch_24_Port.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789170992579-Hikvision_DS-3E1526P-SI_PoE_Switch.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789170995630-Hikvision_DS-3E1526P-SI_Switch.webp"
-    ]
+    ],
+    "oldPrice": 16250,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2256",
@@ -23945,7 +24019,9 @@ window.WP_PRODUCTS = [
       "https://www.fastegy.net/web/image/product.template/2248/image_512",
       "https://api.megatop.com.eg/api/v1/uploads/1789252505324-Hikvision_DS-3E1309P-EI-M.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789252508256-Hikvision_DS-3E1309P-EI-M_Switch.webp"
-    ]
+    ],
+    "oldPrice": 2700,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2247",
@@ -24230,7 +24306,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1789293511808-Hikvision_DS-3E0510P-E-M_switch_8_port.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789293514192-Hikvision_DS-3E0510P-E-M_8_ports_poe_switch.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789293516508-Hikvision_DS-3E0510P-E-M_Poe_switch.webp"
-    ]
+    ],
+    "oldPrice": 3295,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2237",
@@ -24486,7 +24564,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1789173469016-Hikvision_DS-3E0318P-E-M(B).webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789173472091-Hikvision_DS-3E0318P-E-M(B)_Switch_16_port.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789173474889-Hikvision_DS-3E0318P-E-M(B)_Switch.webp"
-    ]
+    ],
+    "oldPrice": 6440,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2230",
@@ -24559,7 +24639,9 @@ window.WP_PRODUCTS = [
       "https://www.fastegy.net/web/image/product.template/2229/image_512",
       "https://api.megatop.com.eg/api/v1/uploads/1789862182443-Hikvision_DS-3E0310P-E-M.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1789862185990-Hikvision_DS-3E0310P-E-M_switch_8_port.webp"
-    ]
+    ],
+    "oldPrice": 2570,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2228",
@@ -25787,7 +25869,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784405337614-Megatop_Hikvision_DS-2CE76D0T-LPFS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784405340830-Megatop_DS-2CE76D0T-LPFS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784405343913-Megatop_Hikvision_DS-2CE76D0T-LPFS_Camera.webp"
-    ]
+    ],
+    "oldPrice": 1090,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2191",
@@ -26726,7 +26810,9 @@ window.WP_PRODUCTS = [
       "https://api.megatop.com.eg/api/v1/uploads/1784678450267-Megatop_DS-2CE16D0T-LPFS.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784678452488-Megatop_Hikvision_DS-2CE16D0T-LPFS_Camera.webp",
       "https://api.megatop.com.eg/api/v1/uploads/1784678454877-Megatop_Hikvision_DS-2CE16D0T-LPFS.webp"
-    ]
+    ],
+    "oldPrice": 1090,
+    "badge": "offer"
   },
   {
     "id": "prod-fe-2160",
@@ -31715,7 +31801,7 @@ window.WP_PRODUCTS = [
     "name": "DS-1H18S/E",
     "shortName": "فيديو بالون لنقل إشارة كاميرات المراقبة — Passive Video Balun",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-cables",
+    "categoryId": "cctv-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 240,
     "priceCurrency": "EGP",
@@ -32075,7 +32161,7 @@ window.WP_PRODUCTS = [
     "name": "DS-1102AMK",
     "shortName": "حامل وعلبة تثبيت أصلية لكاميرات المراقبة — Camera Mounting Bracket",
     "mainCategoryId": "cctv",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 2000,
     "priceCurrency": "EGP",
@@ -32104,7 +32190,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-meg-e1de23",
     "slug": "ds-qaz1510g1-be-ds-qaz1510g1-be-white",
-    "categoryId": "audio-amplifiers",
+    "categoryId": "audio-speakers",
     "mainCategoryId": "audio",
     "brandId": "brand-mw43andh-49dc5b",
     "name": "DS-QAZ1510G1-BE - White",
@@ -32176,7 +32262,9 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "oldPrice": 1499,
+    "badge": "offer"
   },
   {
     "id": "prod-meg-d5cba0",
@@ -32369,8 +32457,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-meg-105d76",
     "slug": "ds-kis303-p-ds-kis303-p",
-    "categoryId": "audio-amplifiers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-video",
+    "mainCategoryId": "intercom",
     "brandId": "brand-mw43andh-49dc5b",
     "name": "DS-KIS303-P",
     "shortName": "طقم فيديو انتركم هايبرد",
@@ -32441,8 +32529,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-meg-1a87d5",
     "slug": "ds-7632ni-k2-ds-7632ni-k2",
-    "categoryId": "power-ups-units",
-    "mainCategoryId": "power-ups",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-mw43andh-49dc5b",
     "name": "DS-7632NI-K2",
     "shortName": "ان في ار 32 قناة وحدة واحدة بتقنية 4K",
@@ -33098,7 +33186,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-meg-ab681c",
     "slug": "ds-qae1a40g1-vb-ds-qae1a40g1-vb",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-amplifiers",
     "mainCategoryId": "audio",
     "brandId": "brand-mw43andh-49dc5b",
     "name": "DS-QAE1A40G1-VB",
@@ -34832,7 +34920,8 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-c5016d",
@@ -34869,7 +34958,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-3f1e0b",
     "slug": "avatto-101-avatto-circuit-breaker-1p-2p-3p",
-    "categoryId": "smart-sockets-thermostat",
+    "categoryId": "smart-switches",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Circuit Breaker 1P – 2P – 3P",
@@ -34890,7 +34979,8 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-0b4547",
@@ -34964,13 +35054,14 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-f94e9e",
     "slug": "avatto-091-avatto-wireless-smart-doorbell-system",
-    "categoryId": "access-smartlock",
-    "mainCategoryId": "access-control",
+    "categoryId": "intercom-doorbells",
+    "mainCategoryId": "intercom",
     "brandId": "brand-avatto",
     "name": "Avatto Wireless Smart Doorbell System",
     "shortName": "Wireless Smart Doorbell System",
@@ -34989,13 +35080,14 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-cc62e6",
     "slug": "avatto-090-avatto-smart-video-doorbell-with-camera",
-    "categoryId": "access-smartlock",
-    "mainCategoryId": "access-control",
+    "categoryId": "intercom-doorbells",
+    "mainCategoryId": "intercom",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Video Doorbell with Camera",
     "shortName": "Smart Video Doorbell with Camera",
@@ -35018,8 +35110,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-4139eb",
     "slug": "avatto-089-avatto-smart-outdoor-surveillance-camera",
-    "categoryId": "smart-sensors",
-    "mainCategoryId": "smart-home",
+    "categoryId": "cctv-wifi",
+    "mainCategoryId": "cctv",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Outdoor Surveillance Camera",
     "shortName": "Smart Outdoor Surveillance Camera",
@@ -35038,13 +35130,14 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-41bde9",
     "slug": "avatto-087-avatto-smart-indoor-security-camera",
-    "categoryId": "smart-sensors",
-    "mainCategoryId": "smart-home",
+    "categoryId": "cctv-wifi",
+    "mainCategoryId": "cctv",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Indoor Security Camera",
     "shortName": "Smart Indoor Security Camera",
@@ -35063,13 +35156,14 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-a1eefa",
     "slug": "avatto-086-avatto-camera-outdoor",
-    "categoryId": "smart-sensors",
-    "mainCategoryId": "smart-home",
+    "categoryId": "cctv-wifi",
+    "mainCategoryId": "cctv",
     "brandId": "brand-avatto",
     "name": "Avatto Camera Outdoor",
     "shortName": "Camera Outdoor",
@@ -35088,13 +35182,14 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-aa90f9",
     "slug": "avatto-085-avatto-baby-monitor",
-    "categoryId": "smart-switches",
-    "mainCategoryId": "smart-home",
+    "categoryId": "cctv-wifi",
+    "mainCategoryId": "cctv",
     "brandId": "brand-avatto",
     "name": "Avatto Baby Monitor",
     "shortName": "Baby Monitor",
@@ -35162,7 +35257,8 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "badge": "new"
   },
   {
     "id": "prod-ava-05571a",
@@ -35216,7 +35312,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-67cf50",
     "slug": "avatto-060-avatto-scroll-screen-6-inch",
-    "categoryId": "smart-curtains",
+    "categoryId": "smart-panels-hubs",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Scroll Screen 6 Inch",
@@ -35291,7 +35387,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-b9c64d",
     "slug": "avatto-023-zigbee-avatto-all-in-one-socket-switch-light-1-2-3-gang-zigbe",
-    "categoryId": "smart-curtains",
+    "categoryId": "smart-switches",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto All In One Socket Switch + Light 1'2'3 Gang – Zigbee – Wi-fi",
@@ -35420,7 +35516,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-0b0294",
     "slug": "avatto-048-t10e-avatto-control-panel-max-10-inch",
-    "categoryId": "smart-curtains",
+    "categoryId": "smart-panels-hubs",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto control panel max (10 Inch)",
@@ -35520,7 +35616,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-d34d15",
     "slug": "avatto-043-gw60-matter-avatto-wired-matter-gateway",
-    "categoryId": "smart-sockets-thermostat",
+    "categoryId": "smart-panels-hubs",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Wired Matter Gateway",
@@ -35775,7 +35871,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-780796",
     "slug": "avatto-018-gds16-zgds16-avatto-smart-garage-door-switch-module",
-    "categoryId": "smart-sensors",
+    "categoryId": "smart-switches",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Garage Door Switch Module",
@@ -36057,7 +36153,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-79e5c4",
     "slug": "avatto-005-bs16-zbs16-avatto-smart-boiler-switch",
-    "categoryId": "smart-curtains",
+    "categoryId": "smart-switches",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Boiler Switch",
@@ -36162,7 +36258,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ava-2478df",
     "slug": "avatto-smart-gateway-gw20",
-    "categoryId": "smart-curtains",
+    "categoryId": "smart-panels-hubs",
     "mainCategoryId": "smart-home",
     "brandId": "brand-avatto",
     "name": "Avatto Smart Gateway (GW20)",
@@ -36379,7 +36475,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-19337e",
     "slug": "pfs3006-4et-36-pfs3006-4et-36",
-    "categoryId": "net-switches",
+    "categoryId": "net-poe-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-dahua",
     "name": "سويتش داهوا PFS3006-4ET-36",
@@ -36403,7 +36499,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-d7ac37",
     "slug": "pfl2106-4et-96-pfl2106-4et-96",
-    "categoryId": "net-switches",
+    "categoryId": "net-poe-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-dahua",
     "name": "سويتش داهوا PFL2106-4ET-96",
@@ -36427,7 +36523,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-0e2a76",
     "slug": "hs4408-4et-96-hs4408-4et-96",
-    "categoryId": "net-switches",
+    "categoryId": "net-poe-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-dahua",
     "name": "سويتش داهوا HS4408-4ET-96",
@@ -36451,7 +36547,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-be5580",
     "slug": "is4410-6gt-120-is4410-6gt-120",
-    "categoryId": "net-switches",
+    "categoryId": "net-poe-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-dahua",
     "name": "سويتش داهوا IS4410-6GT-120",
@@ -37267,7 +37363,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-2b32f3",
     "slug": "hilook-bundle-4cam-2mp-4-hd-2-4-500-50",
-    "categoryId": "cctv-cables",
+    "categoryId": "cctv-hd",
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "عرض 4 كاميرات هاي لوك HD 2 ميجا مع جهاز تسجيل 4 قنوات وهارد 500 جيجا وسلك 50 متر",
@@ -37292,8 +37388,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-633105",
     "slug": "box-60-120-l-box-60-120l",
-    "categoryId": "screens-accessories",
-    "mainCategoryId": "screens",
+    "categoryId": "cctv-accessories",
+    "mainCategoryId": "cctv",
     "brandId": "",
     "name": "استاند من BOX +60-120L",
     "shortName": "استاند من BOX +60-120L",
@@ -37316,8 +37412,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-023b98",
     "slug": "box-60-120-i-box-60-120-i",
-    "categoryId": "screens-accessories",
-    "mainCategoryId": "screens",
+    "categoryId": "cctv-accessories",
+    "mainCategoryId": "cctv",
     "brandId": "",
     "name": "استاند من BOX +60-120 I",
     "shortName": "استاند من BOX +60-120 I",
@@ -37340,8 +37436,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-af7dbc",
     "slug": "box-30-60-l-box-30-60-l",
-    "categoryId": "screens-accessories",
-    "mainCategoryId": "screens",
+    "categoryId": "cctv-accessories",
+    "mainCategoryId": "cctv",
     "brandId": "",
     "name": "استاند من BOX +30-60 L",
     "shortName": "استاند من BOX +30-60 L",
@@ -37868,7 +37964,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-979c6f",
     "slug": "ipc-hdbw1839e1-a-il-8-ipc-hdbw1839e1-a-il",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا دوم 8 ميجا بمايك رؤية ليلية ملونة ذكية IPC-HDBW1839E1-A-IL",
@@ -37893,7 +37989,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-eaad98",
     "slug": "st-hdd-500gb-500",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-storage",
     "mainCategoryId": "cctv",
     "brandId": "brand-seagate",
     "name": "هارد سيجيت 500 جيجا",
@@ -37918,7 +38014,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1d1776",
     "slug": "st-hdd-1tb-1",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-storage",
     "mainCategoryId": "cctv",
     "brandId": "brand-seagate",
     "name": "هارد سيجيت 1 تيرا",
@@ -37943,7 +38039,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-de6bdb",
     "slug": "tc-c320n-1anb-28-ip-tc-c320n-1anb-28",
-    "categoryId": "cctv-nvr",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا IP تياندي TC-C320N 1ANB-28",
@@ -38069,8 +38165,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a66b60",
     "slug": "ps-12v20a-18ch-12v-20a-18ch",
-    "categoryId": "cctv-hd",
-    "mainCategoryId": "cctv",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
     "brandId": "",
     "name": "باور صبلاي 12V_20A-18CH",
     "shortName": "باور صبلاي 12V_20A-18CH من ملحقات أنظمة الكاميرات والصوت اللي بتسهّل التركيب",
@@ -38098,16 +38194,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير",
-    "shortName": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point في باب اللوق",
-    "description": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point في باب اللوق. استفسر على واتساب 01207804440",
+    "shortName": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
     "image": "assets/images/brand-mark.webp",
     "images": [
       "assets/images/brand-mark.webp"
     ],
     "imageAlt": "رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير",
     "specs": [
-      "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440"
+      "اشتري رويجي أكسس بوينت Wi-Fi 6 AX1800 سقفي صغير (موديل RG-RAP62) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب."
     ],
     "price": 5780,
     "priceCurrency": "EGP",
@@ -38123,16 +38219,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة",
-    "shortName": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point في باب اللوق",
-    "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440",
+    "shortName": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
     "image": "assets/images/brand-mark.webp",
     "images": [
       "assets/images/brand-mark.webp"
     ],
     "imageAlt": "رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة",
     "specs": [
-      "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440"
+      "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب."
     ],
     "price": 38850,
     "priceCurrency": "EGP",
@@ -38144,20 +38240,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b3285a",
     "slug": "rg-eg209gs-8-sfp",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "net-routers",
+    "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر",
-    "shortName": "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point في باب اللوق",
-    "description": "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point في باب اللوق. استفسر على واتساب 01207804440",
+    "shortName": "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
     "image": "assets/images/brand-mark.webp",
     "images": [
       "assets/images/brand-mark.webp"
     ],
     "imageAlt": "رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر",
     "specs": [
-      "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440"
+      "اشتري رويجي جيت واي كلاود 8 بورت جيجا + SFP للفايبر (موديل RG-EG209GS) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب."
     ],
     "price": 7350,
     "priceCurrency": "EGP",
@@ -38174,7 +38270,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-ruijie",
     "name": "رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2.5G للمكاتب المزدحمة",
     "shortName": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2",
-    "description": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2.5G للمكاتب المزدحمة (موديل RG-RAP2260) من Watch Point في باب اللوق. استفسر على واتساب 01207804440",
+    "description": "اشتري رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2.5G للمكاتب المزدحمة (موديل RG-RAP2260) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
     "image": "assets/images/brand-mark.webp",
     "images": [
       "assets/images/brand-mark.webp",
@@ -38185,8 +38281,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2.5G للمكاتب المزدحمة",
     "specs": [
       "اشتري رويجي أكسس بوينت Wi-Fi 6 AX3000 بمنفذ 2",
-      "5G للمكاتب المزدحمة (موديل RG-RAP2260) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440"
+      "5G للمكاتب المزدحمة (موديل RG-RAP2260) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب."
     ],
     "price": 6570,
     "priceCurrency": "EGP",
@@ -38198,8 +38294,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e507e5",
     "slug": "skh-n864k-a-skh-n864k-a-64",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N864K-A | جهاز تسجيل شبكي سكاى ورث 64 قناة",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 64 قناة (SKH-N864K-A) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38222,8 +38318,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-732344",
     "slug": "skh-n236k-a-skh-n236k-a-36",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N236K-A | جهاز تسجيل شبكي سكاى ورث 36 قناة",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 36 قناة (SKH-N236K-A) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38246,8 +38342,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1efa28",
     "slug": "skh-n225k-a-skh-n225k-a-25",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N225K-A | جهاز تسجيل شبكي سكاى ورث 25 قناة",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 25 قناة (SKH-N225K-A) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38270,8 +38366,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-41537e",
     "slug": "skh-n116k-a-skh-n116k-a-16",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N116K-A | جهاز تسجيل شبكي سكاى ورث 16 قناة",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 16 قناة (SKH-N116K-A) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38294,8 +38390,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-fd3ecf",
     "slug": "skh-n110k-a-skh-n110k-a-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N110K-A | جهاز تسجيل شبكي سكاى ورث 10 قنوات",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 10 قنوات (SKH-N110K-A) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38318,8 +38414,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-9e211f",
     "slug": "skh-n108k-ap-skh-n108k-ap-8",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N108K-AP | جهاز تسجيل شبكي سكاى ورث 8 قنوات بوي",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 8 قنوات بوي (SKH-N108K-AP) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38342,8 +38438,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-8f8dc0",
     "slug": "skh-n104k-ap-skh-n104k-ap-4",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-N104K-AP | جهاز تسجيل شبكي سكاى ورث 4 قنوات بوي",
     "shortName": "جهاز تسجيل شبكي سكاى ورث 4 قنوات بوي (SKH-N104K-AP) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38366,7 +38462,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-79a8a4",
     "slug": "skh-ptz165p8p-f2c7-skh-ptz165p8p-f2c7-5-23",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ptz",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-PTZ165P8P-F2C7 | كاميرا متحركة سكاى ورث 5 ميجا زووم 23 ضعف",
@@ -38390,7 +38486,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-175e5d",
     "slug": "skh-188dyp-46cpt-skh-188dyp-46cpt-4-4",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-188DYP-46CPT | كاميرا مراقبة سكاى ورث بعدستين 4+4 ميجا تعمل بالبوي",
@@ -38414,8 +38510,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f65028",
     "slug": "skh-154b4h-4cpt-skh-154b4h-4cpt-4",
-    "categoryId": "audio-mics",
-    "mainCategoryId": "audio",
+    "categoryId": "cctv-ip",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-154B4H-4CPT | كاميرا مراقبة سكاى ورث 4 ميجا رؤية ليلية فائقة مع سماعة وميكروفون",
     "shortName": "SKH-154B4H-4CPT | كاميرا مراقبة سكاى ورث 4 ميجا رؤية ليلية فائقة مع سماعة وميكروفون",
@@ -38438,8 +38534,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-262e00",
     "slug": "skh-154d8s-4cpt-skh-154d8s-4cpt-4",
-    "categoryId": "audio-mics",
-    "mainCategoryId": "audio",
+    "categoryId": "cctv-ip",
+    "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-154D8S-4CPT | كاميرا مراقبة سكاى ورث 4 ميجا ألوان كاملة مع سماعة وميكروفون",
     "shortName": "SKH-154D8S-4CPT | كاميرا مراقبة سكاى ورث 4 ميجا ألوان كاملة مع سماعة وميكروفون",
@@ -38462,7 +38558,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b8fb36",
     "slug": "skh-i55d8h-4ap-skh-i55d8h-4ap-5",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-I55D8H-4AP | كاميرا مراقبة سكاى ورث 5 ميجا مع ميكروفون وتعمل بالبوي",
@@ -38486,7 +38582,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-3b0fce",
     "slug": "skh-i45d2h-2ap-skh-i45d2h-2ap-5",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-I45D2H-2AP | كاميرا مراقبة سكاى ورث 5 ميجا مع ميكروفون وتعمل بالبوي",
@@ -38510,7 +38606,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-3fbd9a",
     "slug": "skh-i53d8h-4ap-skh-i53d8h-4ap-3",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-I53D8H-4AP | كاميرا مراقبة سكاى ورث 3 ميجا مع ميكروفون وتعمل بالبوي",
@@ -38534,7 +38630,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-442fca",
     "slug": "skh-i43d2h-2ap-skh-i43d2h-2ap-3",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "SKH-I43D2H-2AP | كاميرا مراقبة سكاى ورث 3 ميجا مع ميكروفون وتعمل بالبوي",
@@ -38558,8 +38654,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-843dac",
     "slug": "wh-5fii-wh-5fii-wh-5fii",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "WH-5FII | سماعه ديسبا WH-5FII",
     "shortName": "سماعه ديسبا WH-5FII (WH-5FII) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38582,8 +38678,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-aeb3ff",
     "slug": "wh-7f-wh-7f-wh-7f",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "WH-7F | سماعه ديسبا WH-7F",
     "shortName": "سماعه ديسبا WH-7F (WH-7F) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38606,8 +38702,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a277c3",
     "slug": "dsp60w-dsp60w-dsp60w",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP60W | سماعه ديسبا DSP60W",
     "shortName": "سماعه ديسبا DSP60W (DSP60W) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38630,8 +38726,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-ca71be",
     "slug": "dsp30w-dsp30w-dsp30w",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP30W | سماعه ديسبا DSP30W",
     "shortName": "سماعه ديسبا DSP30W (DSP30W) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38654,8 +38750,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-8d65b6",
     "slug": "dsp1130-dsp1130-dsp1130",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP1130 | سماعه ديسبا DSP1130",
     "shortName": "سماعه ديسبا DSP1130 (DSP1130) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38678,8 +38774,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b99b66",
     "slug": "dsp8064w-dsp8064w-dsp8064w",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP8064W | سماعه ديسبا حائطي DSP8064W",
     "shortName": "سماعه ديسبا حائطي DSP8064W (DSP8064W) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38702,8 +38798,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-132f8f",
     "slug": "dsp8062w-dsp8062w-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP8062W | سماعه ديسبا حائطي 20 وات",
     "shortName": "سماعه ديسبا حائطي 20 وات (DSP8062W) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38726,8 +38822,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1a0709",
     "slug": "dsp310-dsp310-dsp310",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP310 | سماعه ديسبا DSP310",
     "shortName": "سماعه ديسبا DSP310 (DSP310) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38750,8 +38846,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-cabfb0",
     "slug": "dsp643g-dsp643g-dsp643g",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DSP643G | سماعه ديسبا DSP643G",
     "shortName": "سماعه ديسبا DSP643G (DSP643G) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38774,8 +38870,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-145a33",
     "slug": "cm61-cm61-cm61",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "CM61 | جهاز صوت ديسبا CM61",
     "shortName": "جهاز صوت ديسبا CM61 (CM61) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38798,8 +38894,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-74ab1a",
     "slug": "cm60-cm60-cm60",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "CM60 | جهاز صوت ديسبا CM60",
     "shortName": "جهاز صوت ديسبا CM60 (CM60) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38822,20 +38918,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-821718",
     "slug": "dm837w-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير حائطي 20 وات",
-    "shortName": "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/nuMUdDuEUXQl0rzDpgH57y2bXYjlDEnyaMoxeERR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/nuMUdDuEUXQl0rzDpgH57y2bXYjlDEnyaMoxeERR.webp"
     ],
     "imageAlt": "امبلفير حائطي 20 وات",
     "specs": [
-      "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير حائطي 20 وات (موديل DM837W) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7270,
@@ -38848,8 +38944,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-7725aa",
     "slug": "dma60w-dma60w-dma60w",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DMA60W | امبلفير ديسبا DMA60W",
     "shortName": "امبلفير ديسبا DMA60W (DMA60W) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38872,8 +38968,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-baffe9",
     "slug": "dma60m-dma60m-dma60m",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DMA60M | امبلفير ديسبا DMA60M",
     "shortName": "امبلفير ديسبا DMA60M (DMA60M) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38896,8 +38992,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-135256",
     "slug": "mp9866-mp9866-mp9866",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "MP9866 | امبلفير ديسبا MP9866",
     "shortName": "امبلفير ديسبا MP9866 (MP9866) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38920,8 +39016,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f5204a",
     "slug": "da3750-da3750-da3750",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DA3750 | امبلفير ديسبا DA3750",
     "shortName": "امبلفير ديسبا DA3750 (DA3750) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38944,8 +39040,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-96965e",
     "slug": "dma650u-dma650u-dma650u",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DMA650U | امبلفير ديسبا DMA650U",
     "shortName": "امبلفير ديسبا DMA650U (DMA650U) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38968,8 +39064,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-4f539a",
     "slug": "dma6112-dma6112-dma6112",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "DMA6112 | امبلفير ديسبا DMA6112",
     "shortName": "امبلفير ديسبا DMA6112 (DMA6112) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -38992,8 +39088,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-63fc5c",
     "slug": "mp310u-mp310u-mp310u",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "MP310U | امبلفير ديسبا MP310U",
     "shortName": "امبلفير ديسبا MP310U (MP310U) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -39016,8 +39112,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-2d1e79",
     "slug": "mp212u-mp212u-mp212u",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "MP212U | امبلفير ديسبا MP212U",
     "shortName": "امبلفير ديسبا MP212U (MP212U) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -39040,7 +39136,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f09429",
     "slug": "cm-800s-cm-800s",
-    "categoryId": "intercom-video",
+    "categoryId": "intercom-audio",
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "CM-800S | جهاز انتركم كوماكس",
@@ -39064,8 +39160,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a71dcd",
     "slug": "dp-4vhp-dp-4vhp",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "DP-4VHP | سماعة انتركم كوماكس",
     "shortName": "سماعة انتركم كوماكس (DP-4VHP) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -39544,8 +39640,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-5cf7d0",
     "slug": "ap-2sag-ap-2sag",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "AP-2SAG | سماعة يد لانتركم صوتي رقمي كوماكس",
     "shortName": "سماعة يد لانتركم صوتي رقمي كوماكس (AP-2SAG) متوفر في Watch Point مع شحن لجميع المحافظات وضمان سنة من خلالنا بشروط الشركة المصنعة",
@@ -40010,7 +40106,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-877337",
     "slug": "pfb-rc-imou-pfb-rc-pfb-rc-imou",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-accessories",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "ايمو PFB-RC PFB-RC-imou",
@@ -40060,7 +40156,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-95c83e",
     "slug": "db-3ep-4m0w-ds3-doorbell-3-kit-db-3ep-4m0w-ds3",
-    "categoryId": "intercom-video",
+    "categoryId": "intercom-doorbells",
     "mainCategoryId": "intercom",
     "brandId": "brand-imou",
     "name": "جرس باب ايمو DOORBELL 3 KIT DB-3EP-4M0W/DS3",
@@ -40085,8 +40181,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-8c4573",
     "slug": "vd1-5m0s-vd1-vd1-5m0s",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "intercom-doorbells",
+    "mainCategoryId": "intercom",
     "brandId": "brand-imou",
     "name": "ايمو VD1 VD1-5M0S",
     "shortName": "ايمو Imou VD1-5M0S - للاستفسار والطلب كلمنا على واتساب",
@@ -40110,8 +40206,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-94af7e",
     "slug": "k1-g-w-en-k1-k1-g-w-en",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
     "brandId": "brand-imou",
     "name": "ايمو K1 K1-G-W-EN",
     "shortName": "ايمو Imou K1-G-W-EN - للاستفسار والطلب كلمنا على واتساب",
@@ -40135,7 +40231,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b70849",
     "slug": "ipc-b7c-3m0weh-fsp12-typec-cell-pt-2c-3mp-kit-ipc-b7c-3m0weh-fsp12-typec",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-solar-4g",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Cell PT 2C 3MP Kit IPC-B7C-3M0WEH/FSP12-TYPEC",
@@ -40160,7 +40256,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-3b501f",
     "slug": "ipc-s76dp-13m0n-cruiser-pano-z-13mp-ipc-s76dp-13m0n",
-    "categoryId": "cctv-ptz",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Cruiser Pano Z 13MP IPC-S76DP-13M0N",
@@ -40185,7 +40281,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b58976",
     "slug": "ipc-u7lp-6v0ne-titan-pro-6mp-ipc-u7lp-6v0ne",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Titan Pro 6MP IPC-U7LP-6V0NE",
@@ -40210,7 +40306,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-55dc34",
     "slug": "ipc-k7fp-8v0n-cruiser-sc-8mp-ipc-k7fp-8v0n",
-    "categoryId": "cctv-ptz",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Cruiser SC 8MP IPC-K7FP-8V0N",
@@ -40235,7 +40331,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-017e89",
     "slug": "ipc-k7fp-5v0w-cruiser-sc-5mp-ipc-k7fp-5v0w",
-    "categoryId": "cctv-ptz",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Cruiser SC 5MP IPC-K7FP-5V0W",
@@ -40260,7 +40356,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-198c89",
     "slug": "ipc-k3dp-3v0w-bullet-2e-5mp-ipc-k3dp-3v0w",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Bullet 2E 5MP IPC-K3DP-3V0W",
@@ -40285,7 +40381,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-0f909d",
     "slug": "ipc-k3dp-5v0w-bullet-2e-3mp-ipc-k3dp-5v0w",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Bullet 2E 3MP IPC-K3DP-5V0W",
@@ -40310,7 +40406,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-df1795",
     "slug": "ipc-k3dp-3h0wf-bullet-2e-3mp-ipc-k3dp-3h0wf",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Bullet 2E 3MP IPC-K3DP-3H0WF",
@@ -40335,7 +40431,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a74eea",
     "slug": "ipc-s20ep-10m0s-ranger-2-dual-10mp-ipc-s20ep-10m0s",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 Dual 10MP IPC-S20EP-10M0S",
@@ -40360,7 +40456,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-4d5b6b",
     "slug": "ipc-s20ep-6m0s-ranger-2-dual-6mp-ipc-s20ep-6m0s",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 Dual 6MP IPC-S20EP-6M0S",
@@ -40385,7 +40481,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-81c765",
     "slug": "ipc-k2mp-3h1we-ranger-mini-3mp-ipc-k2mp-3h1we",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger Mini 3MP IPC-K2MP-3H1WE",
@@ -40410,7 +40506,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-098bed",
     "slug": "ipc-s2ep-8x0s-ranger-2-pro-4k-ipc-s2ep-8x0s",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 Pro 4K IPC-S2EP-8X0S",
@@ -40435,7 +40531,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-052cae",
     "slug": "ipc-s2ep-5r1s-ranger-2-pro-5mp-ipc-s2ep-5r1s",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 Pro 5MP IPC-S2EP-5R1S",
@@ -40460,7 +40556,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-0c4839",
     "slug": "ipc-s2ep-3r1s-ranger-2-pro-3mp-ipc-s2ep-3r1s",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 Pro 3MP IPC-S2EP-3R1S",
@@ -40485,7 +40581,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-6f39ab",
     "slug": "ipc-k2ep-5r1w-ranger-2-5mp-ipc-k2ep-5r1w",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 5MP IPC-K2EP-5R1W",
@@ -40510,7 +40606,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-334a4d",
     "slug": "ipc-k2e2p-3h3w-a2-3mp-ipc-k2e2p-3h3w",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو A2 3MP IPC-K2E2P-3H3W",
@@ -40535,7 +40631,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b7e1d9",
     "slug": "ipc-k2ep-3r1w-ranger-2-3-ipc-k2ep-3r1w",
-    "categoryId": "cctv-wifi",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو Ranger 2 دقة 3 ميجا IPC-K2EP-3R1W",
@@ -40564,16 +40660,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – ST",
-    "shortName": "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point في باب اللوق",
-    "description": "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/YjWe8XjBVfgVgaY1GLtLyrxjbQNwSiYxsusVFU2c.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/YjWe8XjBVfgVgaY1GLtLyrxjbQNwSiYxsusVFU2c.png"
     ],
     "imageAlt": "حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – ST",
     "specs": [
-      "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل كاميرات مراقبه من 30 سم الى 60 سم شكل حرف (I) – STAND CAMERA 30CM -60CM SHAPE I (موديل 30-60 I) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 289,
@@ -40590,16 +40686,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – S",
-    "shortName": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point في باب اللوق",
-    "description": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VooY5UqXGliI0UtfmHO2KjvYbthKVZcEksLixWma.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VooY5UqXGliI0UtfmHO2KjvYbthKVZcEksLixWma.png"
     ],
     "imageAlt": "حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – S",
     "specs": [
-      "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (I) – STAND CAMERA 60CM -1200CM SHAPE I (موديل 60-120 I) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 341,
@@ -40616,16 +40712,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – S",
-    "shortName": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point في باب اللوق",
-    "description": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/O2jxXM033H7JQE0hkzGWA42Ejm5ECk8rfV38L6bJ.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/O2jxXM033H7JQE0hkzGWA42Ejm5ECk8rfV38L6bJ.png"
     ],
     "imageAlt": "حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – S",
     "specs": [
-      "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل كاميرات مراقبه من 60 سم الى 120 سم شكل حرف (L) – STAND CAMERA 60CM -120CM SHAPE L (موديل 60-120L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 350,
@@ -40638,20 +40734,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-084283",
     "slug": "holder-2-holder-2-camera-2-out",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-accessories",
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا",
-    "shortName": "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point في باب اللوق",
-    "description": "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/oSRvLvICGlGdXxaWjFusaIXvjWhgA4hI4NnwHPiq.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/oSRvLvICGlGdXxaWjFusaIXvjWhgA4hI4NnwHPiq.png"
     ],
     "imageAlt": "HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا",
     "specs": [
-      "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري HOLDER 2 CAMERA + 2 OUT _ مسطرة ٢ كاميرا (موديل HOLDER 2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 289,
@@ -40664,20 +40760,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e2748e",
     "slug": "kvm-60m-60m-kvm-extender-hd",
-    "categoryId": "net-extenders",
+    "categoryId": "net-adapters",
     "mainCategoryId": "networks",
     "brandId": "",
     "name": "60M KVM Extender مطول اتش دي اكستاندر HD",
-    "shortName": "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point في باب اللوق",
-    "description": "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fa2qJy3APG1JFRj8JUXc0HnogTvd2t7SwfvrIWHZ.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fa2qJy3APG1JFRj8JUXc0HnogTvd2t7SwfvrIWHZ.png"
     ],
     "imageAlt": "60M KVM Extender مطول اتش دي اكستاندر HD",
     "specs": [
-      "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 893,
@@ -40690,20 +40786,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1e7758",
     "slug": "ipc-pt2449c1-s-pv-pro-ipc-pt2449c1-s-pv-pro-4mp-wizcolor-active-deterren",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ptz",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence Wi",
-    "shortName": "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/rwECo1HgBwyGBPtsv5ZWNquTzB18tVlWoT1SUSsQ.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/rwECo1HgBwyGBPtsv5ZWNquTzB18tVlWoT1SUSsQ.png"
     ],
     "imageAlt": "IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence Wi",
     "specs": [
-      "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-PT2449C1-S-PV-PRO 4MP WizColor Active Deterrence WizSense Network PT Camera (موديل IPC-PT2449C1-S-PV-PRO) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4730,
@@ -40720,16 +40816,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter I",
-    "shortName": "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point في باب اللوق",
-    "description": "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/q9KN5tWa82PmzdzgahApI8wLYAHYV9hHPcsQtHHd.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/q9KN5tWa82PmzdzgahApI8wLYAHYV9hHPcsQtHHd.png"
     ],
     "imageAlt": "PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter I",
     "specs": [
-      "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري PTZ-N4225I-DE 4-inch 2 MP 25X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4225I-DE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16010,
@@ -40746,16 +40842,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter I",
-    "shortName": "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point في باب اللوق",
-    "description": "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/q9KN5tWa82PmzdzgahApI8wLYAHYV9hHPcsQtHHd.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/q9KN5tWa82PmzdzgahApI8wLYAHYV9hHPcsQtHHd.png"
     ],
     "imageAlt": "PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter I",
     "specs": [
-      "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري PTZ-N4215I-DE 4-inch 2 MP 15X Powered by DarkFighter IR Network Speed Dome (موديل PTZ-N4215I-DE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12250,
@@ -40773,7 +40869,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B180HA-LU 8MP Smart Hybrid Light MD 2.0 Fixed Bulle",
     "shortName": "اشتري IPC-B180HA-LU 8MP Smart Hybrid Light MD 2",
-    "description": "اشتري IPC-B180HA-LU 8MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B180HA-LU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-B180HA-LU 8MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B180HA-LU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png"
@@ -40781,8 +40877,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-B180HA-LU 8MP Smart Hybrid Light MD 2.0 Fixed Bulle",
     "specs": [
       "اشتري IPC-B180HA-LU 8MP Smart Hybrid Light MD 2",
-      "0 Fixed Bullet Network Camera (موديل IPC-B180HA-LU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Fixed Bullet Network Camera (موديل IPC-B180HA-LU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3550,
@@ -40800,7 +40896,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B660HA-LZU 6MP Dual Light MD 2.0 Varifocal Bullet N",
     "shortName": "اشتري IPC-B660HA-LZU 6MP Dual Light MD 2",
-    "description": "اشتري IPC-B660HA-LZU 6MP Dual Light MD 2.0 Varifocal Bullet Network Camera (موديل IPC-B660HA-LZU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-B660HA-LZU 6MP Dual Light MD 2.0 Varifocal Bullet Network Camera (موديل IPC-B660HA-LZU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DQKx0QpYQgsJqnR8J9llByl5ao41y9xyV5Et0HS8.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DQKx0QpYQgsJqnR8J9llByl5ao41y9xyV5Et0HS8.png"
@@ -40808,8 +40904,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-B660HA-LZU 6MP Dual Light MD 2.0 Varifocal Bullet N",
     "specs": [
       "اشتري IPC-B660HA-LZU 6MP Dual Light MD 2",
-      "0 Varifocal Bullet Network Camera (موديل IPC-B660HA-LZU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Varifocal Bullet Network Camera (موديل IPC-B660HA-LZU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4820,
@@ -40827,7 +40923,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD",
     "shortName": "اشتري IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD 2",
-    "description": "اشتري IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B460HA-LUF/SL 6MM-Project) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B460HA-LUF/SL 6MM-Project) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TyWXNmlpIgwSur9gK0cf6jFVMLfaHysiZcxGCboa.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TyWXNmlpIgwSur9gK0cf6jFVMLfaHysiZcxGCboa.png"
@@ -40835,8 +40931,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD",
     "specs": [
       "اشتري IPC-B460HA-LUF/SL 6MM-Project 6MP Smart Hybrid Light MD 2",
-      "0 Fixed Bullet Network Camera (موديل IPC-B460HA-LUF/SL 6MM-Project) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Fixed Bullet Network Camera (موديل IPC-B460HA-LUF/SL 6MM-Project) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 30,
@@ -40854,7 +40950,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-D160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Dome",
     "shortName": "اشتري IPC-D160HA-LU 6MP Smart Hybrid Light MD 2",
-    "description": "اشتري IPC-D160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Dome Network Camera (موديل IPC-D160HA-LU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-D160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Dome Network Camera (موديل IPC-D160HA-LU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png"
@@ -40862,8 +40958,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-D160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Dome",
     "specs": [
       "اشتري IPC-D160HA-LU 6MP Smart Hybrid Light MD 2",
-      "0 Fixed Dome Network Camera (موديل IPC-D160HA-LU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Fixed Dome Network Camera (موديل IPC-D160HA-LU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2670,
@@ -40881,7 +40977,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Bulle",
     "shortName": "اشتري IPC-B160HA-LU 6MP Smart Hybrid Light MD 2",
-    "description": "اشتري IPC-B160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B160HA-LU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-B160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Bullet Network Camera (موديل IPC-B160HA-LU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png"
@@ -40889,8 +40985,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-B160HA-LU 6MP Smart Hybrid Light MD 2.0 Fixed Bulle",
     "specs": [
       "اشتري IPC-B160HA-LU 6MP Smart Hybrid Light MD 2",
-      "0 Fixed Bullet Network Camera (موديل IPC-B160HA-LU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Fixed Bullet Network Camera (موديل IPC-B160HA-LU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2590,
@@ -40907,16 +41003,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Netwo",
-    "shortName": "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png"
     ],
     "imageAlt": "IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Netwo",
     "specs": [
-      "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-D140HA-LUFC 4MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D140HA-LUFC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2260,
@@ -40933,16 +41029,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B141HE-UC 4 MP Fixed Bullet Network Camera",
-    "shortName": "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/opoqFMq9ArB7K0l6DUwpHIYZ5gyDWWj9jhpu6Yml.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/opoqFMq9ArB7K0l6DUwpHIYZ5gyDWWj9jhpu6Yml.png"
     ],
     "imageAlt": "IPC-B141HE-UC 4 MP Fixed Bullet Network Camera",
     "specs": [
-      "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-B141HE-UC 4 MP Fixed Bullet Network Camera (موديل IPC-B141HE-UC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1740,
@@ -40959,16 +41055,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-D141HE-UC 4MP Fixed Dome Network Camera",
-    "shortName": "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ninLmGQb8D34NXnp8VTFaqunUt2NUgdX7mbTURLa.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ninLmGQb8D34NXnp8VTFaqunUt2NUgdX7mbTURLa.png"
     ],
     "imageAlt": "IPC-D141HE-UC 4MP Fixed Dome Network Camera",
     "specs": [
-      "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-D141HE-UC 4MP Fixed Dome Network Camera (موديل IPC-D141HE-UC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1740,
@@ -40986,7 +41082,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B620HA-LZU 2MP Dual Light MD 2.0 Varifocal Bullet N",
     "shortName": "اشتري IPC-B620HA-LZU 2MP Dual Light MD 2",
-    "description": "اشتري IPC-B620HA-LZU 2MP Dual Light MD 2.0 Varifocal Bullet Network Camera (موديل IPC-B620HA-LZU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري IPC-B620HA-LZU 2MP Dual Light MD 2.0 Varifocal Bullet Network Camera (موديل IPC-B620HA-LZU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DQKx0QpYQgsJqnR8J9llByl5ao41y9xyV5Et0HS8.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DQKx0QpYQgsJqnR8J9llByl5ao41y9xyV5Et0HS8.png"
@@ -40994,8 +41090,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "IPC-B620HA-LZU 2MP Dual Light MD 2.0 Varifocal Bullet N",
     "specs": [
       "اشتري IPC-B620HA-LZU 2MP Dual Light MD 2",
-      "0 Varifocal Bullet Network Camera (موديل IPC-B620HA-LZU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "0 Varifocal Bullet Network Camera (موديل IPC-B620HA-LZU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3710,
@@ -41012,16 +41108,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet",
-    "shortName": "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png"
     ],
     "imageAlt": "IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet",
     "specs": [
-      "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-B120HA-LUFC/SL 2 MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUFC/SL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1800,
@@ -41038,16 +41134,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Networ",
-    "shortName": "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/CY9U12zBuQ3FpZPD5IscS1Ob1pzNttxXD8to427u.png"
     ],
     "imageAlt": "IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Networ",
     "specs": [
-      "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-D120HA-LUC 2MP Smart Hybrid Light Fixed Dome Network Camera (موديل IPC-D120HA-LUC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1460,
@@ -41064,16 +41160,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Netw",
-    "shortName": "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JwNKmKFjofW6zEDFzBcCeyCtYhxNne9DUiFP4nCz.png"
     ],
     "imageAlt": "IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Netw",
     "specs": [
-      "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-B120HA-LUC 2MP Smart Hybrid Light Fixed Bullet Network Camera (موديل IPC-B120HA-LUC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1460,
@@ -41090,16 +41186,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-B121HE-UC 2 MP Fixed Bullet Network Camera",
-    "shortName": "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/qxbYESrKaHTG3t6VU76aLtmihcH7RSrAirc5uoxF.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/qxbYESrKaHTG3t6VU76aLtmihcH7RSrAirc5uoxF.png"
     ],
     "imageAlt": "IPC-B121HE-UC 2 MP Fixed Bullet Network Camera",
     "specs": [
-      "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-B121HE-UC 2 MP Fixed Bullet Network Camera (موديل IPC-B121HE-UC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1080,
@@ -41116,16 +41212,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "IPC-D121HE-UC 2MP Fixed Dome Network Camera",
-    "shortName": "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ninLmGQb8D34NXnp8VTFaqunUt2NUgdX7mbTURLa.png",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ninLmGQb8D34NXnp8VTFaqunUt2NUgdX7mbTURLa.png"
     ],
     "imageAlt": "IPC-D121HE-UC 2MP Fixed Dome Network Camera",
     "specs": [
-      "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-D121HE-UC 2MP Fixed Dome Network Camera (موديل IPC-D121HE-UC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1080,
@@ -41142,16 +41238,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet Wiz",
-    "shortName": "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/iogvaWPXxq9eoVKypKmuMeZvgxixHhwS8qksGLI5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/iogvaWPXxq9eoVKypKmuMeZvgxixHhwS8qksGLI5.webp"
     ],
     "imageAlt": "IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet Wiz",
     "specs": [
-      "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-HFW2249TL-S-PRO 2MP WizColor Fixed-focal Bullet WizSense Network Camera (موديل IPC-HFW2249TL-S-PRO) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -41168,16 +41264,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball Wi",
-    "shortName": "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point في باب اللوق",
-    "description": "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/57fYJFXEXX44cikLK9e8OfJIEYlEqhDf19lsueVO.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/57fYJFXEXX44cikLK9e8OfJIEYlEqhDf19lsueVO.webp"
     ],
     "imageAlt": "IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball Wi",
     "specs": [
-      "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري IPC-HDW2249T-S-PRO 2MP WizColor Fixed-focal Eyeball WizSense Network Camera (موديل IPC-HDW2249T-S-PRO) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -41194,16 +41290,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اس",
-    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/LFLt5rEdyAkHTxLg5o7jgRS93UrHxyTES42DpMt1.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/LFLt5rEdyAkHTxLg5o7jgRS93UrHxyTES42DpMt1.webp"
     ],
     "imageAlt": "مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اس",
     "specs": [
-      "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات 2 منطقه (ابيض/ اسود) (موديل MT-BA- 425Z2W/B ITA) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -41220,8 +41316,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود)",
-    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/jdR6bWT4bJVceSICqzQDabRgRGKmqEnYMC4pOo1I.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/jdR6bWT4bJVceSICqzQDabRgRGKmqEnYMC4pOo1I.webp",
@@ -41231,8 +41327,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود)",
     "specs": [
-      "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي سمارت ماستر تيم 100وات تاتش (ابيض/ اسود) (موديل MT-ITA-425TU) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4570,
@@ -41249,8 +41345,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود)",
-    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TRIaXD1OLEFJqPNLU9eRlm08Kh3jRlCLVxNTh0sd.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TRIaXD1OLEFJqPNLU9eRlm08Kh3jRlCLVxNTh0sd.webp",
@@ -41259,8 +41355,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود)",
     "specs": [
-      "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي سمارت ماستر تيم 50وات تاتش (ابيض/ اسود) (موديل MT-ITA-225) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3510,
@@ -41277,16 +41373,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة عمودية خارجية ماستر تيم 90 وات",
-    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DXHuA729pc3Ctlh35fX6WCz20vWtpAvBqnxkjNRc.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DXHuA729pc3Ctlh35fX6WCz20vWtpAvBqnxkjNRc.webp"
     ],
     "imageAlt": "سماعة عمودية خارجية ماستر تيم 90 وات",
     "specs": [
-      "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة عمودية خارجية ماستر تيم 90 وات (موديل MT-UK90) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6180,
@@ -41303,16 +41399,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة عمودية خارجية ماستر تيم 60 وات",
-    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DXHuA729pc3Ctlh35fX6WCz20vWtpAvBqnxkjNRc.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DXHuA729pc3Ctlh35fX6WCz20vWtpAvBqnxkjNRc.webp"
     ],
     "imageAlt": "سماعة عمودية خارجية ماستر تيم 60 وات",
     "specs": [
-      "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة عمودية خارجية ماستر تيم 60 وات (موديل MT-UK60) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4710,
@@ -41329,16 +41425,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة عمودية خارجية ماستر تيم 30 وات",
-    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HyifyFf93jS0rpWXqvsVX0lk4Sz7I2GOfgikliX9.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HyifyFf93jS0rpWXqvsVX0lk4Sz7I2GOfgikliX9.webp"
     ],
     "imageAlt": "سماعة عمودية خارجية ماستر تيم 30 وات",
     "specs": [
-      "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة عمودية خارجية ماستر تيم 30 وات (موديل MT-UK30) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3210,
@@ -41351,20 +41447,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-cd5267",
     "slug": "mt-wa616-40",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض)",
-    "shortName": "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fvpUSKlGcRwFfacQDL8fipcocvTMHWqWlSqCgPuh.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fvpUSKlGcRwFfacQDL8fipcocvTMHWqWlSqCgPuh.webp"
     ],
     "imageAlt": "سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض)",
     "specs": [
-      "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه حائطي ماستر تيم 40 وات اوم - فولت ( ابيض) (موديل MT-WA616) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2500,
@@ -41377,20 +41473,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-06e9ed",
     "slug": "mt-wa615-30",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض)",
-    "shortName": "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TEo5f4ulrMaAqWF34iafk8GrVUDZhNPXAawLHHai.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TEo5f4ulrMaAqWF34iafk8GrVUDZhNPXAawLHHai.webp"
     ],
     "imageAlt": "سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض)",
     "specs": [
-      "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه حائطي ماستر تيم 30 وات اوم - فولت ( ابيض) (موديل MT-WA615) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1630,
@@ -41403,20 +41499,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-fc500d",
     "slug": "mt-wa614-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض)",
-    "shortName": "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/D1bcLvB0EzHiC5eXArxHCz3e5LijPLoinofW0K8v.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/D1bcLvB0EzHiC5eXArxHCz3e5LijPLoinofW0K8v.webp"
     ],
     "imageAlt": "سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض)",
     "specs": [
-      "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه حائطي ماستر تيم 20 وات اوم - فولت ( ابيض) (موديل MT-WA614) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1110,
@@ -41429,20 +41525,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-02d349",
     "slug": "mt-118-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه ماستر تيم سقف 10 وات -اوم (ابيض)",
-    "shortName": "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/lsaHHVN6NfWLeHSWrmdv4fZC8dTHZgNazBVCa0mC.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/lsaHHVN6NfWLeHSWrmdv4fZC8dTHZgNazBVCa0mC.webp"
     ],
     "imageAlt": "سماعه ماستر تيم سقف 10 وات -اوم (ابيض)",
     "specs": [
-      "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ماستر تيم سقف 10 وات -اوم (ابيض) (موديل MT-118) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 420,
@@ -41455,12 +41551,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-cc4f9b",
     "slug": "mt-118t-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه ماستر تيم سقف 10 وات -فولت (ابيض)",
-    "shortName": "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VbRHlkbaYZpfnuODFdsCbyNVEHmxCzeA8VKOyi41.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VbRHlkbaYZpfnuODFdsCbyNVEHmxCzeA8VKOyi41.webp",
@@ -41468,8 +41564,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ماستر تيم سقف 10 وات -فولت (ابيض)",
     "specs": [
-      "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ماستر تيم سقف 10 وات -فولت (ابيض) (موديل MT-118T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 460,
@@ -41486,16 +41582,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة",
-    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/gOHLFZQWsnsU8jUcJ55dD3NwM51IV30RBXKLp9e7.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/gOHLFZQWsnsU8jUcJ55dD3NwM51IV30RBXKLp9e7.webp"
     ],
     "imageAlt": "حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة",
     "specs": [
-      "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة هاي ماكس حائطي معدني متحرك 26 بوصة - 55 بوصة (موديل X400-2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 320,
@@ -41560,16 +41656,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة",
-    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/LCi0Fzk0zO4XXwuaisK8MSmPLRratcc88bqNC7YV.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/LCi0Fzk0zO4XXwuaisK8MSmPLRratcc88bqNC7YV.webp"
     ],
     "imageAlt": "حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة",
     "specs": [
-      "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة هاي ماكس حائطي معدني فراشة 14 بوصة - 42 بوصة (موديل X200-2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 320,
@@ -41586,16 +41682,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة",
-    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/0r3jB9w6d3Z0J13rd0YcGKLYb3Sn70V9mHTJKHvR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/0r3jB9w6d3Z0J13rd0YcGKLYb3Sn70V9mHTJKHvR.webp"
     ],
     "imageAlt": "حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة",
     "specs": [
-      "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة هاي ماكس حائطي معدني ثابت 40 بوصة - 80 بوصة (موديل 102L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 320,
@@ -41612,16 +41708,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة",
-    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/bnWvc01rua8LPBmpI5MAknkpTMoeMup8reKsjw3s.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/bnWvc01rua8LPBmpI5MAknkpTMoeMup8reKsjw3s.webp"
     ],
     "imageAlt": "حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة",
     "specs": [
-      "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة هاي ماكس حائطي معدني سقف 42 بوصة - 85 بوصة (موديل HANGER 42-85) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 760,
@@ -41638,16 +41734,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجاب",
-    "shortName": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/dUuGxRiQEMPXKygooT1e4FOrSWp6b0SU6LBw8w6J.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/dUuGxRiQEMPXKygooT1e4FOrSWp6b0SU6LBw8w6J.webp"
     ],
     "imageAlt": "كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجاب",
     "specs": [
-      "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 5+5 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H5D-5F) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2890,
@@ -41664,16 +41760,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجا",
-    "shortName": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/2WSjc7XWOEJNzYY5pJsIUALbqVUsMXYA6mhvcE5U.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/2WSjc7XWOEJNzYY5pJsIUALbqVUsMXYA6mhvcE5U.webp"
     ],
     "imageAlt": "كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجا",
     "specs": [
-      "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهو واي فاي داخلية مزدوجة العدسة بدقة 3+3 ميجابكسل مزودة بتقنية الواي فاي وخاصية التحريك والإمالة (موديل H3D-3F) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2520,
@@ -41690,8 +41786,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكس",
-    "shortName": "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fi4qC4UwIOwQCHEwsvmnUA15scYC9Q0PrfTmrspg.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fi4qC4UwIOwQCHEwsvmnUA15scYC9Q0PrfTmrspg.webp",
@@ -41699,8 +41795,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكس",
     "specs": [
-      "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا واي فاي داخلية ثابتة البؤرة بدقة 3 ميجابكسل مزودة بتقنية واي فاي للتحريك والإمالة (موديل DH-H31) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 900,
@@ -41717,16 +41813,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digit",
-    "shortName": "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point في باب اللوق",
-    "description": "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uT1uKiYyOWdnJiiIDHU39dyjiANoFMEy4LirmyKH.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uT1uKiYyOWdnJiiIDHU39dyjiANoFMEy4LirmyKH.webp"
     ],
     "imageAlt": "32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digit",
     "specs": [
-      "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 32CH Penta-brid 5MP Value/1080P 1U 2HDDs WizSense Digital Video Recorder (موديل XVR5232AN-I3/T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 18900,
@@ -41743,16 +41839,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camer",
-    "shortName": "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point في باب اللوق",
-    "description": "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/udZX24DH0Kwn2eR5scZPa9rlTv8s3GsSYy7gUbJn.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/udZX24DH0Kwn2eR5scZPa9rlTv8s3GsSYy7gUbJn.webp"
     ],
     "imageAlt": "2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camer",
     "specs": [
-      "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 2+2MP Smart Dual Light Outdoor HDCVI Dual-Lens PT Camera (موديل HAC-PTS1500C-E2-IL-A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -41765,20 +41861,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-7024b9",
     "slug": "dh-hac-pt1200bp-il-a-e2z-pt-2",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ptz",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية",
-    "shortName": "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UTse45QbJzlVxaOqty9j2YB0wwnJtDdk2ekDjPBB.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UTse45QbJzlVxaOqty9j2YB0wwnJtDdk2ekDjPBB.webp"
     ],
     "imageAlt": "كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية",
     "specs": [
-      "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهو PT ذكية ثنائية الإضاءة بدقة 2 ميجا بتقنية HDCVI وعدسة متغيرة البؤرة (موديل DH-HAC-PT1200BP-IL-A-E2Z) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2630,
@@ -41795,8 +41891,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDC",
-    "shortName": "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Be5w3mvcoYKsIUNzOnJYH5YqApaSS92VeBN8rgYa.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Be5w3mvcoYKsIUNzOnJYH5YqApaSS92VeBN8rgYa.webp",
@@ -41804,8 +41900,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDC",
     "specs": [
-      "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهو داخليه عين ثابتة البؤرة من نوع WizColor HDCVI بدقة 5 ميجا (موديل HAC-HDW1549XP-A-PRO) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1790,
@@ -41822,16 +41918,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مز",
-    "shortName": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5brUN3QJT6JakIUxBpZfiwmmEFoCh2APkuqal5SS.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5brUN3QJT6JakIUxBpZfiwmmEFoCh2APkuqal5SS.webp"
     ],
     "imageAlt": "كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مز",
     "specs": [
-      "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1500RLP-IL-T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1370,
@@ -41848,16 +41944,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مز",
-    "shortName": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp"
     ],
     "imageAlt": "كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مز",
     "specs": [
-      "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 5 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HDW1500TQP-IL-T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1580,
@@ -41874,8 +41970,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مز",
-    "shortName": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp",
@@ -41883,8 +41979,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مز",
     "specs": [
-      "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا خارجيه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل HAC-HDW1200TQ-IL-T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1160,
@@ -41901,16 +41997,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مز",
-    "shortName": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5HFQ5eUWQEmCAe0awq931PRPj2K5rMB3rWoVDumW.webp"
     ],
     "imageAlt": "كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مز",
     "specs": [
-      "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داخليه داهو ثابتة ذكية بدقة 2 ميجابكسل بإضاءة مزدوجة، وتقنية، وميزة التحدث ثنائي الاتجاه (موديل DH-HAC-HFW1200RLP-IL-T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 980,
@@ -41927,16 +42023,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-EW300N 300Mbps Wireless Smart Router",
-    "shortName": "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point في باب اللوق",
-    "description": "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/FxxAH2i8Fg4vNkOpybMkDaioeEoDSP2xc0aXNhgo.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/FxxAH2i8Fg4vNkOpybMkDaioeEoDSP2xc0aXNhgo.webp"
     ],
     "imageAlt": "RG-EW300N 300Mbps Wireless Smart Router",
     "specs": [
-      "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-EW300N 300Mbps Wireless Smart Router (موديل RG-EW300N) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 580,
@@ -41953,16 +42049,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "power-ups",
     "brandId": "brand-ruijie",
     "name": "RG-NIS3100 Series, RG-NIS2100 Series Power Supply",
-    "shortName": "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point في باب اللوق",
-    "description": "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Tmy86GjOtxqQ2WIYGoNS0GgCejXFFlPe2KWKTSEy.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Tmy86GjOtxqQ2WIYGoNS0GgCejXFFlPe2KWKTSEy.webp"
     ],
     "imageAlt": "RG-NIS3100 Series, RG-NIS2100 Series Power Supply",
     "specs": [
-      "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-NIS3100 Series, RG-NIS2100 Series Power Supply (موديل RG-NIS3100 Series, RG-NIS2100 Series Power Supply) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15750,
@@ -41979,16 +42075,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Sw",
-    "shortName": "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point في باب اللوق",
-    "description": "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/g7mFmssA2JbQbvM1w4lfDfCqSDjIBR7A2HAwhGMt.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/g7mFmssA2JbQbvM1w4lfDfCqSDjIBR7A2HAwhGMt.webp"
     ],
     "imageAlt": "RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Sw",
     "specs": [
-      "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-ES220GS-P 20-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES220GS-P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12600,
@@ -42005,15 +42101,15 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-NIS2100-8GT2SFP-HP, 10-Port Cloud Managed Industrial",
-    "shortName": "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
-    "description": "اشتري RG-NIS2100-8GT2SFP-HP, 10-Port Cloud Managed Industrial Switch, with 1 x PoE++ Port, 7 x PoE+ Ports, and 2 x SFP Uplink Ports (موديل RG-NIS2100-8GT2SFP-HP) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
+    "description": "اشتري RG-NIS2100-8GT2SFP-HP, 10-Port Cloud Managed Industrial Switch, with 1 x PoE++ Port, 7 x PoE+ Ports, and 2 x SFP Uplink Ports (موديل RG-NIS2100-8GT2SFP-HP) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/70SZimu1z1EJDQUwtQtsycYreWG84tFSkQfKD0g5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/70SZimu1z1EJDQUwtQtsycYreWG84tFSkQfKD0g5.webp"
     ],
     "imageAlt": "RG-NIS2100-8GT2SFP-HP, 10-Port Cloud Managed Industrial",
     "specs": [
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15750,
@@ -42030,16 +42126,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-EG1510XS: The Powerful EG go BIG, Next Level Flagshi",
-    "shortName": "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point في باب اللوق",
-    "description": "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/umH3FxkgyCZPwkuShOgfLvFDAPxTQcT0iPiIvzCG.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/umH3FxkgyCZPwkuShOgfLvFDAPxTQcT0iPiIvzCG.webp"
     ],
     "imageAlt": "RG-EG1510XS: The Powerful EG go BIG, Next Level Flagshi",
     "specs": [
-      "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-EG1510XS: The Powerful EG go BIG, Next Level Flagship Business Router For Up To 1500 Clients (موديل RG-EG1510XS) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 34650,
@@ -42056,16 +42152,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Mana",
-    "shortName": "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point في باب اللوق",
-    "description": "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/1tV1LlahpSOAzSfyvgubPyLt438T01O26M2gwEiU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/1tV1LlahpSOAzSfyvgubPyLt438T01O26M2gwEiU.webp"
     ],
     "imageAlt": "RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Mana",
     "specs": [
-      "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-EG310GH-E, Reyee 10-Port High-Performance Cloud Managed Office Router (موديل RG-EG310GH-E) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16800,
@@ -42082,16 +42178,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-EG105G-V3 Reyee Cloud Managed Router",
-    "shortName": "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point في باب اللوق",
-    "description": "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VNzAgsNxOrvKu2rz9OgAl4kYIdDzxLJJEcUvRTxR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VNzAgsNxOrvKu2rz9OgAl4kYIdDzxLJJEcUvRTxR.webp"
     ],
     "imageAlt": "RG-EG105G-V3 Reyee Cloud Managed Router",
     "specs": [
-      "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-EG105G-V3 Reyee Cloud Managed Router (موديل RG-EG105G-V3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9980,
@@ -42108,16 +42204,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Busi",
-    "shortName": "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point في باب اللوق",
-    "description": "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XAYeE2bGE5g32YUZ6wAqo9IcEmOszGCfwV9nzZiy.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XAYeE2bGE5g32YUZ6wAqo9IcEmOszGCfwV9nzZiy.webp"
     ],
     "imageAlt": "RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Busi",
     "specs": [
-      "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-EG105GW(T) Wi-Fi 5 1267Mbps Wireless All-in-One Business Router (موديل RG-EG105GW(T)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 11030,
@@ -42134,16 +42230,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud",
-    "shortName": "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point في باب اللوق",
-    "description": "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/u4yFGDO4us6l2AzcElyOm6XmS6mU31LTlHXcJSmw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/u4yFGDO4us6l2AzcElyOm6XmS6mU31LTlHXcJSmw.webp"
     ],
     "imageAlt": "RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud",
     "specs": [
-      "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-NBS3100-24GT4SFP-P-V2, 28-Port Gigabit Layer 2 Cloud Managed PoE Switch (موديل RG-NBS3100-24GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 23630,
@@ -42160,16 +42256,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Sw",
-    "shortName": "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point في باب اللوق",
-    "description": "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ReCS9Zp0B7M1FIoUWmJwNyS0f2w3CSnftvarVCbG.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ReCS9Zp0B7M1FIoUWmJwNyS0f2w3CSnftvarVCbG.webp"
     ],
     "imageAlt": "RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Sw",
     "specs": [
-      "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري RG-ES228GS-P 28-Port Gigabit Smart Cloud Managed PoE Switch (موديل RG-ES228GS-P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 18900,
@@ -42182,20 +42278,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-3a7e45",
     "slug": "mt-wm88u1",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-mics",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مايك دبوس ماستر تيم",
-    "shortName": "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point في باب اللوق",
-    "description": "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/WtAcjHqiAlfPe5gOvJAFVcZpZvCZxRbRZitJIDdf.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/WtAcjHqiAlfPe5gOvJAFVcZpZvCZxRbRZitJIDdf.webp"
     ],
     "imageAlt": "مايك دبوس ماستر تيم",
     "specs": [
-      "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مايك دبوس ماستر تيم (موديل MT-WM88U1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2940,
@@ -42208,20 +42304,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1f849b",
     "slug": "mt-hm-100",
-    "categoryId": "cctv-cables",
-    "mainCategoryId": "cctv",
+    "categoryId": "audio-mics",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مايك ماستر تيم بسلك",
-    "shortName": "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point في باب اللوق",
-    "description": "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/pmrKDTTrokEo7AyXfirdLM4JKw5mXaNQdQbR5XVD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/pmrKDTTrokEo7AyXfirdLM4JKw5mXaNQdQbR5XVD.webp"
     ],
     "imageAlt": "مايك ماستر تيم بسلك",
     "specs": [
-      "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مايك ماستر تيم بسلك (موديل MT-HM-100) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 710,
@@ -42238,16 +42334,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي سمارت ماستر تيم100 وات",
-    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/EcxCl7DZPGZ6UoLaCqSI2AM46eGvxSD9VIySLTAf.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/EcxCl7DZPGZ6UoLaCqSI2AM46eGvxSD9VIySLTAf.webp"
     ],
     "imageAlt": "مكبر صوت حائطي سمارت ماستر تيم100 وات",
     "specs": [
-      "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي سمارت ماستر تيم100 وات (موديل MT-BA-425) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -42264,8 +42360,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "(سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود",
-    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point في باب اللوق",
-    "description": "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JD3DB9vlCR5pGBOEtqHMrtW9XqbCxapkBsQBA52q.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JD3DB9vlCR5pGBOEtqHMrtW9XqbCxapkBsQBA52q.webp",
@@ -42273,8 +42369,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "(سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود",
     "specs": [
-      "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري (سماعة حائط ماستر تيم 20 وات فولت (ابيض/اسود (موديل MT-WA214T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 630,
@@ -42287,12 +42383,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-683990",
     "slug": "mt-6tf-30-4",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعه ماستر تيم حائطي 30 وات و4 أوم",
-    "shortName": "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/8PtxinusWFByDofjBdtnCBJee4VoFu6P3LOhhy3U.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/8PtxinusWFByDofjBdtnCBJee4VoFu6P3LOhhy3U.webp",
@@ -42300,8 +42396,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ماستر تيم حائطي 30 وات و4 أوم",
     "specs": [
-      "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ماستر تيم حائطي 30 وات و4 أوم (موديل MT-6TF) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1860,
@@ -42318,16 +42414,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR",
-    "shortName": "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fli6vddYHNHxrQfWLCv7qX7TVMAMTiMwq3quBOgG.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fli6vddYHNHxrQfWLCv7qX7TVMAMTiMwq3quBOgG.webp"
     ],
     "imageAlt": "كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR",
     "specs": [
-      "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية PTZ بدقة 2 ميجابكسل 25x Starlight IR (موديل DH-SD49225DB-HNY) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16490,
@@ -42344,16 +42440,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uYJHmTz6XijDuK5p7cSdtTVf9zhaYU5VtpYVMDUI.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uYJHmTz6XijDuK5p7cSdtTVf9zhaYU5VtpYVMDUI.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجي دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HFW1839TC-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5360,
@@ -42370,16 +42466,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية",
-    "shortName": "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DCH47NpT8JisJbmHZLdBVjtdJiMxrgPgMFFhZTV7.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DCH47NpT8JisJbmHZLdBVjtdJiMxrgPgMFFhZTV7.webp"
     ],
     "imageAlt": "كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية",
     "specs": [
-      "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهواداخليه دقه8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDW1839T-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5360,
@@ -42392,20 +42488,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-712060",
     "slug": "dh-ipc-hdbw1439e1-a-il-4",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة ر",
-    "shortName": "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XmPQz2qiG49Ws9IVvrgSPLNlsWNQZUuHYgLbKi5Q.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XmPQz2qiG49Ws9IVvrgSPLNlsWNQZUuHYgLbKi5Q.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة ر",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخليه دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1439E1-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2940,
@@ -42418,20 +42514,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-550359",
     "slug": "dh-ipc-hdbw1239e1-a-il-2",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة ر",
-    "shortName": "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XmPQz2qiG49Ws9IVvrgSPLNlsWNQZUuHYgLbKi5Q.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XmPQz2qiG49Ws9IVvrgSPLNlsWNQZUuHYgLbKi5Q.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة ر",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخليه دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-IPC-HDBW1239E1-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1890,
@@ -42448,16 +42544,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم ال",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JNCdcayp7UkzBUiEkdaYOQBFIdyuBMLRTUOKYi52.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JNCdcayp7UkzBUiEkdaYOQBFIdyuBMLRTUOKYi52.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم ال",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR4232AN-I) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 14700,
@@ -42474,16 +42570,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/vuBd3YP9KMpnjbOJFUzXz4SpX8LTcwqzo9EQKBC8.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/vuBd3YP9KMpnjbOJFUzXz4SpX8LTcwqzo9EQKBC8.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B08-I/T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2210,
@@ -42500,16 +42596,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/mJ5LSGjuklIEX0CIpJ1gLlOd8S6j3OMwttyeDxwo.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/mJ5LSGjuklIEX0CIpJ1gLlOd8S6j3OMwttyeDxwo.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقه 2 ميجا بكسل ويدعم الذكاء الاصطناعي (موديل DH-XVR1B04-I/T) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1680,
@@ -42526,16 +42622,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليل",
-    "shortName": "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/84jdoClyXKZ2MsIxTDPTZehVlPpnHj0VcO3Lhvkx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/84jdoClyXKZ2MsIxTDPTZehVlPpnHj0VcO3Lhvkx.webp"
     ],
     "imageAlt": "كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليل",
     "specs": [
-      "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا خارجية دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HFW1801CP-IL-A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2210,
@@ -42552,16 +42648,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلي",
-    "shortName": "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/sHmJg6oT2irN7e1mcxa7fjFiYsmRmdzfv3zirBoD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/sHmJg6oT2irN7e1mcxa7fjFiYsmRmdzfv3zirBoD.webp"
     ],
     "imageAlt": "كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلي",
     "specs": [
-      "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا داخلي دقة 8 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل DH-HAC-HDW1801TLQP-IL-A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2210,
@@ -42578,16 +42674,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذك",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5pn1aY131EwOCzZGbC3MMtabN5GIQhb3FcdQzKAX.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5pn1aY131EwOCzZGbC3MMtabN5GIQhb3FcdQzKAX.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذك",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 4 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5104HS-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2940,
@@ -42604,16 +42700,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا خارجيه بدقه 5ميجا بكسل",
-    "shortName": "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Tl3sufEay01GTBqRlEPOLasUBMLOuqbLWSX81pER.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Tl3sufEay01GTBqRlEPOLasUBMLOuqbLWSX81pER.webp"
     ],
     "imageAlt": "كاميرا داهوا خارجيه بدقه 5ميجا بكسل",
     "specs": [
-      "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا خارجيه بدقه 5ميجا بكسل (موديل HAC-B5E50P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 950,
@@ -42630,16 +42726,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا داخليه بدقه 5ميجا بكسل",
-    "shortName": "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/gcjN12G8OVoApJZEHI7T7MntEhHU7agpVQjOOI71.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/gcjN12G8OVoApJZEHI7T7MntEhHU7agpVQjOOI71.webp"
     ],
     "imageAlt": "كاميرا داهوا داخليه بدقه 5ميجا بكسل",
     "specs": [
-      "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا داخليه بدقه 5ميجا بكسل (موديل DH-HAC-T5E50P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 950,
@@ -42656,16 +42752,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا خارجيه بدقه 2ميجا بكسل",
-    "shortName": "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Tl3sufEay01GTBqRlEPOLasUBMLOuqbLWSX81pER.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Tl3sufEay01GTBqRlEPOLasUBMLOuqbLWSX81pER.webp"
     ],
     "imageAlt": "كاميرا داهوا خارجيه بدقه 2ميجا بكسل",
     "specs": [
-      "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا خارجيه بدقه 2ميجا بكسل (موديل DH-HAC-B5E20P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 480,
@@ -42682,16 +42778,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا داهوا داخليه بدقه 2ميجا بكسل",
-    "shortName": "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/gcjN12G8OVoApJZEHI7T7MntEhHU7agpVQjOOI71.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/gcjN12G8OVoApJZEHI7T7MntEhHU7agpVQjOOI71.webp"
     ],
     "imageAlt": "كاميرا داهوا داخليه بدقه 2ميجا بكسل",
     "specs": [
-      "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا داهوا داخليه بدقه 2ميجا بكسل (موديل DH-HAC-T5E20P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 480,
@@ -42708,16 +42804,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متح",
-    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/B7MNSa7mFCbGDNefcDkglxEP5tCWVnHRob49B53O.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/B7MNSa7mFCbGDNefcDkglxEP5tCWVnHRob49B53O.webp"
     ],
     "imageAlt": "كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متح",
     "specs": [
-      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل H30 Pro) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 949,
@@ -42874,16 +42970,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174)",
-    "shortName": "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/YmrsyffgW1FMU4DRHyxcCFmoo7o20F1LeogEpamD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/YmrsyffgW1FMU4DRHyxcCFmoo7o20F1LeogEpamD.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174)",
     "specs": [
-      "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 300 متر 64 شعره نحاس ( RG174) (موديل RG174-300M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2520,
@@ -42900,16 +42996,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174)",
-    "shortName": "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/aUdxlOabTaLpCHkFPK1gdHgoIrgxjIxOBiUCu3Mr.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/aUdxlOabTaLpCHkFPK1gdHgoIrgxjIxOBiUCu3Mr.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174)",
     "specs": [
-      "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 200 متر 64 شعره نحاس ( RG174) (موديل RG174-200M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1470,
@@ -42926,16 +43022,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-toshiba",
     "name": "هارد ديسك توشيبا 2 تيرا",
-    "shortName": "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point في باب اللوق",
-    "description": "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/0Jg63kUQIVDXvd3e1S5KzIFRnuv8b94Pm2iSCWd7.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/0Jg63kUQIVDXvd3e1S5KzIFRnuv8b94Pm2iSCWd7.webp"
     ],
     "imageAlt": "هارد ديسك توشيبا 2 تيرا",
     "specs": [
-      "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري هارد ديسك توشيبا 2 تيرا (موديل HDWT720UZSVA) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6510,
@@ -42952,16 +43048,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثن",
-    "shortName": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/YWAT191dh7ItkFhnRMMCG6Eok29J3tcz04IcZ0qh.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/YWAT191dh7ItkFhnRMMCG6Eok29J3tcz04IcZ0qh.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثن",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي بانورامية 360° وصوت ثنائي الاتجاه وتعمل بطاقه الشمسيه (موديل IPC-K9DCP-3T0WE-V2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3360,
@@ -42978,16 +43074,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة",
-    "shortName": "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Yo4nVFxpQW07HA0ymE9Mqo4nbme6EAWJexn7bdhk.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Yo4nVFxpQW07HA0ymE9Mqo4nbme6EAWJexn7bdhk.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 3 عدسه 11 ميجا خارجي PTZ بدقة فائقة ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7UP-11M0WED) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5780,
@@ -43004,16 +43100,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ور",
-    "shortName": "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/lIwwiEaLPmu3YpVo6sNvz5M0wLHaRJFxPpH5rUuX.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/lIwwiEaLPmu3YpVo6sNvz5M0wLHaRJFxPpH5rUuX.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ور",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 2 عدسه 10ميجا خارجي PTZ بدقة 4K ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-10M0WED) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -43030,16 +43126,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية",
-    "shortName": "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/lIwwiEaLPmu3YpVo6sNvz5M0wLHaRJFxPpH5rUuX.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/lIwwiEaLPmu3YpVo6sNvz5M0wLHaRJFxPpH5rUuX.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 2 عدسه 6 ميجا خارجي PTZ بدقة عالية ورؤية ليلية ملونة وبذكاء الاصطناعي (موديل IPC-S7XEP-6M0WED) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3840,
@@ -43056,16 +43152,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية",
-    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/U6lM70SOn2rrBs9Rx8AN5EdEhvygQjHj1up6KykH.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/U6lM70SOn2rrBs9Rx8AN5EdEhvygQjHj1up6KykH.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي PTZ بدوران 360° ورؤية ليلية ملونة (موديل IPC-S7DP-5MOWEZ) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3680,
@@ -43082,16 +43178,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية و",
-    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/m9V3ER62bQwEP293wwqFSnl5zsViFMxqTUBjoviy.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/m9V3ER62bQwEP293wwqFSnl5zsViFMxqTUBjoviy.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية و",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي بكشف ذكي ورؤية ليلية وصوت ثنائي (موديل IPC-K7FP-5H0WE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2890,
@@ -43108,16 +43204,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملون",
-    "shortName": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/3VUpCLxF0cOo00uVzLaTtWdvlTurXIoORXMt002A.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/3VUpCLxF0cOo00uVzLaTtWdvlTurXIoORXMt002A.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملون",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 3 ميجا خارجي متحركة رويه ليله مملونه (موديل IPC-K7FP-3H0WE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2310,
@@ -43134,16 +43230,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية",
-    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/aQrxtb9F05wyFRTR46c6wRAlrvMBTeo0oqluS4Av.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/aQrxtb9F05wyFRTR46c6wRAlrvMBTeo0oqluS4Av.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي صغير الحجم برؤية ليلية وصوت ثنائي (موديل IPC-K3DP-5H0WF) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1950,
@@ -43160,16 +43256,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وص",
-    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/KQycRDCJM75n9RAxlSLCrfDQ5IpkTp8HpjAz51xI.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/KQycRDCJM75n9RAxlSLCrfDQ5IpkTp8HpjAz51xI.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وص",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 5 ميجا خارجي ميني مع منفذ إيثرنت وصوت ثنائي (موديل IPC-K2MP-5H1WE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1630,
@@ -43186,16 +43282,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360°",
-    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/RFDt8Ki9waicQLzY2mQfkqTyoNyfZkyAYqWXQ5jJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/RFDt8Ki9waicQLzY2mQfkqTyoNyfZkyAYqWXQ5jJ.webp"
     ],
     "imageAlt": "كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360°",
     "specs": [
-      "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا ايمو وايرليس 5 ميجا داخلي بدقة عالية ودوران 360° وصوت ثنائي (موديل IPC-K2EP-5H3W) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1420,
@@ -43236,8 +43332,8 @@ window.WP_PRODUCTS = [
     "categoryId": "net-cables",
     "mainCategoryId": "networks",
     "brandId": "",
-    "name": "C25",
-    "shortName": "UTP CAT6 network cable, 305 meters long, built with 4 twisted pairs and CCA conductors (23AWG)",
+    "name": "كابل شبكات UTP CAT6 طول 305 متر - C26",
+    "shortName": "كابل شبكات CAT6 طول 305م",
     "description": "UTP CAT6 network cable, 305 meters long, built with 4 twisted pairs and CCA conductors (23AWG). Offers max resistance of 11.5Ω/100m and impedance of 100±15Ω, with excellent crosstalk performance (NEXT ≥ 39.3 dB @250MHz). Insulated with HDPE and jacketed with fire-retardant PVC, CPR Eca certified. Operates in temperatur",
     "image": "https://www.tohamashop.com/public/uploads/all/wgWq9CWROTAuKxBHGB51h3xxhaxvN4CNqwcjfpDp.webp",
     "images": [
@@ -43266,8 +43362,8 @@ window.WP_PRODUCTS = [
     "categoryId": "net-cables",
     "mainCategoryId": "networks",
     "brandId": "",
-    "name": "C25",
-    "shortName": "UTP CAT6 network cable, 100 meters long, built with 4 twisted pairs and CCA conductors (23AWG)",
+    "name": "كابل شبكات UTP CAT6 طول 100 متر - C25",
+    "shortName": "كابل شبكات CAT6 طول 100م",
     "description": "UTP CAT6 network cable, 100 meters long, built with 4 twisted pairs and CCA conductors (23AWG). Offers max resistance of 11.5Ω/100m and impedance of 100±15Ω, with excellent crosstalk performance (NEXT ≥ 39.3 dB @250MHz). Insulated with HDPE and jacketed with fire-retardant PVC, CPR Eca certified. Operates in temperatur",
     "image": "https://www.tohamashop.com/public/uploads/all/YCjRq9Fc2hBa4xsaFTR087E3ojEMBPkE2nmeGTqL.webp",
     "images": [
@@ -43293,20 +43389,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-62d8ec",
     "slug": "dm838iiw-40",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا حائطي سمارت 40وات",
-    "shortName": "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/m34q0T1WlnnYdXZo6N2qNcssmrppAH1FAxFgyXyS.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/m34q0T1WlnnYdXZo6N2qNcssmrppAH1FAxFgyXyS.webp"
     ],
     "imageAlt": "امبلفير ديسبا حائطي سمارت 40وات",
     "specs": [
-      "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا حائطي سمارت 40وات (موديل DM838IIW) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 14460,
@@ -43319,20 +43415,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-126751",
     "slug": "dm835w-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا حائطي سمارت 20وات",
-    "shortName": "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/9fp1tp4vg3r642bO66phMQ8yRXXhYsUaeHj0v3GD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/9fp1tp4vg3r642bO66phMQ8yRXXhYsUaeHj0v3GD.webp"
     ],
     "imageAlt": "امبلفير ديسبا حائطي سمارت 20وات",
     "specs": [
-      "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا حائطي سمارت 20وات (موديل DM835W) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3100,
@@ -43345,20 +43441,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-c056ca",
     "slug": "dsp6011l-poe-8",
-    "categoryId": "cctv-ip",
-    "mainCategoryId": "cctv",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا poe سقف 8 اوم",
-    "shortName": "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/j47sWIZSqM3xcdNyuhbWYmyYDQDgNyIgxB1IOO78.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/j47sWIZSqM3xcdNyuhbWYmyYDQDgNyIgxB1IOO78.webp"
     ],
     "imageAlt": "سماعه ديسبا poe سقف 8 اوم",
     "specs": [
-      "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا poe سقف 8 اوم (موديل DSP6011L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 430,
@@ -43376,7 +43472,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-dsppa",
     "name": "سماعة سقف ديسبا 6.5 بوصة 6 وات 8 أوم",
     "shortName": "اشتري سماعة سقف ديسبا 6",
-    "description": "اشتري سماعة سقف ديسبا 6.5 بوصة 6 وات 8 أوم (موديل DSP5011L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري سماعة سقف ديسبا 6.5 بوصة 6 وات 8 أوم (موديل DSP5011L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/j47sWIZSqM3xcdNyuhbWYmyYDQDgNyIgxB1IOO78.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/j47sWIZSqM3xcdNyuhbWYmyYDQDgNyIgxB1IOO78.webp"
@@ -43384,8 +43480,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "سماعة سقف ديسبا 6.5 بوصة 6 وات 8 أوم",
     "specs": [
       "اشتري سماعة سقف ديسبا 6",
-      "5 بوصة 6 وات 8 أوم (موديل DSP5011L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "5 بوصة 6 وات 8 أوم (موديل DSP5011L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 430,
@@ -43398,20 +43494,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-fec92b",
     "slug": "dsp3011-6",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه سقف سبوت ديسبا 6 وات",
-    "shortName": "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/k3N4Z0bR0xcZOM6KiRuTo55pl69VMFEbsLiaHcgN.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/k3N4Z0bR0xcZOM6KiRuTo55pl69VMFEbsLiaHcgN.webp"
     ],
     "imageAlt": "سماعه سقف سبوت ديسبا 6 وات",
     "specs": [
-      "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه سقف سبوت ديسبا 6 وات (موديل DSP3011) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 420,
@@ -43424,20 +43520,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-14ca09",
     "slug": "poe255ii-poe-8",
-    "categoryId": "cctv-ip",
-    "mainCategoryId": "cctv",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا poe عمودي 8 اوم",
-    "shortName": "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ccJuj4EBN5ZuHbU7M209zassOGPZl7boIqQ14Fsp.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ccJuj4EBN5ZuHbU7M209zassOGPZl7boIqQ14Fsp.webp"
     ],
     "imageAlt": "سماعه ديسبا poe عمودي 8 اوم",
     "specs": [
-      "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا poe عمودي 8 اوم (موديل POE255II) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16780,
@@ -43450,20 +43546,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-7b8716",
     "slug": "poe6463w-8-poe",
-    "categoryId": "cctv-ip",
-    "mainCategoryId": "cctv",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي 8 اوم poe",
-    "shortName": "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Mx9CpuYVFGBz9KIWJcIQIJFk2vLSdkTtMrN5Dk5H.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Mx9CpuYVFGBz9KIWJcIQIJFk2vLSdkTtMrN5Dk5H.webp"
     ],
     "imageAlt": "سماعه ديسبا حائطي 8 اوم poe",
     "specs": [
-      "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي 8 اوم poe (موديل POE6463W) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 18640,
@@ -43476,20 +43572,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-5740d5",
     "slug": "poe6311-poe-18",
-    "categoryId": "cctv-ip",
-    "mainCategoryId": "cctv",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا poe سقف18وات",
-    "shortName": "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fysyMUZLUddNUOwwmMw5ZjxZD7LLelRZu9bttKht.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fysyMUZLUddNUOwwmMw5ZjxZD7LLelRZu9bttKht.webp"
     ],
     "imageAlt": "سماعه ديسبا poe سقف18وات",
     "specs": [
-      "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا poe سقف18وات (موديل POE6311) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9790,
@@ -43502,20 +43598,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e91552",
     "slug": "dsp170-30",
-    "categoryId": "audio-accessories",
+    "categoryId": "audio-speakers",
     "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "هورن حديث 30وات",
-    "shortName": "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point في باب اللوق",
-    "description": "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/7JWnaKw4IZmxl6XWyHeOZ1cdMM1wFbpuZMNuCknw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/7JWnaKw4IZmxl6XWyHeOZ1cdMM1wFbpuZMNuCknw.webp"
     ],
     "imageAlt": "هورن حديث 30وات",
     "specs": [
-      "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري هورن حديث 30وات (موديل DSP170) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3570,
@@ -43528,12 +43624,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-13502e",
     "slug": "wh-1ii",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-accessories",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "فوليم كنترول ديسبا",
-    "shortName": "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point في باب اللوق",
-    "description": "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ldfqcDiq2Ns5ehmZ04deTIUcMz5q7pEjqDWXDjKc.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ldfqcDiq2Ns5ehmZ04deTIUcMz5q7pEjqDWXDjKc.webp",
@@ -43541,8 +43637,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "فوليم كنترول ديسبا",
     "specs": [
-      "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري فوليم كنترول ديسبا (موديل WH-1II) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 430,
@@ -43555,20 +43651,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-ddd3fd",
     "slug": "dsp308-30",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا عموديه ضد الماء 30وات",
-    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp"
     ],
     "imageAlt": "سماعه ديسبا عموديه ضد الماء 30وات",
     "specs": [
-      "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا عموديه ضد الماء 30وات (موديل DSP308) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3730,
@@ -43581,20 +43677,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-26d4ec",
     "slug": "dsp208-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا عموديه ضد الماء 20وات",
-    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp"
     ],
     "imageAlt": "سماعه ديسبا عموديه ضد الماء 20وات",
     "specs": [
-      "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا عموديه ضد الماء 20وات (موديل DSP208) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3260,
@@ -43607,20 +43703,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-4d6224",
     "slug": "dsp108-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا عموديه ضد الماء 10وات",
-    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fbdv5c1Q8iOCpHiLTS9usELuKaIi6sM7coK8Tckx.webp"
     ],
     "imageAlt": "سماعه ديسبا عموديه ضد الماء 10وات",
     "specs": [
-      "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا عموديه ضد الماء 10وات (موديل DSP108) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2120,
@@ -43633,12 +43729,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-c088af",
     "slug": "dsp455iiw-60",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي ضد الماء 60 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/SCzdkc04RRD3ajsyk9b4oAY9IzMfKfYi83pQeWz3.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/SCzdkc04RRD3ajsyk9b4oAY9IzMfKfYi83pQeWz3.webp",
@@ -43646,8 +43742,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ديسبا حائطي ضد الماء 60 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي ضد الماء 60 وات (موديل DSP455IIW) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6590,
@@ -43660,12 +43756,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-23c1d0",
     "slug": "dsp255iiw-30",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي ضد الماء 30 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Ozs4zxb64RMl0MXungbRkMRpOISl4EEUu5CQ95i4.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Ozs4zxb64RMl0MXungbRkMRpOISl4EEUu5CQ95i4.webp",
@@ -43673,8 +43769,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ديسبا حائطي ضد الماء 30 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي ضد الماء 30 وات (موديل DSP255IIW) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4750,
@@ -43687,20 +43783,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-cce753",
     "slug": "dsp8063w-30",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي 30 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/nUUlEwKtqumsqK0lULTLybSsmO16Y8LYBhwdKE9D.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/nUUlEwKtqumsqK0lULTLybSsmO16Y8LYBhwdKE9D.webp"
     ],
     "imageAlt": "سماعه ديسبا حائطي 30 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي 30 وات (موديل DSP8063W) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2810,
@@ -43713,20 +43809,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-27d1de",
     "slug": "dsp8062b-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي 20 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/qkKbMVffy1ishLyWKQ8HOwbUuEiSr8mMUasr9IQF.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/qkKbMVffy1ishLyWKQ8HOwbUuEiSr8mMUasr9IQF.webp"
     ],
     "imageAlt": "سماعه ديسبا حائطي 20 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي 20 وات (موديل DSP8062B) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2670,
@@ -43739,12 +43835,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-8af828",
     "slug": "dsp406ii-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي 10 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/4PN5TlXRSMFzkNOvk33XnvPsN0GCzh3ipzjbX1Av.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/4PN5TlXRSMFzkNOvk33XnvPsN0GCzh3ipzjbX1Av.webp",
@@ -43752,8 +43848,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ديسبا حائطي 10 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي 10 وات (موديل DSP406II) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1000,
@@ -43766,12 +43862,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e31ef9",
     "slug": "dsp116ii-6",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا حائطي 6 وات",
-    "shortName": "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/AP96UFMGt7L4vK0Yx7QyNNxcbSrOk5ekcTFShTBq.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/AP96UFMGt7L4vK0Yx7QyNNxcbSrOk5ekcTFShTBq.webp",
@@ -43779,8 +43875,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ديسبا حائطي 6 وات",
     "specs": [
-      "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا حائطي 6 وات (موديل DSP116II) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 620,
@@ -43793,20 +43889,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-c99ddd",
     "slug": "dsp7011-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا سقف10 وات",
-    "shortName": "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/X92jxQJuc66bER1BdkX4b9G3vy0QD5Xu8475xenz.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/X92jxQJuc66bER1BdkX4b9G3vy0QD5Xu8475xenz.webp"
     ],
     "imageAlt": "سماعه ديسبا سقف10 وات",
     "specs": [
-      "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا سقف10 وات (موديل DSP7011) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 630,
@@ -43819,12 +43915,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-0c85cb",
     "slug": "dsp124-6",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "سماعه ديسبا سقف 6 وات",
-    "shortName": "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point في باب اللوق",
-    "description": "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/12eZnQrUlKwkrFVs1paIY2HFwPY1U9XxqHYJt0Ca.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/12eZnQrUlKwkrFVs1paIY2HFwPY1U9XxqHYJt0Ca.webp",
@@ -43832,8 +43928,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعه ديسبا سقف 6 وات",
     "specs": [
-      "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعه ديسبا سقف 6 وات (موديل DSP124) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 400,
@@ -43846,20 +43942,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-d479ac",
     "slug": "mini60-60",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 60 وات ميني",
-    "shortName": "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HmYxZbTEWvVc2l7JRa8XUiRltpXVFCfN5Q2ybVkc.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HmYxZbTEWvVc2l7JRa8XUiRltpXVFCfN5Q2ybVkc.webp"
     ],
     "imageAlt": "امبلفير ديسبا 60 وات ميني",
     "specs": [
-      "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 60 وات ميني (موديل Mini60) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3820,
@@ -43872,20 +43968,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-521cd1",
     "slug": "dm837b-20",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا حائطي 20 وات",
-    "shortName": "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/nuMUdDuEUXQl0rzDpgH57y2bXYjlDEnyaMoxeERR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/nuMUdDuEUXQl0rzDpgH57y2bXYjlDEnyaMoxeERR.webp"
     ],
     "imageAlt": "امبلفير ديسبا حائطي 20 وات",
     "specs": [
-      "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا حائطي 20 وات (موديل DM837B) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7270,
@@ -43898,8 +43994,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-537b96",
     "slug": "m2w-2-10",
-    "categoryId": "power-supplies",
-    "mainCategoryId": "power-ups",
+    "categoryId": "audio-speakers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "كيت ديسبا 2 سماعه 10 وات",
     "shortName": "كيت ديسبا 2 سماعه 10 وات",
@@ -43922,20 +44018,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-942ddc",
     "slug": "dma500u-500",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 500 وات",
-    "shortName": "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/47kpBLdTorumT7nlTI02JGc8mPNnfvoRXDuqfYLL.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/47kpBLdTorumT7nlTI02JGc8mPNnfvoRXDuqfYLL.webp"
     ],
     "imageAlt": "امبلفير ديسبا 500 وات",
     "specs": [
-      "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 500 وات (موديل DMA500U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 29810,
@@ -43948,20 +44044,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-2a428d",
     "slug": "mp1010u-360",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 360 وات",
-    "shortName": "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/0P4S4ptC0vSTNmhlxiE4JpeLyTGUDSrjy9WIBAXJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/0P4S4ptC0vSTNmhlxiE4JpeLyTGUDSrjy9WIBAXJ.webp"
     ],
     "imageAlt": "امبلفير ديسبا 360 وات",
     "specs": [
-      "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 360 وات (موديل MP1010U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 27170,
@@ -43974,12 +44070,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-ade484",
     "slug": "mp610u-250",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 250 وات",
-    "shortName": "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/8fKIPaNj5E0qMox8CDGEs0zpQIpgDPCXpuZdzwpI.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/8fKIPaNj5E0qMox8CDGEs0zpQIpgDPCXpuZdzwpI.webp",
@@ -43987,8 +44083,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "امبلفير ديسبا 250 وات",
     "specs": [
-      "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 250 وات (موديل MP610U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15010,
@@ -44001,20 +44097,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1bc477",
     "slug": "mp120ub-120",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 120 وات",
-    "shortName": "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp"
     ],
     "imageAlt": "امبلفير ديسبا 120 وات",
     "specs": [
-      "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 120 وات (موديل MP120UB) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 8820,
@@ -44027,12 +44123,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-489b43",
     "slug": "mp60ub-60",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 60 وات",
-    "shortName": "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp",
@@ -44040,8 +44136,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "امبلفير ديسبا 60 وات",
     "specs": [
-      "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 60 وات (موديل MP60UB) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5040,
@@ -44049,25 +44145,27 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "oldPrice": 6070,
+    "badge": "offer"
   },
   {
     "id": "prod-toh-c72b2c",
     "slug": "mp35ub-35",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-dsppa",
     "name": "امبلفير ديسبا 35وات",
-    "shortName": "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5KCS0I8nMp3ffBEvKY8EDMCQ0h22Sbq5bzzuQoiU.webp"
     ],
     "imageAlt": "امبلفير ديسبا 35وات",
     "specs": [
-      "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ديسبا 35وات (موديل MP35UB) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4720,
@@ -44084,8 +44182,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-dahua",
     "name": "داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة",
-    "shortName": "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point في باب اللوق",
-    "description": "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/AY0EfvTZTOTwdHdX8kqGGlw8ckFdKmtZJQ2rePbx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/AY0EfvTZTOTwdHdX8kqGGlw8ckFdKmtZJQ2rePbx.webp",
@@ -44093,8 +44191,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة",
     "specs": [
-      "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري داهو انتركم مرئى لوحه 1 شقة مزود بشاشة 7 بوصة (موديل KTA02) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3470,
@@ -44111,16 +44209,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-toshiba",
     "name": "هارد ديسك توشيبا 4 تيرا",
-    "shortName": "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point في باب اللوق",
-    "description": "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/L4aOnKijfgwZtoolZxMs6pqytyrCakibDvXJH9Xo.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/L4aOnKijfgwZtoolZxMs6pqytyrCakibDvXJH9Xo.webp"
     ],
     "imageAlt": "هارد ديسك توشيبا 4 تيرا",
     "specs": [
-      "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري هارد ديسك توشيبا 4 تيرا (موديل HDWT840UZSVA) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7350,
@@ -44137,16 +44235,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-seagate",
     "name": "هارد ديسك سكاي هوك سجيت 1 تيرا",
-    "shortName": "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point في باب اللوق",
-    "description": "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/SXkXFfbRNuaQ04zaeNNhtsxRavdMm32M0PsOQAM4.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/SXkXFfbRNuaQ04zaeNNhtsxRavdMm32M0PsOQAM4.webp"
     ],
     "imageAlt": "هارد ديسك سكاي هوك سجيت 1 تيرا",
     "specs": [
-      "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري هارد ديسك سكاي هوك سجيت 1 تيرا (موديل ST1000VX013) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2610,
@@ -44163,16 +44261,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "",
     "name": "راك توهامه 9U",
-    "shortName": "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point في باب اللوق",
-    "description": "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/2jFCoJh4RS2W5dj6OwwV1dkIbikh0pURYpfPd9mF.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/2jFCoJh4RS2W5dj6OwwV1dkIbikh0pURYpfPd9mF.webp"
     ],
     "imageAlt": "راك توهامه 9U",
     "specs": [
-      "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري راك توهامه 9U (موديل Rack 6U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1733,
@@ -44189,16 +44287,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة سقف متحرك توهامه من 42-75 بوصة",
-    "shortName": "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XPZadF4j6qCHUOz0S1LWvXJfBf5LDuuyNJCn6X8v.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XPZadF4j6qCHUOz0S1LWvXJfBf5LDuuyNJCn6X8v.webp"
     ],
     "imageAlt": "حامل شاشة سقف متحرك توهامه من 42-75 بوصة",
     "specs": [
-      "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة سقف متحرك توهامه من 42-75 بوصة (موديل DN06A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 790,
@@ -44336,16 +44434,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة متحرك توهامه من 26-65 بوصة",
-    "shortName": "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/gtNKDsIuKWHwySZztWLM6Jep6igHfuJ8FaYou9qx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/gtNKDsIuKWHwySZztWLM6Jep6igHfuJ8FaYou9qx.webp"
     ],
     "imageAlt": "حامل شاشة متحرك توهامه من 26-65 بوصة",
     "specs": [
-      "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة متحرك توهامه من 26-65 بوصة (موديل CP412S) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 790,
@@ -44362,16 +44460,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاشة متحرك توهامه من 14-42 بوصة",
-    "shortName": "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point في باب اللوق",
-    "description": "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/PvGjGFiUaoMWOSpR0Q5EqTt7jNQ5lqpIqXDd31vJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/PvGjGFiUaoMWOSpR0Q5EqTt7jNQ5lqpIqXDd31vJ.webp"
     ],
     "imageAlt": "حامل شاشة متحرك توهامه من 14-42 بوصة",
     "specs": [
-      "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري حامل شاشة متحرك توهامه من 14-42 بوصة (موديل CP306) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 270,
@@ -44384,8 +44482,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-5ef2c9",
     "slug": "c63-32-75",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "screens-accessories",
+    "mainCategoryId": "screens",
     "brandId": "",
     "name": "حامل شاش ة نصف متحرك توهامه من 32-75 بوصة",
     "shortName": "حامل شاش ة نصف متحرك توهامه من 32-75 بوصة",
@@ -44408,20 +44506,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-92fb33",
     "slug": "rg-es08-8-port-10-100-mbps-unmanaged-non-poe-switch",
-    "categoryId": "net-poe-switches",
+    "categoryId": "net-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "8-Port 10/100 Mbps Unmanaged Non-PoE Switch",
-    "shortName": "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point في باب اللوق",
-    "description": "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/YYfxuHDOIU9u3Tr4jkBlOZczPn83VamPHMJUznKC.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/YYfxuHDOIU9u3Tr4jkBlOZczPn83VamPHMJUznKC.webp"
     ],
     "imageAlt": "8-Port 10/100 Mbps Unmanaged Non-PoE Switch",
     "specs": [
-      "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 8-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 420,
@@ -44434,20 +44532,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e662fb",
     "slug": "rg-es08g-8-port-10-100-1000-mbps-unmanaged-non-poe-switch",
-    "categoryId": "net-poe-switches",
+    "categoryId": "net-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch",
-    "shortName": "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point في باب اللوق",
-    "description": "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/SMCRtXPaMOMHhgEgauymfv21vduxPrCkeqrIALqF.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/SMCRtXPaMOMHhgEgauymfv21vduxPrCkeqrIALqF.webp"
     ],
     "imageAlt": "8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch",
     "specs": [
-      "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 8-Port 10/100/1000 Mbps Unmanaged Non-PoE Switch (موديل RG-ES08G) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 900,
@@ -44460,20 +44558,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-bffd3d",
     "slug": "rg-es05-5-port-10-100-mbps-unmanaged-non-poe-switch",
-    "categoryId": "net-poe-switches",
+    "categoryId": "net-switches",
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "5-Port 10/100 Mbps Unmanaged Non-PoE Switch",
-    "shortName": "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point في باب اللوق",
-    "description": "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/6kxKxGG7Sn0AmjNP0cu3pISdmcGnXTQ2uOLntRr0.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/6kxKxGG7Sn0AmjNP0cu3pISdmcGnXTQ2uOLntRr0.webp"
     ],
     "imageAlt": "5-Port 10/100 Mbps Unmanaged Non-PoE Switch",
     "specs": [
-      "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري 5-Port 10/100 Mbps Unmanaged Non-PoE Switch (موديل RG-ES05) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 320,
@@ -44490,16 +44588,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا",
-    "shortName": "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point في باب اللوق",
-    "description": "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uEjAhQ9U1W0lIgJdIPh7t3mwyvQDJqUneoYT9uFg.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uEjAhQ9U1W0lIgJdIPh7t3mwyvQDJqUneoYT9uFg.webp"
     ],
     "imageAlt": "رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا",
     "specs": [
-      "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري رويجي موزع Wi-Fi 6 سقف بسرعة 3000 ميجا (موديل RG-RAP2266) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6830,
@@ -44516,8 +44614,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "networks",
     "brandId": "brand-ruijie",
     "name": "رويجي موزع واي فاي سقف بسرعة 1300 ميجا",
-    "shortName": "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point في باب اللوق",
-    "description": "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/iDpLnl1SNB1HBmd3Gskx2uBKXKUQ1y4hxJWoD94R.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/iDpLnl1SNB1HBmd3Gskx2uBKXKUQ1y4hxJWoD94R.webp",
@@ -44526,8 +44624,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "رويجي موزع واي فاي سقف بسرعة 1300 ميجا",
     "specs": [
-      "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري رويجي موزع واي فاي سقف بسرعة 1300 ميجا (موديل RG-RAP2200E) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -44764,16 +44862,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس",
-    "shortName": "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/QaF2aJZIg7R2QyQkPOwJXvKZlMgSptrgfsNbRaYD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/QaF2aJZIg7R2QyQkPOwJXvKZlMgSptrgfsNbRaYD.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس",
     "specs": [
-      "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 500 متر شليد و باور 128 شعرها نحاس (موديل 500M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6300,
@@ -44790,16 +44888,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس",
-    "shortName": "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DFURAkxsvgRASFrdzlhTxBnxf2Nve76dJocF8eti.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DFURAkxsvgRASFrdzlhTxBnxf2Nve76dJocF8eti.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس",
     "specs": [
-      "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 300 متر شليد و باور 128 شعرها نحاس (موديل 300M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3780,
@@ -44816,16 +44914,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس",
-    "shortName": "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hYejAsGtrvlrK3KOD9dIQ6lsR5ijZc0uc2Qu546t.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hYejAsGtrvlrK3KOD9dIQ6lsR5ijZc0uc2Qu546t.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس",
     "specs": [
-      "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 200 متر شليد و باور 128 شعرها نحاس (موديل 200M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2520,
@@ -44842,16 +44940,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "",
     "name": "كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس",
-    "shortName": "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point في باب اللوق",
-    "description": "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/N1vOL4YNRMKfHyBgQZ0TEy73IHXU4fo9sewIVjMX.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/N1vOL4YNRMKfHyBgQZ0TEy73IHXU4fo9sewIVjMX.webp"
     ],
     "imageAlt": "كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس",
     "specs": [
-      "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كابل كاميرات توهامة 100 متر شليد و باور 128 شعرها نحاس (موديل 100M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1260,
@@ -44864,20 +44962,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-557ae5",
     "slug": "mt-wm-88u-2",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-mics",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مايك ويرليس 2 هاند ماستر تيم",
-    "shortName": "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point في باب اللوق",
-    "description": "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/O6aBLT07I3bxRKpcY1FTf7GSt8kouN1STx3sUZPL.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/O6aBLT07I3bxRKpcY1FTf7GSt8kouN1STx3sUZPL.webp"
     ],
     "imageAlt": "مايك ويرليس 2 هاند ماستر تيم",
     "specs": [
-      "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مايك ويرليس 2 هاند ماستر تيم (موديل MT-WM-88U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4120,
@@ -44894,16 +44992,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "(سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود",
-    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point في باب اللوق",
-    "description": "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NxsaXzVLSCljuFD8kA0S1nDNrMIFMb51DgCI551v.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NxsaXzVLSCljuFD8kA0S1nDNrMIFMb51DgCI551v.webp"
     ],
     "imageAlt": "(سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود",
     "specs": [
-      "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري (سماعة حائط ماستر تيم 20 وات اوم (ابيض/اسود (موديل MT-WA214) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 850,
@@ -44920,16 +45018,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "(سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود",
-    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point في باب اللوق",
-    "description": "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/rMSFVQNelcXpj81fl9betKQrpooHi8rQ2uXOhvpO.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/rMSFVQNelcXpj81fl9betKQrpooHi8rQ2uXOhvpO.webp"
     ],
     "imageAlt": "(سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود",
     "specs": [
-      "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري (سماعة حائط ماستر تيم 20 وات فولت اوم (ابيض/اسود (موديل MT-WA804) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 580,
@@ -44942,20 +45040,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-ced404",
     "slug": "mt-vg-10-10",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-accessories",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "فوليوم كنترول ماستر تيم 10 وات",
-    "shortName": "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point في باب اللوق",
-    "description": "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/3PivzqCI29Uo7z54YLSP898nxtlBxQKj9h6Bcahi.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/3PivzqCI29Uo7z54YLSP898nxtlBxQKj9h6Bcahi.webp"
     ],
     "imageAlt": "فوليوم كنترول ماستر تيم 10 وات",
     "specs": [
-      "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري فوليوم كنترول ماستر تيم 10 وات (موديل MT-VG-10) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 530,
@@ -44968,12 +45066,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-299e8f",
     "slug": "mt-sa-60w2-60",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن",
-    "shortName": "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/LQdGLfkQVfvZqyVxasU0uus5CFHngenMUqiR3YKJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/LQdGLfkQVfvZqyVxasU0uus5CFHngenMUqiR3YKJ.webp",
@@ -44981,8 +45079,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن",
     "specs": [
-      "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ماستر تيم 60 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-60W2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3680,
@@ -44995,20 +45093,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-99769c",
     "slug": "mt-sa-40w2-40",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن",
-    "shortName": "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/D6LMjdneG49j0p84L5r5s7xF5oRPgmUwv7Hm2eod.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/D6LMjdneG49j0p84L5r5s7xF5oRPgmUwv7Hm2eod.webp"
     ],
     "imageAlt": "امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن",
     "specs": [
-      "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ماستر تيم 40 وات يدعم البلوتوث تصميم مودرن (موديل MT-SA-40W2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2840,
@@ -45025,16 +45123,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل",
-    "shortName": "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NZlKZMduOvumdgj1Uhr6Kqi0xYBBxA5YOFOwBitE.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NZlKZMduOvumdgj1Uhr6Kqi0xYBBxA5YOFOwBitE.webp"
     ],
     "imageAlt": "مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل",
     "specs": [
-      "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي ماستر تيم 100 وات يدعم الربط بالموبايل (موديل MT-BA-425TC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6390,
@@ -45051,16 +45149,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "(ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات",
-    "shortName": "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point في باب اللوق",
-    "description": "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VRTW7zPM4eRsNJZWYJgt92p6NfCKZd3rzReegsBC.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VRTW7zPM4eRsNJZWYJgt92p6NfCKZd3rzReegsBC.webp"
     ],
     "imageAlt": "(ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات",
     "specs": [
-      "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري (ابيض/ اسود)مكبر صوت حائطي ماستر تيم 100 وات (موديل MT-BA-425D) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -45077,16 +45175,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش",
-    "shortName": "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point في باب اللوق",
-    "description": "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Dka25SQrx53PexJyLtrdyOcLPJrw9HmMSsGgchmu.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Dka25SQrx53PexJyLtrdyOcLPJrw9HmMSsGgchmu.webp"
     ],
     "imageAlt": "مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش",
     "specs": [
-      "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري مكبر صوت حائطي ماستر تيم 100 وات شاشة تاتش (موديل MT-BA-425ADT) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15540,
@@ -45103,8 +45201,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود)",
-    "shortName": "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DHLS8V3s7U8Bhq5PeLALdXDzkZy0bBSAfSatTLyw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DHLS8V3s7U8Bhq5PeLALdXDzkZy0bBSAfSatTLyw.webp",
@@ -45112,8 +45210,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود)",
     "specs": [
-      "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة حائط ماستر تيم 6 وات فولت (ابيض / اسود) (موديل MT-610C) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 340,
@@ -45130,16 +45228,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض",
-    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp"
     ],
     "imageAlt": "سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض",
     "specs": [
-      "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة سقف ماستر تيم 6 وات 185 سم فولت ابيض (موديل MT-606LMT) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 510,
@@ -45156,8 +45254,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض",
-    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp",
@@ -45166,8 +45264,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض",
     "specs": [
-      "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة سقف ماستر تيم 6 وات 170 سم فولت ابيض (موديل MT-606LML) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 310,
@@ -45184,16 +45282,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض",
-    "shortName": "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ZVr3mz77qclA6Xkp19ZUnx1VebLWGiSSaIm0LEZ0.webp"
     ],
     "imageAlt": "سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض",
     "specs": [
-      "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة سقف ماستر تيم 6/3 وات 17 سم فولت ابيض (موديل MT-606LMC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 330,
@@ -45210,16 +45308,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم",
-    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/eos5ybKJoUTF2aw9czSL10sASIFpFJOzPJgDbJ19.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/eos5ybKJoUTF2aw9czSL10sASIFpFJOzPJgDbJ19.webp"
     ],
     "imageAlt": "سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم",
     "specs": [
-      "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت ابيض اوم (موديل MT-606LM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -45236,16 +45334,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود",
-    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/O680hGqnulMtMUNKEuqZDi1X8qWig9FrlEudjt0q.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/O680hGqnulMtMUNKEuqZDi1X8qWig9FrlEudjt0q.webp"
     ],
     "imageAlt": "سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود",
     "specs": [
-      "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة سقف ماستر تيم 6 وات 17 سم فولت اسود (موديل MT-606) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -45258,20 +45356,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-b8debc",
     "slug": "mt-lbm-360w2-360-5",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق",
-    "shortName": "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uAMczMklkxJ4RWaG7JqLNhYWzM7N9wvqLmEq0Uiv.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uAMczMklkxJ4RWaG7JqLNhYWzM7N9wvqLmEq0Uiv.webp"
     ],
     "imageAlt": "امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق",
     "specs": [
-      "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ماستر تيم 360 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-360W2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -45284,20 +45382,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-fa0019",
     "slug": "mt-lbm-180w2-180-5",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق",
-    "shortName": "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DiskjPPLeUGjg1f04weB733cpODYUUdInkvLgFdR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DiskjPPLeUGjg1f04weB733cpODYUUdInkvLgFdR.webp"
     ],
     "imageAlt": "امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق",
     "specs": [
-      "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ماستر تيم 180 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-180W2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 10080,
@@ -45310,20 +45408,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-808959",
     "slug": "mt-lbm-120w2-120-5",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "audio-amplifiers",
+    "mainCategoryId": "audio",
     "brandId": "brand-master-team",
     "name": "امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق",
-    "shortName": "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point في باب اللوق",
-    "description": "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hDwdi0Fd3iBiB2LiNVBlPlgbY3uNbVaRfeH47HwM.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hDwdi0Fd3iBiB2LiNVBlPlgbY3uNbVaRfeH47HwM.webp"
     ],
     "imageAlt": "امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق",
     "specs": [
-      "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري امبلفير ماستر تيم 120 وات يدعم البلوتوث تقسيم 5 مناطق (موديل MT-LBM-120W2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 8400,
@@ -45340,16 +45438,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 16 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/dscWQFJmtrJhiuyD0BKPnF73XH16HxewQ13M9Lru.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/dscWQFJmtrJhiuyD0BKPnF73XH16HxewQ13M9Lru.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 16 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 16 شقة (موديل DRC-16AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12320,
@@ -45386,12 +45484,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f2aa10",
     "slug": "cm-810m-10",
-    "categoryId": "intercom-video",
+    "categoryId": "intercom-audio",
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مكتبي كوماكس 10 خطوط فرعية",
-    "shortName": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp",
@@ -45399,8 +45497,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "لوحة انتركم مكتبي كوماكس 10 خطوط فرعية",
     "specs": [
-      "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط فرعية (موديل CM-810M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3330,
@@ -45413,12 +45511,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-0d6f9c",
     "slug": "cm-810-10",
-    "categoryId": "intercom-video",
+    "categoryId": "intercom-audio",
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية",
-    "shortName": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp",
@@ -45426,8 +45524,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية",
     "specs": [
-      "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مكتبي كوماكس 10 خطوط رئيسية (موديل CM-810) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3360,
@@ -45444,8 +45542,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين",
-    "shortName": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point في باب اللوق",
-    "description": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/9hqeCDpHaWtD9ZX3Y01NdCtePRrwS9xDehRw6diS.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/9hqeCDpHaWtD9ZX3Y01NdCtePRrwS9xDehRw6diS.webp",
@@ -45454,8 +45552,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين",
     "specs": [
-      "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري شاشة انتركم مرئي كوماكس7 بوصة بشاشة تاتش يدعم كاميرتين (موديل CDV-70U) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6300,
@@ -45468,20 +45566,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-2568de",
     "slug": "cm-800s",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "سماعة انتركم سطح مكتب",
-    "shortName": "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/4QFdOPQaaHLtbVJGGNSUGdi6IxTtwSWWoRgz9MJk.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/4QFdOPQaaHLtbVJGGNSUGdi6IxTtwSWWoRgz9MJk.webp"
     ],
     "imageAlt": "سماعة انتركم سطح مكتب",
     "specs": [
-      "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة انتركم سطح مكتب (موديل CM-800S) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 800,
@@ -45494,12 +45592,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f86aff",
     "slug": "dp-2s",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "سماعة انتركم صوتي من كوماكس دعم فتح باب",
-    "shortName": "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TaudTsIpbIkQ902BgbNVw42lwc62Ly1thQd50Sh1.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TaudTsIpbIkQ902BgbNVw42lwc62Ly1thQd50Sh1.webp",
@@ -45507,8 +45605,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "سماعة انتركم صوتي من كوماكس دعم فتح باب",
     "specs": [
-      "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة انتركم صوتي من كوماكس دعم فتح باب (موديل DP-2S) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1140,
@@ -45525,16 +45623,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 8 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hWt8qtISlLk941hZzDiiEyQ3Cen1m3mccSRdr8Vs.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hWt8qtISlLk941hZzDiiEyQ3Cen1m3mccSRdr8Vs.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 8 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 8 شقة (موديل DR-8UM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3360,
@@ -45551,16 +45649,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 6 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/6cBJ4sywOlL1ths3bAgr911pmUcPjmdRTs3ZxjtO.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/6cBJ4sywOlL1ths3bAgr911pmUcPjmdRTs3ZxjtO.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 6 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 6 شقة (موديل DR-6UM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3110,
@@ -45577,16 +45675,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 4 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NyLsuRoMNBRSVgTCa7CuWD8ea2LHVvjLXPKXqTRL.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NyLsuRoMNBRSVgTCa7CuWD8ea2LHVvjLXPKXqTRL.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 4 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 4 شقة (موديل DR-4UM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2900,
@@ -45603,16 +45701,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 2 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UB3z4k7AcshKikwcsmLC3K6YGFGs8TzltWk7rtVL.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UB3z4k7AcshKikwcsmLC3K6YGFGs8TzltWk7rtVL.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 2 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 2 شقة (موديل DR-2UM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2730,
@@ -45629,16 +45727,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 16 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uYg5zmHcn3QmBStcN9T8ifuiaPYcIX6FgeDSzQI9.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uYg5zmHcn3QmBStcN9T8ifuiaPYcIX6FgeDSzQI9.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 16 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 16 شقة (موديل DR-16AM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4790,
@@ -45655,16 +45753,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 14 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/oMbCzaHNMg7yEK0Iv6QOwcPFghjMUfXexf0txRaJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/oMbCzaHNMg7yEK0Iv6QOwcPFghjMUfXexf0txRaJ.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 14 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 14 شقة (موديل DR-14AM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4580,
@@ -45681,16 +45779,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 12 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/fQBzt2EmTfIpLfEEb9s5tA2gbIulrp9tWsTzbou7.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/fQBzt2EmTfIpLfEEb9s5tA2gbIulrp9tWsTzbou7.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 12 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 12 شقة (موديل DR-12AM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -45707,8 +45805,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 10 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ghFiPIxfA4fPPBr1wpbCV0qslsVAJ7x5zkTHOvSu.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ghFiPIxfA4fPPBr1wpbCV0qslsVAJ7x5zkTHOvSu.webp",
@@ -45716,8 +45814,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 10 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 10 شقة (موديل DR-10AM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3950,
@@ -45734,16 +45832,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/T1LXfa0t7TQwA1qmVQLIw1XO2xWPkK7JmhFe1bwZ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/T1LXfa0t7TQwA1qmVQLIw1XO2xWPkK7JmhFe1bwZ.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 30 شقة (موديل DR-30XM) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5720,
@@ -45760,16 +45858,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي كوماكس لـ 24 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/3VtkzRF2JUGjlaq1v1v5U5oZhnxViIShUoxJlE4I.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/3VtkzRF2JUGjlaq1v1v5U5oZhnxViIShUoxJlE4I.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي كوماكس لـ 24 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي كوماكس لـ 24 شقة (موديل DR-24ML) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7230,
@@ -45786,16 +45884,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "power-ups",
     "brandId": "brand-commax",
     "name": "محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير",
-    "shortName": "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point في باب اللوق",
-    "description": "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/d0NYX5EpsP6VWOKuhBoeyI5U6ReUOrSSrERvSW6r.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/d0NYX5EpsP6VWOKuhBoeyI5U6ReUOrSSrERvSW6r.webp"
     ],
     "imageAlt": "محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير",
     "specs": [
-      "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري محول كهرباء كوماكس متعدد 12 فولت - 1 أمبير (موديل RF-1A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1640,
@@ -45812,16 +45910,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/A5GpKeNjvQTJQqxL5vGNBQoHLLPUeulvXYXGpYQJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/A5GpKeNjvQTJQqxL5vGNBQoHLLPUeulvXYXGpYQJ.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة تدعم فتح الباب بالكارت (موديل DRC-8ML-RF1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 10500,
@@ -45838,16 +45936,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 8 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/SHfPkElCEJ4vEYEU7GuxTFmXpPSVDxlrUpRmsqh2.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/SHfPkElCEJ4vEYEU7GuxTFmXpPSVDxlrUpRmsqh2.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 8 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 8 شقة (موديل DRC-8AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9240,
@@ -45864,16 +45962,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/KkL3yEx1AvuDPJvlyRfZRx3dgAZhtm5g4y3201Do.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/KkL3yEx1AvuDPJvlyRfZRx3dgAZhtm5g4y3201Do.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة تدعم فتح الباب بالكارت (موديل DRC-6ML-RF1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9540,
@@ -45890,16 +45988,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/mlz3v1LUkJNPUAIgwb1p7M0jWUDjLX7p4BXtTvsw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/mlz3v1LUkJNPUAIgwb1p7M0jWUDjLX7p4BXtTvsw.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة تدعم فتح الباب بالكارت (موديل DRC-4ML-RF1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 8530,
@@ -45916,8 +46014,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 4 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/BrKsrnDigYwGasPmUUCJkfi20uh6GzQwE3Tp9mXD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/BrKsrnDigYwGasPmUUCJkfi20uh6GzQwE3Tp9mXD.webp",
@@ -45925,8 +46023,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 4 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 4 شقة (موديل DRC-4DC) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6470,
@@ -45943,16 +46041,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/BnaIt6LkAH4zEd2BT8l1Dx1jxwGox2zFu6hcslZC.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/BnaIt6LkAH4zEd2BT8l1Dx1jxwGox2zFu6hcslZC.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى فرعية كوماكس لـ 24 شقة (موديل DRC-24MX) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9500,
@@ -45969,16 +46067,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/0AQ8G92212SYbgP72uUDBpbcSmLZdX3fi1sGlspV.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/0AQ8G92212SYbgP72uUDBpbcSmLZdX3fi1sGlspV.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة تدعم فتح الباب بالكارت (موديل DRC-2ML-RF1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7940,
@@ -45995,16 +46093,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 12 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5NcHMcVGCGofepaxU0a9zgz1wGVRW0xvyhbHqGWR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5NcHMcVGCGofepaxU0a9zgz1wGVRW0xvyhbHqGWR.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 12 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 12 شقة (موديل DRC-12AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 10290,
@@ -46021,16 +46119,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكار",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/jGeyt76ZUiaVDeBvIfbJT0hukLqOWUzGxE7Y3NJP.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/jGeyt76ZUiaVDeBvIfbJT0hukLqOWUzGxE7Y3NJP.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكار",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة تدعم فتح الباب بالكارت (موديل DRC-10ML-RF1) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 14140,
@@ -46047,16 +46145,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 10 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/DftsLS6ZvclFBDe7UogcYBo1sq0Jt93I7nmRZA6m.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/DftsLS6ZvclFBDe7UogcYBo1sq0Jt93I7nmRZA6m.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 10 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 10 شقة (موديل DRC-10AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9710,
@@ -46073,16 +46171,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 1 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/T4AXpOQhCtAys3LBcAdJfiXry25sPON4EuYdNsdE.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/T4AXpOQhCtAys3LBcAdJfiXry25sPON4EuYdNsdE.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 1 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة (موديل DRC-40K) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2820,
@@ -46099,16 +46197,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 6 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/uDAsnysboDzGx9NxVl7Rou088PN0aDR9qLMstaX5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/uDAsnysboDzGx9NxVl7Rou088PN0aDR9qLMstaX5.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 6 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 6 شقة (موديل DRC-6AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 8450,
@@ -46125,16 +46223,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 2 شقة",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/eJo3gEeePutGLeKIjcZmSCFeNY5nbJRpU8wUfbPA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/eJo3gEeePutGLeKIjcZmSCFeNY5nbJRpU8wUfbPA.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 2 شقة",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 2 شقة (موديل DRC-2AC2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7270,
@@ -46151,16 +46249,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت",
-    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/CBGO48VxSAPwmKCYWvA9hPdH169rd2szq9ROqph2.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/CBGO48VxSAPwmKCYWvA9hPdH169rd2szq9ROqph2.webp"
     ],
     "imageAlt": "لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت",
     "specs": [
-      "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم مرئى كوماكس لـ 1 شقة تدعم فتح الباب بالكارت (موديل DRC-40DK) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4880,
@@ -46177,16 +46275,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "power-ups",
     "brandId": "brand-commax",
     "name": "محول كهرباء كوماكس V-24V متعدد 1 أمبير",
-    "shortName": "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point في باب اللوق",
-    "description": "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/kAhY5wgiERxAPyniuBftL7r2vEF3HI2nrw2mjwoR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/kAhY5wgiERxAPyniuBftL7r2vEF3HI2nrw2mjwoR.webp"
     ],
     "imageAlt": "محول كهرباء كوماكس V-24V متعدد 1 أمبير",
     "specs": [
-      "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري محول كهرباء كوماكس V-24V متعدد 1 أمبير (موديل RF-24) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1890,
@@ -46199,20 +46297,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-f37101",
     "slug": "dp-3hp",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-video",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "سماعة انتركم مرئي كوماكس",
-    "shortName": "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point في باب اللوق",
-    "description": "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XxpB6lpNapvNrIshCNS6lxsS4Lj1u86eNgIkMNpT.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XxpB6lpNapvNrIshCNS6lxsS4Lj1u86eNgIkMNpT.webp"
     ],
     "imageAlt": "سماعة انتركم مرئي كوماكس",
     "specs": [
-      "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعة انتركم مرئي كوماكس (موديل DP-3HP) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1250,
@@ -46225,12 +46323,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-d38294",
     "slug": "cdv-70mx-7",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-video",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموب",
-    "shortName": "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point في باب اللوق",
-    "description": "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XEcG8USKCBULIHSPVyqc2Mkb9hRHMwbf9UdSt73Y.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XEcG8USKCBULIHSPVyqc2Mkb9hRHMwbf9UdSt73Y.webp",
@@ -46238,8 +46336,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموب",
     "specs": [
-      "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري شاشة انتركم مرئي كوماكس 7\" بدون سماعة تدعم الربط بالموبايل (موديل CDV-70MX) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15480,
@@ -46252,20 +46350,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-981411",
     "slug": "cdv-70n-7",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-video",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد",
-    "shortName": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point في باب اللوق",
-    "description": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/dTgtIIIk0WuFbG1JKyXXhqCb1qWG52ZGv3JBdb49.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/dTgtIIIk0WuFbG1JKyXXhqCb1qWG52ZGv3JBdb49.webp"
     ],
     "imageAlt": "شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد",
     "specs": [
-      "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري شاشة انتركم مرئي كوماكس7 بوصة بسماعة يد (موديل CDV-70N) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6600,
@@ -46283,7 +46381,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-commax",
     "name": "شاشة انتركم مرئي كوماكس 4.3 بوصة شاشة تاتش",
     "shortName": "اشتري شاشة انتركم مرئي كوماكس 4",
-    "description": "اشتري شاشة انتركم مرئي كوماكس 4.3 بوصة شاشة تاتش (موديل CDV-43M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري شاشة انتركم مرئي كوماكس 4.3 بوصة شاشة تاتش (موديل CDV-43M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/BkTtE3IqEXRw7t8hiQtVv1H42kQzUaEpy2EiK043.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/BkTtE3IqEXRw7t8hiQtVv1H42kQzUaEpy2EiK043.webp"
@@ -46291,8 +46389,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "شاشة انتركم مرئي كوماكس 4.3 بوصة شاشة تاتش",
     "specs": [
       "اشتري شاشة انتركم مرئي كوماكس 4",
-      "3 بوصة شاشة تاتش (موديل CDV-43M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "3 بوصة شاشة تاتش (موديل CDV-43M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5130,
@@ -46305,12 +46403,12 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-565c4b",
     "slug": "cdv-43k-4-3",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-video",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "شاشة انتركم مرئي كوماكس 4.3 بوصة بسماعة يد",
     "shortName": "اشتري شاشة انتركم مرئي كوماكس 4",
-    "description": "اشتري شاشة انتركم مرئي كوماكس 4.3 بوصة بسماعة يد (موديل CDV-43K) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "description": "اشتري شاشة انتركم مرئي كوماكس 4.3 بوصة بسماعة يد (موديل CDV-43K) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JPHolhEfW8la3da0bznDF6bkdtEdW7jxJ6ZS8zo7.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JPHolhEfW8la3da0bznDF6bkdtEdW7jxJ6ZS8zo7.webp"
@@ -46318,8 +46416,8 @@ window.WP_PRODUCTS = [
     "imageAlt": "شاشة انتركم مرئي كوماكس 4.3 بوصة بسماعة يد",
     "specs": [
       "اشتري شاشة انتركم مرئي كوماكس 4",
-      "3 بوصة بسماعة يد (موديل CDV-43K) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "3 بوصة بسماعة يد (موديل CDV-43K) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4410,
@@ -46332,20 +46430,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-afd087",
     "slug": "cm-801-cm-800-1",
-    "categoryId": "intercom-video",
+    "categoryId": "intercom-audio",
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "نظام انتركم داخلي مكتبي كوماكس 1 خط",
-    "shortName": "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point في باب اللوق",
-    "description": "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/4QFdOPQaaHLtbVJGGNSUGdi6IxTtwSWWoRgz9MJk.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/4QFdOPQaaHLtbVJGGNSUGdi6IxTtwSWWoRgz9MJk.webp"
     ],
     "imageAlt": "نظام انتركم داخلي مكتبي كوماكس 1 خط",
     "specs": [
-      "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري نظام انتركم داخلي مكتبي كوماكس 1 خط (موديل CM-801/CM-800) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 20,
@@ -46358,20 +46456,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-8b8800",
     "slug": "tp-1l",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "سماعات كوماكس تكتافون مزدوجة",
-    "shortName": "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point في باب اللوق",
-    "description": "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/8cvO2hIEmq83Krhp1jXVJrNOdADdWtjNdamypUEp.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/8cvO2hIEmq83Krhp1jXVJrNOdADdWtjNdamypUEp.webp"
     ],
     "imageAlt": "سماعات كوماكس تكتافون مزدوجة",
     "specs": [
-      "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري سماعات كوماكس تكتافون مزدوجة (موديل TP-1L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1770,
@@ -46388,16 +46486,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/K7mrcqMjLCzN3d6mlWT0L9xFMj36s4T3rCssYWwN.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/K7mrcqMjLCzN3d6mlWT0L9xFMj36s4T3rCssYWwN.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 24 شقة (موديل DR-24AS) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5130,
@@ -46414,16 +46512,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Qqp3bQBufLMQ9FwCnSCaPmC73xkjAJN8Gr2kB039.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Qqp3bQBufLMQ9FwCnSCaPmC73xkjAJN8Gr2kB039.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 16 شقة (موديل DR-16AS) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4500,
@@ -46440,16 +46538,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Cdi6157EPb6LnriyHkfBphhOnOWv3hUGcr3xlO09.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Cdi6157EPb6LnriyHkfBphhOnOWv3hUGcr3xlO09.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 12 شقة (موديل DR-12US) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3530,
@@ -46466,16 +46564,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة",
-    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point في باب اللوق",
-    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Q7ciB0M465VqQnqkU2laJckKQXQzJlh5ZxTBQCco.webp"
     ],
     "imageAlt": "لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة",
     "specs": [
-      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري لوحة انتركم صوتي فرعيه كوماكس لـ 10 شقة (موديل DR-10US) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3320,
@@ -46488,8 +46586,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-aa3e40",
     "slug": "dp-ss-dp-ss-1",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "DP-SS,سماعة انتركم صوتي كوماكس 1 زر لفتح الباب",
     "shortName": "Talk with a visitor",
@@ -46513,8 +46611,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-eae4fb",
     "slug": "dp-ml-dp-ml-2",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "DP-ML,سماعة انتركم صوتي كوماكس 2 زر لفتح الباب ونداء الحارس",
     "shortName": "Talk with a visitor",
@@ -46543,16 +46641,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه",
-    "shortName": "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point في باب اللوق",
-    "description": "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TaudTsIpbIkQ902BgbNVw42lwc62Ly1thQd50Sh1.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TaudTsIpbIkQ902BgbNVw42lwc62Ly1thQd50Sh1.webp"
     ],
     "imageAlt": "نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه",
     "specs": [
-      "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري نظام انتركم صوتي بلاستيك كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201D) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1806,
@@ -46569,16 +46667,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "intercom",
     "brandId": "brand-commax",
     "name": "نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه",
-    "shortName": "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point في باب اللوق",
-    "description": "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/4gNMUNZb42eJbVhXkAVFACOSS4BXSaZLdXiZeBpw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/4gNMUNZb42eJbVhXkAVFACOSS4BXSaZLdXiZeBpw.webp"
     ],
     "imageAlt": "نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه",
     "specs": [
-      "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري نظام انتركم صوتي معدن كوماكس 1 شقة مع 1 سماعه (موديل DP-2S/DR- 201A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1974,
@@ -46622,8 +46720,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/9h9Jv4Y8mqC2r9RHHSGqzdN90JdqXJN7TXANAF4x.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/9h9Jv4Y8mqC2r9RHHSGqzdN90JdqXJN7TXANAF4x.webp",
@@ -46631,8 +46729,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 3 ميجا بكسل بصوت (موديل H30C) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 780,
@@ -46649,16 +46747,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متح",
-    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/67PL45FBxMnCYthNR9PT2F3IqZ1ja4SC9ElG0Rhr.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/67PL45FBxMnCYthNR9PT2F3IqZ1ja4SC9ElG0Rhr.webp"
     ],
     "imageAlt": "كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متح",
     "specs": [
-      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى سكاى ورث داخلية دقة 5 ميجا بكسل بصوت متحركة تتبع تلقائى (موديل H50Pro) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1310,
@@ -46675,16 +46773,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متح",
-    "shortName": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/YsWKmTiXrwerPM3Ij6UwXOUNOMTTFWJXA0787CrA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/YsWKmTiXrwerPM3Ij6UwXOUNOMTTFWJXA0787CrA.webp"
     ],
     "imageAlt": "كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متح",
     "specs": [
-      "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 3 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2308) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2140,
@@ -46701,16 +46799,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-skyworth",
     "name": "كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متح",
-    "shortName": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Zaruu9BHrKnPTez1Fmn1PWJbFsoKY06KXD7gJdyK.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Zaruu9BHrKnPTez1Fmn1PWJbFsoKY06KXD7gJdyK.webp"
     ],
     "imageAlt": "كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متح",
     "specs": [
-      "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى سكاى ورث خارجية دقة 4 ميجا بكسل بصوت متحركة تتبع تلقائى رؤية ليلية بالألوان (موديل LC2103) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2310,
@@ -46723,20 +46821,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-16c1f3",
     "slug": "tc-r3440-40-5",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي تياندى 40 قناة بدقة 5 ميجا بكسل (موديل TC-R3440) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 15750,
@@ -46749,20 +46847,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a42f49",
     "slug": "tc-r3232-32-5",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-nvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي تياندى 32 قناة بدقة 5 ميجا بكسل (موديل TC-R3232) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 7880,
@@ -46775,20 +46873,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-70f5ea",
     "slug": "tc-r3220-p16-16-5",
-    "categoryId": "cctv-ip",
+    "categoryId": "cctv-nvr",
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hWnlGQHqauLCz8H0Sd1Lu82YWqTsHSbpH83nLSDR.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي تياندى 16 قناة بدقة 5 ميجا بكسل ب16poe (موديل TC-R3220-P16) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12600,
@@ -46801,20 +46899,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-835e61",
     "slug": "tc-r3108-p8-8-5-8",
-    "categoryId": "cctv-ip",
+    "categoryId": "cctv-nvr",
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/dutR8aQpk28sfnDkpX3LNNzMe2nCn6wbtqr7MK23.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/dutR8aQpk28sfnDkpX3LNNzMe2nCn6wbtqr7MK23.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي تياندى 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل TC-R3108-P8) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2100,
@@ -46827,20 +46925,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1739fe",
     "slug": "tc-r3104-p4-4-5-4",
-    "categoryId": "cctv-ip",
+    "categoryId": "cctv-nvr",
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/dutR8aQpk28sfnDkpX3LNNzMe2nCn6wbtqr7MK23.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/dutR8aQpk28sfnDkpX3LNNzMe2nCn6wbtqr7MK23.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي تياندى 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل TC-R3104-P4) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1680,
@@ -46857,16 +46955,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثن",
-    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hFMCrOCLgJSTizKJHYVQKRRySzULdjYsUY10b0GS.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hFMCrOCLgJSTizKJHYVQKRRySzULdjYsUY10b0GS.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثن",
     "specs": [
-      "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى داخلية دقة 3 ميجا بكسل بصوت عدسة ثنائبة (موديل TC-C32RN) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2000,
@@ -46883,16 +46981,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Jt0m69pp3pInl8qXLTHkTBymLpwFBylE2owtN9g2.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Jt0m69pp3pInl8qXLTHkTBymLpwFBylE2owtN9g2.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى داخلية دقة 4 ميجا بكسل بصوت (موديل TC-C34XN) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1740,
@@ -46909,16 +47007,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hZa5Wx9rydZbaDP0qntEcGJdictEDueUFXgmNia3.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hZa5Wx9rydZbaDP0qntEcGJdictEDueUFXgmNia3.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى خارجية دقة 4 ميجا بكسل بصوت (موديل TC-C34QN) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1630,
@@ -46935,16 +47033,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Jt0m69pp3pInl8qXLTHkTBymLpwFBylE2owtN9g2.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Jt0m69pp3pInl8qXLTHkTBymLpwFBylE2owtN9g2.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى داخلية دقة 2 ميجا بكسل بصوت (موديل TC-C32XN) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1370,
@@ -46961,16 +47059,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/hZa5Wx9rydZbaDP0qntEcGJdictEDueUFXgmNia3.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/hZa5Wx9rydZbaDP0qntEcGJdictEDueUFXgmNia3.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى خارجية معدن دقة 2 ميجا بكسل بصوت (موديل TC-C32QN) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1370,
@@ -46987,16 +47085,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-tiandy",
     "name": "كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/owA5HSALmnP7NNLmcTp9DeaOOXYvzsBJOSNLlgSJ.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/owA5HSALmnP7NNLmcTp9DeaOOXYvzsBJOSNLlgSJ.webp"
     ],
     "imageAlt": "كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية تياندى خارجية دقة 2 ميجا بكسل بصوت (موديل TC-C321N) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 900,
@@ -47013,16 +47111,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا",
-    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VnB3Avb9IegFvspsQiutsUSjULeMxBwU42Gmso5l.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VnB3Avb9IegFvspsQiutsUSjULeMxBwU42Gmso5l.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا",
     "specs": [
-      "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل يونيفيو 16 قناة بدقة 2 ميجا (موديل XVR301-16F) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3000,
@@ -47039,16 +47137,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا",
-    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/0FiDoyytS4ITgk3Tlpu9oTMdKdfqsGiSE67a7cDU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/0FiDoyytS4ITgk3Tlpu9oTMdKdfqsGiSE67a7cDU.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا",
     "specs": [
-      "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل يونيفيو 8 قناة بدقة 2 ميجا (موديل XVR301-08F) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1890,
@@ -47065,16 +47163,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا",
-    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا",
     "specs": [
-      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 8 ميجا (موديل XVR301-04Q) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2420,
@@ -47091,16 +47189,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا",
-    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا",
     "specs": [
-      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 5 ميجا (موديل XVR301-04G) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1050,
@@ -47117,16 +47215,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا",
-    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/AZyfs5rzsbTEyhhXc5kYC4NyZFDjnrx2sB5xnuy5.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا",
     "specs": [
-      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل يونيفيو 4 قناة بدقة 2 ميجا (موديل XVR301-04F) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1420,
@@ -47143,8 +47241,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "كاميرا يونيفيو داخلية دقة 5 ميجا بكسل",
-    "shortName": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5ppIZ7omNTdidoDwkl4ZYWbEB1SHJGwMwePsOlPH.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5ppIZ7omNTdidoDwkl4ZYWbEB1SHJGwMwePsOlPH.webp",
@@ -47152,8 +47250,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا يونيفيو داخلية دقة 5 ميجا بكسل",
     "specs": [
-      "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل (موديل UAC-T115-F28) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 590,
@@ -47170,8 +47268,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى",
-    "shortName": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/7v6CHZN2Zsaj1KUXatZIvp6ap4lmGOW6aHLYfB0d.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/7v6CHZN2Zsaj1KUXatZIvp6ap4lmGOW6aHLYfB0d.webp",
@@ -47179,8 +47277,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى",
     "specs": [
-      "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا يونيفيو داخلية دقة 5 ميجا بكسل بصوت بغلاف زجاجى (موديل UAC-D125-AF28M) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1030,
@@ -47197,16 +47295,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/3YdxX5ag8uKfaDydzg2aanzV9kw5DknzEi5BINxl.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/3YdxX5ag8uKfaDydzg2aanzV9kw5DknzEi5BINxl.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي يونيفيو 8 قناة بدقة 5 ميجا بكسل ب8poe (موديل NVR301-08LS3-P8) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4620,
@@ -47223,16 +47321,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-uniview",
     "name": "جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/JaSSeak6nwj6F7eBJKL0Iy2zGoFz2WnE1thGUxY5.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/JaSSeak6nwj6F7eBJKL0Iy2zGoFz2WnE1thGUxY5.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي يونيفيو 4 قناة بدقة 5 ميجا بكسل ب4poe (موديل NVR301-04LS3-P4) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -47245,7 +47343,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-6a6d2b",
     "slug": "dahua-bundle-4cam-2mp-4-hd-2-4-500-50",
-    "categoryId": "cctv-cables",
+    "categoryId": "cctv-hd",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "عرض 4 كاميرات داهوا HD 2 ميجا مع جهاز تسجيل 4 قنوات وهارد 500 جيجا وسلك 50 متر",
@@ -47270,7 +47368,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-527a5b",
     "slug": "dahua-bundle-2cam-2mp-hd-2-4-500-50",
-    "categoryId": "cctv-cables",
+    "categoryId": "cctv-hd",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "عرض كاميرتين داهوا HD 2 ميجا مع جهاز تسجيل 4 قنوات وهارد 500 جيجا وسلك 50 متر",
@@ -47300,16 +47398,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي",
-    "shortName": "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/cX1AhTzcrbEneT4xVsh1Tjm2i9pj8rmYMaINjtWG.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/cX1AhTzcrbEneT4xVsh1Tjm2i9pj8rmYMaINjtWG.webp"
     ],
     "imageAlt": "كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي",
     "specs": [
-      "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى داهوا خارجية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه رؤية ليلية بالألوان (موديل IPC-F2C-LED) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2630,
@@ -47326,8 +47424,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي",
-    "shortName": "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/OjvBzqcTM0YjTVqlC2Pbgr7P0ay5p0B2eEaMp41o.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/OjvBzqcTM0YjTVqlC2Pbgr7P0ay5p0B2eEaMp41o.webp",
@@ -47339,8 +47437,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي",
     "specs": [
-      "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى داهوا داخلية دقة 5 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H5B) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2000,
@@ -47357,8 +47455,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي",
-    "shortName": "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/OjvBzqcTM0YjTVqlC2Pbgr7P0ay5p0B2eEaMp41o.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/OjvBzqcTM0YjTVqlC2Pbgr7P0ay5p0B2eEaMp41o.webp",
@@ -47369,8 +47467,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي",
     "specs": [
-      "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا واى فاى داهوا داخلية دقة 2 ميجا بكسل بصوت ثنائي الاتجاه متحركة تتبع تلقائي ومكالمه تفاعليه (موديل DH-H3B) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1580,
@@ -47387,8 +47485,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/kFmxsyHJ7dEg79qHeHwoJakAWWOIjKizQQA32hEs.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/kFmxsyHJ7dEg79qHeHwoJakAWWOIjKizQQA32hEs.webp",
@@ -47397,8 +47495,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى WDR (موديل IPC-HFW5442H-ZHE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4730,
@@ -47415,16 +47513,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذ",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/K8skAYD9I1RZ3zx02LxdDkyacE9zXR0CcJGy3AZB.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/K8skAYD9I1RZ3zx02LxdDkyacE9zXR0CcJGy3AZB.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت تدعم الذكاء الاصطناعى WDR (موديل IPC-HFW4431TP-ASE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5780,
@@ -47441,8 +47539,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/TlQwILuaDkeetHZhgHFcztWiZQyFqZNaNfGMTG18.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/TlQwILuaDkeetHZhgHFcztWiZQyFqZNaNfGMTG18.webp",
@@ -47451,8 +47549,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HFW2239SP-SA-LED-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1890,
@@ -47469,16 +47567,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت ممي",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/yfBVbCRK9ShlV9oAMJYtx3nMazsj0dTP4QYnZAi4.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/yfBVbCRK9ShlV9oAMJYtx3nMazsj0dTP4QYnZAi4.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت ممي",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل تدعم كارت مميورى WDR (موديل IPC-HFW2231SP-S-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -47486,7 +47584,9 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "oldPrice": 4200,
+    "badge": "offer"
   },
   {
     "id": "prod-toh-843107",
@@ -47495,16 +47595,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/p76pTTTM5GSJueEKYM56lAvtCDr9XZH7wDgXX1cV.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/p76pTTTM5GSJueEKYM56lAvtCDr9XZH7wDgXX1cV.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1639TC-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3050,
@@ -47521,16 +47621,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Cfo3jIbVmku7JUJohYbIpJTQCddsoLO16mUzxjYM.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Cfo3jIbVmku7JUJohYbIpJTQCddsoLO16mUzxjYM.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HFW1439TL1-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2940,
@@ -47547,16 +47647,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/7j6fWsn4FahWfmXzkE19DJ3XcOtvC12OYAH3hKgc.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/7j6fWsn4FahWfmXzkE19DJ3XcOtvC12OYAH3hKgc.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بصوت (موديل IPC-HFW1230TL2-A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1260,
@@ -47573,16 +47673,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/XFLumWoLhdlVoBMQ0oOHo3UndFIMrkjfIUGFFSdx.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/XFLumWoLhdlVoBMQ0oOHo3UndFIMrkjfIUGFFSdx.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 3 ميجا بكسل بعدسة ثنائية تدعم الذكاء الاصطناعي (موديل IPC-HDW8341XP-BV-3D) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 14700,
@@ -47599,8 +47699,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/pRhh81K8BmYAdZUgjARGgmwjeGBuzJ87k5ml9VqM.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/pRhh81K8BmYAdZUgjARGgmwjeGBuzJ87k5ml9VqM.webp",
@@ -47610,8 +47710,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بعدسة متغيرة بصوت تدعم الذكاء الاصطناعي (موديل IPC-HDW5541TP-ZE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4730,
@@ -47628,8 +47728,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/pHOiTbocHE0XK1AjaiGab7n6Wv1WYgfj8vcmZ9lz.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/pHOiTbocHE0XK1AjaiGab7n6Wv1WYgfj8vcmZ9lz.webp",
@@ -47638,8 +47738,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان تدعم الذكاء الاصطناعى (موديل IPC-HDW5449TM-SE-LED) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2940,
@@ -47656,8 +47756,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/PAvNf6bQzQqE7IvyFeszTzdLbVJhPvygBkNlrxAd.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/PAvNf6bQzQqE7IvyFeszTzdLbVJhPvygBkNlrxAd.webp",
@@ -47666,8 +47766,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان WDR (موديل IPC-HDW2239TP-AS-LED-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1890,
@@ -47684,8 +47784,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كار",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/W2oE9h4ceHRNya8JpBzuf84A50IYoR69znGwmni1.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/W2oE9h4ceHRNya8JpBzuf84A50IYoR69znGwmni1.webp",
@@ -47693,8 +47793,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كار",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2231TP-AS-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3680,
@@ -47711,8 +47811,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤ",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/tywrwQvaRzu9t6SlnWLoTDvrR963dw5qY6LnngAA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/tywrwQvaRzu9t6SlnWLoTDvrR963dw5qY6LnngAA.webp",
@@ -47720,8 +47820,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 6 ميجا بكسل بصوت وصورة رؤية ليلية بالألوان (موديل IPC-HDW1639T-A-IL) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3050,
@@ -47738,16 +47838,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت (موديل IPC-HDW1230T2-A) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 1260,
@@ -47760,20 +47860,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-9c60d7",
     "slug": "ipc-hdbw5831ep-ze-8",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/cZp5um0omfIxDtrqP2S6ApYZLHWamaiPjutet8Lw.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/cZp5um0omfIxDtrqP2S6ApYZLHWamaiPjutet8Lw.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بعدسة متغيرة بتدعم الذكاء الاصطناعى (موديل IPC-HDBW5831EP-ZE) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 8930,
@@ -47786,20 +47886,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-28d450",
     "slug": "ipc-hdbw4231ep-as-s4-2",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذ",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/498HVuuQ9Z1mzp2OnkEK1d2ZnPWMyqAZKD1Nv3E8.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/498HVuuQ9Z1mzp2OnkEK1d2ZnPWMyqAZKD1Nv3E8.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذ",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بصوت ودعم الذكاء الاصطناعي (موديل IPC-HDBW4231EP-AS-S4) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2630,
@@ -47812,20 +47912,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e9fd46",
     "slug": "ipc-hdbw2831ep-s-s2-8",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميم",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميم",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2831EP-S-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3150,
@@ -47842,16 +47942,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/Eng8zqCSLyFMs5a3LUpcDFQdQwROOlkjXKFouLTU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/Eng8zqCSLyFMs5a3LUpcDFQdQwROOlkjXKFouLTU.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل (موديل IPC-B1B20P) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 790,
@@ -47868,16 +47968,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة",
-    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/6srXEV9LRV5OmNWr2iS1D4jtGRQVkB4TQunVPJrD.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/6srXEV9LRV5OmNWr2iS1D4jtGRQVkB4TQunVPJrD.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة",
     "specs": [
-      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا خارجية دقة 2 ميجا بكسل بعدسة متغيرة بتدعم كارت ميموري WDR (موديل IPC-HFW1230T1P-ZS) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3680,
@@ -47894,8 +47994,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كار",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
@@ -47903,8 +48003,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كار",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2531T-AS-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5250,
@@ -47921,8 +48021,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كار",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
@@ -47930,8 +48030,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كار",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 4 ميجا بكسل بصوت تدعم كارت ميموري (موديل IPC-HDW2431T-AS-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4620,
@@ -47948,16 +48048,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/W2oE9h4ceHRNya8JpBzuf84A50IYoR69znGwmni1.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/W2oE9h4ceHRNya8JpBzuf84A50IYoR69znGwmni1.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل (موديل IPC-HDW1830T-S6) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5780,
@@ -47974,16 +48074,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/UmqprnTkCvRj6oNraYXh5vkGcf01Owf37QTHo6aU.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل (موديل IPC-HDW1530TP-S6) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2630,
@@ -48000,8 +48100,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/VOqc1MMEyyboM5cmXFASk3cNyt1oLP2S5Q0UKWWY.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/VOqc1MMEyyboM5cmXFASk3cNyt1oLP2S5Q0UKWWY.webp",
@@ -48009,8 +48109,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 2 ميجا بكسل بعدسة متغيرة تدعم كارت ميموري WDR (موديل IPC-HDW1230T1P-ZS-S4) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3840,
@@ -48023,20 +48123,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-1c7357",
     "slug": "ipc-hdbw2531e-s-s2-5",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميم",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميم",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل تدعم كارت ميموري غلاف زجاجي WDR (موديل IPC-HDBW2531E-S-S2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -48049,20 +48149,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-716213",
     "slug": "ipc-hdbw1830e-s6-8",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/9dyslehQQalhbXhdUvzzOj0aQMvyyskEbI1KNBom.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/9dyslehQQalhbXhdUvzzOj0aQMvyyskEbI1KNBom.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 8 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1830E-S6) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5780,
@@ -48075,20 +48175,20 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-81879b",
     "slug": "ipc-hdbw1530e-s6-5",
-    "categoryId": "cctv-hd",
+    "categoryId": "cctv-ip",
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى",
-    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point في باب اللوق",
-    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/5H3W1M8lnCWTX0z0koz1aTMkCFdPtzUdEIPszmMY.webp"
     ],
     "imageAlt": "كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى",
     "specs": [
-      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري كاميرا شبكية داهوا داخلية دقة 5 ميجا بكسل بغلاف زجاجى (موديل IPC-HDBW1530E-S6) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3360,
@@ -48105,16 +48205,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/nFKkuJ7y7Y41oDy9Do9EdB77JCQm97GmC5g3Br88.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/nFKkuJ7y7Y41oDy9Do9EdB77JCQm97GmC5g3Br88.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 128 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR616-128-4KS2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 131250,
@@ -48131,8 +48231,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل و",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HJqCkEesSL5oO7XgzHCL5hYB2ktRb2VqVurrIhbe.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HJqCkEesSL5oO7XgzHCL5hYB2ktRb2VqVurrIhbe.webp",
@@ -48140,8 +48240,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل و",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 64 قناة بدقة 12 ميجا بكسل ويدعم 8 هارد للمشاريع الكبرى (موديل NVR608R-64-4KS2) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 42000,
@@ -48158,16 +48258,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل و",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل و",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى (موديل NVR5432-EI) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 31500,
@@ -48184,16 +48284,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل و",
-    "shortName": "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى ب 16POE (موديل NVR5432-16P-IL (16POE)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى ب 16POE (موديل NVR5432-16P-IL (16POE)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/nqwTnjaAGoRyxhlotDlZivb2vwgsYu0soaYbpIZp.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/nqwTnjaAGoRyxhlotDlZivb2vwgsYu0soaYbpIZp.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل و",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى ب 16POE (موديل NVR5432-16P-I (16POE)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 12 ميجا بكسل ويدعم 4 هارد يدعم الذكاء الاصطناعى ب 16POE (موديل NVR5432-16P-I (16POE)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 30450,
@@ -48210,8 +48310,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يد",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
@@ -48219,8 +48319,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يد",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4432-EI) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 19430,
@@ -48237,8 +48337,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يد",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
@@ -48247,8 +48347,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يد",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 4 هارد (موديل NVR4416-4K-S2/L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9980,
@@ -48256,7 +48356,9 @@ window.WP_PRODUCTS = [
     "availability": "in_stock",
     "featured": false,
     "demo": false,
-    "keywords": []
+    "keywords": [],
+    "oldPrice": 14180,
+    "badge": "offer"
   },
   {
     "id": "prod-toh-17cfbd",
@@ -48265,8 +48367,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يد",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
@@ -48274,8 +48376,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يد",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعى ويدعم 2 هارد (موديل NVR4232-EI) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12080,
@@ -48292,16 +48394,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل وي",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل وي",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 32 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4232-16P-4KS2/L (16POE)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16800,
@@ -48318,16 +48420,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل وي",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل وي",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 5 ميجا بكسل ويدعم 2 هارد ب 16POE (موديل NVR4216-16P-4KS2/L (16POE)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 12600,
@@ -48344,8 +48446,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/bHlQtXDV62j7ZL1OY8jNu5pigCOOE1CEsfeAqYhq.webp",
@@ -48353,8 +48455,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 16 قناة بدقة 2 ميجا بكسل (موديل NVR2216-4KS3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5250,
@@ -48371,8 +48473,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
@@ -48380,8 +48482,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل بـ 4PoE (موديل NVR4104HS-P-4KS2/L (4POE)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 5250,
@@ -48398,16 +48500,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 8 ميجا بكسل (موديل NVR4104HS-4KS2/L) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -48424,8 +48526,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/NUVK6V8k768LXOPXDYCyAoSkzKxE613lZbL7HluA.webp",
@@ -48433,8 +48535,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 8 قناة بدقة 2 ميجا بكسل بـ 8PoE (موديل NVR1108HS-S3/H) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3000,
@@ -48451,16 +48553,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ",
-    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp"
     ],
     "imageAlt": "جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ",
     "specs": [
-      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل بـ 4PoE (موديل NVR1104HS-S3/H) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 2420,
@@ -48477,8 +48579,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "(POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بك",
-    "shortName": "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point في باب اللوق",
-    "description": "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/HefY7FmXytXVEIzUDXEU7O1NgUHgLFBFEGD2xLcj.webp",
@@ -48486,8 +48588,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "(POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بك",
     "specs": [
-      "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري (POE) جهاز عرض و تسجيل شبكي داهوا 4 قناة بدقة 2 ميجا بكسل (موديل NVR1104HS-PS3/H (4POE)) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 3780,
@@ -48504,16 +48606,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/qK8UsMyNEDey6darS6T7p9aiXhTmX6Dc71GqoT2a.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/qK8UsMyNEDey6darS6T7p9aiXhTmX6Dc71GqoT2a.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-4KL-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 36750,
@@ -48530,16 +48632,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/qK8UsMyNEDey6darS6T7p9aiXhTmX6Dc71GqoT2a.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/qK8UsMyNEDey6darS6T7p9aiXhTmX6Dc71GqoT2a.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 32 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5232AN-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 18900,
@@ -48556,8 +48658,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/xrofR4vU16wDjTaD56t8QiVTdkvUNVy2oHsGryQM.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/xrofR4vU16wDjTaD56t8QiVTdkvUNVy2oHsGryQM.webp",
@@ -48565,8 +48667,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116HS-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 6300,
@@ -48583,16 +48685,16 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذ",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/xrofR4vU16wDjTaD56t8QiVTdkvUNVy2oHsGryQM.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/xrofR4vU16wDjTaD56t8QiVTdkvUNVy2oHsGryQM.webp"
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذ",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 16 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5116-4KL-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 16800,
@@ -48609,8 +48711,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذك",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ZD8P813Oogft3RxklxYFQA3s1wDDTVXXI85uNtPH.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ZD8P813Oogft3RxklxYFQA3s1wDDTVXXI85uNtPH.webp",
@@ -48618,8 +48720,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذك",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 5 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 4200,
@@ -48636,8 +48738,8 @@ window.WP_PRODUCTS = [
     "mainCategoryId": "cctv",
     "brandId": "brand-dahua",
     "name": "جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذك",
-    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point في باب اللوق",
-    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point في باب اللوق. استفسر على واتساب 01207804440 وهنرشحلك الأنسب. شحن لجميع المحافظات.",
+    "shortName": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point بضمان وتركيب احترافي",
+    "description": "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب. شحن لجميع المحافظات.",
     "image": "https://www.tohamashop.com/public/uploads/all/ZD8P813Oogft3RxklxYFQA3s1wDDTVXXI85uNtPH.webp",
     "images": [
       "https://www.tohamashop.com/public/uploads/all/ZD8P813Oogft3RxklxYFQA3s1wDDTVXXI85uNtPH.webp",
@@ -48645,8 +48747,8 @@ window.WP_PRODUCTS = [
     ],
     "imageAlt": "جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذك",
     "specs": [
-      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point في باب اللوق",
-      "استفسر على واتساب 01207804440 وهنرشحلك الأنسب",
+      "اشتري جهاز عرض وتسجيل داهوا 8 قناه بدقة 8 ميجا بكسل يدعم الذكاء الاصطناعي (موديل XVR5108HS-4KL-I3) من Watch Point مع توصيل وتركيب احترافي",
+      "تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "شحن لجميع المحافظات"
     ],
     "price": 9980,
@@ -49091,8 +49193,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-aa94cd",
     "slug": "dvr216u-m2-16-8-dvr216u-m2",
-    "categoryId": "gen-accessories",
-    "mainCategoryId": "general-electronics",
+    "categoryId": "cctv-dvr-xvr",
+    "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "جهاز عرض وتسجيل هاى لوك 16 قناه 8 ميجا DVR216U-M2",
     "shortName": "جهاز عرض وتسجيل هاى لوك 16 قناه 8 ميجا DVR216U-M2",
@@ -49211,8 +49313,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-a41fb1",
     "slug": "ipc-t220ha-lufc-sl-2-ipc-t220ha-lufc-sl",
-    "categoryId": "audio-speakers",
-    "mainCategoryId": "audio",
+    "categoryId": "cctv-ip",
+    "mainCategoryId": "cctv",
     "brandId": "brand-mw5fz4fo-3da7df",
     "name": "كاميرا شبكية هاى لوك داخلية 2 ميجا بمايك وسماعة رؤية ليلية ملونة ذكية IPC-T220HA-LUFC/SL",
     "shortName": "كاميرا شبكية هاى لوك داخلية 2 ميجا بمايك وسماعة رؤية ليلية ملونة ذكية IPC-T220HA-LUFC/SL",
@@ -50331,8 +50433,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ezv-30ca54",
     "slug": "lc3-ezviz-lc3",
-    "categoryId": "smart-switches",
-    "mainCategoryId": "smart-home",
+    "categoryId": "cctv-wifi",
+    "mainCategoryId": "cctv",
     "brandId": "brand-ezviz",
     "name": "EZVIZ LC3",
     "shortName": "كاميرا الأمان الذكية المزودة بمصباح جداري",
@@ -50965,8 +51067,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ezv-96b82f",
     "slug": "y2000fvs-ezviz-y2000fvs",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
     "brandId": "brand-ezviz",
     "name": "EZVIZ Y2000FVS",
     "shortName": "اعرف من يقف على بابك وافتحه بطريقتك الخاصة",
@@ -51313,7 +51415,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-ezv-eca840",
     "slug": "a3-r200-ezviz-a3-r200",
-    "categoryId": "smart-sensors",
+    "categoryId": "smart-panels-hubs",
     "mainCategoryId": "smart-home",
     "brandId": "brand-ezviz",
     "name": "EZVIZ A3-R200",
@@ -52178,8 +52280,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-imo-b516ac",
     "slug": "vd1-imou-vd1",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "intercom-doorbells",
+    "mainCategoryId": "intercom",
     "brandId": "brand-imou",
     "name": "IMOU VD1",
     "shortName": "جهاز IMOU الذكي — VD1",
@@ -52906,8 +53008,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-imo-aa69d8",
     "slug": "doorbell-2s-kit-imou-doorbell-2s-kit",
-    "categoryId": "cctv-nvr",
-    "mainCategoryId": "cctv",
+    "categoryId": "intercom-doorbells",
+    "mainCategoryId": "intercom",
     "brandId": "brand-imou",
     "name": "IMOU Doorbell 2S Kit",
     "shortName": "جرس باب ذكي بكاميرا وواي فاي من IMOU",
@@ -53660,7 +53762,7 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-imo-2e066e",
     "slug": "knight-imou-knight",
-    "categoryId": "cctv-ptz",
+    "categoryId": "cctv-wifi",
     "mainCategoryId": "cctv",
     "brandId": "brand-imou",
     "name": "IMOU Knight",
@@ -54337,8 +54439,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-imo-555803",
     "slug": "remote-control-imou-remote-control",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "smart-sensors",
+    "mainCategoryId": "smart-home",
     "brandId": "brand-imou",
     "name": "IMOU Remote Control",
     "shortName": "جهاز IMOU الذكي — Remote Control",
@@ -54467,8 +54569,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-imo-9efa2e",
     "slug": "smart-plug-imou-smart-plug",
-    "categoryId": "cctv-wifi",
-    "mainCategoryId": "cctv",
+    "categoryId": "smart-sockets-thermostat",
+    "mainCategoryId": "smart-home",
     "brandId": "brand-imou",
     "name": "IMOU Smart Plug",
     "shortName": "جهاز IMOU الذكي — Smart Plug",
@@ -54515,6 +54617,2031 @@ window.WP_PRODUCTS = [
     "featured": false,
     "demo": false,
     "keywords": []
+  },
+  {
+    "id": "prod-crl-28526a",
+    "name": "Cordless CL-L2 Smart Door Lock – 3D Face, Palm Vein & Dual Camera",
+    "shortName": "CL-L2 Smart Door Lock – 3D Face, Palm Vein & Dual …",
+    "slug": "cordless-cl-l2",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 15300,
+    "oldPrice": 17000,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/11/l2-f.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/11/l2-f.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/CL-L2_Front_White.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/CL-L2_Back_White.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44192-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44186-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44188-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44194-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44196-4x5-1.jpg"
+    ],
+    "imageAlt": "Cordless CL-L2 Smart Door Lock – 3D Face, Palm Vein & Dual Camera",
+    "description": "CNC-Crafted Smart Lock with 3D Structured Light Face Recognition, Palm Vein Recognition, Dual Cameras & Dual-Battery System The CL-L2 smart lock combines modern design with advanced security features. Crafted using an integrated CNC forming process with titanium-aluminum alloy , it offers enhanced stability, precision,",
+    "specs": [
+      "الماركة: Cordless",
+      "Its sleek black finish is complemented by a distinctive orange side-inset decorative strip",
+      "Equipped with front and rear dual cameras and a 4",
+      "5-inch HD screen , the CL-L2 provides clear visibility and convenient monitoring of your doorway",
+      "It also supports Palm Vein Recognition for fast, touch-free access",
+      "The lock operates with two rechargeable batteries, each with a capacity of 3500mAh"
+    ]
+  },
+  {
+    "id": "prod-crl-5faf49",
+    "name": "Cordless CL-Space Smart Door Lock – AI Intercom, Face & Palm Vein",
+    "shortName": "CL-Space Smart Door Lock – AI Intercom, Face & Pal…",
+    "slug": "cordless-cl-space",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 17100,
+    "oldPrice": 19000,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/11/space-f.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/11/space-f.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-f1.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-n.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-o.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-r.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-b.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-bb.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/space-f2.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44161-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44159-4x5-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/11/banner-44157-4x5-1.jpg"
+    ],
+    "imageAlt": "Cordless CL-Space Smart Door Lock – AI Intercom, Face & Palm Vein",
+    "description": "AI Intercom · CNC Smart Lock with AI Voice Talkback, Face Recognition, Palm Vein Recognition & Interactive Round Screen The CL-Space smart lock combines elegant design with intelligent technology and reliable performance. Featuring AG matte glass and a CNC-machined titanium-aluminum alloy body , it offers a premium loo",
+    "specs": [
+      "الماركة: Cordless",
+      "The lock features a 4",
+      "With its Active Intercom feature, you can communicate directly with visitors standing at your door"
+    ]
+  },
+  {
+    "id": "prod-crl-651ca9",
+    "name": "Cordless CL-S16 Smart Door Lock – Full-Automatic, 3D Face, Palm Vein & Camera",
+    "shortName": "CL-S16 Smart Door Lock – Full-Automatic, 3D Face, …",
+    "slug": "cordless-cl-s16",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 25200,
+    "oldPrice": 28000,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/11/s16.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/11/s16.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/edbf2a2f-edc5-4ec3-8438-bdbb8645c108.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/s166.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/s1666.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/16b16e7d-f7c7-4ebf-9e10-1831e5fa29c7.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/8ae15c7f-0d2c-4bf9-85d1-a4ec8e81c8d4.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/7b335672-b185-4a6e-9756-357044fd95c5.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/718a1c40-acc0-4028-a840-1602a192eb3a.png",
+      "https://cord-less.com/wp-content/uploads/2026/11/040240c0-9c91-4409-b2ad-b6ab9123c741.png"
+    ],
+    "imageAlt": "Cordless CL-S16 Smart Door Lock – Full-Automatic, 3D Face, Palm Vein & Camera",
+    "description": "Free Shipping & Installation Full-Automatic Smart Lock with AI 3D Face Recognition, Palm Vein Recognition & HD-Camera Remote Intercom The CL-S16 smart lock combines advanced security technology with intelligent features to provide a safer and more convenient home experience. It is equipped with two independent recognit",
+    "specs": [
+      "الماركة: Cordless",
+      "It also features a 4",
+      "5-inch internal screen for clear viewing and easy operation",
+      "The lock also includes a built-in internal microphone and speaker for clear and convenient communication",
+      "It also supports NFC technology , adding greater convenience and flexibility to everyday use",
+      "3D Face Recognition + Palm Vein + Fingerprint + Dual Camera + 2-Way Intercom + Tuya App + NFC"
+    ]
+  },
+  {
+    "id": "prod-crl-e4d81a",
+    "name": "Cordless CL-G40 Smart Door Lock – Camera, Screen & 2-Way Video Call",
+    "shortName": "CL-G40 Smart Door Lock – Camera, Screen & 2-Way Vi…",
+    "slug": "cordless-cl-g40",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 18450,
+    "oldPrice": 20500,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/05/C15.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/05/C15.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C10.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C11.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C12.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C13.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C14.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C15.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C16.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C17.png"
+    ],
+    "imageAlt": "Cordless CL-G40 Smart Door Lock – Camera, Screen & 2-Way Video Call",
+    "description": "High-quality Smart Lock with External Camera, Internal Screen & 2-Way Video Call CL-G40 is one of the latest and most powerful smart access control systems, offering multiple unlocking",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-023180",
+    "name": "Cordless CL-G30 Smart Door Lock – Camera, Screen & 2-Way Video Call",
+    "shortName": "CL-G30 Smart Door Lock – Camera, Screen & 2-Way Vi…",
+    "slug": "cordless-cl-g30",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2026/05/C5.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/05/C5.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C6.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C7.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C8.png",
+      "https://cord-less.com/wp-content/uploads/2026/05/C9.png"
+    ],
+    "imageAlt": "Cordless CL-G30 Smart Door Lock – Camera, Screen & 2-Way Video Call",
+    "description": "High-quality Smart Lock with External Camera, Internal Screen & 2-Way Video Call CL-G30 is one of the latest and most powerful smart access control systems, offering multiple unlocking",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-b25955",
+    "name": "Cordless Smart Control Panel – 5 inch",
+    "shortName": "Smart Control Panel – 5 inch",
+    "slug": "cordless-smart-control-panle-4-inch",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 13000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/01/800x800.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/01/800x800.png",
+      "https://cord-less.com/wp-content/uploads/2026/01/Screenshot-2026-01-18-192812.png"
+    ],
+    "imageAlt": "Cordless Smart Control Panel – 5 inch",
+    "description": "Smart Home Control Panel – Wi-Fi Compatible with Built-in Zigbee Hub, Motion Sensor & 3-Line Lighting Switch Enjoy full control of your smart home through one sleek and functional interface. This smart control panel operates via Wi-Fi and features a built-in Zigbee Hub , enabling seamless integration with a wide range ",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Home Control Panel",
+      "all controllable from a single screen"
+    ]
+  },
+  {
+    "id": "prod-crl-e3584a",
+    "name": "Cordless Smart Control Panel – 10 inch Pro",
+    "shortName": "Smart Control Panel – 10 inch Pro",
+    "slug": "cordless-smart-control-panle-10-inch-pro",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 28000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/01/10-inch-pro.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/01/10-inch-pro.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/4.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-06-at-4.45.55-PM.jpeg"
+    ],
+    "imageAlt": "Cordless Smart Control Panel – 10 inch Pro",
+    "description": "Smart Home Control Panel – Wi-Fi Compatible with Built-in Zigbee Hub & Alexa Support Enjoy full control of your smart home through one sleek and functional interface. This smart control panel operates via Wi-Fi and features a built-in Zigbee Hub , enabling seamless integration with a wide range of smart devices such as",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Home Control Panel",
+      "all controllable from a single screen"
+    ]
+  },
+  {
+    "id": "prod-crl-881598",
+    "name": "Cordless Smart Control Panel – 10 inch",
+    "shortName": "Smart Control Panel – 10 inch",
+    "slug": "cordless-smart-control-panle-10-inch",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 26000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/panle-1.webp",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-1.webp",
+      "https://cord-less.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-06-at-4.51.18-PM.jpeg"
+    ],
+    "imageAlt": "Cordless Smart Control Panel – 10 inch",
+    "description": "Smart Home Control Panel – Wi-Fi Compatible with Built-in Zigbee Hub Enjoy full control of your smart home through one sleek and functional interface. This smart control panel operates via Wi-Fi and features a built-in Zigbee Hub , enabling seamless integration with a wide range of smart devices such as smart locks, li",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Home Control Panel",
+      "all controllable from a single screen"
+    ]
+  },
+  {
+    "id": "prod-crl-365fc9",
+    "name": "Cordless CL-03 Matter Smart Door Lock – Apple HomeKit, Camera & 2-Way Video Call",
+    "shortName": "CL-03 Matter Smart Door Lock – Apple HomeKit, Came…",
+    "slug": "cordless-cl-03matter",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 16200,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171340-2.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171340-2.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107174455.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107174135.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171859.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171705-scaled.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171543-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/IMG-20260107-WA0033.jpg"
+    ],
+    "imageAlt": "Cordless CL-03 Matter Smart Door Lock – Apple HomeKit, Camera & 2-Way Video Call",
+    "description": "What truly sets CL-03 apart is its support for the Matter protocol , allowing seamless integration with Apple HomeKit . This enables smooth, secure, and unified control within the Apple ecosystem, alongside compatibility with other smart home platforms powered by Matter. Equipped with a built-in smart camera and a real",
+    "specs": [
+      "الماركة: Cordless",
+      "What truly sets CL-03 apart is its support for the Matter protocol , allowing seamless integration with Apple HomeKit"
+    ]
+  },
+  {
+    "id": "prod-crl-afe537",
+    "name": "Cordless CL-03 Smart Door Lock – 3D Face, Fingerprint & 2-Way Video Call",
+    "shortName": "CL-03 Smart Door Lock – 3D Face, Fingerprint & 2-W…",
+    "slug": "cordless-cl-03",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 12870,
+    "oldPrice": 14300,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171340-2.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171340-2.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/IMG-20260107-WA0033.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171543-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171705-scaled.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107171859.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107174135.jpg",
+      "https://cord-less.com/wp-content/uploads/2026/01/lv_0_20260107174455.jpg"
+    ],
+    "imageAlt": "Cordless CL-03 Smart Door Lock – 3D Face, Fingerprint & 2-Way Video Call",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-03 two way is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint , password , magnetic card , mechanical key , and the Tuya Smart App . Equipped with a ",
+    "specs": [
+      "الماركة: Cordless",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way Video Call + Smart Lock Body"
+    ]
+  },
+  {
+    "id": "prod-crl-5ae2a6",
+    "name": "Cordless CL-21 Matter Gate Smart Lock – Waterproof, Fingerprint, Card & Keypad",
+    "shortName": "CL-21 Matter Gate Smart Lock – Waterproof, Fingerp…",
+    "slug": "cordless-cl-21-matter",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 8000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/CL-21-W.B.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/CL-21-W.B.png"
+    ],
+    "imageAlt": "Cordless CL-21 Matter Gate Smart Lock – Waterproof, Fingerprint, Card & Keypad",
+    "description": "water prof Smart Lock Outdoor Waterproof Tuya Smart Lock with Matter Support, Remote Control, IC Card, Digital Keypad, Electronic Biometric Security Lock for Gate Doors Smart Electric TTLock with Matter Protocol, External Installation for Iron Doors, Cowhead Design, Fingerprint & Password Lock, Keyless Entry Security S",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-e42d1a",
+    "name": "Cordless CL-ZHUB",
+    "shortName": "CL-ZHUB",
+    "slug": "cordless-cl-zhub",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 2800,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/09/Untitled-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/09/Untitled-1.png"
+    ],
+    "imageAlt": "Cordless CL-ZHUB",
+    "description": "🌐 Zigbee Smart Hub – Central Control for Your Smart Home The Zigbee Hub is the heart of your smart home , designed to connect and manage all your Zigbee-compatible devices such as smart locks, sensors, lighting, switches, curtains, and more . It ensures fast, stable, and secure communication between devices while link",
+    "specs": [
+      "الماركة: Cordless",
+      "🌐 Zigbee Smart Hub"
+    ]
+  },
+  {
+    "id": "prod-crl-65e446",
+    "name": "Cordless CL-MARS Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "shortName": "CL-MARS Smart Door Lock – 3D Face, Palm Vein & 2-W…",
+    "slug": "cordless-cl-mars",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 23000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/09/11.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/09/11.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/3-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/1-2.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/2-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/产品介绍-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/功能图-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/场景图-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/尺寸图-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/悟空iX-pro-max详情页_03.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/悟空iX-pro-max详情页_06.jpg"
+    ],
+    "imageAlt": "Cordless CL-MARS Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "description": "High-quality Smart Lock with External Camera, Internal Screen & 2-Way Video Call MARS is one of the latest and most powerful smart access control systems, offering multiple unlocking methods including: 3D Face Recognition, Palm Vein Recognition, Fingerprint, PIN Code, Magnetic Card, Mechanical Key, and the Tuya Smart A",
+    "specs": [
+      "الماركة: Cordless",
+      "allowing you to see, hear, and talk to visitors in real-time, even when you are away",
+      "adding a modern and stylish touch"
+    ]
+  },
+  {
+    "id": "prod-crl-ab7531",
+    "name": "Cordless CL-STORM Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "shortName": "CL-STORM Smart Door Lock – 3D Face, Palm Vein & 2-…",
+    "slug": "cordless-cl-storm",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14220,
+    "oldPrice": 15800,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/09/3.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/09/3.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/4.png",
+      "https://cord-less.com/wp-content/uploads/2025/09/产品介绍.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/功能图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/场景图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/尺寸图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/09/星动详情页-11_06.jpg"
+    ],
+    "imageAlt": "Cordless CL-STORM Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "description": "High-quality smart lock with external camera, internal screen, and 2-way video call STORM is one of the most advanced and modern smart access control systems, offering multiple unlocking methods including: 3D Face Recognition, Palm Vein Recognition, Fingerprint, PIN Code, Magnetic Card, Mechanical Key, and the Tuya Sma",
+    "specs": [
+      "الماركة: Cordless",
+      "This allows you to see, hear, and talk to the person at your door in real-time",
+      "even when you’re away"
+    ]
+  },
+  {
+    "id": "prod-crl-522d63",
+    "name": "Cordless G-14 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "G-14 Fingerprint Smart Door Lock – Password, Card …",
+    "slug": "cordless-g-14",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 8300,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/08/白底图.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/08/白底图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/08/EWK05详情页12_02.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/08/产品介绍-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/08/尺寸图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/08/适配门厚度.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-10-23-at-16.23.04_67689f39.jpg"
+    ],
+    "imageAlt": "Cordless G-14 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Fingerprint – Password – Phone App – Magnetic Card – Mechanical Key High-quality smart lock G-14 is one of the latest smart access control systems, offering multiple unlocking methods: fingerprint , password , magnetic card , mechanical key , and the Tuya mobile app . Compatible with armored and wooden doors , made of ",
+    "specs": [
+      "الماركة: Cordless",
+      "Fingerprint",
+      "Password",
+      "Phone App",
+      "Magnetic Card",
+      "Compatible with armored and wooden doors , made of durable materials with a sleek modern design"
+    ]
+  },
+  {
+    "id": "prod-crl-2b8fe3",
+    "name": "Cordless CL-07 pro (Black)",
+    "shortName": "CL-07 pro (Black)",
+    "slug": "cordless-cl-07-pro-black",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/08/New-Project.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/08/New-Project.png"
+    ],
+    "imageAlt": "Cordless CL-07 pro (Black)",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-07 TWO WAY is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint , password , magnetic card , mechanical key , and the Tuya Smart App . Equipped with a ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way Video Call + Smart Lock Body"
+    ]
+  },
+  {
+    "id": "prod-crl-87b216",
+    "name": "Cordless CL-04G Smart Touch Wall Switch 4-Gang (Groove)",
+    "shortName": "CL-04G Smart Touch Wall Switch 4-Gang (Groove)",
+    "slug": "cordless-cl-04g-smart-touch-wall-switch-4-gang-groove-2",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1680,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/4g-b.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/4g-b.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/4-gang-w.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-4.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-3.jpg"
+    ],
+    "imageAlt": "Cordless CL-04G Smart Touch Wall Switch 4-Gang (Groove)",
+    "description": "The Smart Touch Switch is a contemporary, wireless light switch that allows users to control their lighting both through touch and a mobile app. Key features include: App Control: Remotely operate the switch via a smartphone app. Smart Timer: Set schedules for automatic on/off functions. Family Sharing: Allow multiple ",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: App Control: Remotely operate the switch via a smartphone app",
+      "Smart Timer: Set schedules for automatic on/off functions",
+      "Family Sharing: Allow multiple users to access and control the switch",
+      "Compatible with Various Bulbs: Works with LED, CFL, halogen, and incandescent bulb"
+    ]
+  },
+  {
+    "id": "prod-crl-9053dd",
+    "name": "Cordless CL-03G Smart Touch Wall Switch 3-Gang (Groove)",
+    "shortName": "CL-03G Smart Touch Wall Switch 3-Gang (Groove)",
+    "slug": "cordless-cl-03g-smart-touch-wall-switch-3-gang-groove-2",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1500,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/3-gw.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/3-gw.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-4.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/3-gang-w.jpg"
+    ],
+    "imageAlt": "Cordless CL-03G Smart Touch Wall Switch 3-Gang (Groove)",
+    "description": "The Smart Touch Switch is a contemporary, wireless light switch that allows users to control their lighting both through touch and a mobile app. Key features include: App Control: Remotely operate the switch via a smartphone app. Smart Timer: Set schedules for automatic on/off functions. Family Sharing: Allow multiple ",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: App Control: Remotely operate the switch via a smartphone app",
+      "Smart Timer: Set schedules for automatic on/off functions",
+      "Family Sharing: Allow multiple users to access and control the switch",
+      "Compatible with Various Bulbs: Works with LED, CFL, halogen, and incandescent bulb"
+    ]
+  },
+  {
+    "id": "prod-crl-aa2d5c",
+    "name": "Cordless CL-02G Smart Touch Wall Switch 2-Gang (Groove)",
+    "shortName": "CL-02G Smart Touch Wall Switch 2-Gang (Groove)",
+    "slug": "cordless-cl-02g-smart-touch-wall-switch-2-gang-groove-2",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1300,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/2g-w.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/2g-w.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-4.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/2-gang-w.jpg"
+    ],
+    "imageAlt": "Cordless CL-02G Smart Touch Wall Switch 2-Gang (Groove)",
+    "description": "The Smart Touch Switch is a contemporary, wireless light switch that allows users to control their lighting both through touch and a mobile app. Key features include: App Control: Remotely operate the switch via a smartphone app. Smart Timer: Set schedules for automatic on/off functions. Family Sharing: Allow multiple ",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: App Control: Remotely operate the switch via a smartphone app",
+      "Smart Timer: Set schedules for automatic on/off functions",
+      "Family Sharing: Allow multiple users to access and control the switch",
+      "Compatible with Various Bulbs: Works with LED, CFL, halogen, and incandescent bulb"
+    ]
+  },
+  {
+    "id": "prod-crl-a6c34c",
+    "name": "Cordless GL03 Smart Glass Door Lock – Fingerprint, PIN & RFID Card",
+    "shortName": "GL03 Smart Glass Door Lock – Fingerprint, PIN & RF…",
+    "slug": "cordless-g03-smart-glass-door-lock",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 9700,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/G03-3.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/G03-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/G03-oo.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/G03.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/GL03_main_02.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/GL03_main_04.jpg"
+    ],
+    "imageAlt": "Cordless GL03 Smart Glass Door Lock – Fingerprint, PIN & RFID Card",
+    "description": "GL03 – Smart Glass Door Lock with Multiple Unlocking Options GL03 is a stylish and practical smart lock designed specifically for glass doors . It ensures smooth, secure access without the need for heavy modifications. With four essential unlocking methods , GL03 is ideal for offices, clinics, businesses, and commercia",
+    "specs": [
+      "الماركة: Cordless",
+      "It ensures smooth, secure access without the need for heavy modifications",
+      "With four essential unlocking methods , GL03 is ideal for offices, clinics, businesses, and commercial spaces"
+    ]
+  },
+  {
+    "id": "prod-crl-801bd1",
+    "name": "Cordless GL01 Smart Glass Door Lock – 3D Face Recognition & Fingerprint",
+    "shortName": "GL01 Smart Glass Door Lock – 3D Face Recognition &…",
+    "slug": "cordless-gl01-smart-glass-door-lock",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 12000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/G01-0.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/G01-0.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/G01-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/GL01_main_02-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/GL01_main_06-3.jpg"
+    ],
+    "imageAlt": "Cordless GL01 Smart Glass Door Lock – 3D Face Recognition & Fingerprint",
+    "description": "GL01 – Smart Glass Door Lock with Face Recognition GL01 is a sleek and secure smart lock designed specifically for glass doors . It combines modern aesthetics with advanced smart access features, offering five unlocking methods to suit any environment. Ideal for offices, clinics, meeting rooms, and commercial spaces, G",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Glass Door Lock with Face Recognition GL01 is a sleek and secure smart lock designed specifically for glass doors"
+    ]
+  },
+  {
+    "id": "prod-crl-a32c0f",
+    "name": "Cordless Smart Control Panel – 8 inch",
+    "shortName": "Smart Control Panel – 8 inch",
+    "slug": "cordless-smart-control-panle-8-inch",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 22500,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/2-3.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/2-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/1-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/07/data.jpeg"
+    ],
+    "imageAlt": "Cordless Smart Control Panel – 8 inch",
+    "description": "Smart Home Control Panel – Wi-Fi Compatible with Built-in Zigbee Hub Enjoy full control of your smart home through one sleek and functional interface. This smart control panel operates via Wi-Fi and features a built-in Zigbee Hub , enabling seamless integration with a wide range of smart devices such as smart locks, li",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Home Control Panel",
+      "all controllable from a single screen"
+    ]
+  },
+  {
+    "id": "prod-crl-f065a6",
+    "name": "Cordless Smart Control Panel – 6 inch",
+    "shortName": "Smart Control Panel – 6 inch",
+    "slug": "cordless-smart-control-panle-6-inch",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 16000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2025/07/panle-1.webp",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-1.webp",
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-2.webp",
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-3.webp",
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-4.webp",
+      "https://cord-less.com/wp-content/uploads/2025/07/panle-5.webp"
+    ],
+    "imageAlt": "Cordless Smart Control Panel – 6 inch",
+    "description": "Smart Home Control Panel – Wi-Fi Compatible with Built-in Zigbee Hub Enjoy full control of your smart home through one sleek and functional interface. This smart control panel operates via Wi-Fi and features a built-in Zigbee Hub, enabling seamless integration with a wide range of smart devices such as smart locks, lig",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Home Control Panel",
+      "all controllable from a single screen"
+    ]
+  },
+  {
+    "id": "prod-crl-75adc4",
+    "name": "Cordless CL-20 Fingerprint Smart Door Lock with Built-in Camera",
+    "shortName": "CL-20 Fingerprint Smart Door Lock with Built-in Ca…",
+    "slug": "cordless-cl-20",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/Picture1.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/Picture1.jpg"
+    ],
+    "imageAlt": "Cordless CL-20 Fingerprint Smart Door Lock with Built-in Camera",
+    "description": "Smart Door Lock with Built-in Camera – Fingerprint – Password – Phone App – Magnetic Card – Mechanical Key High quality smart lock with smart camera CL-20 is one of the latest smart access control systems, offering multiple unlocking methods: fingerprint, password, magnetic card, mechanical key, and Tuya mobile app. It",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Door Lock with Built-in Camera",
+      "Fingerprint",
+      "Password",
+      "Phone App",
+      "Magnetic Card"
+    ]
+  },
+  {
+    "id": "prod-crl-11059d",
+    "name": "Cordless CL-15 Aluminum Door Smart Lock – Fingerprint, PIN & Card",
+    "shortName": "CL-15 Aluminum Door Smart Lock – Fingerprint, PIN …",
+    "slug": "cordless-cl-15",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 8300,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-15.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-15.png"
+    ],
+    "imageAlt": "Cordless CL-15 Aluminum Door Smart Lock – Fingerprint, PIN & Card",
+    "description": "CL-15 – Smart Lock for Aluminum (Alumetal) Doors CL-15 is a high-quality smart lock specifically designed for aluminum (alumetal) doors . It delivers all the essential security features and smart access options, offering five unlocking methods for maximum convenience and flexibility. Whether it&#8217;s for your home or",
+    "specs": [
+      "الماركة: Cordless",
+      "Whether it&#8217;s for your home or office, CL-15 is the ideal choice for sleek, modern aluminum door frames"
+    ]
+  },
+  {
+    "id": "prod-crl-3cc12c",
+    "name": "Cordless CL-Y15 Smart Door Lock – 3D Face, Camera & Motion Detection",
+    "shortName": "CL-Y15 Smart Door Lock – 3D Face, Camera & Motion …",
+    "slug": "cordless-cl-y15",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14200,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/y-15.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/y-15.png"
+    ],
+    "imageAlt": "Cordless CL-Y15 Smart Door Lock – 3D Face, Camera & Motion Detection",
+    "description": "High-quality smart lock with intelligent camera, motion detection, and 2-way video call CL-Y15 is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition, fingerprint, password, magnetic card, mechanical key, and the Tuya Smart App. Equipped w",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are"
+    ]
+  },
+  {
+    "id": "prod-crl-3fe1bf",
+    "name": "Cordless CL-07 pro (Gray)",
+    "shortName": "CL-07 pro (Gray)",
+    "slug": "cordless-cl-07-pro",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/cl-07-plus.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/cl-07-plus.png"
+    ],
+    "imageAlt": "Cordless CL-07 pro (Gray)",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-07 TWO WAY is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint , password , magnetic card , mechanical key , and the Tuya Smart App . Equipped with a ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way Video Call + Smart Lock Body"
+    ]
+  },
+  {
+    "id": "prod-crl-ce9a5c",
+    "name": "Cordless CL-10 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "shortName": "CL-10 Smart Door Lock – 3D Face, Camera & 2-Way Vi…",
+    "slug": "cordless-cl-10-two-way",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-10-TWO-WAY.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-10-TWO-WAY.png"
+    ],
+    "imageAlt": "Cordless CL-10 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-10 TWO WAY is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint , password , magnetic card , mechanical key , and the Tuya Smart App . Equipped with a ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way V"
+    ]
+  },
+  {
+    "id": "prod-crl-f8f2cc",
+    "name": "Cordless CL-08 Smart Door Lock – Palm Vein, 3D Face & 2-Way Video Call",
+    "shortName": "CL-08 Smart Door Lock – Palm Vein, 3D Face & 2-Way…",
+    "slug": "cordless-cl-08-two-way",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 13300,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-08-two-way.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-08-two-way.png"
+    ],
+    "imageAlt": "Cordless CL-08 Smart Door Lock – Palm Vein, 3D Face & 2-Way Video Call",
+    "description": "High-quality smart lock with palm vein recognition, intelligent camera and 2-way video call CL-08 two way is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , palm vein recognition , fingerprint , password , magnetic card , mechanical ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are"
+    ]
+  },
+  {
+    "id": "prod-crl-9ebbbd",
+    "name": "Cordless CL-01 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "shortName": "CL-01 Smart Door Lock – 3D Face, Camera & 2-Way Vi…",
+    "slug": "cordless-cl-01-two-way",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-01-TWO-WAY.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-01-TWO-WAY.png"
+    ],
+    "imageAlt": "Cordless CL-01 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-01 TWO WAY is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint , password , magnetic card , mechanical key , and the Tuya Smart App . Equipped with a ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way Video Call + Smart Lock Body"
+    ]
+  },
+  {
+    "id": "prod-crl-7fdf08",
+    "name": "Cordless CL-14 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "CL-14 Fingerprint Smart Door Lock – Password, Card…",
+    "slug": "cordless-cl-14",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-14.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-14.png"
+    ],
+    "imageAlt": "Cordless CL-14 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Fingerprint – Password – Phone App – Magnetic Card – Mechanical Key High-quality smart lock CL-13 is one of the latest smart access control systems, offering multiple unlocking methods: fingerprint , password , magnetic card , mechanical key , and the Tuya mobile app . Compatible with armored and wooden doors , made of",
+    "specs": [
+      "الماركة: Cordless",
+      "Fingerprint",
+      "Password",
+      "Phone App",
+      "Magnetic Card",
+      "Compatible with armored and wooden doors , made of durable materials with a sleek modern design"
+    ]
+  },
+  {
+    "id": "prod-crl-f7be38",
+    "name": "Cordless CL-13 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "CL-13 Fingerprint Smart Door Lock – Password, Card…",
+    "slug": "cordless-cl-13",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/06/CL-13.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/06/CL-13.png"
+    ],
+    "imageAlt": "Cordless CL-13 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Fingerprint – Password – Phone App – Magnetic Card – Mechanical Key High-quality smart lock CL-13 is one of the latest smart access control systems, offering multiple unlocking methods: fingerprint , password , magnetic card , mechanical key , and the Tuya mobile app . Compatible with armored and wooden doors , made of",
+    "specs": [
+      "الماركة: Cordless",
+      "Fingerprint",
+      "Password",
+      "Phone App",
+      "Magnetic Card",
+      "Compatible with armored and wooden doors , made of durable materials with a sleek modern design"
+    ]
+  },
+  {
+    "id": "prod-crl-c31601",
+    "name": "Cordless STAR Smart Door Lock – Dual Camera, 3D Face & Palm Vein",
+    "shortName": "STAR Smart Door Lock – Dual Camera, 3D Face & Palm…",
+    "slug": "cordless-sky-black-2",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 19700,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.08_061345f5.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.08_061345f5.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-19-at-2.32.01-PM-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-19-at-2.32.01-PM.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/星耀详情页_16.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/星耀详情页_17.jpg"
+    ],
+    "imageAlt": "Cordless STAR Smart Door Lock – Dual Camera, 3D Face & Palm Vein",
+    "description": "High-quality smart lock with dual cameras, internal screen, 2-way video call, and CNC precision build STAR is one of the most advanced smart access control systems, offering multiple unlocking methods including: 3D Face Recognition , Palm Vein Recognition , Fingerprint , PIN Code , Magnetic Card , Mechanical Key , and ",
+    "specs": [
+      "الماركة: Cordless",
+      "Equipped with both an external camera and an internal camera , STAR offers full visual coverage",
+      "ideal for monitoring children, elderly family members, or ensuring peace of mind when you&#8217;re away",
+      "You can see, hear, and speak with the visitor in real-time",
+      "even when you&#8217;re not home"
+    ]
+  },
+  {
+    "id": "prod-crl-b19155",
+    "name": "Cordless SKY Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "shortName": "SKY Smart Door Lock – 3D Face, Palm Vein & 2-Way V…",
+    "slug": "cordless-sky-black",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 17500,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.12_edf0b5f0.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.12_edf0b5f0.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-19-at-2.32.00-PM.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-11.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-19-at-2.32.00-PM-2.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/星辰详情页-中性_09.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/星辰详情页-中性_11.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/星辰详情页-中性_18.jpg"
+    ],
+    "imageAlt": "Cordless SKY Smart Door Lock – 3D Face, Palm Vein & 2-Way Video Call",
+    "description": "High-quality smart lock with external camera, internal screen, and 2-way video call SKY is one of the most advanced and modern smart access control systems, offering multiple unlocking methods including: 3D Face Recognition , Palm Vein Recognition , Fingerprint , PIN Code , Magnetic Card , Mechanical Key , and the Tuya",
+    "specs": [
+      "الماركة: Cordless",
+      "This allows you to see, hear, and talk to the person at your door in real-time",
+      "even when you&#8217;re away"
+    ]
+  },
+  {
+    "id": "prod-crl-7dc538",
+    "name": "Cordless CL-K2 Smart Door Lock – 3D Face, Camera & Motion Sensor",
+    "shortName": "CL-K2 Smart Door Lock – 3D Face, Camera & Motion S…",
+    "slug": "cordless-k2-silvery",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 15500,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.08_f71ecebd.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.08_f71ecebd.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/详情_10.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/structure.jpg-scaled.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/words-description.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/功能图.jpg-scaled.jpg"
+    ],
+    "imageAlt": "Cordless CL-K2 Smart Door Lock – 3D Face, Camera & Motion Sensor",
+    "description": "K2 – Smart Lock High-quality smart lock with intelligent camera, motion sensor, and 2-way video call. K2 is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition, fingerprint, password, magnetic card, mechanical key, and Tuya Smart App. Equi",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Lock High-quality smart lock with intelligent camera, motion sensor, and 2-way video call",
+      "K2 is one of the latest and most advanced smart access control systems",
+      "keeping you aware of any suspicious activity"
+    ]
+  },
+  {
+    "id": "prod-crl-3b8919",
+    "name": "Cordless CL-G2 Smart Door Lock – 3D Face ID, 4.5\" Screen & Alexa",
+    "shortName": "CL-G2 Smart Door Lock – 3D Face ID, 4.5\" Screen & …",
+    "slug": "cordless-h2pro-smart-door-lock-black",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 20000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.09_b1d93378.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-15.50.09_b1d93378.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/产品介绍-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-9.jpg"
+    ],
+    "imageAlt": "Cordless CL-G2 Smart Door Lock – 3D Face ID, 4.5\" Screen & Alexa",
+    "description": "H2pro Smart Door Lock – Advanced Face Recognition with Precision Design and Cutting-Edge Technology The H2pro is a high-quality smart lock crafted from titanium aluminum alloy with precise CNC engraving, ensuring durability and a sleek, elegant design. It features 3D Face Recognition as the primary unlocking method, al",
+    "specs": [
+      "الماركة: Cordless",
+      "H2pro Smart Door Lock",
+      "5-inch Ultra HD touchscreen for clear and intuitive interaction",
+      "Built-in human detection sensors enhance accuracy and prevent unauthorized access",
+      "Powered by a robust 5000mAh lithium battery, providing long-lasting and reliable performance"
+    ]
+  },
+  {
+    "id": "prod-crl-fca96b",
+    "name": "Cordless EWK07 Fingerprint Smart Door Lock with Built-in Camera (Black)",
+    "shortName": "EWK07 Fingerprint Smart Door Lock with Built-in Ca…",
+    "slug": "cordless-ewk07-black",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/ewk07.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/ewk07.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/产品介绍.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/参数图.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸锁体图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/锁体尺寸.jpg"
+    ],
+    "imageAlt": "Cordless EWK07 Fingerprint Smart Door Lock with Built-in Camera (Black)",
+    "description": "Smart Door Lock with Built-in Camera – Fingerprint – Password – Phone App – Magnetic Card – Mechanical Key High quality smart lock with smart camera EWK07 is one of the latest smart access control systems, offering multiple unlocking methods: fingerprint, password, magnetic card, mechanical key, and Tuya mobile app. It",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Door Lock with Built-in Camera",
+      "Fingerprint",
+      "Password",
+      "Phone App",
+      "Magnetic Card"
+    ]
+  },
+  {
+    "id": "prod-crl-d1a6e5",
+    "name": "Cordless CL-Z3+RF Intelligent Curtain Controller",
+    "shortName": "CL-Z3+RF Intelligent Curtain Controller",
+    "slug": "cordless-cl-z3rf-intelligent-curtain-controller",
+    "sku": "",
+    "categoryId": "smart-curtains",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1440,
+    "oldPrice": 1800,
+    "priceCurrency": "EGP",
+    "badge": "offer",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_01.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_01.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_02.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_10-1.jpg"
+    ],
+    "imageAlt": "Cordless CL-Z3+RF Intelligent Curtain Controller",
+    "description": "The Smart Curtain Controller automates and controls your roller blinds or curtains through a smartphone app or voice commands. It can function independently or alongside traditional curtain switches, making your home smarter and more convenient. This device offers a simple solution for managing your window coverings, e",
+    "specs": [
+      "الماركة: Cordless",
+      "It can function independently or alongside traditional curtain switches, making your home smarter and more convenient",
+      "This device offers a simple solution for managing your window coverings, enhancing comfort and energy efficiency"
+    ]
+  },
+  {
+    "id": "prod-crl-ba52a1",
+    "name": "Cordless CL-4ZM Intelligent Circuit Breaker 4-Way – Zigbee (Blue)",
+    "shortName": "CL-4ZM Intelligent Circuit Breaker 4-Way – Zigbee …",
+    "slug": "cordless-cl-4zm-intelligent-circuit-breaker-2-way-zigbee-blue",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1150,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-4ZM-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-4ZM-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/960-4路_04.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-7.jpg"
+    ],
+    "imageAlt": "Cordless CL-4ZM Intelligent Circuit Breaker 4-Way – Zigbee (Blue)",
+    "description": "The CL-2ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems. Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3.0 connectivity. Key features include: Remote Control: Seamlessly manage your appliances from anywhere via a Zigb",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-2ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems",
+      "Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3",
+      "0 connectivity",
+      "Zigbee Connectivity: Requires a Zigbee 3",
+      "0 hub for reliable, low-latency performance and stable smart home integration"
+    ]
+  },
+  {
+    "id": "prod-crl-be74a7",
+    "name": "Cordless CL-3ZM Intelligent Circuit Breaker 3-Way – Zigbee (Black)",
+    "shortName": "CL-3ZM Intelligent Circuit Breaker 3-Way – Zigbee …",
+    "slug": "cordless-cl-3zm-intelligent-circuit-breaker-2-way-zigbee-black",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1050,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-3ZM-6.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-3ZM-6.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-8.jpg"
+    ],
+    "imageAlt": "Cordless CL-3ZM Intelligent Circuit Breaker 3-Way – Zigbee (Black)",
+    "description": "The CL-3ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems. Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3.0 connectivity. Key features include: Remote Control: Seamlessly manage your appliances from anywhere via a Zigb",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-3ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems",
+      "Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3",
+      "0 connectivity",
+      "Zigbee Connectivity: Requires a Zigbee 3",
+      "0 hub for reliable, low-latency performance and stable smart home integration"
+    ]
+  },
+  {
+    "id": "prod-crl-5aaaee",
+    "name": "Cordless CL-2ZM Intelligent Circuit Breaker 2-Way – Zigbee (Red)",
+    "shortName": "CL-2ZM Intelligent Circuit Breaker 2-Way – Zigbee …",
+    "slug": "cordless-cl-2zm-intelligent-circuit-breaker-2-way-zigbee-red",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 950,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-2ZM-5.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-2ZM-5.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/4-4.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-6.jpg"
+    ],
+    "imageAlt": "Cordless CL-2ZM Intelligent Circuit Breaker 2-Way – Zigbee (Red)",
+    "description": "The CL-2ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems. Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3.0 connectivity. Key features include: Remote Control: Seamlessly manage your appliances from anywhere via a Zigb",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-2ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems",
+      "Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3",
+      "0 connectivity",
+      "Zigbee Connectivity: Requires a Zigbee 3",
+      "0 hub for reliable, low-latency performance and stable smart home integration"
+    ]
+  },
+  {
+    "id": "prod-crl-55879c",
+    "name": "Cordless CL-1ZPM Zigbee Mini Smart Switch with Power Monitor – White",
+    "shortName": "CL-1ZPM Zigbee Mini Smart Switch with Power Monito…",
+    "slug": "cordless-cl-1zpm-zigbee-mini-smart-switch-with-power-monitor-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 790,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZPM-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZPM-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/4-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/7.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZPM-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/一路计量Zigbee960_10.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-5.jpg"
+    ],
+    "imageAlt": "Cordless CL-1ZPM Zigbee Mini Smart Switch with Power Monitor – White",
+    "description": "The CL-1ZPM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems, now with the added Power Monitor feature for energy consumption tracking. Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3.0 connectivity. Key features include:",
+    "specs": [
+      "الماركة: Cordless",
+      "Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3",
+      "0 connectivity",
+      "Zigbee Connectivity: Requires a Zigbee 3",
+      "0 hub for reliable, low-latency performance and stable smart home integration",
+      "High Load Capacity: Supports up to 16A, making it ideal for controlling high-power appliances"
+    ]
+  },
+  {
+    "id": "prod-crl-46aad5",
+    "name": "Cordless CL-1ZM Intelligent Circuit Breaker 1-Way – Zigbee (White)",
+    "shortName": "CL-1ZM Intelligent Circuit Breaker 1-Way – Zigbee …",
+    "slug": "cordless-cl-1zm-intelligent-circuit-breaker-1-way-zigbee-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 750,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZM-2.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZM-2.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/4-2.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/一路960_09.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-4.jpg"
+    ],
+    "imageAlt": "Cordless CL-1ZM Intelligent Circuit Breaker 1-Way – Zigbee (White)",
+    "description": "The CL-1ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems. Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3.0 connectivity. Key features include: Remote Control: Seamlessly manage your appliances from anywhere via a Zigb",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-1ZM Zigbee Mini Smart Switch transforms your traditional electrical circuits into smart, automated systems",
+      "Designed for high-load AC appliances, it brings advanced smart home control through Zigbee 3",
+      "0 connectivity",
+      "Zigbee Connectivity: Requires a Zigbee 3",
+      "0 hub for reliable, low-latency performance and stable smart home integration"
+    ]
+  },
+  {
+    "id": "prod-crl-bd9b0c",
+    "name": "Cordless CL-1ZDM Intelligent Switch Module 1-way white",
+    "shortName": "CL-1ZDM Intelligent Switch Module 1-way white",
+    "slug": "cordless-cl-1zdm-intelligent-switch-module-1-way-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 880,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZDM-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1ZDM-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/2-2.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-3.jpg"
+    ],
+    "imageAlt": "Cordless CL-1ZDM Intelligent Switch Module 1-way white",
+    "description": "The CL-1ZDM 1CH Zigbee Switch Module – DC is a compact smart switch that lets you control one DC-powered device remotely via a Zigbee hub. It communicates through your smart home gateway—making it ideal for stable, low-latency automation. Perfect for lights, fans, or low-voltage systems. Features include remote access ",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-1ZDM 1CH Zigbee Switch Module",
+      "DC is a compact smart switch that lets you control one DC-powered device remotely via a Zigbee hub",
+      "It communicates through your smart home gateway",
+      "making it ideal for stable, low-latency automation",
+      "Perfect for lights, fans, or low-voltage systems"
+    ]
+  },
+  {
+    "id": "prod-crl-2c9ef4",
+    "name": "Cordless CL-R3+RF Intelligent Curtain Controller",
+    "shortName": "CL-R3+RF Intelligent Curtain Controller",
+    "slug": "cordless-cl-r3rf-intelligent-curtain-controller",
+    "sku": "",
+    "categoryId": "smart-curtains",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1100,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/2-3.jpg",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/2-3.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/2-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-2.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_09.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/窗帘960_10.jpg"
+    ],
+    "imageAlt": "Cordless CL-R3+RF Intelligent Curtain Controller",
+    "description": "The Smart Curtain Controller automates and controls your roller blinds or curtains through a smartphone app or voice commands. It can function independently or alongside traditional curtain switches, making your home smarter and more convenient. This device offers a simple solution for managing your window coverings, e",
+    "specs": [
+      "الماركة: Cordless",
+      "It can function independently or alongside traditional curtain switches, making your home smarter and more convenient",
+      "This device offers a simple solution for managing your window coverings, enhancing comfort and energy efficiency"
+    ]
+  },
+  {
+    "id": "prod-crl-038814",
+    "name": "Cordless CL-4M/A Intelligent Circuit Breaker 4- way Blue",
+    "shortName": "CL-4M/A Intelligent Circuit Breaker 4- way Blue",
+    "slug": "cordless-cl-4m-a-intelligent-circuit-breaker-4-way-blue",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1100,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-4MA-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-4MA-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/4-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/960-4路_12-1.jpg"
+    ],
+    "imageAlt": "Cordless CL-4M/A Intelligent Circuit Breaker 4- way Blue",
+    "description": "The 4 CH Mini Smart Switch transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation. Expandable: Supports multiple external switches to co",
+    "specs": [
+      "الماركة: Cordless",
+      "The 4 CH Mini Smart Switch transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-c9427a",
+    "name": "Cordless CL-3M/A Intelligent Circuit Breaker 3- way Black",
+    "shortName": "CL-3M/A Intelligent Circuit Breaker 3- way Black",
+    "slug": "cordless-cl-3m-a-intelligent-circuit-breaker-3-way-black",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 960,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-3MA-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-3MA-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/960_12.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/960_04.jpg"
+    ],
+    "imageAlt": "Cordless CL-3M/A Intelligent Circuit Breaker 3- way Black",
+    "description": "The 3 CH Mini Smart Switch transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation. Expandable: Supports multiple external switches to co",
+    "specs": [
+      "الماركة: Cordless",
+      "The 3 CH Mini Smart Switch transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-d6bfd4",
+    "name": "Cordless CL-2M/A Intelligent Circuit Breaker 2- way Red",
+    "shortName": "CL-2M/A Intelligent Circuit Breaker 2- way Red",
+    "slug": "cordless-cl-2m-a-intelligent-circuit-breaker-2-way-red",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 860,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-2MVA-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-2MVA-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图-1.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/4.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/二路-960_11.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/二路-960_12.jpg"
+    ],
+    "imageAlt": "Cordless CL-2M/A Intelligent Circuit Breaker 2- way Red",
+    "description": "The 2CH Mini Smart Switch transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation. Expandable: Supports multiple external switches to con",
+    "specs": [
+      "الماركة: Cordless",
+      "The 2CH Mini Smart Switch transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-d6035d",
+    "name": "Cordless CL-1PM Intelligent Switch With Power Monitor 1-way white",
+    "shortName": "CL-1PM Intelligent Switch With Power Monitor 1-way…",
+    "slug": "cordless-cl-1pm-intelligent-switch-with-power-monitor-1-way-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 640,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1PM-2.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1PM-2.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/尺寸图.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/一路计量960_13.jpg"
+    ],
+    "imageAlt": "Cordless CL-1PM Intelligent Switch With Power Monitor 1-way white",
+    "description": "The 1CH Mini Smart Switch With Power Monitor the statistics of Electricity Tha amount of electic power can be monitored in real- timewhich is conducive to control the usage of electricity. transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances fro",
+    "specs": [
+      "الماركة: Cordless",
+      "transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-77f70c",
+    "name": "Cordless CL-1M/A Intelligent Circuit Breaker 1- way white",
+    "shortName": "CL-1M/A Intelligent Circuit Breaker 1- way white",
+    "slug": "cordless-cl-1m-a-intelligent-circuit-breaker-1-way-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 625,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1MA-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1MA-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/4-5.jpg"
+    ],
+    "imageAlt": "Cordless CL-1M/A Intelligent Circuit Breaker 1- way white",
+    "description": "The 1CH Mini Smart Switch transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation. Expandable: Supports multiple external switches to con",
+    "specs": [
+      "الماركة: Cordless",
+      "The 1CH Mini Smart Switch transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-fa3a75",
+    "name": "Cordless CL-1DM Intelligent Switch Module 1-way white",
+    "shortName": "CL-1DM Intelligent Switch Module 1-way white",
+    "slug": "cordless-cl-1dm-1ch-wi-fi-switch",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 720,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/05/CL-1DM-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/05/CL-1DM-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/05/干接点960_11.jpg",
+      "https://cord-less.com/wp-content/uploads/2025/05/2.jpg"
+    ],
+    "imageAlt": "Cordless CL-1DM Intelligent Switch Module 1-way white",
+    "description": "The CL-1DM 1CH Wi-Fi Switch Module – DC is a compact smart switch that lets you control one DC-powered device remotely via Wi-Fi. It connects directly to your home network—no hub needed. Ideal for lights, fans, or low-voltage systems. Features include remote access, scheduling, and compatibility with Google Assistant &",
+    "specs": [
+      "الماركة: Cordless",
+      "The CL-1DM 1CH Wi-Fi Switch Module",
+      "DC is a compact smart switch that lets you control one DC-powered device remotely via Wi-Fi",
+      "It connects directly to your home network",
+      "no hub needed",
+      "Ideal for lights, fans, or low-voltage systems"
+    ]
+  },
+  {
+    "id": "prod-crl-c0e72c",
+    "name": "Cordless CL-3M Intelligent circuit breaker 3way BLACK",
+    "shortName": "CL-3M Intelligent circuit breaker 3way BLACK",
+    "slug": "cordless-cl-3m-intelligent-circuit-breaker-3way-black",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 940,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-4-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-4-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-2-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/4-7.jpg"
+    ],
+    "imageAlt": "Cordless CL-3M Intelligent circuit breaker 3way BLACK",
+    "description": "The 3CH Mini Smart Switch is a versatile device for remote control of up to three electrical appliances. Key features include: Remote Control: Effortlessly operate appliances from anywhere via a smartphone app. Wi-Fi Connectivity: Connects seamlessly to your home Wi-Fi network for convenient access. Triple Channels: In",
+    "specs": [
+      "الماركة: Cordless",
+      "The 3CH Mini Smart Switch is a versatile device for remote control of up to three electrical appliances",
+      "Key features include: Remote Control: Effortlessly operate appliances from anywhere via a smartphone app",
+      "Wi-Fi Connectivity: Connects seamlessly to your home Wi-Fi network for convenient access",
+      "Triple Channels: Independently control three devices using a single switch",
+      "Expandable: Supports additional external switches, facilitating the management of multiple devices"
+    ]
+  },
+  {
+    "id": "prod-crl-3e928a",
+    "name": "Cordless CL-4M Intelligent Circuit Breaker (4-Way)",
+    "shortName": "CL-4M Intelligent Circuit Breaker (4-Way)",
+    "slug": "cordless-cl-4m-intelligent-circuit-breaker-4-way",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1050,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-5-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-5-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-3-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/4-6.jpg"
+    ],
+    "imageAlt": "Cordless CL-4M Intelligent Circuit Breaker (4-Way)",
+    "description": "The 4CH Mini Smart Switch provides remote control capabilities for up to four electrical appliances. Key features include: Remote Control : Manage devices from anywhere using a dedicated smartphone app. Wi-Fi Connectivity : Seamless integration via Wi-Fi for easy management. Four Independent Channels : Control four dev",
+    "specs": [
+      "الماركة: Cordless",
+      "The 4CH Mini Smart Switch provides remote control capabilities for up to four electrical appliances",
+      "Key features include: Remote Control : Manage devices from anywhere using a dedicated smartphone app",
+      "Wi-Fi Connectivity : Seamless integration via Wi-Fi for easy management",
+      "Four Independent Channels : Control four devices independently through a single switch",
+      "Expandable System : Supports additional external switches to manage more devices"
+    ]
+  },
+  {
+    "id": "prod-crl-0fd959",
+    "name": "Cordless CL-1M Intelligent Circuit Breaker 1-Way White",
+    "shortName": "CL-1M Intelligent Circuit Breaker 1-Way White",
+    "slug": "cordless-cl-1m-intelligent-circuit-breaker-1-way-white",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 600,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-2-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/4-5.jpg"
+    ],
+    "imageAlt": "Cordless CL-1M Intelligent Circuit Breaker 1-Way White",
+    "description": "The 1CH Mini Smart Switch transforms traditional electrical appliances into smart devices. Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation. Expandable: Supports multiple external switches to con",
+    "specs": [
+      "الماركة: Cordless",
+      "The 1CH Mini Smart Switch transforms traditional electrical appliances into smart devices",
+      "Key features include: Remote Control: Easily manage appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Seamlessly connects via Wi-Fi for smooth operation",
+      "Expandable: Supports multiple external switches to control various devices",
+      "Easy Installation: Designed for quick and simple integration with existing electrical systems"
+    ]
+  },
+  {
+    "id": "prod-crl-fd2a6b",
+    "name": "Cordless CL-2M Intelligent Circuit Breaker 2-Way Red",
+    "shortName": "CL-2M Intelligent Circuit Breaker 2-Way Red",
+    "slug": "cordless-cl-2m-intelligent-circuit-breaker-2-way-red",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 840,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-3-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-3-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/4-4.jpg"
+    ],
+    "imageAlt": "Cordless CL-2M Intelligent Circuit Breaker 2-Way Red",
+    "description": "The 2CH Mini Smart Switch enables you to transform traditional electrical appliances into smart devices with dual control capabilities. Key features include: Remote Control: Manage multiple appliances from anywhere through a smartphone app. Wi-Fi Connectivity: Connects via Wi-Fi for easy access and control. Dual Channe",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: Remote Control: Manage multiple appliances from anywhere through a smartphone app",
+      "Wi-Fi Connectivity: Connects via Wi-Fi for easy access and control",
+      "Dual Channels: Independently control two devices using a single switch",
+      "Expandable: Supports connections with various external switches for managing multiple devices",
+      "This switch simplifies the automation and control of your home appliances"
+    ]
+  },
+  {
+    "id": "prod-crl-7339a0",
+    "name": "Cordless CL-W01 Button Smart Wall Switch 1 Gang",
+    "shortName": "CL-W01 Button Smart Wall Switch 1 Gang",
+    "slug": "cordless-cl-w01-button-smart-wall-switch-1-gang",
+    "sku": "daf",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 9100,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame-10.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame-10.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame-12.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame-11.png"
+    ],
+    "imageAlt": "Cordless CL-W01 Button Smart Wall Switch 1 Gang",
+    "description": "The CL-W01 Smart Wall Switch is designed to enhance home automation by integrating various smart home devices into a single interface. Developed with a proprietary operating system by Tuya, this switch serves as a central control panel for seamless interaction with your smart home setup.",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-6882c7",
+    "name": "Cordless CL-R3 Intelligent Curtain Controller",
+    "shortName": "CL-R3 Intelligent Curtain Controller",
+    "slug": "cordless-cl-r3-intelligent-curtain-controller",
+    "sku": "",
+    "categoryId": "smart-curtains",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 950,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/9-removebg-preview-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/9-removebg-preview-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-6-1.png"
+    ],
+    "imageAlt": "Cordless CL-R3 Intelligent Curtain Controller",
+    "description": "The Smart Curtain Controller automates and controls your roller blinds or curtains through a smartphone app or voice commands. It can function independently or alongside traditional curtain switches, making your home smarter and more convenient. This device offers a simple solution for managing your window coverings, e",
+    "specs": [
+      "الماركة: Cordless",
+      "It can function independently or alongside traditional curtain switches, making your home smarter and more convenient",
+      "This device offers a simple solution for managing your window coverings, enhancing comfort and energy efficiency"
+    ]
+  },
+  {
+    "id": "prod-crl-7112ba",
+    "name": "Cordless CL-U1 USB Infrared Intelligent Controller",
+    "shortName": "CL-U1 USB Infrared Intelligent Controller",
+    "slug": "cordless-cl-u1-usb-infrared-intelligent-controller",
+    "sku": "",
+    "categoryId": "smart-panels-hubs",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 920,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-5-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-5-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-8-1.png"
+    ],
+    "imageAlt": "Cordless CL-U1 USB Infrared Intelligent Controller",
+    "description": "The IR Universal Remote enables you to control various home appliances, such as TVs, air conditioners, and lights, directly from your smartphone. Key features include: Remote Control : Manage your devices easily from your mobile phone. Wide Compatibility : Supports a wide range of appliances using both infrared (IR) an",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: Remote Control : Manage your devices easily from your mobile phone",
+      "Wide Compatibility : Supports a wide range of appliances using both infrared (IR) and radio frequency (RF) signals",
+      "Voice Control : Works with smart assistants like Amazon Alexa and Google Assistant for hands-free operation",
+      "User-Friendly Interface : Simplifies the management of multiple devices with one remote app"
+    ]
+  },
+  {
+    "id": "prod-crl-dc2540",
+    "name": "Cordless CL-03G Smart Touch Wall Switch 3-Gang",
+    "shortName": "CL-03G Smart Touch Wall Switch 3-Gang",
+    "slug": "cordless-cl-03g-smart-touch-wall-switch-3-gang",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 1300,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": true,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-1-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-03G Smart Touch Wall Switch 3-Gang",
+    "description": "The Smart Touch Switch is a contemporary, wireless light switch that allows users to control their lighting both through touch and a mobile app. Key features include: App Control: Remotely operate the switch via a smartphone app. Smart Timer: Set schedules for automatic on/off functions. Family Sharing: Allow multiple ",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: App Control: Remotely operate the switch via a smartphone app",
+      "Smart Timer: Set schedules for automatic on/off functions",
+      "Family Sharing: Allow multiple users to access and control the switch",
+      "Compatible with Various Bulbs: Works with LED, CFL, halogen, and incandescent bulbs"
+    ]
+  },
+  {
+    "id": "prod-crl-6cd4df",
+    "name": "Cordless CL-D10 Intelligent Dimmable Circuit Breaker",
+    "shortName": "CL-D10 Intelligent Dimmable Circuit Breaker",
+    "slug": "cordless-cl-d10-intelligent-dimmable-circuit-breaker",
+    "sku": "",
+    "categoryId": "smart-switches",
+    "mainCategoryId": "smart-home",
+    "brandId": "brand-cordless",
+    "price": 700,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-4-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/1-removebg-preview-4-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/7-removebg-preview-6-1.png"
+    ],
+    "imageAlt": "Cordless CL-D10 Intelligent Dimmable Circuit Breaker",
+    "description": "The Mini Dimmable Switch is a smart device designed to control both the brightness of lights and manage electrical appliances remotely. Key features include: Remote Control : Control devices from anywhere using a smartphone app. Dimming Functionality : Adjust the brightness of connected lights to your preference. Wi-Fi",
+    "specs": [
+      "الماركة: Cordless",
+      "Key features include: Remote Control : Control devices from anywhere using a smartphone app",
+      "Dimming Functionality : Adjust the brightness of connected lights to your preference",
+      "Wi-Fi Connectivity : Seamlessly connect via Wi-Fi for easy management",
+      "Scheduling Options : Set timers and schedules to turn devices on or off automatically",
+      "This switch enhances the convenience and flexibility of managing your home’s lighting and appliances"
+    ]
+  },
+  {
+    "id": "prod-crl-8bcf6f",
+    "name": "Cordless CL-06 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "shortName": "CL-06 Smart Door Lock – 3D Face, Camera & 2-Way Vi…",
+    "slug": "cordless-cl-09-mocha-gold",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/CL-06-two-way.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/CL-06-two-way.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004723-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-06 Smart Door Lock – 3D Face, Camera & 2-Way Video Call",
+    "description": "High-quality smart lock with intelligent camera and 2-way video call CL-06 TWO WAY is one of the latest and most advanced smart access control systems. It offers multiple unlocking methods including 3D face recognition , fingerprint, password, magnetic card, mechanical key, and Tuya Smart App. Equipped with a built-in ",
+    "specs": [
+      "الماركة: Cordless",
+      "no matter where you are",
+      "Tuya App + 3D Face Recognition + Fingerprint Access + Intelligent Camera + 2-Way Video Call + Smart Lock Body"
+    ]
+  },
+  {
+    "id": "prod-crl-ee7734",
+    "name": "Cordless CL-07 Smart Door Lock – Palm Vein, Fingerprint & Night Vision Camera",
+    "shortName": "CL-07 Smart Door Lock – Palm Vein, Fingerprint & N…",
+    "slug": "cordless-cl-07",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 14000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2026/11/c7489cc6-26c8-4fbe-b4af-d860b816f726.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2026/11/c7489cc6-26c8-4fbe-b4af-d860b816f726.png"
+    ],
+    "imageAlt": "Cordless CL-07 Smart Door Lock – Palm Vein, Fingerprint & Night Vision Camera",
+    "description": "Smart Door Lock with Camera and Night Vision – Works by Palm Vein, Fingerprint, Password, Phone App, Magnetic Card or Security Key High quality smart lock with magic eye camera Smart door lock is one of the latest access control systems works by several ways: face ID, palm vein, fingerprint, password, magnetic cards, k",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Door Lock with Camera and Night Vision"
+    ]
+  },
+  {
+    "id": "prod-crl-3172b7",
+    "name": "Cordless CL-05 Fingerprint Smart Door Lock with Night Vision Camera",
+    "shortName": "CL-05 Fingerprint Smart Door Lock with Night Visio…",
+    "slug": "cordless-cl-05",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004721-1-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004721-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004721-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-05 Fingerprint Smart Door Lock with Night Vision Camera",
+    "description": "Smart Door Lock with Camera and Night Vision – Works by Fingerprint, Password, Phone App, Magnetic Card or Security Key High quality smart lock with magic eye camera Smart door lock is one of the latest access control systems works by several ways: face ID ,fingerprint, password, magnetic cards, keys and tuya mobile ap",
+    "specs": [
+      "الماركة: Cordless",
+      "Smart Door Lock with Camera and Night Vision"
+    ]
+  },
+  {
+    "id": "prod-crl-381b5d",
+    "name": "Cordless CL-16 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "CL-16 Fingerprint Smart Door Lock – Password, Card…",
+    "slug": "cordless-cl-17-2",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004717-2-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004717-2-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004717-2-1.png"
+    ],
+    "imageAlt": "Cordless CL-16 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Smart Door Lock Finger Cards Keys tuya app 8 Language Tuya Smart Home Electronic Lock WiFi APP Biometric Fingerprint Smart Door Lock Digital Password Unlock Security",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-5743ac",
+    "name": "Cordless CL-17 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "CL-17 Fingerprint Smart Door Lock – Password, Card…",
+    "slug": "cordless-cl-17",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004720-1-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004720-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004720-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-17 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Smart Door Lock Finger Cards Keys tuya app 8 Language Tuya Smart Home Electronic Lock WiFi APP Biometric Fingerprint Smart Door Lock Digital Password Unlock Security",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-3a8c4b",
+    "name": "Cordless CL-18 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "shortName": "CL-18 Fingerprint Smart Door Lock – Password, Card…",
+    "slug": "cordless-cl-18",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004719-1-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004719-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004719-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-18 Fingerprint Smart Door Lock – Password, Card & Tuya App",
+    "description": "Smart Door Lock Finger Cards Keys tuya app 8 Language Tuya Smart Home Electronic Lock WiFi APP Biometric Fingerprint Smart Door Lock Digital Password Unlock Security",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-02914a",
+    "name": "Cordless CL-02 Smart Lock for Room & Office Doors – Fingerprint & App",
+    "shortName": "CL-02 Smart Lock for Room & Office Doors – Fingerp…",
+    "slug": "cordless-cl-02",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004718-1-1.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004718-1-1.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004718-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-02 Smart Lock for Room & Office Doors – Fingerprint & App",
+    "description": "Smart Lock Suitable For Rooms And Office Doors, Works By Fingerprint Or Password Or Phone App Or Magnetic Card Or Security Key 8 Language Tuya Smart Home Electronic Lock WiFi APP Biometric Fingerprint Smart Door Lock Digital Password Unlock Security",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-5a820f",
+    "name": "Cordless CL-21 Waterproof Gate Smart Lock – Fingerprint, Card & Keypad",
+    "shortName": "CL-21 Waterproof Gate Smart Lock – Fingerprint, Ca…",
+    "slug": "cordless-cl-21-2",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 6900,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/CL-21-W.B.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/CL-21-W.B.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004713-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-21 Waterproof Gate Smart Lock – Fingerprint, Card & Keypad",
+    "description": "Water prof Smart Lock Outdoor Waterproof Tuya Smart Lock with Remote Control IC Card Digital Key-pad Electronic Biometria Security Lock For Gate Door Smart Electric TTlock External installation iron door Cowhead Fingerprint password lock Keyless Entry lock",
+    "specs": [
+      "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-crl-c58bc6",
+    "name": "Cordless CL-21 Gate Smart Lock – Fingerprint, Card & Keypad",
+    "shortName": "CL-21 Gate Smart Lock – Fingerprint, Card & Keypad",
+    "slug": "cordless-cl-21",
+    "sku": "",
+    "categoryId": "access-smartlock",
+    "mainCategoryId": "access-control",
+    "brandId": "brand-cordless",
+    "price": 5000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "new",
+    "featured": false,
+    "image": "https://cord-less.com/wp-content/uploads/2025/02/CL-21.png",
+    "images": [
+      "https://cord-less.com/wp-content/uploads/2025/02/CL-21.png",
+      "https://cord-less.com/wp-content/uploads/2025/02/Frame_1000004716-1-1.png"
+    ],
+    "imageAlt": "Cordless CL-21 Gate Smart Lock – Fingerprint, Card & Keypad",
+    "description": "Smart Lock OutdoorTuya Smart Lock with Remote Control IC Card Digital Key-pad Electronic Biometric Security Lock For Gate Door Smart Electric TTlock External installation iron door Cowhead Fingerprint password lock Keyless Entry lock",
+    "specs": [
+      "الماركة: Cordless"
+    ]
   }
 ];
 
@@ -54757,6 +56884,11 @@ window.WP_BRANDS = [
     "id": "brand-master-team",
     "name": "Master Team",
     "logo": "assets/images/brands/master-team.svg"
+  },
+  {
+    "id": "brand-cordless",
+    "name": "Cordless",
+    "logo": "assets/images/brands/cordless.png"
   }
 ];
 
@@ -54940,3 +57072,32 @@ window.WP_TICKER = {
     "Green Houses"
   ]
 };
+
+window.WP_REVIEWS = [
+  {
+    "id": "rev-1",
+    "author": "م. أحمد السيد",
+    "role": "صاحب فيلا — التجمع الخامس",
+    "rating": 5,
+    "comment": "التزام ممتاز في المواعيد وتنفيذ نظيف جدًا لمسارات الكابلات. كاميرات ColorVu وضوحها ليلاً ممتاز وتم ربطها على الموبايل في نفس اليوم.",
+    "service": "تركيب كاميرات مراقبة + إنتركم فيديو"
+  },
+  {
+    "id": "rev-2",
+    "author": "أ. كريم محمود",
+    "role": "مدير معرض تجاري — مدينة نصر",
+    "rating": 5,
+    "comment": "فريق فني فاهم شغله بجد؛ عملوا معاينة الأول واختاروا الموديلات المناسبة للمكان بدون مبالغة في التكلفة، والدعم الفني بيرد فورًا.",
+    "service": "نظام مراقبة IP 16 قناة + سويتش PoE"
+  },
+  {
+    "id": "rev-3",
+    "author": "د. هاني عبد الرحمن",
+    "role": "مدير عيادات — المهندسين",
+    "rating": 5,
+    "comment": "ركبنا نظام صوتيات وإذاعة داخلية مع جهاز بصمة حضور وانصراف وشبكة واي فاي متكاملة. كل حاجة شغالة بكفاءة من أول يوم.",
+    "service": "صوتيات + حضور وانصراف + شبكات"
+  }
+];
+
+window.WP_CLIENTS = [];

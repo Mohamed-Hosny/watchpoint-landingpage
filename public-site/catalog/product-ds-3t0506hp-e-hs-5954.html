@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -135,6 +135,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -241,8 +248,10 @@
             </div>
             <div class="category-product-body">
               
+              <button type="button" class="product-sku-pill product-sku-pill--lg" data-copy-sku="DS-3T0506HP-E" title="اضغط لنسخ كود الموديل">SKU: DS-3T0506HP-E</button>
               <h3>DS-3T0506HP-E/HS</h3>
               <p>سويتش شبكات 6 منفذ PoE لكاميرات المراقبة والشبكات</p>
+              <div class="product-feature-pills" aria-label="أبرز المواصفات السريعة"><span class="feature-pill">PoE</span></div>
               <ul class="spec-list" aria-label="أبرز مواصفات ومزايا المنتج">
                 <li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الماركة: Hikvision</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الموديل: DS-3T0506HP-E/HS</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>النوع: سويتش شبكات يدعم الطاقة عبر الإيثرنت PoE</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>عدد المنافذ: 6 منفذ</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>يدعم التمديد لمسافات طويلة حتى 250-300 متر للكاميرات</span></li>
               </ul>
@@ -251,14 +260,30 @@
       <div class="price-clean">
         <span class="price-clean-amount">4,291</span>
         <span class="price-clean-unit">ج.م</span>
+        
+        
       </div>
               </div>
-              <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-5954#contact">
-                اطلب عرض سعر
-                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
-              </a>
+              <div class="product-media-extras">
+                <button type="button" class="btn btn--cart-add btn--block"
+                  data-add-cart="prod-fe-5954"
+                  data-cart-name="DS-3T0506HP-E/HS"
+                  data-cart-price="4291"
+                  data-cart-currency="EGP"
+                  data-cart-image="https://www.fastegy.net/web/image/product.template/5954/image_512"
+                  data-cart-url="./product-ds-3t0506hp-e-hs-5954.html">
+                  ＋ أضف لسلة عرض السعر المجمّع
+                </button>
+                <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-5954#contact">
+                  اطلب عرض سعر لهذا المنتج
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+                </a>
+                
+              </div>
             </div>
           </div>
+
+          
 
           <h2>أبرز المواصفات والمميزات</h2>
           <ul class="spec-list" aria-label="قائمة المواصفات التفصيلية">
@@ -298,6 +323,15 @@
           <div class="sidebar-card">
             <h2>اطلب عرض سعر</h2>
             <p>السعر النهائي يعتمد على الموديل والكمية وطريقة التركيب. أرسل التفاصيل وسنراجعها معك.</p>
+            <button type="button" class="btn btn--cart-add btn--block"
+              data-add-cart="prod-fe-5954"
+              data-cart-name="DS-3T0506HP-E/HS"
+              data-cart-price="4291"
+              data-cart-currency="EGP"
+              data-cart-image="https://www.fastegy.net/web/image/product.template/5954/image_512"
+              data-cart-url="./product-ds-3t0506hp-e-hs-5954.html">
+              ＋ أضف لسلة عرض السعر
+            </button>
             <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-5954#contact">اطلب عرض سعر</a>
             <a class="btn btn--whatsapp btn--block" href="../index.html#contact" data-wa-message="مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:
 
@@ -400,10 +434,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -436,6 +471,6 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>

@@ -23,7 +23,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -165,6 +165,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -224,8 +231,8 @@
         </div>
         <div class="page-hero-meta">
           <span><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> 10 أقسام رئيسية</span>
-          <span><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> 40 قسم فرعي</span>
-          <span><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> 1731 منتج متاح</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> 41 قسم فرعي</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> 1800 منتج متاح</span>
         </div>
       </div>
     </section>
@@ -245,63 +252,63 @@
                       <img src="../assets/images/uploads/1793917439138-275b5f22.jpg" alt="كاميرات المراقبة وأجهزة التسجيل" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">كاميرات المراقبة وأجهزة التسجيل</strong>
-                    <span class="store-quick-count">927 منتج</span>
+                    <span class="store-quick-count">933 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./smart-home.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/categories/smart-home.svg" alt="المنزل الذكي Smart Home" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">المنزل الذكي Smart Home</strong>
-                    <span class="store-quick-count">86 منتج</span>
+                    <span class="store-quick-count">114 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./networks.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917528169-b495e3b1.webp" alt="الشبكات والراكات" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">الشبكات والراكات</strong>
-                    <span class="store-quick-count">178 منتج</span>
+                    <span class="store-quick-count">182 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./intercom.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917568416-c590483f.jpg" alt="الإنتركم والأجراس الذكية" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">الإنتركم والأجراس الذكية</strong>
-                    <span class="store-quick-count">164 منتج</span>
+                    <span class="store-quick-count">181 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./access-control.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917615169-21dcff1b.png" alt="أكسيس كنترول وحضور وانصراف" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">أكسيس كنترول وحضور وانصراف</strong>
-                    <span class="store-quick-count">146 منتج</span>
+                    <span class="store-quick-count">183 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./audio-systems.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917648748-fdc97b50.webp" alt="الصوتيات والإذاعة الداخلية" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">الصوتيات والإذاعة الداخلية</strong>
-                    <span class="store-quick-count">93 منتج</span>
+                    <span class="store-quick-count">141 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./power-ups.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/categories/power-ups.svg" alt="وحدات UPS والباور" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">وحدات UPS والباور</strong>
-                    <span class="store-quick-count">24 منتج</span>
+                    <span class="store-quick-count">23 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./screens.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917711911-a7f5b3a6.jpg" alt="شاشات المراقبة والعرض" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">شاشات المراقبة والعرض</strong>
-                    <span class="store-quick-count">44 منتج</span>
+                    <span class="store-quick-count">42 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./general-electronics.html">
                     <span class="store-quick-circle">
                       <img src="../assets/images/uploads/1793917767452-a8723797.webp" alt="إكسسوارات وحلول عامة" width="56" height="56" loading="eager" decoding="async">
                     </span>
                     <strong class="store-quick-name">إكسسوارات وحلول عامة</strong>
-                    <span class="store-quick-count">69 منتج</span>
+                    <span class="store-quick-count">1 منتج</span>
                   </a>
                   <a class="store-quick-tile" href="./electronics-parts.html">
                     <span class="store-quick-circle">
@@ -329,7 +336,7 @@
                     <div class="store-dir-head-info">
                       <h3>كاميرات المراقبة وأجهزة التسجيل</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">927 منتج</span>
+                        <span class="store-dir-badge">933 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">10 أقسام فرعية</span>
                       </div>
                     </div>
@@ -343,34 +350,34 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-hd" data-sub-name="كاميرات HD / Analog">
                                   <span>كاميرات HD / Analog</span>
-                                  <em>147</em>
+                                  <em>129</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-ip" data-sub-name="كاميرات IP شبكية">
                                   <span>كاميرات IP شبكية</span>
-                                  <em>289</em>
+                                  <em>316</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-wifi" data-sub-name="كاميرات واي فاي وذكية">
                                   <span>كاميرات واي فاي وذكية</span>
-                                  <em>124</em>
+                                  <em>113</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-ptz" data-sub-name="كاميرات PTZ متحركة">
                                   <span>كاميرات PTZ متحركة</span>
                                   <em>79</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-solar-4g" data-sub-name="كاميرات بطارية وطاقة شمسية و4G">
                                   <span>كاميرات بطارية وطاقة شمسية و4G</span>
-                                  <em>44</em>
+                                  <em>45</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-nvr" data-sub-name="أجهزة تسجيل NVR">
                                   <span>أجهزة تسجيل NVR</span>
-                                  <em>112</em>
+                                  <em>115</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-dvr-xvr" data-sub-name="أجهزة تسجيل DVR &amp; XVR">
                                   <span>أجهزة تسجيل DVR &amp; XVR</span>
-                                  <em>92</em>
+                                  <em>93</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-storage" data-sub-name="هاردات وكروت تخزين">
                                   <span>هاردات وكروت تخزين</span>
-                                  <em>5</em>
+                                  <em>8</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-cables" data-sub-name="كابلات كاميرات">
                                   <span>كابلات كاميرات</span>
-                                  <em>25</em>
+                                  <em>18</em>
                                 </a><a class="store-dir-subpill" href="./cctv-surveillance.html#subcategory-cctv-accessories" data-sub-name="اكسسوارات كاميرات">
                                   <span>اكسسوارات كاميرات</span>
-                                  <em>10</em>
+                                  <em>17</em>
                                 </a>
                           </div>
                         </div>
@@ -389,7 +396,7 @@
                     <div class="store-dir-head-info">
                       <h3>المنزل الذكي Smart Home</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">86 منتج</span>
+                        <span class="store-dir-badge">114 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">6 أقسام فرعية</span>
                       </div>
                     </div>
@@ -403,19 +410,19 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-switches" data-sub-name="مفاتيح وإضاءة ذكية">
                                   <span>مفاتيح وإضاءة ذكية</span>
-                                  <em>11</em>
+                                  <em>35</em>
                                 </a><a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-curtains" data-sub-name="ستائر ومواتير ذكية">
                                   <span>ستائر ومواتير ذكية</span>
-                                  <em>13</em>
+                                  <em>11</em>
                                 </a><a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-sensors" data-sub-name="حساسات وإنذار ذكي">
                                   <span>حساسات وإنذار ذكي</span>
-                                  <em>32</em>
+                                  <em>27</em>
                                 </a><a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-panels-hubs" data-sub-name="لوحات تحكم وهاب Zigbee &amp; IR">
                                   <span>لوحات تحكم وهاب Zigbee &amp; IR</span>
-                                  <em>9</em>
+                                  <em>21</em>
                                 </a><a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-sockets-thermostat" data-sub-name="فيش ذكية وثرموستات تكييف">
                                   <span>فيش ذكية وثرموستات تكييف</span>
-                                  <em>9</em>
+                                  <em>8</em>
                                 </a><a class="store-dir-subpill" href="./smart-home.html#subcategory-smart-robots-appliances" data-sub-name="روبوتات وأجهزة منزلية ذكية">
                                   <span>روبوتات وأجهزة منزلية ذكية</span>
                                   <em>12</em>
@@ -429,7 +436,7 @@
                     </a>
                   </div>
                 </article>
-                <article class="store-dir-card" data-dir-card data-dir-search="الشبكات والراكات سويتشات PoE وعادية، أكسيس بوينت، راوترات واي فاي و4G، مقويات شبكة، راكات وكبائن، وكابلات شبكات. سويتشات PoE سويتشات شبكات اكسيس بوينت Access Point راوترات واي فاي و4G مقويات واي فاي وMesh راكات وكبائن شبكات كابلات شبكات وباتش كورد">
+                <article class="store-dir-card" data-dir-card data-dir-search="الشبكات والراكات سويتشات PoE وعادية، أكسيس بوينت، راوترات واي فاي و4G، مقويات شبكة، راكات وكبائن، وكابلات شبكات. سويتشات PoE سويتشات شبكات اكسيس بوينت Access Point راوترات واي فاي و4G مقويات واي فاي وMesh أدابتر وكروت واي فاي راكات وكبائن شبكات كابلات شبكات وباتش كورد">
                   <a class="store-dir-card-head" href="./networks.html">
                     <span class="store-dir-thumb">
                       <img src="../assets/images/uploads/1793917528169-b495e3b1.webp" alt="الشبكات والراكات" width="64" height="64" loading="eager" decoding="async">
@@ -437,8 +444,8 @@
                     <div class="store-dir-head-info">
                       <h3>الشبكات والراكات</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">178 منتج</span>
-                        <span class="store-dir-badge store-dir-badge--sub">7 أقسام فرعية</span>
+                        <span class="store-dir-badge">182 منتج</span>
+                        <span class="store-dir-badge store-dir-badge--sub">8 أقسام فرعية</span>
                       </div>
                     </div>
                     <span class="store-dir-enter" aria-hidden="true">
@@ -451,19 +458,22 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./networks.html#subcategory-net-poe-switches" data-sub-name="سويتشات PoE">
                                   <span>سويتشات PoE</span>
-                                  <em>70</em>
+                                  <em>71</em>
                                 </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-switches" data-sub-name="سويتشات شبكات">
                                   <span>سويتشات شبكات</span>
-                                  <em>23</em>
+                                  <em>22</em>
                                 </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-access-point" data-sub-name="اكسيس بوينت Access Point">
                                   <span>اكسيس بوينت Access Point</span>
                                   <em>7</em>
                                 </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-routers" data-sub-name="راوترات واي فاي و4G">
                                   <span>راوترات واي فاي و4G</span>
-                                  <em>12</em>
+                                  <em>13</em>
                                 </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-extenders" data-sub-name="مقويات واي فاي وMesh">
                                   <span>مقويات واي فاي وMesh</span>
-                                  <em>4</em>
+                                  <em>2</em>
+                                </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-adapters" data-sub-name="أدابتر وكروت واي فاي">
+                                  <span>أدابتر وكروت واي فاي</span>
+                                  <em>5</em>
                                 </a><a class="store-dir-subpill" href="./networks.html#subcategory-net-racks" data-sub-name="راكات وكبائن شبكات">
                                   <span>راكات وكبائن شبكات</span>
                                   <em>21</em>
@@ -488,7 +498,7 @@
                     <div class="store-dir-head-info">
                       <h3>الإنتركم والأجراس الذكية</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">164 منتج</span>
+                        <span class="store-dir-badge">181 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">4 أقسام فرعية</span>
                       </div>
                     </div>
@@ -502,13 +512,13 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./intercom.html#subcategory-intercom-video" data-sub-name="إنتركم فيديو وشاشات">
                                   <span>إنتركم فيديو وشاشات</span>
-                                  <em>89</em>
+                                  <em>90</em>
                                 </a><a class="store-dir-subpill" href="./intercom.html#subcategory-intercom-audio" data-sub-name="إنتركم صوتي">
                                   <span>إنتركم صوتي</span>
-                                  <em>32</em>
+                                  <em>42</em>
                                 </a><a class="store-dir-subpill" href="./intercom.html#subcategory-intercom-doorbells" data-sub-name="أجراس باب وعين سحرية ذكية">
                                   <span>أجراس باب وعين سحرية ذكية</span>
-                                  <em>20</em>
+                                  <em>26</em>
                                 </a><a class="store-dir-subpill" href="./intercom.html#subcategory-intercom-accessories" data-sub-name="ملحقات إنتركم">
                                   <span>ملحقات إنتركم</span>
                                   <em>23</em>
@@ -530,7 +540,7 @@
                     <div class="store-dir-head-info">
                       <h3>أكسيس كنترول وحضور وانصراف</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">146 منتج</span>
+                        <span class="store-dir-badge">183 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">4 أقسام فرعية</span>
                       </div>
                     </div>
@@ -544,16 +554,16 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./access-control.html#subcategory-access-smartlock" data-sub-name="أقفال أبواب ذكية Smart Locks">
                                   <span>أقفال أبواب ذكية Smart Locks</span>
-                                  <em>7</em>
+                                  <em>47</em>
                                 </a><a class="store-dir-subpill" href="./access-control.html#subcategory-access-attendance" data-sub-name="أجهزة حضور وانصراف وبصمة">
                                   <span>أجهزة حضور وانصراف وبصمة</span>
-                                  <em>100</em>
+                                  <em>90</em>
                                 </a><a class="store-dir-subpill" href="./access-control.html#subcategory-access-gates" data-sub-name="بوابات إلكترونية وتحكم مداخل">
                                   <span>بوابات إلكترونية وتحكم مداخل</span>
                                   <em>10</em>
                                 </a><a class="store-dir-subpill" href="./access-control.html#subcategory-access-accessories" data-sub-name="كوالين كهرباء وملحقات أكسيس">
                                   <span>كوالين كهرباء وملحقات أكسيس</span>
-                                  <em>29</em>
+                                  <em>36</em>
                                 </a>
                           </div>
                         </div>
@@ -572,7 +582,7 @@
                     <div class="store-dir-head-info">
                       <h3>الصوتيات والإذاعة الداخلية</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">93 منتج</span>
+                        <span class="store-dir-badge">141 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">4 أقسام فرعية</span>
                       </div>
                     </div>
@@ -586,16 +596,16 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./audio-systems.html#subcategory-audio-amplifiers" data-sub-name="مكبرات صوت وأمبليفاير">
                                   <span>مكبرات صوت وأمبليفاير</span>
-                                  <em>24</em>
+                                  <em>49</em>
                                 </a><a class="store-dir-subpill" href="./audio-systems.html#subcategory-audio-speakers" data-sub-name="سماعات سقف وحائط وهورن">
                                   <span>سماعات سقف وحائط وهورن</span>
-                                  <em>59</em>
+                                  <em>81</em>
                                 </a><a class="store-dir-subpill" href="./audio-systems.html#subcategory-audio-mics" data-sub-name="ميكروفونات">
                                   <span>ميكروفونات</span>
-                                  <em>4</em>
+                                  <em>9</em>
                                 </a><a class="store-dir-subpill" href="./audio-systems.html#subcategory-audio-accessories" data-sub-name="ملحقات صوتيات">
                                   <span>ملحقات صوتيات</span>
-                                  <em>6</em>
+                                  <em>2</em>
                                 </a>
                           </div>
                         </div>
@@ -614,7 +624,7 @@
                     <div class="store-dir-head-info">
                       <h3>وحدات UPS والباور</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">24 منتج</span>
+                        <span class="store-dir-badge">23 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">2 أقسام فرعية</span>
                       </div>
                     </div>
@@ -628,7 +638,7 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./power-ups.html#subcategory-power-ups-units" data-sub-name="أجهزة UPS مانعة انقطاع التيار">
                                   <span>أجهزة UPS مانعة انقطاع التيار</span>
-                                  <em>13</em>
+                                  <em>12</em>
                                 </a><a class="store-dir-subpill" href="./power-ups.html#subcategory-power-supplies" data-sub-name="باور سبلاي وأدابتر وبطاريات">
                                   <span>باور سبلاي وأدابتر وبطاريات</span>
                                   <em>11</em>
@@ -650,7 +660,7 @@
                     <div class="store-dir-head-info">
                       <h3>شاشات المراقبة والعرض</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">44 منتج</span>
+                        <span class="store-dir-badge">42 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">2 أقسام فرعية</span>
                       </div>
                     </div>
@@ -667,7 +677,7 @@
                                   <em>15</em>
                                 </a><a class="store-dir-subpill" href="./screens.html#subcategory-screens-accessories" data-sub-name="حوامل وملحقات شاشات">
                                   <span>حوامل وملحقات شاشات</span>
-                                  <em>29</em>
+                                  <em>27</em>
                                 </a>
                           </div>
                         </div>
@@ -686,7 +696,7 @@
                     <div class="store-dir-head-info">
                       <h3>إكسسوارات وحلول عامة</h3>
                       <div class="store-dir-badges">
-                        <span class="store-dir-badge">69 منتج</span>
+                        <span class="store-dir-badge">1 منتج</span>
                         <span class="store-dir-badge store-dir-badge--sub">1 أقسام فرعية</span>
                       </div>
                     </div>
@@ -700,7 +710,7 @@
                           <div class="store-dir-sublist">
                             <a class="store-dir-subpill" href="./general-electronics.html#subcategory-gen-accessories" data-sub-name="إكسسوارات ومتفرقات">
                                   <span>إكسسوارات ومتفرقات</span>
-                                  <em>69</em>
+                                  <em>1</em>
                                 </a>
                           </div>
                         </div>
@@ -820,10 +830,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -856,7 +867,7 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
   <script>
   (function () {
     var input = document.getElementById("store-dir-search");

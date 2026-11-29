@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="preload" href="../assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2b84c17ff7">
+  <link rel="stylesheet" href="../css/style.css?v=2ffddad624">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -135,6 +135,13 @@
       </ul>
     </nav>
     <div class="header-actions">
+      <button type="button" class="header-tool-btn" data-open-global-search aria-label="البحث الفوري في المنتجات" title="البحث الفوري">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      </button>
+      <button type="button" class="header-tool-btn header-tool-btn--cart" id="header-cart-btn" data-open-cart aria-label="سلة عرض السعر" title="سلة عرض السعر المجمّع">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="header-tool-badge header-tool-badge--cart" id="cart-count-badge" hidden>0</span>
+      </button>
       <a class="btn btn--primary btn--sm header-cta" href="../index.html#contact">
         اطلب عرض سعر
         <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
@@ -241,8 +248,10 @@
             </div>
             <div class="category-product-body">
               
+              <button type="button" class="product-sku-pill product-sku-pill--lg" data-copy-sku="DS-K1T8003EF" title="اضغط لنسخ كود الموديل">SKU: DS-K1T8003EF</button>
               <h3>DS-K1T8003EF</h3>
               <p>جهاز بصمة وحضور وانصراف وتحكم في الدخول — Access Control &amp; Time Attendance</p>
+              
               <ul class="spec-list" aria-label="أبرز مواصفات ومزايا المنتج">
                 <li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الماركة: Hikvision</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>الموديل: DS-K1T8003EF</span></li><li><svg class="icon spec-icon" aria-hidden="true"><use href="#icon-check-circle"/></svg><span>النوع: جهاز بصمة وحضور وانصراف وتحكم في الأبواب بالبصمة والكارت</span></li>
               </ul>
@@ -251,14 +260,30 @@
       <div class="price-clean">
         <span class="price-clean-amount">2,280</span>
         <span class="price-clean-unit">ج.م</span>
+        
+        
       </div>
               </div>
-              <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-6017#contact">
-                اطلب عرض سعر
-                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
-              </a>
+              <div class="product-media-extras">
+                <button type="button" class="btn btn--cart-add btn--block"
+                  data-add-cart="prod-fe-6017"
+                  data-cart-name="DS-K1T8003EF"
+                  data-cart-price="2280"
+                  data-cart-currency="EGP"
+                  data-cart-image="https://www.fastegy.net/web/image/product.template/6017/image_512"
+                  data-cart-url="./product-ds-k1t8003ef-6017.html">
+                  ＋ أضف لسلة عرض السعر المجمّع
+                </button>
+                <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-6017#contact">
+                  اطلب عرض سعر لهذا المنتج
+                  <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+                </a>
+                
+              </div>
             </div>
           </div>
+
+          
 
           <h2>أبرز المواصفات والمميزات</h2>
           <ul class="spec-list" aria-label="قائمة المواصفات التفصيلية">
@@ -269,16 +294,16 @@
                   <h2>منتجات أخرى في أكسيس كنترول وحضور وانصراف</h2>
                   <div class="related-grid">
                     
-                          <a class="related-card" href="./product-avatto-090-avatto-smart-video-doorbell-with-camera.html">
-                            <strong>Avatto Smart Video Doorbell with Camera</strong>
+                          <a class="related-card" href="./product-cordless-cl-g30.html">
+                            <strong>Cordless CL-G30 Smart Door Lock – Camera, Screen &amp; 2-Way Video Call</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
-                          <a class="related-card" href="./product-avatto-091-avatto-wireless-smart-doorbell-system.html">
-                            <strong>Avatto Wireless Smart Doorbell System</strong>
+                          <a class="related-card" href="./product-cordless-cl-02.html">
+                            <strong>Cordless CL-02 Smart Lock for Room &amp; Office Doors – Fingerprint &amp; App</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
-                          <a class="related-card" href="./product-y2000-5085-ezviz-y2000-5085.html">
-                            <strong>EZVIZ Y2000 (5085)</strong>
+                          <a class="related-card" href="./product-cordless-cl-15.html">
+                            <strong>Cordless CL-15 Aluminum Door Smart Lock – Fingerprint, PIN &amp; Card</strong>
                             <span>عرض التفاصيل والمواصفات ←</span>
                           </a>
                   </div>
@@ -298,6 +323,15 @@
           <div class="sidebar-card">
             <h2>اطلب عرض سعر</h2>
             <p>السعر النهائي يعتمد على الموديل والكمية وطريقة التركيب. أرسل التفاصيل وسنراجعها معك.</p>
+            <button type="button" class="btn btn--cart-add btn--block"
+              data-add-cart="prod-fe-6017"
+              data-cart-name="DS-K1T8003EF"
+              data-cart-price="2280"
+              data-cart-currency="EGP"
+              data-cart-image="https://www.fastegy.net/web/image/product.template/6017/image_512"
+              data-cart-url="./product-ds-k1t8003ef-6017.html">
+              ＋ أضف لسلة عرض السعر
+            </button>
             <a class="btn btn--primary btn--block" href="../index.html?product=prod-fe-6017#contact">اطلب عرض سعر</a>
             <a class="btn btn--whatsapp btn--block" href="../index.html#contact" data-wa-message="مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:
 
@@ -312,18 +346,18 @@
             <h2>أكسيس كنترول وحضور وانصراف</h2>
             <ul class="sidebar-list">
               
-                    <li><a href="./product-avatto-090-avatto-smart-video-doorbell-with-camera.html">Avatto Smart Video Doorbell with Camera<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-avatto-091-avatto-wireless-smart-doorbell-system.html">Avatto Wireless Smart Doorbell System<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-y2000-5085-ezviz-y2000-5085.html">EZVIZ Y2000 (5085)<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-y3000fvp-plus-5085-ezviz-y3000fvp-plus-5085.html">EZVIZ Y3000FVP Plus(5085)<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-dl01s-ezviz-dl01s.html">EZVIZ DL01S<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1102a-2359.html">DS-K1102A<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1102amk-2360.html">DS-K1102AMK<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1107am-2361.html">DS-K1107AM<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1108aek-2362.html">DS-K1108AEK<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1201amf-2364.html">DS-K1201AMF<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1801m-2365.html">DS-K1801M<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
-                    <li><a href="./product-ds-k1a8503ef-b-2366.html">DS-K1A8503EF-B<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-g30.html">Cordless CL-G30 Smart Door Lock – Camera, Screen &amp; 2-Way Video Call<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-02.html">Cordless CL-02 Smart Lock for Room &amp; Office Doors – Fingerprint &amp; App<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-15.html">Cordless CL-15 Aluminum Door Smart Lock – Fingerprint, PIN &amp; Card<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-l2.html">Cordless CL-L2 Smart Door Lock – 3D Face, Palm Vein &amp; Dual Camera<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-07-pro-black.html">Cordless CL-07 pro (Black)<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-05.html">Cordless CL-05 Fingerprint Smart Door Lock with Night Vision Camera<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-03matter.html">Cordless CL-03 Matter Smart Door Lock – Apple HomeKit, Camera &amp; 2-Way Video Call<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-17-2.html">Cordless CL-16 Fingerprint Smart Door Lock – Password, Card &amp; Tuya App<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-18.html">Cordless CL-18 Fingerprint Smart Door Lock – Password, Card &amp; Tuya App<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-h2pro-smart-door-lock-black.html">Cordless CL-G2 Smart Door Lock – 3D Face ID, 4.5&quot; Screen &amp; Alexa<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-y15.html">Cordless CL-Y15 Smart Door Lock – 3D Face, Camera &amp; Motion Detection<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
+                    <li><a href="./product-cordless-cl-07-pro.html">Cordless CL-07 pro (Gray)<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
               <li><a href="./access-control.html">عرض كل منتجات القسم<svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a></li>
             </ul>
           </div>
@@ -400,10 +434,11 @@
     <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
     <span>بحث</span>
   </a>
-  <a href="../index.html#contact" class="dock-item">
-    <svg class="icon" aria-hidden="true"><use href="#icon-clipboard"/></svg>
-    <span>عرض سعر</span>
-  </a>
+  <button type="button" class="dock-item dock-item--cart" data-open-cart>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>السلة</span>
+    <em class="dock-badge" data-cart-badge hidden>0</em>
+  </button>
   <a href="../index.html#contact" class="dock-item dock-item--wa" data-wa-message="مرحبًا Watch Point، أرغب في الاستفسار عن كاميرات المراقبة والأنظمة الأمنية.">
     <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
     <span>واتساب</span>
@@ -436,6 +471,6 @@
   </div>
 </div>
 <script src="../js/config.js"></script>
-<script src="../js/main.js?v=79a03e7b33" defer></script>
+<script src="../js/main.js?v=af2f878cd7" defer></script>
 </body>
 </html>
