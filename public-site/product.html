@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon-192.png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/Dubai-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=5f62e2ba22">
+  <link rel="stylesheet" href="css/style.css?v=0ca4195c6b">
 </head>
 <body class="subpage">
   <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
@@ -162,23 +162,25 @@
   </div>
 </footer>
   <script src="js/config.js"></script>
-  <script src="js/data.js?v=078548df63"></script>
+  <script src="js/data.js?v=ccbeb7b7a7"></script>
   <script>
     (function() {
       var params = new URLSearchParams(window.location.search);
       var idParam = params.get("id") || "";
       var slugParam = params.get("slug") || "";
-      var allProducts = window.WP_PRODUCTS || [];
+      var allProducts = (window.WP_PRODUCTS || []).filter(function(p) { return p && !p.hidden; });
       var allCategories = window.WP_CATEGORIES || [];
 
       function cleanSlug(val) {
         return String(val || "").toLowerCase().replace(/[^a-z0-9-]/gi, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
       }
 
-      var product = allProducts.find(function(p) {
-        return (idParam && p.id === idParam) ||
-               (slugParam && (p.slug === slugParam || cleanSlug(p.slug || p.id) === cleanSlug(slugParam)));
-      }) || allProducts[0];
+      var product = (idParam || slugParam)
+        ? allProducts.find(function(p) {
+            return (idParam && p.id === idParam) ||
+                   (slugParam && (p.slug === slugParam || cleanSlug(p.slug || p.id) === cleanSlug(slugParam)));
+          })
+        : allProducts[0];
 
       var root = document.getElementById("dynamic-product-root");
       if (!product || !root) {
@@ -274,6 +276,17 @@
       '</div>';
 
       var shortDesc = (product.shortName && product.shortName !== product.name) ? product.shortName : (product.description || "");
+      var avStr = String(product.availability || "").trim().toLowerCase();
+      var isSoldOut = avStr === "out_of_stock" || avStr === "sold_out";
+      var soldOutBanner = isSoldOut
+        ? '<div class="stock-status-pill stock-status-pill--soldout">⛔ غير متوفر حاليًا — نفذت الكمية (Sold Out)</div>'
+        : '';
+      var cartBtnHero = isSoldOut
+        ? '<button type="button" class="btn btn--cart-add btn--lg is-disabled" disabled aria-disabled="true">⛔ نفذت الكمية</button>'
+        : '<button type="button" class="btn btn--cart-add btn--lg" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر</button>';
+      var cartBtnBody = isSoldOut
+        ? '<button type="button" class="btn btn--cart-add btn--block is-disabled" disabled aria-disabled="true">⛔ نفذت الكمية — غير متاح للإضافة للسلة</button>'
+        : '<button type="button" class="btn btn--cart-add btn--block" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر المجمّع</button>';
       root.innerHTML =
         '<div class="breadcrumbs"><div class="container"><nav aria-label="مسار التصفح"><ol>' +
           '<li><a href="index.html">الرئيسية</a></li>' +
@@ -286,22 +299,26 @@
           '<h1>' + escHtml(product.name) + '</h1>' +
           '<p>' + escHtml(shortDesc) + '</p>' +
           '<div class="page-hero-actions">' +
-            '<a class="btn btn--primary btn--lg" href="' + escHtml(quoteUrl) + '">اطلب عرض سعر لهذا المنتج <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
-            '<button type="button" class="btn btn--cart-add btn--lg" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر</button>' +
+            '<a class="btn btn--primary btn--lg" href="' + escHtml(quoteUrl) + '">' + (isSoldOut ? 'استفسر عن موعد التوفر أو بديل' : 'اطلب عرض سعر لهذا المنتج') + ' <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
+            cartBtnHero +
           '</div>' +
         '</div></section>' +
         '<section class="page-body"><div class="container page-layout"><article class="prose">' +
-          '<div class="category-product">' +
-            '<div class="category-product-media has-gallery">' + galleryHtml + '</div>' +
+          '<div class="category-product' + (isSoldOut ? ' is-sold-out' : '') + '">' +
+            '<div class="category-product-media has-gallery">' +
+              (isSoldOut ? '<span class="product-status-stack"><span class="p-badge p-badge--soldout">نفذت الكمية</span></span>' : '') +
+              galleryHtml +
+            '</div>' +
             '<div class="category-product-body">' +
+              soldOutBanner +
               skuHtml +
               '<h3>' + escHtml(product.name) + '</h3>' +
               '<p>' + escHtml(shortDesc) + '</p>' +
               specsHtml +
               '<div class="price-row">' + priceBoxHtml + '</div>' +
               '<div class="product-page-cta-stack">' +
-                '<a class="btn btn--primary btn--block" href="' + escHtml(quoteUrl) + '">اطلب عرض سعر <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
-                '<button type="button" class="btn btn--cart-add btn--block" data-add-cart="' + escHtml(product.id) + '" data-cart-name="' + escHtml(product.name) + '" data-cart-price="' + escHtml(product.price == null ? "" : product.price) + '" data-cart-currency="' + escHtml(product.priceCurrency || "EGP") + '" data-cart-image="' + escHtml(galleryList[0]) + '" data-cart-url="product.html?id=' + escHtml(encodeURIComponent(product.id)) + '">أضف لسلة عرض السعر المجمّع</button>' +
+                '<a class="btn btn--primary btn--block" href="' + escHtml(quoteUrl) + '">' + (isSoldOut ? 'استفسر عن موعد التوفر أو بديل مناسب' : 'اطلب عرض سعر') + ' <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg></a>' +
+                cartBtnBody +
                 datasheetBtn +
               '</div>' +
             '</div>' +
@@ -362,6 +379,6 @@
   </div>
 </div>
 <script src="js/config.js"></script>
-<script src="js/main.js?v=a6fd75ddca" defer></script>
+<script src="js/main.js?v=7a19134c4c" defer></script>
 </body>
 </html>

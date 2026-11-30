@@ -162,8 +162,16 @@
     return "assets/images/brand-mark.webp";
   }
 
+  function isProductSoldOut(product) {
+    const av = String((product && product.availability) || "").trim().toLowerCase();
+    return av === "out_of_stock" || av === "sold_out";
+  }
+
   function sortProductsForDisplay(list) {
     return list.slice().sort((a, b) => {
+      const aSold = isProductSoldOut(a) ? 1 : 0;
+      const bSold = isProductSoldOut(b) ? 1 : 0;
+      if (aSold !== bSold) return aSold - bSold;
       const aFeat = a.featured ? 1 : 0;
       const bFeat = b.featured ? 1 : 0;
       if (aFeat !== bFeat) return bFeat - aFeat;
@@ -232,6 +240,9 @@
 
   function renderStatusBadges(product) {
     if (!product) return "";
+    if (isProductSoldOut(product)) {
+      return `<div class="product-status-stack"><span class="p-badge p-badge--soldout">نفذت الكمية</span></div>`;
+    }
     const pills = [];
     const price = Number(product.price);
     const oldPrice = Number(product.oldPrice);
@@ -828,15 +839,25 @@
 
   function renderProductCard(product) {
     const category = categoryName(product.categoryId);
-    const waMessage = [
-      (cfg.whatsapp && cfg.whatsapp.productIntro) ||
-        "مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:",
-      "",
-      "المنتج: " + product.name,
-      "الفئة: " + category,
-      "",
-      "أرسلت من موقع Watch Point."
-    ].join("\n");
+    const soldOut = isProductSoldOut(product);
+    const waMessage = soldOut
+      ? [
+          "مرحبًا Watch Point، لاحظت أن هذا المنتج غير متوفر حاليًا (نفذت الكمية)، هل سيتوفر قريبًا أم يوجد بديل مناسب؟",
+          "",
+          "المنتج: " + product.name,
+          "الفئة: " + category,
+          "",
+          "أرسلت من موقع Watch Point."
+        ].join("\n")
+      : [
+          (cfg.whatsapp && cfg.whatsapp.productIntro) ||
+            "مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:",
+          "",
+          "المنتج: " + product.name,
+          "الفئة: " + category,
+          "",
+          "أرسلت من موقع Watch Point."
+        ].join("\n");
     const waUrl = buildWhatsAppUrl(waMessage);
     const cleanSlug = String(product.slug || product.id || "")
       .toLowerCase()
@@ -854,7 +875,7 @@
     const fallback = escapeHtml(productFallbackImage(product));
 
     return `
-      <article class="product-card product-card--luxury" data-product-id="${escapeHtml(product.id)}" data-url="${escapeHtml(detailsUrl)}">
+      <article class="product-card product-card--luxury${soldOut ? " is-sold-out" : ""}" data-product-id="${escapeHtml(product.id)}" data-url="${escapeHtml(detailsUrl)}" data-stock="${soldOut ? "sold_out" : "available"}">
         <div class="product-media-wrap">
           ${renderStatusBadges(product)}
           <div class="product-card-tools" aria-label="أدوات المنتج">
@@ -914,29 +935,40 @@
           <div class="product-foot">
             <div class="price-row">
               ${renderPriceBox(product.price, product.priceCurrency, false, product.oldPrice)}
+              ${soldOut ? `<span class="stock-inline-tag stock-inline-tag--soldout">نفذت الكمية</span>` : ""}
             </div>
             <div class="product-actions product-actions--dual">
-              <a class="btn btn--primary btn--card"
+              <a class="btn ${soldOut ? "btn--soldout-wa" : "btn--primary"} btn--card"
                 href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer"
                 data-wa-message="${escapeHtml(waMessage)}"
                 data-wa-placement="product_card" data-wa-item="${escapeHtml(product.name)}"
                 data-analytics="product_quote"
-                aria-label="اطلب عرض سعر ${escapeHtml(product.name)}">
+                aria-label="${soldOut ? "استفسر عن توفر أو بديل" : "اطلب عرض سعر"} ${escapeHtml(product.name)}">
                 <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
-                <span>واتساب</span>
+                <span>${soldOut ? "اسأل عن البديل" : "واتساب"}</span>
               </a>
-              <button type="button"
-                class="btn btn--cart-add btn--card btn--cart-icon"
-                data-add-cart="${escapeHtml(product.id)}"
-                data-cart-name="${escapeHtml(product.name)}"
-                data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
-                data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
-                data-cart-image="${escapeHtml(primaryImg)}"
-                data-cart-url="${escapeHtml(detailsUrl)}"
-                title="أضف لسلة عرض السعر المجمّع"
-                aria-label="أضف ${escapeHtml(product.name)} لسلة عرض السعر">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </button>
+              ${
+                soldOut
+                  ? `<button type="button"
+                      class="btn btn--cart-add btn--card btn--cart-icon is-disabled"
+                      disabled aria-disabled="true"
+                      title="غير متوفر حاليًا (نفذت الكمية)"
+                      aria-label="غير متوفر حاليًا">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>`
+                  : `<button type="button"
+                      class="btn btn--cart-add btn--card btn--cart-icon"
+                      data-add-cart="${escapeHtml(product.id)}"
+                      data-cart-name="${escapeHtml(product.name)}"
+                      data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
+                      data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
+                      data-cart-image="${escapeHtml(primaryImg)}"
+                      data-cart-url="${escapeHtml(detailsUrl)}"
+                      title="أضف لسلة عرض السعر المجمّع"
+                      aria-label="أضف ${escapeHtml(product.name)} لسلة عرض السعر">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/><path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.5h8.2a2 2 0 0 0 1.9-1.4L21 7H6.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>`
+              }
             </div>
           </div>
         </div>
@@ -2302,6 +2334,8 @@
       };
     }
 
+    state.catalog.products = (state.catalog.products || []).filter((p) => p && !p.hidden);
+
     renderTopTicker();
     applySectionVisibility();
     loadSavedToolsState();
@@ -3107,15 +3141,25 @@
     if (!product) return;
 
     const category = categoryName(product.categoryId);
-    const waMessage = [
-      (cfg.whatsapp && cfg.whatsapp.productIntro) ||
-        "مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:",
-      "",
-      "المنتج: " + product.name,
-      "الفئة: " + category,
-      "",
-      "أرسلت من موقع Watch Point."
-    ].join("\n");
+    const soldOut = isProductSoldOut(product);
+    const waMessage = soldOut
+      ? [
+          "مرحبًا Watch Point، لاحظت أن هذا المنتج غير متوفر حاليًا (نفذت الكمية)، هل سيتوفر قريبًا أم يوجد بديل مناسب؟",
+          "",
+          "المنتج: " + product.name,
+          "الفئة: " + category,
+          "",
+          "أرسلت من موقع Watch Point."
+        ].join("\n")
+      : [
+          (cfg.whatsapp && cfg.whatsapp.productIntro) ||
+            "مرحبًا Watch Point، أرغب في طلب عرض سعر لهذا المنتج:",
+          "",
+          "المنتج: " + product.name,
+          "الفئة: " + category,
+          "",
+          "أرسلت من موقع Watch Point."
+        ].join("\n");
     const waUrl = buildWhatsAppUrl(waMessage);
     const cleanSlug = String(product.slug || product.id || "")
       .toLowerCase()
@@ -3126,15 +3170,18 @@
 
     const qvImages = getProductImages(product);
     content.innerHTML = `
-      <div class="qv-grid">
+      <div class="qv-grid${soldOut ? " is-sold-out" : ""}">
         <div class="qv-media-box has-gallery">
           ${renderProductGalleryHtml(qvImages, product.imageAlt || product.name, productFallbackImage(product))}
         </div>
         <div class="qv-info">
-          <span class="qv-cat-badge">
-            <svg class="icon" style="width:14px;height:14px;" aria-hidden="true"><use href="#icon-shield"/></svg>
-            ${escapeHtml(category)}
-          </span>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center;">
+            <span class="qv-cat-badge">
+              <svg class="icon" style="width:14px;height:14px;" aria-hidden="true"><use href="#icon-shield"/></svg>
+              ${escapeHtml(category)}
+            </span>
+            ${soldOut ? `<span class="stock-status-pill stock-status-pill--soldout">⛔ غير متوفر حاليًا — نفذت الكمية</span>` : ""}
+          </div>
           <h2 class="qv-title" id="qv-title">${escapeHtml(product.name)}</h2>
           <p class="qv-desc">${escapeHtml(productShortDesc(product))}</p>
           ${
@@ -3159,17 +3206,21 @@
           <div class="qv-actions">
             <a class="btn btn--whatsapp" href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
-              اطلب عرض سعر عبر واتساب
+              ${soldOut ? "استفسر عن موعد التوفر أو بديل" : "اطلب عرض سعر عبر واتساب"}
             </a>
-            <button type="button" class="btn btn--cart-add"
-              data-add-cart="${escapeHtml(product.id)}"
-              data-cart-name="${escapeHtml(product.name)}"
-              data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
-              data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
-              data-cart-image="${escapeHtml(qvImages[0] || resolveImage(product.image))}"
-              data-cart-url="${escapeHtml(detailsUrl)}">
-              + أضف لسلة عرض السعر
-            </button>
+            ${
+              soldOut
+                ? `<button type="button" class="btn btn--cart-add is-disabled" disabled aria-disabled="true">⛔ نفذت الكمية — غير متاح للسلة</button>`
+                : `<button type="button" class="btn btn--cart-add"
+                    data-add-cart="${escapeHtml(product.id)}"
+                    data-cart-name="${escapeHtml(product.name)}"
+                    data-cart-price="${escapeHtml(product.price == null ? "" : product.price)}"
+                    data-cart-currency="${escapeHtml(product.priceCurrency || "EGP")}"
+                    data-cart-image="${escapeHtml(qvImages[0] || resolveImage(product.image))}"
+                    data-cart-url="${escapeHtml(detailsUrl)}">
+                    + أضف لسلة عرض السعر
+                  </button>`
+            }
             <a class="btn btn--outline" href="${escapeHtml(detailsUrl)}" data-qv-fullpage="${escapeHtml(detailsUrl)}" data-qv-pid="${escapeHtml(product.id)}">
               صفحة المنتج الكاملة ↗
             </a>
@@ -3584,10 +3635,11 @@
       const slotEl = grid.querySelector(`[data-promo-slot="${slotKey}"]`);
       if (!slotEl) return;
 
-      // Side slots (right & left): Sequentially showcase curated products across categories
-      if ((slotKey === "right" || slotKey === "left") && allProducts.length > 0) {
+      // Side slots (right & left): Sequentially showcase curated available products across categories
+      const availableShowcase = allProducts.filter((p) => p && !p.hidden && !isProductSoldOut(p));
+      if ((slotKey === "right" || slotKey === "left") && availableShowcase.length > 0) {
         slotEl.hidden = false;
-        const showcasePool = sortProductsForDisplay(allProducts).slice(0, 30);
+        const showcasePool = sortProductsForDisplay(availableShowcase).slice(0, 30);
         const offset = slotKey === "left" ? Math.max(1, Math.floor(showcasePool.length / 2)) : 0;
         const orderedProducts = showcasePool.map(
           (_, idx) => showcasePool[(idx + offset) % showcasePool.length]
@@ -4312,6 +4364,10 @@
         event.stopPropagation();
         const pid = addBtn.getAttribute("data-add-cart");
         const fromCat = (state.catalog.products || []).find((p) => p.id === pid);
+        if (addBtn.disabled || (fromCat && isProductSoldOut(fromCat))) {
+          showToast("عذرًا، هذا المنتج غير متوفر حاليًا (نفذت الكمية).");
+          return;
+        }
         const payload = {
           id: pid,
           name: addBtn.getAttribute("data-cart-name") || (fromCat && fromCat.name) || "",
@@ -4463,14 +4519,16 @@
           const hasPrice = Number.isFinite(price) && price > 0;
           const hasOld = hasPrice && Number.isFinite(oldPrice) && oldPrice > price;
           const sku = extractProductSku(p);
+          const soldOut = isProductSoldOut(p);
           return `
-            <a class="ls-item" href="${escapeHtml(productUrl(p))}" role="option">
+            <a class="ls-item${soldOut ? " ls-item--soldout" : ""}" href="${escapeHtml(productUrl(p))}" role="option">
               <img src="${escapeHtml(imgForSearch(p))}" alt="${escapeHtml(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${rootPrefix}assets/images/brand-mark.webp'">
               <span class="ls-info">
                 <span class="ls-title">${escapeHtml(p.name)}</span>
                 <span class="ls-meta">
                   ${catName ? `<span class="ls-cat">${escapeHtml(catName)}</span>` : ""}
                   ${sku ? `<span class="ls-sku">${escapeHtml(sku)}</span>` : ""}
+                  ${soldOut ? `<span class="ls-soldout">نفذت الكمية</span>` : ""}
                 </span>
               </span>
               <span class="ls-price${hasPrice ? "" : " ls-price--quote"}">
@@ -4667,6 +4725,7 @@
 
     const discounted = (state.catalog.products || [])
       .filter((p) => {
+        if (isProductSoldOut(p)) return false;
         const price = Number(p.price);
         const oldPrice = Number(p.oldPrice);
         return Number.isFinite(price) && price > 0 && Number.isFinite(oldPrice) && oldPrice > price;

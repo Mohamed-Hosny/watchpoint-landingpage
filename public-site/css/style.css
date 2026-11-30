@@ -9405,6 +9405,108 @@ input[type="search"]::-webkit-search-results-decoration {
 .p-badge--new { background: #16a34a; color: #fff; }
 .p-badge--hot { background: #ea580c; color: #fff; }
 .p-badge--offer { background: #1d4ed8; color: #fff; }
+.p-badge--soldout {
+  background: linear-gradient(135deg, #991b1b, #dc2626);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 12px rgba(153, 27, 27, 0.32);
+}
+
+/* ---------- Sold Out visual treatment across cards, details, search ---------- */
+.product-card.is-sold-out .product-media img,
+.fp-card.is-sold-out .fp-card-media img,
+.category-product.is-sold-out .category-product-media > img,
+.category-product.is-sold-out .pg-main-img {
+  opacity: 0.72;
+  filter: grayscale(24%);
+}
+
+.product-card.is-sold-out,
+.fp-card.is-sold-out {
+  border-color: rgba(220, 38, 38, 0.22);
+}
+
+.stock-inline-tag--soldout,
+.fp-card-stock-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  white-space: nowrap;
+}
+
+.stock-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.stock-status-pill--soldout {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1.5px solid #fca5a5;
+}
+
+.hero-meta-soldout {
+  background: rgba(220, 38, 38, 0.22) !important;
+  color: #fecaca !important;
+  border: 1px solid rgba(248, 113, 113, 0.5);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.btn--soldout-wa {
+  background: #475569;
+  border-color: #475569;
+  color: #fff;
+}
+.btn--soldout-wa:hover {
+  background: #334155;
+  border-color: #334155;
+  color: #fff;
+}
+
+.btn--cart-add.is-disabled,
+.btn--cart-add:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+  background: #e2e8f0;
+  color: #64748b;
+  border-color: #cbd5e1;
+}
+
+.ls-soldout {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.ls-item--soldout img {
+  opacity: 0.68;
+  filter: grayscale(25%);
+}
+
+.category-product-media {
+  position: relative;
+}
 
 .product-sku-pill {
   display: inline-flex;
