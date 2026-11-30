@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-29T21:34:14.985Z
+   آخر تحديث: 2026-11-30T08:49:27.247Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -615,25 +615,27 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-mw6vy71w-a67d0c",
     "slug": "4-button-metal-villa-door-station",
+    "categoryId": "intercom-audio",
+    "mainCategoryId": "intercom",
+    "brandId": "brand-mw43andh-49dc5b",
     "name": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
     "shortName": "4 Button Metal Villa Door Station",
-    "mainCategoryId": "intercom",
-    "categoryId": "intercom-audio",
-    "brandId": "brand-mw43andh-49dc5b",
-    "price": 4500,
-    "priceCurrency": "EGP",
-    "availability": "in_stock",
-    "image": "assets/images/uploads/1794085105459-7fef302e.jpg",
-    "imageAlt": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
     "description": "SIP / H.264",
-    "featured": false,
+    "image": "assets/images/uploads/1794085105459-7fef302e.jpg",
+    "images": [
+      "assets/images/uploads/1794085105459-7fef302e.jpg"
+    ],
+    "imageAlt": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
     "specs": [
       "SIP / H.264"
     ],
-    "keywords": [],
-    "images": [
-      "assets/images/uploads/1794085105459-7fef302e.jpg"
-    ]
+    "price": 4700,
+    "oldPrice": 4980,
+    "priceCurrency": "EGP",
+    "availability": "in_stock",
+    "featured": false,
+    "demo": false,
+    "keywords": []
   },
   {
     "id": "prod-mw6vv1gy-60fa6f",
