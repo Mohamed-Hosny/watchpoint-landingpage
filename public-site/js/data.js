@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-30T09:50:20.149Z
+   آخر تحديث: 2026-11-30T15:58:13.483Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -526,7 +526,7 @@ window.WP_CATEGORIES = [
     "slug": "general-electronics",
     "icon": "tools",
     "image": "assets/images/uploads/1793917767452-a8723797.webp",
-    "description": "أنظمة الدش والستالايت وإكسسوارات وملحقات عامة.",
+    "description": "كل ما يحتاجه البيت والمكتب والشخص: كاميرات ويب وملحقات كمبيوتر، مشتركات حماية، رسيفرات ودش، وكابلات وإكسسوارات عامة.",
     "keywords": [
       "الكترونيات",
       "باور سبلاي",
@@ -537,13 +537,23 @@ window.WP_CATEGORIES = [
     ],
     "subcategories": [
       {
+        "id": "gen-pc-webcams",
+        "name": "كاميرات ويب وملحقات كمبيوتر",
+        "icon": "monitor"
+      },
+      {
+        "id": "gen-surge-sockets",
+        "name": "مشتركات حماية ومخارج كهرباء",
+        "icon": "zap"
+      },
+      {
         "id": "gen-satellite",
-        "name": "أنظمة الدش والستالايت",
+        "name": "رسيفرات وأنظمة الدش والستالايت",
         "icon": "radio"
       },
       {
         "id": "gen-accessories",
-        "name": "إكسسوارات ومتفرقات",
+        "name": "كابلات HDMI وإكسسوارات عامة",
         "icon": "box"
       }
     ],
@@ -576,12 +586,38 @@ window.WP_CATEGORIES = [
   },
   {
     "id": "cat-electronics-parts",
-    "subcategories": [],
-    "name": "قطع غيار اليكترونيات",
+    "subcategories": [
+      {
+        "id": "parts-sockets-connectors",
+        "name": "سوكيتات شحن Type-C وموصلات",
+        "icon": "plug"
+      },
+      {
+        "id": "parts-batteries-chargers",
+        "name": "بطاريات وشواحن وملحقاتها",
+        "icon": "battery"
+      },
+      {
+        "id": "parts-power-supplies",
+        "name": "باور سبلاي وأدابتر ومحولات",
+        "icon": "zap"
+      },
+      {
+        "id": "parts-adhesives-tools",
+        "name": "أمير وسوبر جلو وعدة صيانة ولحام",
+        "icon": "tools"
+      },
+      {
+        "id": "parts-components",
+        "name": "مفاتيح وريلاي وفيوزات وقطع إلكترونية",
+        "icon": "cpu"
+      }
+    ],
+    "name": "قطع غيار إلكترونيات",
     "plural": "اليكترونيات",
     "slug": "electronics-parts",
     "image": "assets/images/uploads/1793918134988-61610d10.jpg",
-    "description": "جميع مستلزمات وقطع غيار الاليكترونيات اللي تحتاجها في يومك",
+    "description": "كل ما يحتاجه البيت والفني من قطع غيار إلكترونية: سوكيتات شحن Type-C وموصلات، بطاريات وشواحن، باور سبلاي وأدابتر، أمير وسوبر جلو وعدة صيانة ولحام.",
     "keywords": [
       "قطع غيار اليكترونيات"
     ],
@@ -607,7 +643,8 @@ window.WP_CATEGORIES = [
           "a": "يمكنك طلب عرض سعر مباشرة عبر واتساب أو نموذج التواصل في الموقع، وسيقوم فريقنا بمراجعة طلبك وتقديم السعر المناسب."
         }
       ]
-    }
+    },
+    "shortName": "قطع غيار إلكترونيات"
   }
 ];
 
@@ -12536,7 +12573,7 @@ window.WP_PRODUCTS = [
     "name": "DS-U18",
     "shortName": "كاميرا ويب احترافية بدقة 4K USB — 4K USB Webcam",
     "mainCategoryId": "general-electronics",
-    "categoryId": "gen-accessories",
+    "categoryId": "gen-pc-webcams",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 1495,
     "priceCurrency": "EGP",
@@ -14222,8 +14259,8 @@ window.WP_PRODUCTS = [
     "slug": "hikvision-ac-power-cable-1-5m-5315",
     "name": "Hikvision AC Power Cable 1.5m",
     "shortName": "كابل كاميرات مراقبة معتمد — CCTV Coaxial & Power Cable",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-cables",
+    "mainCategoryId": "general-electronics",
+    "categoryId": "gen-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 165,
     "priceCurrency": "EGP",
@@ -15050,8 +15087,8 @@ window.WP_PRODUCTS = [
     "slug": "cable-hdmi-4k-10m-5186",
     "name": "Cable HDMI 4K 10M",
     "shortName": "كابل كاميرات مراقبة معتمد — CCTV Coaxial & Power Cable",
-    "mainCategoryId": "cctv",
-    "categoryId": "cctv-cables",
+    "mainCategoryId": "general-electronics",
+    "categoryId": "gen-accessories",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 385,
     "priceCurrency": "EGP",
@@ -17574,8 +17611,8 @@ window.WP_PRODUCTS = [
     "slug": "extender-lan-to-usb-4499",
     "name": "Extender Lan To Usb",
     "shortName": "ممدد إشارة وطاقة PoE للكاميرات والشبكات — Extender Lan To Usb",
-    "mainCategoryId": "networks",
-    "categoryId": "net-adapters",
+    "mainCategoryId": "general-electronics",
+    "categoryId": "gen-pc-webcams",
     "brandId": "brand-mw43andh-49dc5b",
     "price": 330,
     "priceCurrency": "EGP",
@@ -40762,8 +40799,8 @@ window.WP_PRODUCTS = [
   {
     "id": "prod-toh-e2748e",
     "slug": "kvm-60m-60m-kvm-extender-hd",
-    "categoryId": "net-adapters",
-    "mainCategoryId": "networks",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
     "brandId": "",
     "name": "60M KVM Extender مطول اتش دي اكستاندر HD",
     "shortName": "اشتري 60M KVM Extender مطول اتش دي اكستاندر HD (موديل KVM 60M) من Watch Point بضمان وتركيب احترافي",
@@ -56643,6 +56680,12033 @@ window.WP_PRODUCTS = [
     "description": "Smart Lock OutdoorTuya Smart Lock with Remote Control IC Card Digital Key-pad Electronic Biometric Security Lock For Gate Door Smart Electric TTlock External installation iron door Cowhead Fingerprint password lock Keyless Entry lock",
     "specs": [
       "الماركة: Cordless"
+    ]
+  },
+  {
+    "id": "prod-sml-36df6e",
+    "name": "APC Schneider PME1WU2B-GR Essential SurgeArrest 1 Outlet Wall Surge Protector with 2 USB Ports",
+    "shortName": "APC Schneider PME1WU2B-GR Essential SurgeArrest 1 Outl…",
+    "slug": "sml-apc-essential-surgearrest-1-outlet-2-usb-ports",
+    "sku": "PME1WU2B-GR",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/APC%2520Schneider%2520PME1WU2B-GR%2520Essential%2520SurgeArrest%25201%2520Outlet%2520Wall%2520Surge%2520Protector%2520with%25202%2520USB%2520Ports-01M11WX95QWCNEDTE0TMMHX4BN-01M1587H8HM2M9RJM8ZBCX14QC.webp",
+    "images": [
+      "https://media.sama-link.com/APC%2520Schneider%2520PME1WU2B-GR%2520Essential%2520SurgeArrest%25201%2520Outlet%2520Wall%2520Surge%2520Protector%2520with%25202%2520USB%2520Ports-01M11WX95QWCNEDTE0TMMHX4BN-01M1587H8HM2M9RJM8ZBCX14QC.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-1-outlet-2-usb-pme1wu2b-gr-02-01KZE4X7BPWEBX7NK7B8KNZB53-01M1587HZ3VVEXVJ6BZRVF0YMN.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-1-outlet-2-usb-pme1wu2b-gr-03-01KZE4X7MEX2WX0DE3GECWHE01-01M1587HE6MT6CTJFMJY8CT293.webp"
+    ],
+    "imageAlt": "APC Schneider PME1WU2B-GR Essential SurgeArrest 1 Outlet Wall Surge Protector with 2 USB Ports",
+    "description": "APC Schneider PME1WU2B-GR Essential SurgeArrest 1 Outlet Wall Surge Protector with 2 USB Ports - Overview Schneider Electric publishes this reference as an Essential SurgeArrest with one outlet and two USB ports in black for 230 volt German sockets. It is a wall-plug device rather than a strip: the body is only 93.2 by 63.1 by 40 millimet",
+    "specs": [
+      "It is a wall-plug device rather than a strip: the body is only 93",
+      "2 by 63",
+      "1 by 40 millimet"
+    ]
+  },
+  {
+    "id": "prod-sml-aa1b2f",
+    "name": "APC Schneider PME1WB-GR Essential SurgeArrest 1 Outlet Wall Mount Surge Protector 230V",
+    "shortName": "APC Schneider PME1WB-GR Essential SurgeArrest 1 Outlet…",
+    "slug": "sml-apc-essential-surgearrest-1-outlet-black-230v-germany",
+    "sku": "PME1WB-GR",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 805,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/APC%2520Schneider%2520PME1WB-GR%2520Essential%2520SurgeArrest%25201%2520Outlet%2520Wall%2520Mount%2520Surge%2520Protector%2520230V-01M11WTCHWWMDFBE488GBJYKDN-01M1587HHQ7T01DC7GBS3GM3KF.webp",
+    "images": [
+      "https://media.sama-link.com/APC%2520Schneider%2520PME1WB-GR%2520Essential%2520SurgeArrest%25201%2520Outlet%2520Wall%2520Mount%2520Surge%2520Protector%2520230V-01M11WTCHWWMDFBE488GBJYKDN-01M1587HHQ7T01DC7GBS3GM3KF.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-1-outlet-black-230v-pme1wb-gr-02-01KZB18W9RWDXNXC6D1HC10244-01M1587HF1TWKF7RACRAXDWR02.webp",
+      "https://media.sama-link.com/PME1WB-GR__3-01KZBSM8HGTE0ERBN5JWABTB3V-01M1587HHB338F7EBBHFY5JS84.webp"
+    ],
+    "imageAlt": "APC Schneider PME1WB-GR Essential SurgeArrest 1 Outlet Wall Mount Surge Protector 230V",
+    "description": "APC Schneider PME1WB-GR Essential SurgeArrest 1 Outlet Wall Mount Surge Protector 230V - Overview The PME1WB-GR is the single-outlet member of APC's Essential SurgeArrest range for the German Schuko market. It plugs straight into a wall socket with no trailing cable and presents one Schuko CEE 7 outlet, accepting 220, 230 or 240 V through",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-6a3034",
+    "name": "APC Schneider PME5B-GR Essential SurgeArrest 5 Outlet Surge Protector Power Strip",
+    "shortName": "APC Schneider PME5B-GR Essential SurgeArrest 5 Outlet …",
+    "slug": "sml-apc-essential-surge-arrest-5-outlet-black-230-v-germany-model-pme5b-gr",
+    "sku": "PME5B-GR",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1121,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/PME5B-GR-70x30-01M0K85B0XAFA5B4CNX61B835B-01M1587J8NNA75HWKNRQBJB1D8.webp",
+    "images": [
+      "https://media.sama-link.com/PME5B-GR-70x30-01M0K85B0XAFA5B4CNX61B835B-01M1587J8NNA75HWKNRQBJB1D8.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-5-outlet-black-230v-pme5b-gr-02-01KZE4XBS7ZV9YAQAADP0GGH41-01M1587JD5VPK3QDPDHTBXF338.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-5-outlet-black-230v-pme5b-gr-03-01KZE4XC121VEN8DB03ABQTAB6-01M1587JA0VG7Q4913BEAB1VKQ.webp"
+    ],
+    "imageAlt": "APC Schneider PME5B-GR Essential SurgeArrest 5 Outlet Surge Protector Power Strip",
+    "description": "APC Schneider PME5B-GR Essential SurgeArrest 5 Outlet Surge Protector Power Strip - Overview Schneider Electric places the PME5B-GR in the SurgeArrest Essential family, which the manufacturer describes as the primary level of surge protection that should be present on any computer or household electronics. It presents five surge-protected",
+    "specs": [
+      "It presents five surge-protected"
+    ]
+  },
+  {
+    "id": "prod-sml-66cffb",
+    "name": "APC Schneider PME5U2B-GR Essential SurgeArrest 5 Outlet Surge Protector with 2 USB Ports",
+    "shortName": "APC Schneider PME5U2B-GR Essential SurgeArrest 5 Outle…",
+    "slug": "sml-apc-essential-surgearrest-5-outlet-2-usb-ports-black-230v-germany",
+    "sku": "PME5U2B-GR",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1323,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/PME5U2B-GR-70x30-01M0K85CBSA3HAS4W6DRGY7NZZ-01M1587JQC8S140DAZMF2K0GQE.webp",
+    "images": [
+      "https://media.sama-link.com/PME5U2B-GR-70x30-01M0K85CBSA3HAS4W6DRGY7NZZ-01M1587JQC8S140DAZMF2K0GQE.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-5-outlet-2-usb-pme5u2b-gr-02-01KZE4XE18J0NQS03AKMKVNJF0-01M1587JT67NJQHHP03TNB61BW.webp",
+      "https://media.sama-link.com/apc-schneider-apc-essential-surgearrest-5-outlet-black-230v-pme5b-gr-02-01KZE4XBS7ZV9YAQAADP0GGH41-01M1587JD5VPK3QDPDHTBXF338.webp"
+    ],
+    "imageAlt": "APC Schneider PME5U2B-GR Essential SurgeArrest 5 Outlet Surge Protector with 2 USB Ports",
+    "description": "APC Schneider PME5U2B-GR Essential SurgeArrest 5 Outlet Surge Protector with 2 USB Ports - Overview The PME5U2B-GR is the USB-equipped member of the Essential SurgeArrest -GR family. It keeps the five Schuko CEE 7 outlets and the 1.5 metre cord with a Schuko CEE 7/7P plug of the plain PME5B-GR, and adds two USB charging ports. The APC use",
+    "specs": [
+      "It keeps the five Schuko CEE 7 outlets and the 1",
+      "5 metre cord with a Schuko CEE 7/7P plug of the plain PME5B-GR, and adds two USB charging ports",
+      "The APC use"
+    ]
+  },
+  {
+    "id": "prod-sml-57998f",
+    "name": "Legrand 572118 Arteor German Standard Socket Outlet 16 A 2P+E Shuttered 2 Modules White",
+    "shortName": "Legrand 572118 Arteor German Standard Socket Outlet 16…",
+    "slug": "sml-arteor-german-socket-16a-2p-e-shuttered-2-modules-white",
+    "sku": "572118",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 316,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572118-01-01M0MR7KGHDX9RMNN3BKWR8QCD-01M1587KDEN25K1FYA2XSXGHD5.webp",
+    "images": [
+      "https://media.sama-link.com/572118-01-01M0MR7KGHDX9RMNN3BKWR8QCD-01M1587KDEN25K1FYA2XSXGHD5.webp"
+    ],
+    "imageAlt": "Legrand 572118 Arteor German Standard Socket Outlet 16 A 2P+E Shuttered 2 Modules White",
+    "description": "Legrand 572118 Arteor German Standard Socket Outlet - Overview The Legrand 572118 is an Arteor socket outlet built to the German standard, using CEE 7/3 type F protective contacts and occupying two modules in an Arteor support frame. Legrand rates it at 16 A and 250 V on a 50 to 60 Hz supply, with a single outlet per mechanism and one pha",
+    "specs": [
+      "Legrand rates it at 16 A and 250 V on a 50 to 60 Hz supply, with a single outlet per mechanism and one pha"
+    ]
+  },
+  {
+    "id": "prod-sml-8df27d",
+    "name": "D-Link NTC-001 Modular Plug Crimper for RJ-45 RJ-12 RJ-11",
+    "shortName": "D-Link NTC-001 Modular Plug Crimper for RJ-45 RJ-12 RJ…",
+    "slug": "sml-d-link-modular-plug-crimper",
+    "sku": "NTC-001",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 615,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ntc-001-01-01M0MR82EGC2JC2N4M0C9VEGVZ-01M1587WGW3D76PWGZNHWRBB7T.webp",
+    "images": [
+      "https://media.sama-link.com/ntc-001-01-01M0MR82EGC2JC2N4M0C9VEGVZ-01M1587WGW3D76PWGZNHWRBB7T.webp"
+    ],
+    "imageAlt": "D-Link NTC-001 Modular Plug Crimper for RJ-45 RJ-12 RJ-11",
+    "description": "D-Link NTC-001 Modular Plug Crimper for RJ-45 RJ-12 RJ-11 - Overview The NTC-001 is D-Link's structured cabling hand crimper. D-Link describes it as a handy, easy to use device for crimping RJ-45, RJ-12 and RJ-11 connectors during the installation of a cabling system, and states that it does not damage the shelled wire while working conve",
+    "specs": [
+      "D-Link NTC-001 Modular Plug Crimper for RJ-45 RJ-12 RJ-11 - Overview The NTC-001 is D-Link's structured cabling hand crimper"
+    ]
+  },
+  {
+    "id": "prod-sml-3b5fdb",
+    "name": "D-Link NTP-001 Punch Down Tool",
+    "shortName": "D-Link NTP-001 Punch Down Tool",
+    "slug": "sml-d-link-ntp-001-punch-down-tool",
+    "sku": "(NTP-001)",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 546,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/(ntp-001)-01-01M0MR83BZSPT8PKXJFSS1P1SZ-01M1587WNJWHQGEPDY1PA2ZY38.webp",
+    "images": [
+      "https://media.sama-link.com/(ntp-001)-01-01M0MR83BZSPT8PKXJFSS1P1SZ-01M1587WNJWHQGEPDY1PA2ZY38.webp",
+      "https://media.sama-link.com/(ntp-001)-02-01M0MR831QNW4SZZ3B6G5RGBJM-01M1587WRDYWGTH1RK33APAQJC.webp",
+      "https://media.sama-link.com/(ntp-001)-03-01M0MR82QXHHXMKBGEXYT25CW2-01M1587WSKP5CVEVQHQ9VCRCK5.webp"
+    ],
+    "imageAlt": "D-Link NTP-001 Punch Down Tool",
+    "description": "D-Link NTP-001 Punch Down Tool - Overview D-Link calls the punch down tool one of the most important tools a data and voice installer carries, and the NTP-001 is its own version. The body is a 7.3 inch steel construction weighing 130 gms, shaped so that it is comfortable to hold and less likely to slip during a termination. D-Link states ",
+    "specs": [
+      "The body is a 7",
+      "3 inch steel construction weighing 130 gms, shaped so that it is comfortable to hold and less likely to slip during a termination",
+      "D-Link states"
+    ]
+  },
+  {
+    "id": "prod-sml-99bb16",
+    "name": "Legrand 054010 Pop-Up Floor Box 3 Modules To Be Equipped Matt Aluminium",
+    "shortName": "Legrand 054010 Pop-Up Floor Box 3 Modules To Be Equipp…",
+    "slug": "sml-legrand-pop-up-3-modules-to-be-equipped-matt-aluminium-finish",
+    "sku": "54010",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1409,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54010-01-01M0MR8E8X06VT9T7FG9YFYV6M-01M1588HKT8F8E7NNJT6TS4W5J.webp",
+    "images": [
+      "https://media.sama-link.com/54010-01-01M0MR8E8X06VT9T7FG9YFYV6M-01M1588HKT8F8E7NNJT6TS4W5J.webp"
+    ],
+    "imageAlt": "Legrand 054010 Pop-Up Floor Box 3 Modules To Be Equipped Matt Aluminium",
+    "description": "Legrand 054010 Pop-Up Floor Box 3 Modules - Overview The Legrand 054010 is a built-in pop-up connection box with a single compartment that takes three modules. Closed, it presents a square matt aluminium lid measuring 120 by 120 mm with only 5 mm standing proud of the finished floor or desk, so it can be walked over or worked around witho",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-21c246",
+    "name": "NETSYS NS-506PDU06 19-inch 1U Rack-Mount PDU Power Strip 6 Outlets",
+    "shortName": "NETSYS NS-506PDU06 19-inch 1U Rack-Mount PDU Power Str…",
+    "slug": "sml-pdu-rackmount-power-strip-6-output",
+    "sku": "NS-506PDU06",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 747,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ns-506pdu06-1-01M2283M4VZ7XJD818PDNP5XV7.webp",
+    "images": [
+      "https://media.sama-link.com/ns-506pdu06-1-01M2283M4VZ7XJD818PDNP5XV7.webp"
+    ],
+    "imageAlt": "NETSYS NS-506PDU06 19-inch 1U Rack-Mount PDU Power Strip 6 Outlets",
+    "description": "NETSYS NS-506PDU06 19-inch 1U Rack-Mount PDU Power Strip 6 Outlets - Overview The NETSYS NS-506PDU06 is a horizontal 19-inch power distribution unit that occupies a single rack unit and consolidates 6 outlets behind one illuminated two-pole safety switch. The body is aluminium with frontal mounting brackets, and the outlets are set at a 3",
+    "specs": [
+      "The body is aluminium with frontal mounting brackets, and the outlets are set at a 3"
+    ]
+  },
+  {
+    "id": "prod-sml-6b2892",
+    "name": "NETSYS NS-506PDU08 19-inch 1U Rack-Mount PDU Power Strip 8 Outlets",
+    "shortName": "NETSYS NS-506PDU08 19-inch 1U Rack-Mount PDU Power Str…",
+    "slug": "sml-pdu-rackmount-power-strip-8-output",
+    "sku": "NS-506PDU08",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 920,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ns-506pdu08-1-01M2283MAH3G59MKHH8VJK3BZQ.webp",
+    "images": [
+      "https://media.sama-link.com/ns-506pdu08-1-01M2283MAH3G59MKHH8VJK3BZQ.webp"
+    ],
+    "imageAlt": "NETSYS NS-506PDU08 19-inch 1U Rack-Mount PDU Power Strip 8 Outlets",
+    "description": "NETSYS NS-506PDU08 19-inch 1U Rack-Mount PDU Power Strip 8 Outlets - Overview The NETSYS NS-506PDU08 is a horizontal 19-inch power distribution unit that occupies a single rack unit and consolidates 8 outlets behind one illuminated two-pole safety switch. The body is aluminium with frontal mounting brackets, and the outlets are set at a 3",
+    "specs": [
+      "The body is aluminium with frontal mounting brackets, and the outlets are set at a 3"
+    ]
+  },
+  {
+    "id": "prod-sml-d98b45",
+    "name": "NETSYS NS-504PDU09 9-Outlet 1U 19-inch Rackmount PDU Power Strip",
+    "shortName": "NETSYS NS-504PDU09 9-Outlet 1U 19-inch Rackmount PDU P…",
+    "slug": "sml-pdu-rackmount-power-strip-9-output",
+    "sku": "NS-504PDU09",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1081,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ns-504pdu09-1-01M2283MH7VJ99184EGC4TN2RY.webp",
+    "images": [
+      "https://media.sama-link.com/ns-504pdu09-1-01M2283MH7VJ99184EGC4TN2RY.webp"
+    ],
+    "imageAlt": "NETSYS NS-504PDU09 9-Outlet 1U 19-inch Rackmount PDU Power Strip",
+    "description": "NETSYS NS-504PDU09 9-Outlet 1U 19-inch Rackmount PDU Power Strip - Overview The NS-504PDU09 is a horizontal 1U power distribution unit for a 19-inch rack. It carries nine angled EU CEE 7/3 (Type F) outlets across the front face and feeds them from a built-in 2 m H05VV-F 3G 1.5 mm² cord fitted with an EU CEE 7/7 (Type E/F) plug, so the who",
+    "specs": [
+      "It carries nine angled EU CEE 7/3 (Type F) outlets across the front face and feeds them from a built-in 2 m H05VV-F 3G 1",
+      "5 mm² cord fitted with an EU CEE 7/7 (Type E/F) plug, so the who"
+    ]
+  },
+  {
+    "id": "prod-sml-d92a18",
+    "name": "Tenda U11 AX900 Dual-Band Wi-Fi 6 Wireless USB Adapter",
+    "shortName": "Tenda U11 AX900 Dual-Band Wi-Fi 6 Wireless USB Adapter",
+    "slug": "sml-tenda-u11-ax900-wi-fi-6-wireless-usb-adapter",
+    "sku": "U11",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 679,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/U11-70x30-01M0K8D4BPNBKPFK5TWD047NS7-01M1589TQQFK32B2HCJWD5G04Q.webp",
+    "images": [
+      "https://media.sama-link.com/U11-70x30-01M0K8D4BPNBKPFK5TWD047NS7-01M1589TQQFK32B2HCJWD5G04Q.webp",
+      "https://media.sama-link.com/u11-02-01M0MTEBSVQJ4T31KQM6N41113-01M1589TRKVDK6A37GVR4MBTJK.webp",
+      "https://media.sama-link.com/u11-03-01M0MTEBHJ001Z4GJKXGBSP5VE-01M1589V0A4T58KHYPH9X4RV0N.webp",
+      "https://media.sama-link.com/tenda-u11-ax900-dual-band-wi-fi-6-u11-04-01KZCHHCAGSEZ61D906EHKCTSP-01M1589V27A770P34SPHPT3710.webp"
+    ],
+    "imageAlt": "Tenda U11 AX900 Dual-Band Wi-Fi 6 Wireless USB Adapter",
+    "description": "Tenda U11 AX900 Dual-Band Wi-Fi 6 Wireless USB Adapter - Overview The U11 adds Wi-Fi 6 to any desktop or laptop through a single USB port. It is a dual-band AX900 adapter rated at up to 600 Mbps on the 5 GHz band and up to 286 Mbps on 2.4 GHz, and it stays backward compatible with 802.11b, g, n and ac networks, so it works on an old route",
+    "specs": [
+      "It is a dual-band AX900 adapter rated at up to 600 Mbps on the 5 GHz band and up to 286 Mbps on 2",
+      "4 GHz, and it stays backward compatible with 802",
+      "11b, g, n and ac networks, so it works on an old route"
+    ]
+  },
+  {
+    "id": "prod-sml-072bd4",
+    "name": "Tenda W311MI AX300 Wi-Fi 6 Wireless Nano USB Adapter",
+    "shortName": "Tenda W311MI AX300 Wi-Fi 6 Wireless Nano USB Adapter",
+    "slug": "sml-tenda-w311mi-ax300-wi-fi-6-wireless-nano-usb-adapter",
+    "sku": "W311MI",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 362,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/tenda-w311mi-ax300-wi-fi-6-wireless-nano-w311mi-01-01KZEEK2915C72F2PF0GNK86N9-01M1589WPT4FDA8402BES6H8TM.webp",
+    "images": [
+      "https://media.sama-link.com/tenda-w311mi-ax300-wi-fi-6-wireless-nano-w311mi-01-01KZEEK2915C72F2PF0GNK86N9-01M1589WPT4FDA8402BES6H8TM.webp",
+      "https://media.sama-link.com/tenda-w311mi-ax300-wi-fi-6-wireless-nano-w311mi-02-01KZEEK2MFNG2BXCZVTKCAQCC5-01M1589WWZRHNN9FVHZXTVQTNE.webp",
+      "https://media.sama-link.com/tenda-w311mi-ax300-wi-fi-6-wireless-nano-w311mi-03-01KZEEK2Y4ZM3E0NYHZ29FGFTG-01M1589X1KZGZYXPKPM5XEC86S.webp"
+    ],
+    "imageAlt": "Tenda W311MI AX300 Wi-Fi 6 Wireless Nano USB Adapter",
+    "description": "Tenda W311MI AX300 Wi-Fi 6 Wireless Nano USB Adapter - Overview The W311MI is a nano-sized Wi-Fi 6 USB adapter that adds 802.11ax connectivity to a desktop or laptop that has none. It works on the 2.4 GHz band at up to 286 Mbps and measures just 21 by 15 by 7.7 millimetres, so it sits flush in a USB socket without blocking the ports next ",
+    "specs": [
+      "Tenda W311MI AX300 Wi-Fi 6 Wireless Nano USB Adapter - Overview The W311MI is a nano-sized Wi-Fi 6 USB adapter that adds 802",
+      "11ax connectivity to a desktop or laptop that has none",
+      "It works on the 2",
+      "4 GHz band at up to 286 Mbps and measures just 21 by 15 by 7"
+    ]
+  },
+  {
+    "id": "prod-sml-fda308",
+    "name": "TP-Link TL-WN725N 150Mbps Wireless N Nano USB Adapter",
+    "shortName": "TP-Link TL-WN725N 150Mbps Wireless N Nano USB Adapter",
+    "slug": "sml-tp-link-150mbps-wireless-n-nano-usb-adapter-tl-wn725n",
+    "sku": "TL-WN725N",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 357,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20TL-WN725N%20150Mbps%20Wireless%20N%20Nano%20USB%20Adapter-01M3PHG42215PFZ2HJY7DEDB1K.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20TL-WN725N%20150Mbps%20Wireless%20N%20Nano%20USB%20Adapter-01M3PHG42215PFZ2HJY7DEDB1K.webp",
+      "https://media.sama-link.com/02-TP-Link%20TL-WN725N%20150Mbps%20Wireless%20N%20Nano%20USB%20Adapter-01M3PHG8QV6WY6EMDWT2M6C9K7.webp",
+      "https://media.sama-link.com/03-TP-Link%20TL-WN725N%20150Mbps%20Wireless%20N%20Nano%20USB%20Adapter-01M3PHGBDJXS4KE40D0CN3FNZ2.webp",
+      "https://media.sama-link.com/04-TP-Link%20TL-WN725N%20150Mbps%20Wireless%20N%20Nano%20USB%20Adapter-01M3PHGE3W83WHYZ57QDZ7YTC1.webp"
+    ],
+    "imageAlt": "TP-Link TL-WN725N 150Mbps Wireless N Nano USB Adapter",
+    "description": "TP-Link TL-WN725N 150Mbps Wireless N Nano USB Adapter - Overview The TL-WN725N is a nano-format USB adapter that gives a desktop or laptop 2.4 GHz wireless connectivity without anything protruding from the port. The body measures just 18.6 x 15 x 7.1 mm and weighs 2.1 grams without packaging, so it can be left permanently in a laptop whil",
+    "specs": [
+      "4 GHz wireless connectivity without anything protruding from the port",
+      "The body measures just 18",
+      "6 x 15 x 7",
+      "1 mm and weighs 2"
+    ]
+  },
+  {
+    "id": "prod-sml-5ef486",
+    "name": "TP-Link TL-WN823N 300Mbps Mini Wireless N USB Adapter",
+    "shortName": "TP-Link TL-WN823N 300Mbps Mini Wireless N USB Adapter",
+    "slug": "sml-tl-wn823n-300mbps-mini-wireless-n-usb-adapter",
+    "sku": "TL-WN823N",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 518,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20TL-WN823N%20300Mbps%20Mini%20Wireless%20N%20USB%20Adapter-01M3PJKPFNJKK16XZHRANBCTNY.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20TL-WN823N%20300Mbps%20Mini%20Wireless%20N%20USB%20Adapter-01M3PJKPFNJKK16XZHRANBCTNY.webp",
+      "https://media.sama-link.com/02-TP-Link%20TL-WN823N%20300Mbps%20Mini%20Wireless%20N%20USB%20Adapter-01M3PJKRTH50SN0378HHK4RYRP.webp",
+      "https://media.sama-link.com/03-TP-Link%20TL-WN823N%20300Mbps%20Mini%20Wireless%20N%20USB%20Adapter-01M3PJKVQB5JMZ93W5AGPYCG11.webp"
+    ],
+    "imageAlt": "TP-Link TL-WN823N 300Mbps Mini Wireless N USB Adapter",
+    "description": "TP-Link TL-WN823N 300Mbps Mini Wireless N USB Adapter - Overview The TL-WN823N brings 300 Mbps wireless connectivity to a desktop or laptop from a body only 36.6 mm long. It supports IEEE 802.11b, 802.11g and 802.11n across 2.400 to 2.4835 GHz, reaching up to 300 Mbps under 11n with 54 Mbps and 11 Mbps fallbacks for older access points. A",
+    "specs": [
+      "6 mm long",
+      "It supports IEEE 802",
+      "11b, 802",
+      "11g and 802"
+    ]
+  },
+  {
+    "id": "prod-sml-3d94ed",
+    "name": "TP-Link TL-WN722N 150Mbps High Gain Wireless USB Adapter",
+    "shortName": "TP-Link TL-WN722N 150Mbps High Gain Wireless USB Adapter",
+    "slug": "sml-tl-wn722n-150mbps-high-gain-wireless-n-usb-adapter",
+    "sku": "TL-WN722N",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 558,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20TL-WN722N%20150Mbps%20High%20Gain%20Wireless%20USB%20Adapter-01M3PGQ0TZNP8A73NM8Z318S0T.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20TL-WN722N%20150Mbps%20High%20Gain%20Wireless%20USB%20Adapter-01M3PGQ0TZNP8A73NM8Z318S0T.webp",
+      "https://media.sama-link.com/02-TP-Link%20TL-WN722N%20150Mbps%20High%20Gain%20Wireless%20USB%20Adapter-01M3PGQ5GFACE7P8S3JB5RAT5G.webp",
+      "https://media.sama-link.com/03-TP-Link%20TL-WN722N%20150Mbps%20High%20Gain%20Wireless%20USB%20Adapter-01M3PGQ8A8K9BS6QP42WRFVC0P.webp"
+    ],
+    "imageAlt": "TP-Link TL-WN722N 150Mbps High Gain Wireless USB Adapter",
+    "description": "TP-Link TL-WN722N 150Mbps High Gain Wireless USB Adapter - Overview The TL-WN722N adds 2.4 GHz Wi-Fi to any desktop or laptop through a USB 2.0 port. It follows the IEEE 802.11n, 802.11g and 802.11b standards over 2.400 to 2.4835 GHz and delivers up to 150 Mbps under 11n, falling back to 54 Mbps and 11 Mbps for older networks. What separa",
+    "specs": [
+      "TP-Link TL-WN722N 150Mbps High Gain Wireless USB Adapter - Overview The TL-WN722N adds 2",
+      "4 GHz Wi-Fi to any desktop or laptop through a USB 2",
+      "0 port",
+      "It follows the IEEE 802"
+    ]
+  },
+  {
+    "id": "prod-sml-3aed77",
+    "name": "TP-Link Archer T600U Nano AC600 Nano Wireless USB Adapter",
+    "shortName": "TP-Link Archer T600U Nano AC600 Nano Wireless USB Adap…",
+    "slug": "sml-tp-link-ac600-nano-wireless-usb-adapter-archer-t600u-nano",
+    "sku": "Archer T600U Nano",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 610,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Archer%2520T600U%2520Nano-70x30-01M0K8EG6FAWF0EWQCG8V5R902-01M158AFAN7H1FDBQ6ZVNSFXVP.webp",
+    "images": [
+      "https://media.sama-link.com/Archer%2520T600U%2520Nano-70x30-01M0K8EG6FAWF0EWQCG8V5R902-01M158AFAN7H1FDBQ6ZVNSFXVP.webp",
+      "https://media.sama-link.com/archer-t600u-nano-02-01M0MW379ZD678DH3CZA2199VS-01M158AF8ARCN5HV6VCSWYXN2A.webp",
+      "https://media.sama-link.com/03-Archer%2520T600U%2520Nano-01KZXT9NKDN3G8SN6ZGB9NK9PX-01M158AFAJ0PFTH0VF7HZF9PFD.webp",
+      "https://media.sama-link.com/04-Archer%2520T600U%2520Nano-01KZXT9REMBWCYMYBJ7XRAS4SE-01M158AFAZTB7WF9XMVS14YBW5.webp",
+      "https://media.sama-link.com/archer-t600u-nano-05-01M0MW3720ENVRC45JS9XXV3VV-01M158AFFF7YW2KY8RZ78667PG.webp"
+    ],
+    "imageAlt": "TP-Link Archer T600U Nano AC600 Nano Wireless USB Adapter",
+    "description": "TP-Link Archer T600U Nano AC600 Nano Wireless USB Adapter - Overview The Archer T600U Nano is a dual-band USB wireless adapter measuring just 15 x 7.1 x 18.6 mm, so once it is inserted only a few millimetres remain outside the port. It carries an AC600 rating built from 433 Mbps on the 5 GHz band and 200 Mbps on the 2.4 GHz band, and uses",
+    "specs": [
+      "1 x 18",
+      "6 mm, so once it is inserted only a few millimetres remain outside the port",
+      "It carries an AC600 rating built from 433 Mbps on the 5 GHz band and 200 Mbps on the 2",
+      "4 GHz band, and uses"
+    ]
+  },
+  {
+    "id": "prod-sml-f854e5",
+    "name": "TP-Link Archer T4U Plus AC1300 Dual-Band High-Gain Wireless USB Adapter",
+    "shortName": "TP-Link Archer T4U Plus AC1300 Dual-Band High-Gain Wir…",
+    "slug": "sml-tp-link-archer-t4u-plus-ac1300-dual-band-high-gain-wireless-usb-adapter",
+    "sku": "ARCHER T4U PLUS",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ARCHER%2520T4U%2520PLUS-70x30-01M0K8EYKBMM7325N162SF9QBW-01M158AN9GH92AGJGFCYSVW96K.webp",
+    "images": [
+      "https://media.sama-link.com/ARCHER%2520T4U%2520PLUS-70x30-01M0K8EYKBMM7325N162SF9QBW-01M158AN9GH92AGJGFCYSVW96K.webp",
+      "https://media.sama-link.com/03-Archer%2520T4U%2520Plus-01KZXVY3P2FEHCS1GFZWNDEDXA-01M158ANE75MK61HT3CJG9SQVD.webp",
+      "https://media.sama-link.com/archer-t4u-plus-03-01M0MW3B8B0EG60TD5TJEJCTYE-01M158ANDDMY76GNBBG8R5K108.webp"
+    ],
+    "imageAlt": "TP-Link Archer T4U Plus AC1300 Dual-Band High-Gain Wireless USB Adapter",
+    "description": "TP-Link Archer T4U Plus AC1300 Dual-Band High-Gain Wireless USB Adapter - Overview The TP-Link Archer T4U Plus is a dual-band Wi-Fi 5 adapter that adds AC1300 wireless networking to a desktop or laptop through a single USB 3.0 port. It reaches up to 867 Mbps on the 5 GHz band and up to 400 Mbps on the 2.4 GHz band, working to the IEEE 802",
+    "specs": [
+      "0 port",
+      "It reaches up to 867 Mbps on the 5 GHz band and up to 400 Mbps on the 2",
+      "4 GHz band, working to the IEEE 802"
+    ]
+  },
+  {
+    "id": "prod-sml-77f150",
+    "name": "TP-Link UB400 Bluetooth 4.0 Nano USB Adapter",
+    "shortName": "TP-Link UB400 Bluetooth 4.0 Nano USB Adapter",
+    "slug": "sml-tp-link-bluetooth-4-0-nano-usb-adapter-ub400",
+    "sku": "UB400",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 362,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20UB400%20Bluetooth%204.0%20Nano%20USB%20Adapter-01M3PJAR41JTJJZ79NWQA0WH8N.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20UB400%20Bluetooth%204.0%20Nano%20USB%20Adapter-01M3PJAR41JTJJZ79NWQA0WH8N.webp",
+      "https://media.sama-link.com/UB400-01-fixed-01M0JNRX0DA4B6JQEJXEM4Y7E8-01M158AQ2SZXD9NW5Q8D2N2MTP.webp",
+      "https://media.sama-link.com/UB400-02-fixed-01M0JNRXHKZ68K28T41ERZ956C-01M158AQ8DXHCMFBDZ4EFE041S.webp",
+      "https://media.sama-link.com/UB400-03-fixed-01M0JCE7WVB1P0Z892ARKRDGCT-01M158AQ62K1BD2B87DHQN79W6.webp",
+      "https://media.sama-link.com/UB400-04-fixed-01M0JCE8K5PJV00JZ550CCZ8V6-01M158AQEW3JWW1Z5AAWVT4VSE.webp",
+      "https://media.sama-link.com/UB400-06-fixed-01M0JNRY3E3XFSZD58764TNKT0-01M158AQDJA0BWX8DA8WCMVJXZ.webp"
+    ],
+    "imageAlt": "TP-Link UB400 Bluetooth 4.0 Nano USB Adapter",
+    "description": "TP-Link UB400 Bluetooth 4.0 Nano USB Adapter - Overview The UB400 adds Bluetooth to a desktop or laptop that does not have it built in. It is a nano-sized USB 2.0 dongle carrying Bluetooth 4.0 with Bluetooth Low Energy, and it stays backward compatible with Bluetooth V3.0, 2.1, 2.0 and 1.1 devices. Once plugged in, it pairs with the ordin",
+    "specs": [
+      "TP-Link UB400 Bluetooth 4",
+      "0 Nano USB Adapter - Overview The UB400 adds Bluetooth to a desktop or laptop that does not have it built in",
+      "It is a nano-sized USB 2",
+      "0 dongle carrying Bluetooth 4"
+    ]
+  },
+  {
+    "id": "prod-sml-3f056b",
+    "name": "TP-Link Archer TX50UH AX3000 High Gain Wireless USB Adapter",
+    "shortName": "TP-Link Archer TX50UH AX3000 High Gain Wireless USB Ad…",
+    "slug": "sml-tp-link-ax3000-high-gain-wireless-usb-adapter-archer-tx50uh",
+    "sku": "Archer TX50UH",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 2248,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20Archer%20TX50UH%20AX3000%20High%20Gain%20Wireless%20USB%20Adapter-01M3PJ7W5QSWTCXJ2VKBYN6WM2.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20Archer%20TX50UH%20AX3000%20High%20Gain%20Wireless%20USB%20Adapter-01M3PJ7W5QSWTCXJ2VKBYN6WM2.webp",
+      "https://media.sama-link.com/02-TP-Link%20Archer%20TX50UH%20AX3000%20High%20Gain%20Wireless%20USB%20Adapter-01M3PJ813A252VTG42C5AQ05FX.webp",
+      "https://media.sama-link.com/03-TP-Link%20Archer%20TX50UH%20AX3000%20High%20Gain%20Wireless%20USB%20Adapter-01M3PJ840DTADK0JDK2VFJMCSN.webp"
+    ],
+    "imageAlt": "TP-Link Archer TX50UH AX3000 High Gain Wireless USB Adapter",
+    "description": "TP-Link Archer TX50UH AX3000 High Gain Wireless USB Adapter - Overview The Archer TX50UH is TP-Link's AX3000 high gain wireless USB adapter, made to add Wi-Fi 6 to a Windows desktop or laptop without opening the case. It supports IEEE 802.11a/b/g/n/ac/ax and is rated at up to 2402 Mbps on the 5 GHz band and up to 574 Mbps on 2.4 GHz. Two ",
+    "specs": [
+      "It supports IEEE 802",
+      "11a/b/g/n/ac/ax and is rated at up to 2402 Mbps on the 5 GHz band and up to 574 Mbps on 2"
+    ]
+  },
+  {
+    "id": "prod-sml-e208ef",
+    "name": "TP-Link UC400 SuperSpeed 3.0 USB-C to USB-A Adapter",
+    "shortName": "TP-Link UC400 SuperSpeed 3.0 USB-C to USB-A Adapter",
+    "slug": "sml-tp-link-superspeed-3-0-usb-c-to-usb-a-adapter",
+    "sku": "UC400",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20UC400%20SuperSpeed%203.0%20USB-C%20to%20USB-A%20Adapter-01M3PGA5MJB59DC28C4CR4WKEN.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20UC400%20SuperSpeed%203.0%20USB-C%20to%20USB-A%20Adapter-01M3PGA5MJB59DC28C4CR4WKEN.webp",
+      "https://media.sama-link.com/02-TP-Link%20UC400%20SuperSpeed%203.0%20USB-C%20to%20USB-A%20Adapter-01M3PGC44APQFY4DFHG00AECM6.webp"
+    ],
+    "imageAlt": "TP-Link UC400 SuperSpeed 3.0 USB-C to USB-A Adapter",
+    "description": "TP-Link UC400 SuperSpeed 3.0 USB-C to USB-A Adapter - Overview The UC400 solves the everyday problem created by USB-C laptops, tablets and phones: the accessories people already own end in a full-size USB-A plug. A USB-C connector goes into the host device and a full-size USB 3.0 Type-A port comes out the other side, so flash drives, exte",
+    "specs": [
+      "TP-Link UC400 SuperSpeed 3",
+      "A USB-C connector goes into the host device and a full-size USB 3",
+      "0 Type-A port comes out the other side, so flash drives, exte"
+    ]
+  },
+  {
+    "id": "prod-sml-7cd5d4",
+    "name": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+    "shortName": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+    "slug": "sml-tp-link-ub500-bluetooth-5-0-nano-usb-adapter",
+    "sku": "UB500",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 420,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TP-Link%20UB500%20Bluetooth%205.0%20Nano%20USB%20Adapter-01M3PJ2HQS9K09GFV8ZM9FJHBE.webp",
+    "images": [
+      "https://media.sama-link.com/TP-Link%20UB500%20Bluetooth%205.0%20Nano%20USB%20Adapter-01M3PJ2HQS9K09GFV8ZM9FJHBE.webp",
+      "https://media.sama-link.com/UB500-70x30-01M0K8GV36D7XT2144BVF40S25-01M158B8KZGN89AS7F4JYBNAPR.webp",
+      "https://media.sama-link.com/tp-link-ub500-bluetooth-5-0-nano-usb-adapter-ub500-03-01KZCHHNMKRG384EDARW5D97PS-01M158B8TE0BKSMGY9NBM974AN.webp",
+      "https://media.sama-link.com/ub500-04-01M0MTF52V9D9N44QRE6AHEMHD-01M158B8SC1KDY7RNFFHQWY4KD.webp",
+      "https://media.sama-link.com/UB500-04-fixed-01M0JNS26BTW73CNC7A8NZMCKX-01M158B8Z0HM6XVWNDHVZY8G5D.webp"
+    ],
+    "imageAlt": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+    "description": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter - Overview The UB500 gives a desktop or laptop without built-in Bluetooth a full Bluetooth radio through a single USB port. On hardware version 1.0, the revision this listing describes, TP-Link publishes the adapter as Bluetooth 5.0 with backward compatibility down to Bluetooth V4.0, 3.0, 2.1, ",
+    "specs": [
+      "TP-Link UB500 Bluetooth 5",
+      "On hardware version 1",
+      "0, the revision this listing describes, TP-Link publishes the adapter as Bluetooth 5",
+      "0 with backward compatibility down to Bluetooth V4"
+    ]
+  },
+  {
+    "id": "prod-sml-82e9e7",
+    "name": "TP-Link UE306 USB 3.0 to Gigabit Ethernet Network Adapter",
+    "shortName": "TP-Link UE306 USB 3.0 to Gigabit Ethernet Network Adap…",
+    "slug": "sml-tp-link-ue306-usb-3-0-to-gigabit-ethernet-network-adapter",
+    "sku": "UE306",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 661,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UE306-70x30-01M0K8GY0HA5XPADSQ6JBRZ5NK-01M158B9BMS336DARYY740BR1Q.webp",
+    "images": [
+      "https://media.sama-link.com/UE306-70x30-01M0K8GY0HA5XPADSQ6JBRZ5NK-01M158B9BMS336DARYY740BR1Q.webp",
+      "https://media.sama-link.com/ue306-02-01M0MTF62RJ15WTV6P16BSJW5B-01M158B9E61MBQ3CJNY7MSHE0V.webp",
+      "https://media.sama-link.com/ue306-03-01M0MTF5TWXY2VTZB39ZQ5TGTA-01M158B9K5QFF47TM0EJC9Z62Z.webp",
+      "https://media.sama-link.com/04-UE306-01KZR27R5B7S0SM43Y36CJQRTF-01M158B9H2KBMWSNKYCQ5C6BAX.webp",
+      "https://media.sama-link.com/ue306-05-01M0MW3HA4R74S55YGMHNVDKD3-01M158B9Q2KVPT4HEX2KXM6KGS.webp"
+    ],
+    "imageAlt": "TP-Link UE306 USB 3.0 to Gigabit Ethernet Network Adapter",
+    "description": "TP-Link UE306 USB 3.0 to Gigabit Ethernet Network Adapter - Overview The UE306 turns a spare USB 3.0 port into a full Gigabit wired network interface. The RJ45 socket is rated 10/100/1000 Mbps and network speeds reach 1000 Mbps, driven by an ASIX AX88179 controller. The body weighs only 20 g and measures 71 x 26 x 16.2 mm with a foldable ",
+    "specs": [
+      "TP-Link UE306 USB 3",
+      "0 to Gigabit Ethernet Network Adapter - Overview The UE306 turns a spare USB 3",
+      "0 port into a full Gigabit wired network interface",
+      "The RJ45 socket is rated 10/100/1000 Mbps and network speeds reach 1000 Mbps, driven by an ASIX AX88179 controller"
+    ]
+  },
+  {
+    "id": "prod-sml-dc1c12",
+    "name": "TP-Link UE330 USB 3.0 3-Port Hub & Gigabit Ethernet 2-in-1 Adapter",
+    "shortName": "TP-Link UE330 USB 3.0 3-Port Hub & Gigabit Ethernet 2-…",
+    "slug": "sml-tp-link-usb-3-0-3-port-hub-amp-gigabit-ethernet-adapter-2-in-1-usb-adapter-ue330",
+    "sku": "UE330",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1075,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UE330-70x30-01M0K8GZFE20X2TF3W5KJZEJ6S-01M158B9P947YKDAY33RH1N02N.webp",
+    "images": [
+      "https://media.sama-link.com/UE330-70x30-01M0K8GZFE20X2TF3W5KJZEJ6S-01M158B9P947YKDAY33RH1N02N.webp",
+      "https://media.sama-link.com/ue330-02-01M0MTF6Q4171GQVTXT8NY4AW3-01M158B9SCXH5W4EPZHQC9T8WM.webp",
+      "https://media.sama-link.com/ue330-04-01M0MTF63Y96PQ639DMEN053DT-01M158B9S3E2M72MEQE6779AFN.webp"
+    ],
+    "imageAlt": "TP-Link UE330 USB 3.0 3-Port Hub & Gigabit Ethernet 2-in-1 Adapter",
+    "description": "TP-Link UE330 USB 3.0 3-Port Hub & Gigabit Ethernet 2-in-1 Adapter - Overview The UE330 answers the two problems a thin laptop creates at once: too few USB ports and no Ethernet socket. One USB-A 3.0 connector goes into the machine, and the other end provides three USB-A 3.0 ports plus a Gigabit Ethernet port. A Realtek RTL8153 controller",
+    "specs": [
+      "TP-Link UE330 USB 3",
+      "One USB-A 3",
+      "0 connector goes into the machine, and the other end provides three USB-A 3",
+      "0 ports plus a Gigabit Ethernet port"
+    ]
+  },
+  {
+    "id": "prod-sml-e52770",
+    "name": "TP-Link UH700 USB 3.0 7-Port Hub",
+    "shortName": "TP-Link UH700 USB 3.0 7-Port Hub",
+    "slug": "sml-tp-link-usb-3-0-7-port-hub-uh700",
+    "sku": "UH700",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1506,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UH700-70x30-01M0K8H0WM75NTMCYY2HKT3X22-01M158B9XKE7QNJATZNVZ3SMJ0.webp",
+    "images": [
+      "https://media.sama-link.com/UH700-70x30-01M0K8H0WM75NTMCYY2HKT3X22-01M158B9XKE7QNJATZNVZ3SMJ0.webp",
+      "https://media.sama-link.com/uh700-02-01M0MW3HW5BQK6Z83N13A93V05-01M158B9ZRECGDR195ZV28WTXA.webp",
+      "https://media.sama-link.com/uh700-03-01M0MTF7AEYMR982641V93G5TW-01M158BAEC3QQ8DQ2PA8GJN9V2.webp",
+      "https://media.sama-link.com/uh700-04-01M0MW3HGYF3J00XE316CAPSE6-01M158BA4NCVSWGVKQWTW9PDBP.webp",
+      "https://media.sama-link.com/uh700-05-01M0MTF70B5CJ77PT15ZMHG44G-01M158BA53F9W0CE8GQYT0SCKR.webp",
+      "https://media.sama-link.com/uh700-06-01M0MTF6PBFAKGH91W7YKREZKP-01M158BA6TH8KME5914KEV0E4J.webp"
+    ],
+    "imageAlt": "TP-Link UH700 USB 3.0 7-Port Hub",
+    "description": "TP-Link UH700 USB 3.0 7-Port Hub - Overview The UH700 is a desktop hub rather than a travel accessory. Seven USB 3.0 Standard-A ports sit along a 165 mm chassis, fed by a single USB 3.0 Micro-B uplink and a 12 V, 2.5 A power adapter, so the ports do not have to share the limited current a laptop can supply. Each port runs at USB 3.0 speed",
+    "specs": [
+      "TP-Link UH700 USB 3",
+      "0 7-Port Hub - Overview The UH700 is a desktop hub rather than a travel accessory",
+      "Seven USB 3",
+      "0 Standard-A ports sit along a 165 mm chassis, fed by a single USB 3"
+    ]
+  },
+  {
+    "id": "prod-sml-dcc90f",
+    "name": "TP-Link UH400 USB 3.0 4-Port Portable Hub",
+    "shortName": "TP-Link UH400 USB 3.0 4-Port Portable Hub",
+    "slug": "sml-tp-link-usb-3-0-4-port-portable-hub-uh400",
+    "sku": "UH400",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 466,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UH400-70x30-01M0K8H2B8G4WHZ3FMAS6QKDXD-01M158BACD9NG723JT273MXZH1.webp",
+    "images": [
+      "https://media.sama-link.com/UH400-70x30-01M0K8H2B8G4WHZ3FMAS6QKDXD-01M158BACD9NG723JT273MXZH1.webp",
+      "https://media.sama-link.com/01UH400--01KZVCC1ACBTF5DD85P22KJ3X9-01M158BAC8ZCMXGYHC3PKK2YX0.webp",
+      "https://media.sama-link.com/03-UH400-01KZVCC9AJ7QPHNBR6871SXCTA-01M158BAGZ8XW87THARAR3J3WN.webp",
+      "https://media.sama-link.com/04-UH400-01KZVCCESXDTXE2DM3E9XX277Z-01M158BAH98VXNX6QVA4HE58R3.webp",
+      "https://media.sama-link.com/uh400-05-01M0MTF790W5ZEZN00ZP2SHQQA-01M158BANKGN7KBQNX9VSN5XA9.webp"
+    ],
+    "imageAlt": "TP-Link UH400 USB 3.0 4-Port Portable Hub",
+    "description": "TP-Link UH400 USB 3.0 4-Port Portable Hub - Overview The UH400 turns one USB 3.0 Type-A port into four. It is built for a bag rather than a desk: the body measures 71 x 71 x 16.6 mm, the connector cable is built in rather than detachable, and there is no power brick to carry. Each of the four ports runs at USB 3.0 speed, up to 5 Gbps, and",
+    "specs": [
+      "TP-Link UH400 USB 3",
+      "0 4-Port Portable Hub - Overview The UH400 turns one USB 3",
+      "0 Type-A port into four",
+      "It is built for a bag rather than a desk: the body measures 71 x 71 x 16"
+    ]
+  },
+  {
+    "id": "prod-sml-f94e05",
+    "name": "TP-Link UE200 USB 2.0 to 100Mbps Ethernet Network Adapter",
+    "shortName": "TP-Link UE200 USB 2.0 to 100Mbps Ethernet Network Adap…",
+    "slug": "sml-tp-link-usb-2-0-to-100mbps-ethernet-network-adapter-ue200",
+    "sku": "UE200",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 483,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UE200-70x30-01M0K8H3NQ0ZXKTDE9MBS7ACTJ-01M158BARZ0RZACXESDQY91EES.webp",
+    "images": [
+      "https://media.sama-link.com/UE200-70x30-01M0K8H3NQ0ZXKTDE9MBS7ACTJ-01M158BARZ0RZACXESDQY91EES.webp",
+      "https://media.sama-link.com/01-UE200-01KZVD2S6E4EGANXTGGB67H85F-01M158BARH7NZXVAZ7XNCWC444.webp",
+      "https://media.sama-link.com/02-UE200-01KZVD2X9RKXRB3RP47QYV8YAM-01M158BAVTH5DFCKBY74GHHM5Q.webp",
+      "https://media.sama-link.com/03-UE200-01KZVD31QYVFXJE1FVVZTFT2Y9-01M158BAVRTYEX62S2DYSJMEK2.webp",
+      "https://media.sama-link.com/04-UE200-01KZVD355BTR0GJPVE3RWW6NMR-01M158BAX5DB97XXSQMD3A6E77.webp",
+      "https://media.sama-link.com/ue200-06-01M0MTF7P8H51AX7YXKJEH3AHJ-01M158BB2N9QGAV6NZ9GG2546Y.webp",
+      "https://media.sama-link.com/ue200-07-01M0MTF7DNQS5917Q72FNZK5NT-01M158BB4AN7X83MDCEPKAFMCR.webp"
+    ],
+    "imageAlt": "TP-Link UE200 USB 2.0 to 100Mbps Ethernet Network Adapter",
+    "description": "TP-Link UE200 USB 2.0 to 100Mbps Ethernet Network Adapter - Overview The UE200 puts a wired network port back on machines that no longer have one. A USB 2.0 connector goes into the laptop or desktop and a 10/100 Mbps RJ45 socket comes out, so an ultrabook, a small-form-factor PC or a tablet dock can join a cabled LAN with an ordinary patc",
+    "specs": [
+      "TP-Link UE200 USB 2",
+      "0 to 100Mbps Ethernet Network Adapter - Overview The UE200 puts a wired network port back on machines that no longer have one",
+      "A USB 2"
+    ]
+  },
+  {
+    "id": "prod-sml-ae6ecf",
+    "name": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Network Adapter",
+    "shortName": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Network Adap…",
+    "slug": "sml-tp-link-usb-3-0-to-gigabit-ethernet-network-adapter-ue300",
+    "sku": "UE300",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 673,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UE300-01KZR0A795CRQVW3GE6W1J8EZV-01M158BBG183N7CCPQZXCMP94G.webp",
+    "images": [
+      "https://media.sama-link.com/UE300-01KZR0A795CRQVW3GE6W1J8EZV-01M158BBG183N7CCPQZXCMP94G.webp",
+      "https://media.sama-link.com/ue300-02-01M0MW3HRSSRQHK3CH3KC1Y440-01M158BBH2SEJD4FPVPX3WRZ7B.webp",
+      "https://media.sama-link.com/03-UE300-01KZR0AGAV26A07GJRP0G0KSB6-01M158BBKRMVV233DRGFP3BANH.webp",
+      "https://media.sama-link.com/05-UE300-01KZR0AN69PPZGJ0AJH5E6JCG5-01M158BBM4X10Z3C5J7NC4JYPS.webp",
+      "https://media.sama-link.com/06-UE300-01KZR0AQJT1QEGKQ4Y41NFX3AP-01M158BBSK1DHDW0S0T3JPZ0ZM.webp"
+    ],
+    "imageAlt": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Network Adapter",
+    "description": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Network Adapter - Overview The UE300 gives a laptop or desktop without an Ethernet socket a full Gigabit wired connection through a spare USB 3.0 port. The RJ45 side is rated 10/100/1000 Mbps and the host side uses USB 3.0, which is the pairing that lets the link actually reach 1000 Mbps instead o",
+    "specs": [
+      "TP-Link UE300 USB 3",
+      "0 port",
+      "The RJ45 side is rated 10/100/1000 Mbps and the host side uses USB 3",
+      "0, which is the pairing that lets the link actually reach 1000 Mbps instead o"
+    ]
+  },
+  {
+    "id": "prod-sml-26bb4c",
+    "name": "TP-Link UH720 USB 3.0 7-Port Hub with 2 Charging Ports",
+    "shortName": "TP-Link UH720 USB 3.0 7-Port Hub with 2 Charging Ports",
+    "slug": "sml-tp-link-usb-3-0-7-port-hub-with-2-charging-ports-uh720",
+    "sku": "UH720",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1725,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UH720-01KZR2M2WRNHZW8QY1KJM9VBTS-01M158BBZ3MHAF17BZJP7937F7.webp",
+    "images": [
+      "https://media.sama-link.com/UH720-01KZR2M2WRNHZW8QY1KJM9VBTS-01M158BBZ3MHAF17BZJP7937F7.webp",
+      "https://media.sama-link.com/uh720-02-01M0MTF8Y32T4C5G40Q1GBGQVJ-01M158BC5PDG5N9HHQBZTM8XD0.webp",
+      "https://media.sama-link.com/uh720-03-01M0MTF8H1QANMFAZF30NCKFE6-01M158BC9H4F7R1BQBAJAHRP5M.webp",
+      "https://media.sama-link.com/uh720-04-01M0MTF88JEJKCA00B44F3HA0B-01M158BC9X3FPZN4J32JZ99WKA.webp",
+      "https://media.sama-link.com/uh720-05-01M0MW3J228E1BB22AB6NQK25F-01M158BCC6RFRHZCS7E6SZWJGA.webp"
+    ],
+    "imageAlt": "TP-Link UH720 USB 3.0 7-Port Hub with 2 Charging Ports",
+    "description": "TP-Link UH720 USB 3.0 7-Port Hub with 2 Charging Ports - Overview The UH720 combines two jobs that usually need two devices on a desk. Seven USB 3.0 Standard-A ports handle data at up to 5 Gbps, which TP-Link puts at ten times the USB 2.0 standard, and two further ports are dedicated to charging at 2.4 A each. A single USB 3.0 Micro-B upl",
+    "specs": [
+      "TP-Link UH720 USB 3",
+      "0 7-Port Hub with 2 Charging Ports - Overview The UH720 combines two jobs that usually need two devices on a desk",
+      "Seven USB 3",
+      "0 Standard-A ports handle data at up to 5 Gbps, which TP-Link puts at ten times the USB 2"
+    ]
+  },
+  {
+    "id": "prod-sml-137313",
+    "name": "TP-Link UE300C USB Type-C to RJ45 Gigabit Ethernet Network Adapter",
+    "shortName": "TP-Link UE300C USB Type-C to RJ45 Gigabit Ethernet Net…",
+    "slug": "sml-ue300c-usb-type-c-to-rj45-gigabit-ethernet-network-adapter",
+    "sku": "UE300C",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 845,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/UE300C-70x30-01M0K8H7MXGP55M6FV95ZXNVVJ-01M158BDJ07FKZVXBKFQVQVF57.webp",
+    "images": [
+      "https://media.sama-link.com/UE300C-70x30-01M0K8H7MXGP55M6FV95ZXNVVJ-01M158BDJ07FKZVXBKFQVQVF57.webp",
+      "https://media.sama-link.com/ue300c-02-01M0MTF8V4PT2YR6ZWFFJHMCQS-01M158BDGT29WF5CFR727JW90S.webp",
+      "https://media.sama-link.com/ue300c-03-01M0MTF8JMFK6PJ35ZXPQ9V2BM-01M158BDR33ZERHP2S30PWNB6S.webp",
+      "https://media.sama-link.com/04-UE300C-01KZR01C32AMCRWQSAAP6QX0CY-01M158BDQP8SX8M7MRQVZQ7GNG.webp",
+      "https://media.sama-link.com/06-UE300C-01KZR01X6ZDWR0G5NYMZP9GMAM-01M158BDXDFZFKVKE9AZ163902.webp",
+      "https://media.sama-link.com/ue300c-06-01M0MW3JJ1W8NPJWB32NH3ATAH-01M158BDX2P3EEQBWM5Q8CPFHR.webp"
+    ],
+    "imageAlt": "TP-Link UE300C USB Type-C to RJ45 Gigabit Ethernet Network Adapter",
+    "description": "TP-Link UE300C USB Type-C to RJ45 Gigabit Ethernet Network Adapter - Overview The UE300C brings a wired Gigabit connection to laptops and tablets that only offer USB Type-C ports. One side is a USB Type-C connector, the other a 10/100/1000 Mbps RJ45 socket, and a Realtek RTL8153 controller sits between them. The whole unit measures 71 x 2",
+    "specs": [
+      "One side is a USB Type-C connector, the other a 10/100/1000 Mbps RJ45 socket, and a Realtek RTL8153 controller sits between them",
+      "The whole unit measures 71 x 2"
+    ]
+  },
+  {
+    "id": "prod-sml-9059ae",
+    "name": "APC Schneider APC SRTG192XLBP4 Smart-UPS RT Battery Pack 192V, rackmount, 3U, wo rail kit",
+    "shortName": "APC Schneider APC SRTG192XLBP4 Smart-UPS RT Battery Pa…",
+    "slug": "sml-apc-srtg192xlbp4-smart-ups-rt-battery-pack-192v-rackmount-3u-wo-rail-kit",
+    "sku": "SRTG192XLBP4",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/APC%2520Smart-UPS_SRTG192XLBP4-01KYPJW8EPRZXFP30V8NPTK2MB-01M158BPTFARP6G323BCBH5M8A.webp",
+    "images": [
+      "https://media.sama-link.com/APC%2520Smart-UPS_SRTG192XLBP4-01KYPJW8EPRZXFP30V8NPTK2MB-01M158BPTFARP6G323BCBH5M8A.webp",
+      "https://media.sama-link.com/04-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWG38V702P0ZXCJ1SP0DR-01M158BPWKF33NXC0M7P3RZWBQ.webp",
+      "https://media.sama-link.com/05-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWJWPMHPEMG0RXWYD0RDP-01M158BQ1NKDS1S1WVMN3GZ53D.webp",
+      "https://media.sama-link.com/06-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWNSKKHD2BPH1M55MXAQS-01M158BQ3NGKZ6ES64Y9GF7237.webp",
+      "https://media.sama-link.com/02-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWBR9YHM7DAN2A7VH0EZR-01M158BQ5FYDNJ5CTFDXYFD1AH.webp",
+      "https://media.sama-link.com/03-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWDVWXWYAXA9986RB15TN-01M158BQ6KTA9RH4G48R4M5BCK.webp",
+      "https://media.sama-link.com/07-APC%2520Smart-UPS_SRTG192XLBP4-01KYPJWSH43CBNKEGD9NCWYVH6-01M158BQ6G09T0HPQD9B4ZMS7W.webp"
+    ],
+    "imageAlt": "APC Schneider APC SRTG192XLBP4 Smart-UPS RT Battery Pack 192V, rackmount, 3U, wo rail kit",
+    "description": "APC Smart-UPS RT 192V 3U External Battery Pack SRTG192XLBP4 - Description The APC SRTG192XLBP4 is an enterprise-grade 192V external battery pack engineered to extend the runtime of compatible Smart-UPS RT online uninterruptible power supply (UPS) systems. Housed in a heavy-duty 3U chassis, this external battery module scales power protect",
+    "specs": [
+      "Housed in a heavy-duty 3U chassis, this external battery module scales power protect"
+    ]
+  },
+  {
+    "id": "prod-sml-675ba7",
+    "name": "APC Schneider APC Easy UPS On-Line SRV72BP-9A Battery Pack for 2/3kVA Extended runtime model, 72V",
+    "shortName": "APC Schneider APC Easy UPS On-Line SRV72BP-9A Battery …",
+    "slug": "sml-apc-easy-ups-on-line-srv72bp-9a-battery-pack-for-23kva-extended-runtime-model-72",
+    "sku": "SRV72BP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRV72BP-9A-01KYPWBH4THR5KKV2F82W68JP6-01M158BRCKTKMCJYS4D1SD0RAH.webp",
+    "images": [
+      "https://media.sama-link.com/SRV72BP-9A-01KYPWBH4THR5KKV2F82W68JP6-01M158BRCKTKMCJYS4D1SD0RAH.webp",
+      "https://media.sama-link.com/02-SRV72BP-9A-01KYPWBMT2D1Y9CWZ1286YEJWC-01M158BR7MGSG6XAVCAF8E3D63.webp",
+      "https://media.sama-link.com/03-SRV72BP-9A-01KYPWBQ6BDQM5RGJ5GBC926ZT-01M158BR84P4HPSQYTBS40XKHB.webp"
+    ],
+    "imageAlt": "APC Schneider APC Easy UPS On-Line SRV72BP-9A Battery Pack for 2/3kVA Extended runtime model, 72V",
+    "description": "APC Easy UPS On-Line SRV72BP-9A 72V External Battery Pack - Description The APC Easy UPS SRV72BP-9A is a high-capacity 72V external battery pack engineered specifically to extend runtime for compatible APC Easy UPS On-Line 2kVA and 3kVA extended-runtime models. Housed in a durable floor-standing tower chassis, this external battery module",
+    "specs": [
+      "Housed in a durable floor-standing tower chassis, this external battery module"
+    ]
+  },
+  {
+    "id": "prod-sml-430e28",
+    "name": "MERCUSYS MW150US N150 Wireless Nano USB Adapter",
+    "shortName": "MERCUSYS MW150US N150 Wireless Nano USB Adapter",
+    "slug": "sml-mercusys-mw150us-n150-wireless-nano-usb-adapter",
+    "sku": "MW150US",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 270,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/mw150us-01-01M0MR9AMAZJ9C340NXAB1KJ1N-01M158BTMAVK7ECX104P06F6VY.webp",
+    "images": [
+      "https://media.sama-link.com/mw150us-01-01M0MR9AMAZJ9C340NXAB1KJ1N-01M158BTMAVK7ECX104P06F6VY.webp",
+      "https://media.sama-link.com/mw150us-02-01M0MR9ABCCBFAQHXX27AP583V-01M158BV0ZKSWC6HCJ1HMDHMXA.webp"
+    ],
+    "imageAlt": "MERCUSYS MW150US N150 Wireless Nano USB Adapter",
+    "description": "Mercusys MW150US N150 Wireless Nano USB Adapter - Description The Mercusys MW150US is an ultra-compact N150 Wireless Nano USB Adapter designed to bring fast, convenient Wi-Fi connectivity to desktop computers and laptops. Engineered as an easy plug-and-play network solution, this adapter allows users to connect legacy PCs or upgrade lapto",
+    "specs": [
+      "Engineered as an easy plug-and-play network solution, this adapter allows users to connect legacy PCs or upgrade lapto"
+    ]
+  },
+  {
+    "id": "prod-sml-5ff42a",
+    "name": "MERCUSYS MW300UM N300 Wireless Mini USB Adapter",
+    "shortName": "MERCUSYS MW300UM N300 Wireless Mini USB Adapter",
+    "slug": "sml-mercusys-mw300um-n300-wireless-mini-usb-adapter",
+    "sku": "MW300UM",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 362,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/MW300UM-01KYYQ3P7WQ8JACTNH3AEERWPW-01M158BTR21QTAPTT1V0GCBBA7.webp",
+    "images": [
+      "https://media.sama-link.com/MW300UM-01KYYQ3P7WQ8JACTNH3AEERWPW-01M158BTR21QTAPTT1V0GCBBA7.webp",
+      "https://media.sama-link.com/mw300um-02-01M0MTFCZ29ZHWXF29WSY16194-01M158BTT6ASCNGQFZXYRTBF4M.webp",
+      "https://media.sama-link.com/03-MW300UM-01KYYQ3VG834PZ2M2TM8KQ2Z3X-01M158BV079XNPWWZ25YA7CA0B.webp",
+      "https://media.sama-link.com/04-MW300UM-01KYYQ3XSFG1C65ZHDS03M3WMP-01M158BV2VDC9J8S8K3Y5X4F5X.webp"
+    ],
+    "imageAlt": "MERCUSYS MW300UM N300 Wireless Mini USB Adapter",
+    "description": "Mercusys MW300UM N300 Wireless Mini USB Adapter - Description The Mercusys MW300UM is a high-performance N300 Wireless Mini USB Adapter engineered to deliver fast, reliable Wi-Fi connectivity to desktop computers and laptops. Designed as a convenient plug-and-play networking solution, this adapter allows users to connect legacy PCs or boo",
+    "specs": [
+      "Designed as a convenient plug-and-play networking solution, this adapter allows users to connect legacy PCs or boo"
+    ]
+  },
+  {
+    "id": "prod-sml-aae4b6",
+    "name": "TP-Link Archer T2U Plus AC600 High Gain Wireless Dual Band USB Adapter",
+    "shortName": "TP-Link Archer T2U Plus AC600 High Gain Wireless Dual …",
+    "slug": "sml-tp-link-archer-t2u-plus-ac600-high-gain-wireless-usb-adapter-t2up",
+    "sku": "T2UP",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 707,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/01-TP-Link%2520Archer%2520T2U%2520Plus%2520AC600%2520High%2520Gain%2520Wireless%2520Dual%2520Band%2520USB%2520Adapter-01KZVDH1NAAG347854YY1EZCHF-01M158C9AB3W1YS44HM6DAB1GQ.webp",
+    "images": [
+      "https://media.sama-link.com/01-TP-Link%2520Archer%2520T2U%2520Plus%2520AC600%2520High%2520Gain%2520Wireless%2520Dual%2520Band%2520USB%2520Adapter-01KZVDH1NAAG347854YY1EZCHF-01M158C9AB3W1YS44HM6DAB1GQ.webp",
+      "https://media.sama-link.com/t2up-02-01M0MTFGYR7Y85S9EWTWVR01PS-01M158C9NEFGC8NGVV7AWQ25KZ.webp",
+      "https://media.sama-link.com/t2up-03-01M0MW3RC3RZ9PF07FQV73KZZY-01M158C9NQA5V9N2MDG08582EV.webp",
+      "https://media.sama-link.com/t2up-04-01M0MW3R2RADRT6HPJXJ5QS084-01M158C9H8WE40DS8Q850217MG.webp",
+      "https://media.sama-link.com/t2up-05-01M0MW3QSKABKK3204JEVYVGAP-01M158C9JW7DWJ0XS2XA111CKS.webp",
+      "https://media.sama-link.com/t2up-06-01M0MW3QG1MQKFA1V6G91WNSJ3-01M158C9X2W0BTYCPHPAEH17VC.webp",
+      "https://media.sama-link.com/07-TP-Link%2520Archer%2520T2U%2520Plus%2520AC600%2520High%2520Gain%2520Wireless%2520Dual%2520Band%2520USB%2520Adapte-01KZVDHM6CJ8GYVT0XHSDY8QPM-01M158C9WZTZVGBN1NJZ948PQP.webp"
+    ],
+    "imageAlt": "TP-Link Archer T2U Plus AC600 High Gain Wireless Dual Band USB Adapter",
+    "description": "TP-Link Archer T2U Plus AC600 High Gain Wireless Dual Band USB Adapter - Overview The Archer T2U Plus, supplied under the code T2UP, is an AC600 dual-band Wi-Fi adapter that connects over USB 2.0. It runs IEEE 802.11a/n/ac on 5 GHz for up to 433 Mbps and IEEE 802.11b/g/n on 2.4 GHz for up to 200 Mbps, adding modern Wi-Fi 5 connectivity to",
+    "specs": [
+      "It runs IEEE 802",
+      "11a/n/ac on 5 GHz for up to 433 Mbps and IEEE 802",
+      "11b/g/n on 2",
+      "4 GHz for up to 200 Mbps, adding modern Wi-Fi 5 connectivity to"
+    ]
+  },
+  {
+    "id": "prod-sml-2354ba",
+    "name": "APC Schneider AP4421A NetShelter Rack Automatic Transfer Switch 1U 10A 230V",
+    "shortName": "APC Schneider AP4421A NetShelter Rack Automatic Transf…",
+    "slug": "sml-apc-schneider-netshelter-rack-automatic-transfer-switch-1u-10a-230v-ap4421a",
+    "sku": "AP4421A",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/AP4421A-70x30-01M0K8N4VP8QE306E3N9AT4EC3-01M158D0X4HX39Q2YVBEHH923W.webp",
+    "images": [
+      "https://media.sama-link.com/AP4421A-70x30-01M0K8N4VP8QE306E3N9AT4EC3-01M158D0X4HX39Q2YVBEHH923W.webp",
+      "https://media.sama-link.com/ap4421a-02-01M0MTFX1S3FP8HR11MZJTBFNR-01M158D0WKRHNFDKRRGY6QM0PR.webp",
+      "https://media.sama-link.com/apc-schneider-apc-netshelter-rack-automatic-transfer-switch-1u-ap4421a-03-01KZEPVR1R49YH5WCSHH55P95Z-01M158D1455BJ6VA3HXJ00JSXK.webp"
+    ],
+    "imageAlt": "APC Schneider AP4421A NetShelter Rack Automatic Transfer Switch 1U 10A 230V",
+    "description": "APC Schneider AP4421A NetShelter Rack Automatic Transfer Switch 1U 10A 230V - Overview AP4421A is a rack automatic transfer switch, not a UPS. It stores no energy and provides no backup time. Its job is to give single-corded equipment the benefit of two independent power sources: it feeds the rack from a preferred supply and switches to t",
+    "specs": [
+      "It stores no energy and provides no backup time"
+    ]
+  },
+  {
+    "id": "prod-sml-bab1d5",
+    "name": "APC Schneider AP4422 Rack Automatic Transfer Switch 1U 16A 230V IEC 309",
+    "shortName": "APC Schneider AP4422 Rack Automatic Transfer Switch 1U…",
+    "slug": "sml-apc-schneider-rack-automatic-transfer-switch-1u-16a-230v-iec-309-ap4422",
+    "sku": "AP4422",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ap4422-hero-01M0FBF1BTNC4PT3S7N4F3YVDP-01M158D11KHBQ23GYDHB8PBWNX.webp",
+    "images": [
+      "https://media.sama-link.com/ap4422-hero-01M0FBF1BTNC4PT3S7N4F3YVDP-01M158D11KHBQ23GYDHB8PBWNX.webp"
+    ],
+    "imageAlt": "APC Schneider AP4422 Rack Automatic Transfer Switch 1U 16A 230V IEC 309",
+    "description": "APC Schneider AP4422 Rack Automatic Transfer Switch 1U 16A 230V IEC 309 - Overview The AP4422 is a rack automatic transfer switch, and Schneider records its product type in exactly those words. It is not an uninterruptible power supply: there is no battery, no inverter and no backup runtime. It accepts two independent 230 volt feeds throu",
+    "specs": [
+      "It is not an uninterruptible power supply: there is no battery, no inverter and no backup runtime",
+      "It accepts two independent 230 volt feeds throu"
+    ]
+  },
+  {
+    "id": "prod-sml-341d74",
+    "name": "APC Schneider AP4423A NetShelter Rack Automatic Transfer Switch 1U 16A 230V",
+    "shortName": "APC Schneider AP4423A NetShelter Rack Automatic Transf…",
+    "slug": "sml-apc-schneider-netshelter-rack-automatic-transfer-switch-1u-16a-230v-ap4423a",
+    "sku": "AP4423A",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/AP4423A-70x30-01M0K8N6CVH3DP68YZY9D2MCHQ-01M158D167AKZ5V28629AJS19H.webp",
+    "images": [
+      "https://media.sama-link.com/AP4423A-70x30-01M0K8N6CVH3DP68YZY9D2MCHQ-01M158D167AKZ5V28629AJS19H.webp"
+    ],
+    "imageAlt": "APC Schneider AP4423A NetShelter Rack Automatic Transfer Switch 1U 16A 230V",
+    "description": "APC Schneider AP4423A NetShelter Rack Automatic Transfer Switch 1U 16A 230V - Overview The AP4423A is a rack automatic transfer switch, and Schneider records its product type in exactly those words. It is not an uninterruptible power supply: there is no battery, no inverter and no backup runtime. What it does is take two independent 230 v",
+    "specs": [
+      "It is not an uninterruptible power supply: there is no battery, no inverter and no backup runtime",
+      "What it does is take two independent 230 v"
+    ]
+  },
+  {
+    "id": "prod-sml-a19049",
+    "name": "APC Schneider SRV120RLBP2-9A Easy UPS On-Line SRV 120V Rackmount External Battery Pack",
+    "shortName": "APC Schneider SRV120RLBP2-9A Easy UPS On-Line SRV 120V…",
+    "slug": "sml-apc-schneider-easy-ups-on-line-srv-rackmount-external-battery-pack-srv120rlbp2-9",
+    "sku": "SRV120RLBP2-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRV120RLBP2-9A-70x30-01M0K8PM8EK5KY5NZ02G0GWEXA-01M158D6JQK661E1Y32HD7RKPC.webp",
+    "images": [
+      "https://media.sama-link.com/SRV120RLBP2-9A-70x30-01M0K8PM8EK5KY5NZ02G0GWEXA-01M158D6JQK661E1Y32HD7RKPC.webp"
+    ],
+    "imageAlt": "APC Schneider SRV120RLBP2-9A Easy UPS On-Line SRV 120V Rackmount External Battery Pack",
+    "description": "APC Schneider SRV120RLBP2-9A Easy UPS On-Line SRV 120V Rackmount External Battery Pack - Overview SRV120RLBP2-9A is an external battery pack, not a UPS. It has no inverter, no outlets, no bypass and no runtime of its own; it is a box of batteries that a compatible Easy UPS On-Line SRV draws on when the mains fails, so the extra minutes it",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-47fdc1",
+    "name": "NETSYS NS-CR-3IN1-PTH 3-in-1 Pass-Through RJ45 Modular Crimping Tool",
+    "shortName": "NETSYS NS-CR-3IN1-PTH 3-in-1 Pass-Through RJ45 Modular…",
+    "slug": "sml-netsys-ns-cr-3in1-pth-3-in-1-pass-through-rj45-modular-crimping-tool",
+    "sku": "NS-CR-3IN1-PTH",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 518,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ns-cr-3in1-pth-1-01M228355ZGRD0YCPM59KHGTGJ.webp",
+    "images": [
+      "https://media.sama-link.com/ns-cr-3in1-pth-1-01M228355ZGRD0YCPM59KHGTGJ.webp"
+    ],
+    "imageAlt": "NETSYS NS-CR-3IN1-PTH 3-in-1 Pass-Through RJ45 Modular Crimping Tool",
+    "description": "NETSYS NS-CR-3IN1-PTH 3-in-1 Pass-Through RJ45 Modular Crimping Tool - Overview NETSYS positions this as an essential tool for network technicians, installers and IT professionals. It is built around pass-through RJ45 connectors, the style where the conductors run all the way through the plug and out of the front before they are crimped. ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-b689c6",
+    "name": "NETSYS NS-CR-3IN1-STD 3-in-1 Standard Modular Crimping Tool for RJ45 and RJ11",
+    "shortName": "NETSYS NS-CR-3IN1-STD 3-in-1 Standard Modular Crimping…",
+    "slug": "sml-netsys-ns-cr-3in1-std-3-in-1-standard-modular-crimping-tool-rj45-rj11",
+    "sku": "NS-CR-3IN1-STD",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 316,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ns-cr-3in1-std-1-01M22835CTZYADPWF6094E12Y0.webp",
+    "images": [
+      "https://media.sama-link.com/ns-cr-3in1-std-1-01M22835CTZYADPWF6094E12Y0.webp"
+    ],
+    "imageAlt": "NETSYS NS-CR-3IN1-STD 3-in-1 Standard Modular Crimping Tool for RJ45 and RJ11",
+    "description": "NETSYS NS-CR-3IN1-STD 3-in-1 Standard Modular Crimping Tool for RJ45 and RJ11 - Overview This is the standard member of the NETSYS 3 in 1 modular crimping tool pair, the one without a pass-through head. NETSYS publishes it for RJ45 and RJ11 modular plugs on Cat5 and Cat6 network cable, which covers the two connector families a structured ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-76c83c",
+    "name": "Legrand 054000 Backbox for Pop Up Floor 3 Modules Concrete Floor Installation",
+    "shortName": "Legrand 054000 Backbox for Pop Up Floor 3 Modules Conc…",
+    "slug": "sml-legrand-054000-backbox-pop-up-floor-3-modules-concrete-floor",
+    "sku": "54000",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 431,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54000-70x30-01M0K8YJTXJCH8N7CAAVRG13E5-01M158DSVJ07BQG3GT5967VYX4.webp",
+    "images": [
+      "https://media.sama-link.com/54000-70x30-01M0K8YJTXJCH8N7CAAVRG13E5-01M158DSVJ07BQG3GT5967VYX4.webp"
+    ],
+    "imageAlt": "Legrand 054000 Backbox for Pop Up Floor 3 Modules Concrete Floor Installation",
+    "description": "Legrand 054000 Backbox for Pop Up Floor 3 Modules Concrete Floor Installation - Overview Legrand catalogue reference 054000 is the backbox that receives a three-module Pop up floor unit when the unit is set into a concrete floor. It is a square built-in box measuring 100 mm by 100 mm with a height of 61.2 mm, and Legrand specifies a minim",
+    "specs": [
+      "It is a square built-in box measuring 100 mm by 100 mm with a height of 61",
+      "2 mm, and Legrand specifies a minim"
+    ]
+  },
+  {
+    "id": "prod-sml-ba011c",
+    "name": "Legrand 054002 Flush-Mounting Box for Pop Up Floor 2x3 Modules Concrete Floor",
+    "shortName": "Legrand 054002 Flush-Mounting Box for Pop Up Floor 2x3…",
+    "slug": "sml-legrand-054002-flush-mounting-box-pop-up-floor-2x3-modules-concrete",
+    "sku": "54002",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 431,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54002-70x30-01M0K8YMFXSGTA4N2DACZ6GQPE-01M158DSZ5HH3W9KQ10WT8NNHZ.webp",
+    "images": [
+      "https://media.sama-link.com/54002-70x30-01M0K8YMFXSGTA4N2DACZ6GQPE-01M158DSZ5HH3W9KQ10WT8NNHZ.webp"
+    ],
+    "imageAlt": "Legrand 054002 Flush-Mounting Box for Pop Up Floor 2x3 Modules Concrete Floor",
+    "description": "Legrand 054002 Flush-Mounting Box for Pop Up Floor 2x3 Modules Concrete Floor - Overview Legrand catalogue reference 054002 is the flush-mounting box that receives a 2x3-module Pop up floor unit set into a concrete floor. It is a rectangular built-in box measuring 210 mm by 100 mm with a height of 61.2 mm, formed from two 100 mm by 100 mm",
+    "specs": [
+      "It is a rectangular built-in box measuring 210 mm by 100 mm with a height of 61",
+      "2 mm, formed from two 100 mm by 100 mm"
+    ]
+  },
+  {
+    "id": "prod-sml-5679e6",
+    "name": "Legrand 054011 Pop Up Retractable Floor Unit 4 Modules Matt Aluminium",
+    "shortName": "Legrand 054011 Pop Up Retractable Floor Unit 4 Modules…",
+    "slug": "sml-legrand-054011-pop-up-floor-unit-4-modules-matt-aluminium",
+    "sku": "54011",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 2415,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54011-70x30-01M0K8YPQ9CPCN4VWER1XQDSCF-01M158DSZFXS26A0XJK70KGHPF.webp",
+    "images": [
+      "https://media.sama-link.com/54011-70x30-01M0K8YPQ9CPCN4VWER1XQDSCF-01M158DSZFXS26A0XJK70KGHPF.webp"
+    ],
+    "imageAlt": "Legrand 054011 Pop Up Retractable Floor Unit 4 Modules Matt Aluminium",
+    "description": "Legrand 054011 Pop Up Retractable Floor Unit 4 Modules Matt Aluminium - Overview Legrand catalogue reference 054011 is a Pop up retractable floor unit that holds four modules in a single compartment. The body is aluminium with a matt finish and it sits only 5 mm proud of the finished floor when closed, with a footprint of 142.5 mm by 120 ",
+    "specs": [
+      "The body is aluminium with a matt finish and it sits only 5 mm proud of the finished floor when closed, with a footprint of 142",
+      "5 mm by 120"
+    ]
+  },
+  {
+    "id": "prod-sml-456c38",
+    "name": "Legrand 054012 Pop Up Retractable Floor Unit 2x3 Modules Matt Aluminium",
+    "shortName": "Legrand 054012 Pop Up Retractable Floor Unit 2x3 Modul…",
+    "slug": "sml-legrand-054012-pop-up-floor-unit-2x3-modules-matt-aluminium",
+    "sku": "54012",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 3565,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54012-70x30-01M0K8YRFY7GJGCQTNAA94NJAX-01M158DT6VYF1W9E35ASQJVFBC.webp",
+    "images": [
+      "https://media.sama-link.com/54012-70x30-01M0K8YRFY7GJGCQTNAA94NJAX-01M158DT6VYF1W9E35ASQJVFBC.webp",
+      "https://media.sama-link.com/54012-02-01M0MTG4KBWJ4X3XRS523V1SCT-01M158DT2XSR4ZBHTV0VZWZDQV.webp"
+    ],
+    "imageAlt": "Legrand 054012 Pop Up Retractable Floor Unit 2x3 Modules Matt Aluminium",
+    "description": "Legrand 054012 Pop Up Retractable Floor Unit 2x3 Modules Matt Aluminium - Overview Legrand catalogue reference 054012 is a Pop up retractable floor unit built around two compartments of three modules each, six module positions in total. The body is aluminium in a matt aluminium finish and sits only 5 mm proud of the finished floor when cl",
+    "specs": [
+      "The body is aluminium in a matt aluminium finish and sits only 5 mm proud of the finished floor when cl"
+    ]
+  },
+  {
+    "id": "prod-sml-a4e677",
+    "name": "Legrand 054013 Pop Up Retractable Floor Unit 2x4 Modules Matt Aluminium",
+    "shortName": "Legrand 054013 Pop Up Retractable Floor Unit 2x4 Modul…",
+    "slug": "sml-legrand-054013-pop-up-floor-unit-2x4-modules-matt-aluminium",
+    "sku": "54013",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 3766,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/54013-70x30-01M0K8YTFTJJ6088FM82465995-01M158DT6R507BCDZGXME24SD2.webp",
+    "images": [
+      "https://media.sama-link.com/54013-70x30-01M0K8YTFTJJ6088FM82465995-01M158DT6R507BCDZGXME24SD2.webp"
+    ],
+    "imageAlt": "Legrand 054013 Pop Up Retractable Floor Unit 2x4 Modules Matt Aluminium",
+    "description": "Legrand 054013 Pop Up Retractable Floor Unit 2x4 Modules Matt Aluminium - Overview Legrand catalogue reference 054013 is the largest Pop up retractable floor unit in the matt aluminium line, built around two compartments of four modules each. The body is aluminium in a matt aluminium finish and sits only 5 mm proud of the finished floor w",
+    "specs": [
+      "The body is aluminium in a matt aluminium finish and sits only 5 mm proud of the finished floor w"
+    ]
+  },
+  {
+    "id": "prod-sml-7e5234",
+    "name": "Legrand 572460 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Orange",
+    "shortName": "Legrand 572460 Arteor German 16 A 2P+E Shuttered Socke…",
+    "slug": "sml-legrand-arteor-german-16a-2pe-shuttered-socket-2-modules-orange-572460",
+    "sku": "572460",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572460-70x30-01M0K8Z415S6ETEM6PV3Q4PM8P-01M158DTFP80ATMBF1V23WPYJ4.webp",
+    "images": [
+      "https://media.sama-link.com/572460-70x30-01M0K8Z415S6ETEM6PV3Q4PM8P-01M158DTFP80ATMBF1V23WPYJ4.webp"
+    ],
+    "imageAlt": "Legrand 572460 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Orange",
+    "description": "Legrand 572460 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Orange - Overview Reference 572460 is the Arteor German standard socket outlet in orange. Legrand records it as a CEE 7/3 type F outlet with protective contact, rated 16 amperes at 250 volts on a single phase at 50 to 60 hertz, with two active round contacts plus earth. The",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-6f3921",
+    "name": "Legrand 572004 Arteor 1-Way Switch 10 AX 250 V 1 Module White",
+    "shortName": "Legrand 572004 Arteor 1-Way Switch 10 AX 250 V 1 Modul…",
+    "slug": "sml-legrand-arteor-1-way-switch-10ax-250v-1-module-white-572004",
+    "sku": "572004",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 311,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572004-00-fixed-01M0JCHPG6YQ19N1B6TAED4108-01M158DYDV3P1H19YCYNYSPN8F.webp",
+    "images": [
+      "https://media.sama-link.com/572004-00-fixed-01M0JCHPG6YQ19N1B6TAED4108-01M158DYDV3P1H19YCYNYSPN8F.webp"
+    ],
+    "imageAlt": "Legrand 572004 Arteor 1-Way Switch 10 AX 250 V 1 Module White",
+    "description": "Legrand 572004 Arteor 1-Way Switch 10 AX 250 V 1 Module White - Overview Reference 572004 is an Arteor switch mechanism in the square version of the range. It is a single-pole one-way switch, operated by a single rocker, and it occupies one Arteor module measuring 22.5 mm wide by 45 mm high. Legrand supplies the mechanism with its rocker ",
+    "specs": [
+      "It is a single-pole one-way switch, operated by a single rocker, and it occupies one Arteor module measuring 22",
+      "5 mm wide by 45 mm high",
+      "Legrand supplies the mechanism with its rocker"
+    ]
+  },
+  {
+    "id": "prod-sml-3e1447",
+    "name": "Legrand 572104 Arteor Euro-US Shuttered Socket Outlet 2P 1 Module White",
+    "shortName": "Legrand 572104 Arteor Euro-US Shuttered Socket Outlet …",
+    "slug": "sml-legrand-arteor-euro-us-shuttered-socket-2p-1-module-white-572104",
+    "sku": "572104",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 207,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572104-70x30-01M0K90PJAPDHS3PT9ZKTG6EWR-01M158DYFDPAVZCK9D8DG58AQ9.webp",
+    "images": [
+      "https://media.sama-link.com/572104-70x30-01M0K90PJAPDHS3PT9ZKTG6EWR-01M158DYFDPAVZCK9D8DG58AQ9.webp"
+    ],
+    "imageAlt": "Legrand 572104 Arteor Euro-US Shuttered Socket Outlet 2P 1 Module White",
+    "description": "Legrand 572104 Arteor Euro-US Shuttered Socket Outlet 2P 1 Module White - Overview Reference 572104 is an Arteor international socket outlet that takes both round-pin and flat-blade plugs from a single hybrid aperture pair. Legrand records it as a multi-standard socket with two round and two flat active contacts and no protective earth co",
+    "specs": [
+      "Legrand records it as a multi-standard socket with two round and two flat active contacts and no protective earth co"
+    ]
+  },
+  {
+    "id": "prod-sml-1ed85a",
+    "name": "Legrand 572123 Arteor Multistandard 2P+E Shuttered Socket Outlet 2 Modules White",
+    "shortName": "Legrand 572123 Arteor Multistandard 2P+E Shuttered Soc…",
+    "slug": "sml-legrand-arteor-multistandard-2pe-shuttered-socket-2-modules-white-572123",
+    "sku": "572123",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 115,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572123-70x30-01M0K90R485N0ME7SXAC2C6V0D-01M158DYNJA5DDZNDZDAV4CE9E.webp",
+    "images": [
+      "https://media.sama-link.com/572123-70x30-01M0K90R485N0ME7SXAC2C6V0D-01M158DYNJA5DDZNDZDAV4CE9E.webp"
+    ],
+    "imageAlt": "Legrand 572123 Arteor Multistandard 2P+E Shuttered Socket Outlet 2 Modules White",
+    "description": "Legrand 572123 Arteor Multistandard 2P+E Shuttered Socket Outlet 2 Modules White - Overview Reference 572123 is an Arteor multistandard socket outlet that accepts round-pin and flat-blade plugs and provides a protective earth. Legrand records one socket outlet with two round and two flat active contacts plus a protective contact, arranged",
+    "specs": [
+      "Legrand records one socket outlet with two round and two flat active contacts plus a protective contact, arranged"
+    ]
+  },
+  {
+    "id": "prod-sml-c0edad",
+    "name": "Legrand 572462 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Green",
+    "shortName": "Legrand 572462 Arteor German 16 A 2P+E Shuttered Socke…",
+    "slug": "sml-legrand-arteor-572462-german-16a-2pe-shuttered-socket-2-modules-green",
+    "sku": "572462",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 311,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/572462-70x30-01M0K90V8PH3K4KZ5ED5TQRMW8-01M158DYRFVQCFAVE4F84FQB9W.webp",
+    "images": [
+      "https://media.sama-link.com/572462-70x30-01M0K90V8PH3K4KZ5ED5TQRMW8-01M158DYRFVQCFAVE4F84FQB9W.webp"
+    ],
+    "imageAlt": "Legrand 572462 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Green",
+    "description": "Legrand 572462 Arteor German 16 A 2P+E Shuttered Socket 2 Modules Green - Overview Reference 572462 is the Arteor German standard socket outlet in green. Legrand records it as a CEE 7/3 type F outlet rated 16 amperes at 250 volts, 50 to 60 hertz, wired 2P+E with two poles and a protective earth. The body occupies two Arteor modules and me",
+    "specs": [
+      "The body occupies two Arteor modules and me"
+    ]
+  },
+  {
+    "id": "prod-sml-996e5f",
+    "name": "Legrand 689631 Floor Box Lid and Trim 3 Compartments Grey RAL 7031 with Flexible Cable Exits",
+    "shortName": "Legrand 689631 Floor Box Lid and Trim 3 Compartments G…",
+    "slug": "sml-legrand-689631-floor-box-lid-3-compartments-grey-ral-7031-flexible-cable-exits",
+    "sku": "689631",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 7475,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/689631-70x30-01M0K91CZQ0KTNCVHTEH3GR5AC-01M158DZFCN91BY3K2840KX2TJ.webp",
+    "images": [
+      "https://media.sama-link.com/689631-70x30-01M0K91CZQ0KTNCVHTEH3GR5AC-01M158DZFCN91BY3K2840KX2TJ.webp"
+    ],
+    "imageAlt": "Legrand 689631 Floor Box Lid and Trim 3 Compartments Grey RAL 7031 with Flexible Cable Exits",
+    "description": "Legrand 689631 Floor Box Lid and Trim 3 Compartments Grey RAL 7031 with Flexible Cable Exits - Overview Reference 689631 is the lid and trim assembly of a Legrand three-compartment floor box, designed for carpeted floors and conforming to IEC/EN 60670-23. It is square, 280 by 280 millimetres on the outside, 260 by 260 millimetres built in",
+    "specs": [
+      "It is square, 280 by 280 millimetres on the outside, 260 by 260 millimetres built in"
+    ]
+  },
+  {
+    "id": "prod-sml-3fd075",
+    "name": "Tapo P100 Mini Smart Wi-Fi Socket (1-Pack)",
+    "shortName": "Tapo P100 Mini Smart Wi-Fi Socket (1-Pack)",
+    "slug": "sml-tapo-p100-mini-smart-wi-fi-socket",
+    "sku": "P100",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 834,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Tapo%2520P100-01M0FJ9K2QP5FMKVV6HA462CFX-01M158EM53G1XA3AHSDR4Y1AEM.webp",
+    "images": [
+      "https://media.sama-link.com/Tapo%2520P100-01M0FJ9K2QP5FMKVV6HA462CFX-01M158EM53G1XA3AHSDR4Y1AEM.webp",
+      "https://media.sama-link.com/p100-02-01M0MW42CJN2S95C60CHA10RJE-01M158EME7EQ7VFRHZMFVBKN3A.webp",
+      "https://media.sama-link.com/p100-03-01M0MW421EKPSVBDBB98X7N529-01M158EMC255XJDENR60PKNBN3.webp",
+      "https://media.sama-link.com/p100-04-01M0MTGFW4RTN31K57GCV54XZX-01M158EMP1D0N5YGX0PYX4QGHH.webp"
+    ],
+    "imageAlt": "Tapo P100 Mini Smart Wi-Fi Socket (1-Pack)",
+    "description": "Tapo P100 Mini Smart Wi-Fi Socket - Overview The Tapo P100 turns an ordinary wall socket into one the phone can switch. This listing is the single-socket pack: one P100 and its quick start guide. It plugs into a 220-240 V outlet at 50/60 Hz, the appliance plugs into it, and from that point a water heater, a fan, a lamp, a coffee machine o",
+    "specs": [
+      "Tapo P100 Mini Smart Wi-Fi Socket - Overview The Tapo P100 turns an ordinary wall socket into one the phone can switch",
+      "This listing is the single-socket pack: one P100 and its quick start guide"
+    ]
+  },
+  {
+    "id": "prod-sml-a3628b",
+    "name": "Tapo P100 (2-Pack) Mini Smart Wi-Fi Socket, Two Sockets",
+    "shortName": "Tapo P100 (2-Pack) Mini Smart Wi-Fi Socket, Two Sockets",
+    "slug": "sml-tapo-p100-2-pack-mini-smart-wi-fi-socket",
+    "sku": "P100 (2-pack)",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1064,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/tapo-p100-2-pack-mini-smart-wi-fi-socket-01-01KZNQZSHT7HPMEF0BV6BGZFDF-01M158EMFZFYPQDJ4KHSTPJBRC.webp",
+    "images": [
+      "https://media.sama-link.com/tapo-p100-2-pack-mini-smart-wi-fi-socket-01-01KZNQZSHT7HPMEF0BV6BGZFDF-01M158EMFZFYPQDJ4KHSTPJBRC.webp"
+    ],
+    "imageAlt": "Tapo P100 (2-Pack) Mini Smart Wi-Fi Socket, Two Sockets",
+    "description": "Tapo P100 (2-Pack) Mini Smart Wi-Fi Socket - Overview This is TP-Link's twin pack of the Tapo P100: two identical mini smart sockets in one box, with the quick start guide. Each unit plugs into a 220-240 V outlet at 50/60 Hz and puts the appliance behind it under app control, so a fan in one room and a lamp in another can be switched from",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-19f7e0",
+    "name": "Tenda U2 AX300 Wi-Fi 6 High Gain Wireless USB Adapter",
+    "shortName": "Tenda U2 AX300 Wi-Fi 6 High Gain Wireless USB Adapter",
+    "slug": "sml-tenda-u2-ax300-wi-fi-6-high-gain-wireless-usb-adapter",
+    "sku": "U2",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 420,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Tenda%2520U2%2520AX300%2520Wi-Fi%25206%2520High%2520Gain%2520Wireless%2520USB%2520Adapter-01M0YZ3B25MVNQ9J0FQ7AAE9CH-01M158F1E0PQBZ5D8JRJTZ2TV3.webp",
+    "images": [
+      "https://media.sama-link.com/Tenda%2520U2%2520AX300%2520Wi-Fi%25206%2520High%2520Gain%2520Wireless%2520USB%2520Adapter-01M0YZ3B25MVNQ9J0FQ7AAE9CH-01M158F1E0PQBZ5D8JRJTZ2TV3.webp"
+    ],
+    "imageAlt": "Tenda U2 AX300 Wi-Fi 6 High Gain Wireless USB Adapter",
+    "description": "Tenda U2 AX300 Wi-Fi 6 Wireless USB Adapter - Overview Tenda publishes the current hardware version of this adapter as U2 v5.0, an AX300 Wi-Fi 6 High Gain Wireless USB Adapter. It is worth being precise about what the AX300 label covers, because the number is a class name rather than a throughput figure. Tenda lists the supported wireless",
+    "specs": [
+      "Tenda U2 AX300 Wi-Fi 6 Wireless USB Adapter - Overview Tenda publishes the current hardware version of this adapter as U2 v5",
+      "0, an AX300 Wi-Fi 6 High Gain Wireless USB Adapter",
+      "It is worth being precise about what the AX300 label covers, because the number is a class name rather than a throughput figure",
+      "Tenda lists the supported wireless"
+    ]
+  },
+  {
+    "id": "prod-sml-c1dc12",
+    "name": "APC Schneider SRVS72BP-9A Easy UPS On-Line SRVS 72 V Tower External Battery Pack",
+    "shortName": "APC Schneider SRVS72BP-9A Easy UPS On-Line SRVS 72 V T…",
+    "slug": "sml-apc-schneider-srvs72bp-9a-easy-ups-srvs-72v-tower-battery-pack",
+    "sku": "SRVS72BP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRVS72BP-9A-70x30-01M0K97KG04FYNYQPQ73FY18QS-01M158F4BRQH67681K6GBV1CJZ.webp",
+    "images": [
+      "https://media.sama-link.com/SRVS72BP-9A-70x30-01M0K97KG04FYNYQPQ73FY18QS-01M158F4BRQH67681K6GBV1CJZ.webp",
+      "https://media.sama-link.com/srvs72bp-9a-02-01M0MTGNJ1E6KK5F5AAJNWVJFJ-01M158F4D5ZHCYY75X0W9JZCJ2.webp",
+      "https://media.sama-link.com/03-SRV72BP-9A-01KZV7CHT4ZFH7DYW4TFQZG3ZA-01M158F4G4BGRT4J8SDVCA41YN.webp"
+    ],
+    "imageAlt": "APC Schneider SRVS72BP-9A Easy UPS On-Line SRVS 72 V Tower External Battery Pack",
+    "description": "APC Schneider SRVS72BP-9A Easy UPS On-Line SRVS 72 V Tower Battery Pack - Overview Schneider Electric publishes this reference in the user manual titled Easy UPS On-Line Battery Pack, a document that covers six part numbers of the SRVS series and gives SRVS72BP-9A its own column in every specification table. The product is an external bat",
+    "specs": [
+      "The product is an external bat"
+    ]
+  },
+  {
+    "id": "prod-sml-c954bd",
+    "name": "APC Schneider AP4424A NetShelter Rack Automatic Transfer Switch 2U 32A 230V with 16 C13 and 2 C19 Outlets",
+    "shortName": "APC Schneider AP4424A NetShelter Rack Automatic Transf…",
+    "slug": "sml-apc-schneider-ap4424a-netshelter-rack-automatic-transfer-switch-2u-32a-230v",
+    "sku": "AP4424A",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/APC%2520Schneider%2520AP4424A%2520NetShelter%2520Rack%2520Automatic%2520Transfer%2520Switch%25202U%252032A%2520230V%2520with%252016%2520C13%2520and%25202%2520C19%2520Outlets-01M0WVJYP1HEAFB6B75ZJP53PZ-01M158FE42P1C5AD9JJ9QFJKFG.webp",
+    "images": [
+      "https://media.sama-link.com/APC%2520Schneider%2520AP4424A%2520NetShelter%2520Rack%2520Automatic%2520Transfer%2520Switch%25202U%252032A%2520230V%2520with%252016%2520C13%2520and%25202%2520C19%2520Outlets-01M0WVJYP1HEAFB6B75ZJP53PZ-01M158FE42P1C5AD9JJ9QFJKFG.webp",
+      "https://media.sama-link.com/02-APC%2520Schneider%2520AP4424A%2520NetShelter%2520Rack%2520Automatic%2520Transfer%2520Switch%25202U%252032A%2520230V%2520with%252016%2520C13%2520and%25202%2520C19%2520Outlets-01M0WVK1SCY69HP6ZQ6VRA1RXP-01M158FE5PEDTV7SR4D031EKNV.webp"
+    ],
+    "imageAlt": "APC Schneider AP4424A NetShelter Rack Automatic Transfer Switch 2U 32A 230V with 16 C13 and 2 C19 Outlets",
+    "description": "APC Schneider AP4424A NetShelter Rack Automatic Transfer Switch - Overview AP4424A is a rack automatic transfer switch. It is not a UPS and it holds no batteries: it solves a different problem, which is what happens to single-corded equipment when one of two available power feeds goes away. Schneider Electric publishes the reference as AP",
+    "specs": [
+      "APC Schneider AP4424A NetShelter Rack Automatic Transfer Switch - Overview AP4424A is a rack automatic transfer switch",
+      "Schneider Electric publishes the reference as AP"
+    ]
+  },
+  {
+    "id": "prod-sml-324bb0",
+    "name": "APC Schneider E3SBT4 Easy UPS 3S Battery String with Four 7.2Ah VRLA Battery Modules",
+    "shortName": "APC Schneider E3SBT4 Easy UPS 3S Battery String with F…",
+    "slug": "sml-apc-schneider-e3sbt4-easy-ups-3s-battery-string-four-7-2ah-modules",
+    "sku": "E3SBT4",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/e3sbt4-01-01M0MW45A6KV5WWT55VHA93WP5-01M158FG241B6MPX5HPYEMA09A.webp",
+    "images": [
+      "https://media.sama-link.com/e3sbt4-01-01M0MW45A6KV5WWT55VHA93WP5-01M158FG241B6MPX5HPYEMA09A.webp"
+    ],
+    "imageAlt": "APC Schneider E3SBT4 Easy UPS 3S Battery String with Four 7.2Ah VRLA Battery Modules",
+    "description": "APC Schneider E3SBT4 Easy UPS 3S Battery String - Overview E3SBT4 is a battery string, not a UPS. Schneider Electric catalogues it as Easy UPS 3S Battery String and classifies the product type as a battery module, so what is being bought here is stored energy that goes inside a UPS or a battery cabinet, not a device that plugs into the wa",
+    "specs": [
+      "APC Schneider E3SBT4 Easy UPS 3S Battery String - Overview E3SBT4 is a battery string, not a UPS"
+    ]
+  },
+  {
+    "id": "prod-sml-c32720",
+    "name": "APC Schneider E3SBTH4 Easy UPS 3S High Capacity Battery String with Four 9Ah VRLA Modules",
+    "shortName": "APC Schneider E3SBTH4 Easy UPS 3S High Capacity Batter…",
+    "slug": "sml-apc-schneider-e3sbth4-easy-ups-3s-high-capacity-battery-string-9ah",
+    "sku": "E3SBTH4",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/e3sbth4-01-01M0MRAKDZPN0K188G0AE4EQDD-01M158FFYKGGTM83Y9Y2ZNYMP3.webp",
+    "images": [
+      "https://media.sama-link.com/e3sbth4-01-01M0MRAKDZPN0K188G0AE4EQDD-01M158FFYKGGTM83Y9Y2ZNYMP3.webp"
+    ],
+    "imageAlt": "APC Schneider E3SBTH4 Easy UPS 3S High Capacity Battery String with Four 9Ah VRLA Modules",
+    "description": "APC Schneider E3SBTH4 High Capacity Battery String - Overview E3SBTH4 is a battery string, not a UPS. Schneider Electric publishes it as Easy UPS 3S High Capacity Battery String and gives the product type as a battery module: it is the stored energy that a UPS draws on when the mains fails, and it has no output sockets and no power rating",
+    "specs": [
+      "APC Schneider E3SBTH4 High Capacity Battery String - Overview E3SBTH4 is a battery string, not a UPS"
+    ]
+  },
+  {
+    "id": "prod-sml-09d2ac",
+    "name": "APC Schneider E3SXR6 Easy UPS 3S Empty Modular Battery Cabinet for Six Battery Strings",
+    "shortName": "APC Schneider E3SXR6 Easy UPS 3S Empty Modular Battery…",
+    "slug": "sml-apc-schneider-e3sxr6-easy-ups-3s-empty-modular-battery-cabinet-six-battery-strin",
+    "sku": "E3SXR6",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/E3SXR6-00-fixed-01M0JCKNCEYNPY3E1RPHET0YF2-01M158FJS12N81MGEX0YPHAG2C.webp",
+    "images": [
+      "https://media.sama-link.com/E3SXR6-00-fixed-01M0JCKNCEYNPY3E1RPHET0YF2-01M158FJS12N81MGEX0YPHAG2C.webp",
+      "https://media.sama-link.com/E3SXR6-01-fixed-01M0JCKNZ4AKRE9SZ07CQHK249-01M158FJXCENQ61J58W73QCSY5.webp"
+    ],
+    "imageAlt": "APC Schneider E3SXR6 Easy UPS 3S Empty Modular Battery Cabinet for Six Battery Strings",
+    "description": "APC Schneider E3SXR6 Easy UPS 3S Empty Modular Battery Cabinet - Overview Schneider Electric publishes this reference as Easy UPS 3S Empty Modular Battery Cabinet, within the Easy UPS 3-Series Accessories range. Its own description of the product is a modular battery cabinet for extended runtime for UPSs with internal batteries, and it ad",
+    "specs": [
+      "Its own description of the product is a modular battery cabinet for extended runtime for UPSs with internal batteries, and it ad"
+    ]
+  },
+  {
+    "id": "prod-sml-de19a3",
+    "name": "APC Schneider LS1000-RS Line-R 1000VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "shortName": "APC Schneider LS1000-RS Line-R 1000VA Automatic Voltag…",
+    "slug": "sml-apc-schneider-ls1000-rs-line-r-1000va-automatic-voltage-regulator-3-schuko-outle",
+    "sku": "LS1000-RS",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1667,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/apc-schneider-ls1000-rs-line-r-1000va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN65Y44F7CC47AF20Q9W46-01M158FJZ9Y1PWW71YYJACRT2A.webp",
+    "images": [
+      "https://media.sama-link.com/apc-schneider-ls1000-rs-line-r-1000va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN65Y44F7CC47AF20Q9W46-01M158FJZ9Y1PWW71YYJACRT2A.webp"
+    ],
+    "imageAlt": "APC Schneider LS1000-RS Line-R 1000VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "description": "APC Schneider LS1000-RS Line-R 1000VA Automatic Voltage Regulator - Overview Schneider Electric publishes this reference as APC Line-R 1000VA Automatic Voltage Regulator, 3 Schuko Outlets, 230V, in the APC Line-R range, and describes the range as automatic voltage regulation for protection against brownouts and overvoltages. It sits in th",
+    "specs": [
+      "It sits in th"
+    ]
+  },
+  {
+    "id": "prod-sml-ec7cd5",
+    "name": "APC Schneider LS1500-RS Line-R 1500VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "shortName": "APC Schneider LS1500-RS Line-R 1500VA Automatic Voltag…",
+    "slug": "sml-apc-schneider-ls1500-rs-line-r-1500va-automatic-voltage-regulator-3-schuko-outle",
+    "sku": "LS1500-RS",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 2501,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/apc-schneider-ls1500-rs-line-r-1500va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN6A4DXZ6K4AB1N716P57Z-01M158FK7549YHQ9EK1W14PMJZ.webp",
+    "images": [
+      "https://media.sama-link.com/apc-schneider-ls1500-rs-line-r-1500va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN6A4DXZ6K4AB1N716P57Z-01M158FK7549YHQ9EK1W14PMJZ.webp"
+    ],
+    "imageAlt": "APC Schneider LS1500-RS Line-R 1500VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "description": "APC Schneider LS1500-RS Line-R 1500VA Automatic Voltage Regulator - Overview Schneider Electric publishes this reference as APC Line-R 1500VA Automatic Voltage Regulator, 3 Schuko Outlets, 230V, in the APC Line-R range, and describes the range as automatic voltage regulation for protection against brownouts and overvoltages. It carries th",
+    "specs": [
+      "It carries th"
+    ]
+  },
+  {
+    "id": "prod-sml-28a281",
+    "name": "APC Schneider LS595-RS Line-R 600VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "shortName": "APC Schneider LS595-RS Line-R 600VA Automatic Voltage …",
+    "slug": "sml-apc-schneider-ls595-rs-line-r-600va-automatic-voltage-regulator-3-schuko-outlets",
+    "sku": "LS595-RS",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 1000,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/apc-schneider-ls595-rs-line-r-600va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN6CZC3V2P6CA52FCD9EW5-01M158FK8QHE1DF4T846QGYXAW.webp",
+    "images": [
+      "https://media.sama-link.com/apc-schneider-ls595-rs-line-r-600va-automatic-voltage-regulator-3-schuko-outlets-01-01KZSN6CZC3V2P6CA52FCD9EW5-01M158FK8QHE1DF4T846QGYXAW.webp"
+    ],
+    "imageAlt": "APC Schneider LS595-RS Line-R 600VA Automatic Voltage Regulator with 3 Schuko Outlets",
+    "description": "APC Schneider LS595-RS Line-R 600VA Automatic Voltage Regulator - Overview Schneider Electric publishes this reference as APC Line-R 600VA Automatic Voltage Regulator, 3 Schuko Outlets, 230V, in the APC Line-R range, and describes the range as automatic voltage regulation for protection against brownouts and overvoltages. This is the smal",
+    "specs": [
+      "This is the smal"
+    ]
+  },
+  {
+    "id": "prod-sml-7404d1",
+    "name": "APC Schneider SMX48RMBP2U Smart-UPS X-Series 48V 864VAh 2U Rack/Tower External Battery Pack",
+    "shortName": "APC Schneider SMX48RMBP2U Smart-UPS X-Series 48V 864VA…",
+    "slug": "sml-apc-schneider-smx48rmbp2u-smart-ups-x-series-48v-864vah-2u-rack-tower-external-b",
+    "sku": "SMX48RMBP2U",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 19260,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SMX48RMBP2U-70x30-01M0K9A2QSPFXMZ4DDJ9BV4AEE-01M158FKSGP63JHA2BWB7N6GJW.webp",
+    "images": [
+      "https://media.sama-link.com/SMX48RMBP2U-70x30-01M0K9A2QSPFXMZ4DDJ9BV4AEE-01M158FKSGP63JHA2BWB7N6GJW.webp"
+    ],
+    "imageAlt": "APC Schneider SMX48RMBP2U Smart-UPS X-Series 48V 864VAh 2U Rack/Tower External Battery Pack",
+    "description": "APC Schneider SMX48RMBP2U Smart-UPS X-Series External Battery Pack - Overview Schneider Electric publishes this reference as APC Smart-UPS X-Series External Battery Pack Rack/Tower 48V, 864VAh, rackmount, 2U, inside the APC Smart-UPS Battery Systems range, and describes that range as extended-run battery systems that provide flexible runt",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-240ecf",
+    "name": "APC Schneider SRV240BP-9A Easy UPS On-Line SRV 240V 2160VAh Tower External Battery Pack",
+    "shortName": "APC Schneider SRV240BP-9A Easy UPS On-Line SRV 240V 21…",
+    "slug": "sml-apc-schneider-srv240bp-9a-easy-ups-on-line-srv-240v-2160vah-tower-external-batte",
+    "sku": "SRV240BP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRV240BP-9A-00-fixed-01M0JNSJWBRZNMYCNN3KNBJ415-01M158FQ8W5P2Y3KPYK0JSY5JA.webp",
+    "images": [
+      "https://media.sama-link.com/SRV240BP-9A-00-fixed-01M0JNSJWBRZNMYCNN3KNBJ415-01M158FQ8W5P2Y3KPYK0JSY5JA.webp"
+    ],
+    "imageAlt": "APC Schneider SRV240BP-9A Easy UPS On-Line SRV 240V 2160VAh Tower External Battery Pack",
+    "description": "APC Schneider SRV240BP-9A Easy UPS On-Line SRV External Battery Pack - Overview Schneider Electric publishes this reference as APC Easy UPS On-Line SRV Battery Pack for 6/10kVA Extended runtime model, 240V, with a product type of external battery pack and a range of product of Easy UPS On-Line. It is not a UPS. It has no outlets, no inver",
+    "specs": [
+      "It is not a UPS",
+      "It has no outlets, no inver"
+    ]
+  },
+  {
+    "id": "prod-sml-9467db",
+    "name": "APC Schneider SRV240RLBP-9A Easy UPS On-Line SRV 240V 2160VAh 3U Rackmount External Battery Pack",
+    "shortName": "APC Schneider SRV240RLBP-9A Easy UPS On-Line SRV 240V …",
+    "slug": "sml-apc-schneider-srv240rlbp-9a-easy-ups-on-line-srv-240v-2160vah-3u-rackmount-exter",
+    "sku": "SRV240RLBP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRV240RLBP-9A-00-fixed-01M0JNSKRARRP2A5EE13X5GQ98-01M158FQCQJR9EBQYARY34AEH7.webp",
+    "images": [
+      "https://media.sama-link.com/SRV240RLBP-9A-00-fixed-01M0JNSKRARRP2A5EE13X5GQ98-01M158FQCQJR9EBQYARY34AEH7.webp",
+      "https://media.sama-link.com/apc-schneider-srv240rlbp-9a-easy-ups-on-line-srv-240v-2160vah-3u-rackmount-external-battery-pack-02-01KZSVTZGND49JJ2WXESVC94PQ-01M158FR22D9JR425ZP2RQE75V.webp"
+    ],
+    "imageAlt": "APC Schneider SRV240RLBP-9A Easy UPS On-Line SRV 240V 2160VAh 3U Rackmount External Battery Pack",
+    "description": "APC Schneider SRV240RLBP-9A Easy UPS On-Line SRV Rackmount Battery Pack - Overview Schneider Electric publishes this reference as APC Easy UPS On-Line SRV Battery Pack (6/10kVA) for Extended Runtime Model 240V, 2160VAh, rackmount with kit, 3U, with a product type of external battery pack and a range of product of Easy UPS On-Line. It is n",
+    "specs": [
+      "It is n"
+    ]
+  },
+  {
+    "id": "prod-sml-61d696",
+    "name": "APC Schneider SRVS240BP-9A Easy UPS On-Line SRVS 240V 2160Wh Tower External Battery Pack",
+    "shortName": "APC Schneider SRVS240BP-9A Easy UPS On-Line SRVS 240V …",
+    "slug": "sml-apc-schneider-srvs240bp-9a-easy-ups-on-line-srvs-240v-2160wh-tower-external-batt",
+    "sku": "SRVS240BP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRVS240BP-9A-00-fixed-01M0JNSMN0S5E84JJKF1JD20C9-01M158FSNYRF9WFBTAGHGSTB1S.webp",
+    "images": [
+      "https://media.sama-link.com/SRVS240BP-9A-00-fixed-01M0JNSMN0S5E84JJKF1JD20C9-01M158FSNYRF9WFBTAGHGSTB1S.webp"
+    ],
+    "imageAlt": "APC Schneider SRVS240BP-9A Easy UPS On-Line SRVS 240V 2160Wh Tower External Battery Pack",
+    "description": "APC Schneider SRVS240BP-9A Easy UPS On-Line SRVS External Battery Pack - Overview Schneider Electric publishes this reference as Easy UPS 1 Ph On-Line SRVS Tower Battery Pack for 6/10kVA Extended runtime model, 240V, and its per-reference RoHS declaration records it as Easy UPS 1Ph on-line SRVS 240V battery pack for 6/10 kVA extended runt",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-0751ad",
+    "name": "APC Schneider SRVS36BP-9A Easy UPS On-Line SRVS 36V 648Wh Tower External Battery Pack",
+    "shortName": "APC Schneider SRVS36BP-9A Easy UPS On-Line SRVS 36V 64…",
+    "slug": "sml-apc-schneider-srvs36bp-9a-easy-ups-on-line-srvs-36v-648wh-tower-external-battery",
+    "sku": "SRVS36BP-9A",
+    "categoryId": "power-supplies",
+    "mainCategoryId": "power-ups",
+    "price": 0,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SRVS36BP-9A-00-fixed-01M0JNSNCTWGTV14MF0RWGKRQ8-01M158FSMKVMJNCFPVV6ZF07FT.webp",
+    "images": [
+      "https://media.sama-link.com/SRVS36BP-9A-00-fixed-01M0JNSNCTWGTV14MF0RWGKRQ8-01M158FSMKVMJNCFPVV6ZF07FT.webp",
+      "https://media.sama-link.com/apc-schneider-srvs36bp-9a-easy-ups-on-line-srvs-36v-648wh-tower-external-battery-pack-02-01KZSYW9AV9VDXTQXR110AKVBC-01M158FSVCGDJQ1645YM9QR57K.webp",
+      "https://media.sama-link.com/apc-schneider-srvs36bp-9a-easy-ups-on-line-srvs-36v-648wh-tower-external-battery-pack-03-01KZSYW9P0NYTF5TMY6NQMRVD0-01M158FSX1Y7Q9SMXFH6X51J3A.webp"
+    ],
+    "imageAlt": "APC Schneider SRVS36BP-9A Easy UPS On-Line SRVS 36V 648Wh Tower External Battery Pack",
+    "description": "APC Schneider SRVS36BP-9A Easy UPS On-Line SRVS External Battery Pack - Overview Schneider Electric publishes this reference as Easy UPS On-Line SRVS Tower Battery Pack for 1kVA Extended Runtime Model, 36V, and its per-reference RoHS declaration records it as Easy UPS 1Ph on-line SRVS 36V battery pack for 1 kVA extended runtime model. The",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-29bfad",
+    "name": "Premium Line 631210813 19 Inch 1U Power Distribution Unit, European Type, 8 Outlets, Aluminium Body, 3 m Cord",
+    "shortName": "Premium Line 631210813 19 Inch 1U Power Distribution U…",
+    "slug": "sml-premium-line-631210813-19-inch-1u-pdu-european-type-8-outlets-aluminium-3m-cord",
+    "sku": "631210813",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 2760,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Premium%2520Line%2520631210813%252019%2520Inch%25201U%2520Power%2520Distribution%2520Unit%252C%2520European%2520Type%252C%25208%2520Outlets%252C%2520Aluminium%2520Body%252C%25203%2520m%2520Cord-01M0T75Z1DJDPJK0YM5SRKPGDZ-01M158GA63NE51DSC031MV5N88.webp",
+    "images": [
+      "https://media.sama-link.com/Premium%2520Line%2520631210813%252019%2520Inch%25201U%2520Power%2520Distribution%2520Unit%252C%2520European%2520Type%252C%25208%2520Outlets%252C%2520Aluminium%2520Body%252C%25203%2520m%2520Cord-01M0T75Z1DJDPJK0YM5SRKPGDZ-01M158GA63NE51DSC031MV5N88.webp"
+    ],
+    "imageAlt": "Premium Line 631210813 19 Inch 1U Power Distribution Unit, European Type, 8 Outlets, Aluminium Body, 3 m Cord",
+    "description": "Premium Line 631210813 at a Glance 631210813 is the strip that feeds a rack. It mounts on the front of a standard 19 inch cabinet in 1U, takes a single supply at the left hand side and distributes it across eight German type socket outlets. Premium Line publishes the range under the ordering key 63121xxyz, in which xx is the number of out",
+    "specs": [
+      "Premium Line 631210813 at a Glance 631210813 is the strip that feeds a rack",
+      "Premium Line publishes the range under the ordering key 63121xxyz, in which xx is the number of out"
+    ]
+  },
+  {
+    "id": "prod-sml-b6ea9a",
+    "name": "Legrand 572071 Arteor USB Type-A Charging Module 1.5 A White",
+    "shortName": "Legrand 572071 Arteor USB Type-A Charging Module 1.5 A…",
+    "slug": "sml-legrand-572071-arteor-usb-type-a-charging-module-1-5-a-white",
+    "sku": "572071",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 2012,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Legrand%2520572071%2520Arteor%2520USB%2520Type-A%2520Charging%2520Module%25201.5%2520A%2520White-01M0T66PVAGP0F6HK1W39XKQG2-01M158GCQQYMVQ050ZF343D17K.webp",
+    "images": [
+      "https://media.sama-link.com/Legrand%2520572071%2520Arteor%2520USB%2520Type-A%2520Charging%2520Module%25201.5%2520A%2520White-01M0T66PVAGP0F6HK1W39XKQG2-01M158GCQQYMVQ050ZF343D17K.webp"
+    ],
+    "imageAlt": "Legrand 572071 Arteor USB Type-A Charging Module 1.5 A White",
+    "description": "Legrand 572071 Arteor USB Type-A Charging Module 1.5 A White Legrand 5 720 71 is a USB power supply that lives in the wall box instead of in a plug. It occupies one module of an Arteor support and presents a single USB Type-A socket on the face. Legrand's technical data sheet F01664EN describes the use directly: recharging portable device",
+    "specs": [
+      "Legrand 572071 Arteor USB Type-A Charging Module 1",
+      "5 A White Legrand 5 720 71 is a USB power supply that lives in the wall box instead of in a plug",
+      "It occupies one module of an Arteor support and presents a single USB Type-A socket on the face",
+      "Legrand's technical data sheet F01664EN describes the use directly: recharging portable device"
+    ]
+  },
+  {
+    "id": "prod-sml-fc7e81",
+    "name": "MERCUSYS MA14H AX300 High Gain Wi-Fi 6 Wireless USB Adapter",
+    "shortName": "MERCUSYS MA14H AX300 High Gain Wi-Fi 6 Wireless USB Ad…",
+    "slug": "sml-mercusys-ma14h-ax300-high-gain-wi-fi-6-wireless-usb-adapter",
+    "sku": "MA14H",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 483,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/MERCUSYS%20MA14H%20AX300%20High%20Gain%20Wi-Fi%206%20Wireless%20USB%20Adapter-01M3PG7KMWXQ4KMB5ZHEHNVD2R.webp",
+    "images": [
+      "https://media.sama-link.com/MERCUSYS%20MA14H%20AX300%20High%20Gain%20Wi-Fi%206%20Wireless%20USB%20Adapter-01M3PG7KMWXQ4KMB5ZHEHNVD2R.webp",
+      "https://media.sama-link.com/ma14h-02-angle-01M38Y6WGT2572RXB5CZM5QF2E-01M3B9XNJXGH2EDGT2DNA8NSES.webp",
+      "https://media.sama-link.com/ma14h-03-lifestyle-01M38Y6X44P1BF2D9D2CEGQZ0P-01M3B9XNSYBENHVHJF60SMW263.webp",
+      "https://media.sama-link.com/ma14h-04-infographic-01M38Y6XPBT8N0EJAT1RBP2AQ9-01M3B9XP24G3V641Q3A8VFR1RC.webp"
+    ],
+    "imageAlt": "MERCUSYS MA14H AX300 High Gain Wi-Fi 6 Wireless USB Adapter",
+    "description": "MERCUSYS MA14H AX300 High Gain Wi-Fi 6 Wireless USB Adapter - Overview The MERCUSYS MA14H is a USB Wi-Fi adapter that brings 802.11ax (Wi-Fi 6) to desktop PCs and laptops on the 2.4 GHz band. Its defining part is the high-gain external antenna, which MERCUSYS positions for computers placed some distance from the router, where a nano adapt",
+    "specs": [
+      "MERCUSYS MA14H AX300 High Gain Wi-Fi 6 Wireless USB Adapter - Overview The MERCUSYS MA14H is a USB Wi-Fi adapter that brings 802",
+      "11ax (Wi-Fi 6) to desktop PCs and laptops on the 2",
+      "4 GHz band"
+    ]
+  },
+  {
+    "id": "prod-sml-2fb823",
+    "name": "MERCUSYS MA14N AX300 Nano Wi-Fi 6 Wireless USB Adapter",
+    "shortName": "MERCUSYS MA14N AX300 Nano Wi-Fi 6 Wireless USB Adapter",
+    "slug": "sml-mercusys-ma14n-ax300-nano-wi-fi-6-wireless-usb-adapter",
+    "sku": "MA14N",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 322,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/MERCUSYS%20MA14N%20AX300%20Nano%20Wi-Fi%206%20Wireless%20USB%20Adapter-01M3PG5J985097N4NRHP9C1XC3.webp",
+    "images": [
+      "https://media.sama-link.com/MERCUSYS%20MA14N%20AX300%20Nano%20Wi-Fi%206%20Wireless%20USB%20Adapter-01M3PG5J985097N4NRHP9C1XC3.webp",
+      "https://media.sama-link.com/ma14n-02-angle-01M38YHJPBZFMFBDWNW4B5QSV3-01M3B9XQ20YA7A97F3V7ZD32SW.webp",
+      "https://media.sama-link.com/ma14n-03-lifestyle-01M38YHKA27V3GGS9BNX1VSDPK-01M3B9XQ8TJ5REQ7VFTGK3S7RZ.webp",
+      "https://media.sama-link.com/ma14n-04-infographic-01M38YHKYNT9NKW9JZKQGJTZ7X-01M3B9XQFD302X34B9AMXBKTKY.webp"
+    ],
+    "imageAlt": "MERCUSYS MA14N AX300 Nano Wi-Fi 6 Wireless USB Adapter",
+    "description": "MERCUSYS MA14N AX300 Nano Wireless USB Adapter - Overview The MERCUSYS MA14N is a nano-size USB Wi-Fi adapter that adds 802.11ax (Wi-Fi 6) on the 2.4 GHz band to a laptop or desktop PC. At 19.15 × 14.94 × 7.19 mm it is much smaller than a USB flash drive and is designed to be left plugged in, including while a laptop is carried, which sui",
+    "specs": [
+      "MERCUSYS MA14N AX300 Nano Wireless USB Adapter - Overview The MERCUSYS MA14N is a nano-size USB Wi-Fi adapter that adds 802",
+      "11ax (Wi-Fi 6) on the 2",
+      "4 GHz band to a laptop or desktop PC",
+      "15 × 14"
+    ]
+  },
+  {
+    "id": "prod-sml-ac4257",
+    "name": "MERCUSYS MA32H AC1300 High-Gain Wireless Dual Band USB 3.0 Adapter",
+    "shortName": "MERCUSYS MA32H AC1300 High-Gain Wireless Dual Band USB…",
+    "slug": "sml-mercusys-ma32h-ac1300-high-gain-wireless-dual-band-usb-3-0-adapter",
+    "sku": "MA32H",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 719,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/MERCUSYS%20MA32H%20AC1300%20High-Gain%20Wireless%20Dual%20Band%20USB%203.0%20Adapter-01M3PG3HPGR5GE8X373R3MX2JS.webp",
+    "images": [
+      "https://media.sama-link.com/MERCUSYS%20MA32H%20AC1300%20High-Gain%20Wireless%20Dual%20Band%20USB%203.0%20Adapter-01M3PG3HPGR5GE8X373R3MX2JS.webp",
+      "https://media.sama-link.com/ma32h-02-angle-01M38YA8FNVSZ7KZ1GTVZ88WE5-01M3B9XRBWGPVY131FDQ5T27ZQ.webp",
+      "https://media.sama-link.com/ma32h-03-lifestyle-01M38YA99KGK7SZK8H5SB1PE9B-01M3B9XRK2FS8ZJRZR3EGT671W.webp",
+      "https://media.sama-link.com/ma32h-04-infographic-01M38YA9V4S9ADNY3VWBE8M4AG-01M3B9XRSYJ9Z0MQ07NZTFQFWV.webp"
+    ],
+    "imageAlt": "MERCUSYS MA32H AC1300 High-Gain Wireless Dual Band USB 3.0 Adapter",
+    "description": "MERCUSYS MA32H AC1300 High-Gain Wireless Dual Band USB Adapter - Overview The MERCUSYS MA32H is a dual-band 802.11ac Wi-Fi adapter for desktop and laptop PCs, connected by USB 3.0 and fitted with two external high-gain antennas. It is aimed at computers that need a faster or longer-reaching connection than their built-in Wi-Fi provides, f",
+    "specs": [
+      "MERCUSYS MA32H AC1300 High-Gain Wireless Dual Band USB Adapter - Overview The MERCUSYS MA32H is a dual-band 802",
+      "11ac Wi-Fi adapter for desktop and laptop PCs, connected by USB 3",
+      "0 and fitted with two external high-gain antennas",
+      "It is aimed at computers that need a faster or longer-reaching connection than their built-in Wi-Fi provides, f"
+    ]
+  },
+  {
+    "id": "prod-sml-8b3b21",
+    "name": "MERCUSYS MA550H Long Range Bluetooth 5.4 USB Adapter with External Antenna",
+    "shortName": "MERCUSYS MA550H Long Range Bluetooth 5.4 USB Adapter w…",
+    "slug": "sml-mercusys-ma550h-long-range-bluetooth-5-4-usb-adapter-with-external-antenna",
+    "sku": "MA550H",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 328,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ma550h-01-hero-01M38Y50YC46CFWPB4G5N1AKHR-01M3B9XSKE3076H8S23DWJ5WXE.webp",
+    "images": [
+      "https://media.sama-link.com/ma550h-01-hero-01M38Y50YC46CFWPB4G5N1AKHR-01M3B9XSKE3076H8S23DWJ5WXE.webp",
+      "https://media.sama-link.com/ma550h-02-angle-01M38Y51D7REP4TM8WDJKZHZ15-01M3B9XSVBAFRFA0R45GH0JJN6.webp",
+      "https://media.sama-link.com/ma550h-03-lifestyle-01M38Y52B6G7MBH0XTR1G0RNPH-01M3B9XT1EBYA2YW5XTJ2D3MJ3.webp",
+      "https://media.sama-link.com/ma550h-04-infographic-01M38Y5319Z2ZP8CPB7BVTJFBF-01M3B9XT5MJYZRSBCD2B0XMSW3.webp"
+    ],
+    "imageAlt": "MERCUSYS MA550H Long Range Bluetooth 5.4 USB Adapter with External Antenna",
+    "description": "MERCUSYS MA550H Long Range Bluetooth USB Adapter - Overview The MERCUSYS MA550H adds Bluetooth 5.4 to a desktop or laptop PC through a USB Type-A port. It is meant for computers that have no Bluetooth radio, or whose built-in radio is old or sits behind a metal case, and it pairs the PC with headphones, speakers, keyboards, mice, game con",
+    "specs": [
+      "MERCUSYS MA550H Long Range Bluetooth USB Adapter - Overview The MERCUSYS MA550H adds Bluetooth 5",
+      "4 to a desktop or laptop PC through a USB Type-A port"
+    ]
+  },
+  {
+    "id": "prod-sml-09ce42",
+    "name": "MERCUSYS MA60XNB AX900 Nano Wi-Fi 6 Bluetooth 5.3 USB Adapter",
+    "shortName": "MERCUSYS MA60XNB AX900 Nano Wi-Fi 6 Bluetooth 5.3 USB …",
+    "slug": "sml-mercusys-ma60xnb-ax900-nano-wi-fi-6-bluetooth-5-3-usb-adapter",
+    "sku": "MA60XNB",
+    "categoryId": "net-adapters",
+    "mainCategoryId": "networks",
+    "price": 725,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ma60xnb-01-hero-01M38YAGW0ETYKAY1DGGZ2A0VQ-01M3B9XTXY6045PTKCEKX76QV3.webp",
+    "images": [
+      "https://media.sama-link.com/ma60xnb-01-hero-01M38YAGW0ETYKAY1DGGZ2A0VQ-01M3B9XTXY6045PTKCEKX76QV3.webp",
+      "https://media.sama-link.com/ma60xnb-02-lifestyle-01M38YAHPBN836NM85J6Z9DQCV-01M3B9XV512QXBDKHTM12Q0VSE.webp",
+      "https://media.sama-link.com/ma60xnb-03-infographic-01M38YAJ7T929CT53JB9JY3ERF-01M3B9XVFA9SYT4EHXXD6XE7VS.webp"
+    ],
+    "imageAlt": "MERCUSYS MA60XNB AX900 Nano Wi-Fi 6 Bluetooth 5.3 USB Adapter",
+    "description": "MERCUSYS MA60XNB AX900 Nano Wi-Fi 6 Bluetooth USB Adapter - Overview The MERCUSYS MA60XNB puts two radios into one nano USB adapter: dual-band Wi-Fi 6 and Bluetooth 5.3. It is made for laptops and desktop PCs that lack one or both, or whose built-in modules are older, and it is small enough to stay plugged in while a laptop is carried in ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-afdddc",
+    "name": "GOLDTOOL TCT-470 Pro LAN Tracer / Toner for Telephone Lines and Wire Pairs",
+    "shortName": "GOLDTOOL TCT-470 Pro LAN Tracer / Toner for Telephone …",
+    "slug": "sml-goldtool-tct-470-pro-lan-tracer-toner-for-telephone-lines-and-wire-pairs",
+    "sku": "TCT-470",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1323,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/tct-470-01-hero-01M38Y0CYWT4EV4K32GS992515-01M3B9Y847DN3G4E0XTV92129S.webp",
+    "images": [
+      "https://media.sama-link.com/tct-470-01-hero-01M38Y0CYWT4EV4K32GS992515-01M3B9Y847DN3G4E0XTV92129S.webp"
+    ],
+    "imageAlt": "GOLDTOOL TCT-470 Pro LAN Tracer / Toner for Telephone Lines and Wire Pairs",
+    "description": "GOLDTOOL TCT-470 Pro LAN Tracer / Toner - Overview The GOLDTOOL TCT-470 is the manufacturer's PRO LAN TRACER / TONER, listed in the Network section of goldtool.com and in GOLDTOOL's Telephone Cable Testers catalogue. It is a tone-and-probe instrument: one unit places a tone on a wire pair and the probe picks that tone up, so a technician ",
+    "specs": [
+      "com and in GOLDTOOL's Telephone Cable Testers catalogue",
+      "It is a tone-and-probe instrument: one unit places a tone on a wire pair and the probe picks that tone up, so a technician"
+    ]
+  },
+  {
+    "id": "prod-sml-3d2065",
+    "name": "GOLDTOOL TTK-001 Krone Insertion Tool for IDC Modules and Terminal Blocks",
+    "shortName": "GOLDTOOL TTK-001 Krone Insertion Tool for IDC Modules …",
+    "slug": "sml-goldtool-ttk-001-krone-insertion-tool-for-idc-modules-and-terminal-blocks",
+    "sku": "TTK-001",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 207,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ttk-001-01-hero-01M38Y3D2ZX9CW60YN3KF82PA6-01M3B9Y9VT4ZJPB1ZTH6VD1HZV.webp",
+    "images": [
+      "https://media.sama-link.com/ttk-001-01-hero-01M38Y3D2ZX9CW60YN3KF82PA6-01M3B9Y9VT4ZJPB1ZTH6VD1HZV.webp"
+    ],
+    "imageAlt": "GOLDTOOL TTK-001 Krone Insertion Tool for IDC Modules and Terminal Blocks",
+    "description": "GOLDTOOL TTK-001 Krone Insertion Tool - Overview The GOLDTOOL TTK-001 is listed by the manufacturer as an insertion tool for Krone modules: a professional IDC tool for Krone terminations, used on Krone modules and on Krone terminal blocks. GOLDTOOL, which makes networking tools and also builds tools to OEM and ODM order, catalogues it in ",
+    "specs": [
+      "GOLDTOOL, which makes networking tools and also builds tools to OEM and ODM order, catalogues it in"
+    ]
+  },
+  {
+    "id": "prod-sml-fbc216",
+    "name": "UNI-T UT682 Wire Tracker Tone and Probe Set for LAN, Telephone and Power Cables",
+    "shortName": "UNI-T UT682 Wire Tracker Tone and Probe Set for LAN, T…",
+    "slug": "sml-uni-t-ut682-wire-tracker-tone-and-probe-set-for-lan-telephone-and-power-cables",
+    "sku": "UT682",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ut682-01-hero-01M38YJV4KSK21P4G3FDMCSY94-01M3B9YA8Y9KVHX457F16SDGFK.webp",
+    "images": [
+      "https://media.sama-link.com/ut682-01-hero-01M38YJV4KSK21P4G3FDMCSY94-01M3B9YA8Y9KVHX457F16SDGFK.webp",
+      "https://media.sama-link.com/ut682-02-angle-01M38YJVRSQ87V0FMH4JCFNXRA-01M3B9YAG3GZY8PE2HZR0C17MF.webp",
+      "https://media.sama-link.com/ut682-03-angle-01M38YJWCESVDAG26QJPRK6NS4-01M3B9YAQ1QXMV7H7N3J76ECJ8.webp"
+    ],
+    "imageAlt": "UNI-T UT682 Wire Tracker Tone and Probe Set for LAN, Telephone and Power Cables",
+    "description": "UNI-T UT682 Wire Tracker Tone and Probe Set for LAN, Telephone and Power Cables - Overview The UNI-T UT682 is a two-piece wire tracker, often called a tone and probe set, made by UNI-T (Uni-Trend) for network, telephone and electrical installers. The transmitter is connected to one end of a cable and injects a tracing signal; the receiver",
+    "specs": [
+      "The transmitter is connected to one end of a cable and injects a tracing signal; the receiver"
+    ]
+  },
+  {
+    "id": "prod-sml-e8ea58",
+    "name": "UNI-T UT683KIT Wire Tracker Kit with Rechargeable Battery and NCV Receiver",
+    "shortName": "UNI-T UT683KIT Wire Tracker Kit with Rechargeable Batt…",
+    "slug": "sml-uni-t-ut683kit-wire-tracker-kit-with-rechargeable-battery-and-ncv-receiver",
+    "sku": "UT683KIT",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2818,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ut683kit-01-hero-01M38YKFXYBD452AY313Q9QFQK-01M3B9YB41MZ31XQ9RRJ51MTD0.webp",
+    "images": [
+      "https://media.sama-link.com/ut683kit-01-hero-01M38YKFXYBD452AY313Q9QFQK-01M3B9YB41MZ31XQ9RRJ51MTD0.webp",
+      "https://media.sama-link.com/ut683kit-02-ports-01M38YKGGDJPX5MG8H0R1Q4B9E-01M3B9YBAPCE1S5YQFGWEXQEN1.webp",
+      "https://media.sama-link.com/ut683kit-03-install-01M38YKH2Q3XQR1S30WDYCFZ5S-01M3B9YBH8A7VS8AHNZQAEZS1N.webp",
+      "https://media.sama-link.com/ut683kit-04-lifestyle-01M38YKHSMSMYVCZ5CPQJ34F61-01M3B9YBV80EFJX0F1YD4PKQN6.webp"
+    ],
+    "imageAlt": "UNI-T UT683KIT Wire Tracker Kit with Rechargeable Battery and NCV Receiver",
+    "description": "UNI-T UT683KIT Wire Tracker Kit - Overview The UNI-T UT683KIT is a wire tracker kit from UNI-T (Uni-Trend) made of a transmitter and a receiver. The transmitter is plugged into the cable to be found, through its RJ11 or RJ45 port or through the alligator-clip lead, and sends a tracing signal; the receiver is then run along cable bundles, ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-d6cabe",
+    "name": "SystemMax SMPG-4P 4-Outlet Power Strip with 10 A Breaker and 2 m Cord",
+    "shortName": "SystemMax SMPG-4P 4-Outlet Power Strip with 10 A Break…",
+    "slug": "sml-systemmax-smpg-4p-4-outlet-power-strip-with-10-a-breaker-and-2-m-cord",
+    "sku": "SMPG-4P",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 334,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/smpg-4p-01-hero-01M38XY7V7VT4R2ENPMD0ZTN31-01M3B9YQA5VT2GE1RMNMTAVG98.webp",
+    "images": [
+      "https://media.sama-link.com/smpg-4p-01-hero-01M38XY7V7VT4R2ENPMD0ZTN31-01M3B9YQA5VT2GE1RMNMTAVG98.webp",
+      "https://media.sama-link.com/smpg-4p-02-infographic-01M38XY8AH30K6DPE67SKCHRQJ-01M3B9YQH1S9KQKVSEBXXVKS8C.webp"
+    ],
+    "imageAlt": "SystemMax SMPG-4P 4-Outlet Power Strip with 10 A Breaker and 2 m Cord",
+    "description": "SystemMax SMPG-4P 4-Outlet Power Strip - Overview SystemMax lists this strip on its own site as Power Strip SystemMax 4 Port - SMPG-4P, in the power strip range it sells alongside its network racks, cabling and faceplates. It is a desktop or wall-hung mains extension with 4 sockets: 3 universal sockets and 1 German-type (Schuko) socket, o",
+    "specs": [
+      "It is a desktop or wall-hung mains extension with 4 sockets: 3 universal sockets and 1 German-type (Schuko) socket, o"
+    ]
+  },
+  {
+    "id": "prod-sml-45acf6",
+    "name": "SystemMax SMPG-4P2U 4-Outlet Power Strip with 2 USB Ports and 10 A Breaker",
+    "shortName": "SystemMax SMPG-4P2U 4-Outlet Power Strip with 2 USB Po…",
+    "slug": "sml-systemmax-smpg-4p2u-4-outlet-power-strip-with-2-usb-ports-and-10-a-breaker",
+    "sku": "SMPG-4P2U",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 379,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/SystemMax-SMPG-4P2U-4-Outlet-Power-Strip-with-2-USB-Ports-and-10-A-Breaker-01M39HRP9WT1NCECZA1S376DK4-01M3B9YQXNEAS7GPW11H90X5TW.webp",
+    "images": [
+      "https://media.sama-link.com/SystemMax-SMPG-4P2U-4-Outlet-Power-Strip-with-2-USB-Ports-and-10-A-Breaker-01M39HRP9WT1NCECZA1S376DK4-01M3B9YQXNEAS7GPW11H90X5TW.webp"
+    ],
+    "imageAlt": "SystemMax SMPG-4P2U 4-Outlet Power Strip with 2 USB Ports and 10 A Breaker",
+    "description": "SystemMax SMPG-4P2U 4-Outlet Power Strip - Overview SystemMax lists this strip on its own site as Power Strip Systemmax 4Port/2USB - SMPG-4P2U 2.1A, in the power strip range it sells alongside its network racks, cabling and faceplates. It is a desktop or wall-hung mains extension with 4 sockets and two USB charging ports rated 2.1 A: 3 un",
+    "specs": [
+      "1A, in the power strip range it sells alongside its network racks, cabling and faceplates",
+      "It is a desktop or wall-hung mains extension with 4 sockets and two USB charging ports rated 2",
+      "1 A: 3 un"
+    ]
+  },
+  {
+    "id": "prod-sml-c16302",
+    "name": "SystemMax SMPG-5P 5-Outlet Power Strip with 10 A Breaker and 2 m Cord",
+    "shortName": "SystemMax SMPG-5P 5-Outlet Power Strip with 10 A Break…",
+    "slug": "sml-systemmax-smpg-5p-5-outlet-power-strip-with-10-a-breaker-and-2-m-cord",
+    "sku": "SMPG-5P",
+    "categoryId": "gen-surge-sockets",
+    "mainCategoryId": "general-electronics",
+    "price": 334,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/smpg-5p-01-hero-01M38Y0PQV4F4DJP4WK6WR4CPD-01M3B9YRAZRZKH9HDBKT9GBT72.webp",
+    "images": [
+      "https://media.sama-link.com/smpg-5p-01-hero-01M38Y0PQV4F4DJP4WK6WR4CPD-01M3B9YRAZRZKH9HDBKT9GBT72.webp"
+    ],
+    "imageAlt": "SystemMax SMPG-5P 5-Outlet Power Strip with 10 A Breaker and 2 m Cord",
+    "description": "SystemMax SMPG-5P 5-Outlet Power Strip - Overview SystemMax lists this strip on its own site as Power Strip Systemmax 5 Port - SMPG-5P, in the power strip range it sells alongside its network racks, cabling and faceplates. It is a desktop or wall-hung mains extension with 5 sockets: 3 universal sockets and 2 German-type (Schuko) sockets, ",
+    "specs": [
+      "It is a desktop or wall-hung mains extension with 5 sockets: 3 universal sockets and 2 German-type (Schuko) sockets,"
+    ]
+  },
+  {
+    "id": "prod-sml-33f8a6",
+    "name": "Rapoo EV250 Silent Wireless Vertical Ergonomic Mouse, 1600 DPI",
+    "shortName": "Rapoo EV250 Silent Wireless Vertical Ergonomic Mouse, …",
+    "slug": "sml-rapoo-ev250-silent-wireless-vertical-ergonomic-mouse-1600-dpi",
+    "sku": "EV250",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 834,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/ev250-01-hero-01M38Y5YTM20KEDR6KVKJZ93PW-01M3B9YV52YBTCV8M17ABT47NK.webp",
+    "images": [
+      "https://media.sama-link.com/ev250-01-hero-01M38Y5YTM20KEDR6KVKJZ93PW-01M3B9YV52YBTCV8M17ABT47NK.webp",
+      "https://media.sama-link.com/ev250-02-side-01M38Y5ZA5ENFN4BF74HE0BJA3-01M3B9YVCDTNF3TY1XZJVZP4K8.webp",
+      "https://media.sama-link.com/ev250-03-lifestyle-01M38Y5ZSZY8MJY92NB70DK4DS-01M3B9YVJXRZTHR958KCX6521W.webp",
+      "https://media.sama-link.com/ev250-04-lifestyle-01M38Y60AR9Y56XB3MT9BFZC2A-01M3B9YVQHVKANZHGT8KN2TJQ1.webp"
+    ],
+    "imageAlt": "Rapoo EV250 Silent Wireless Vertical Ergonomic Mouse, 1600 DPI",
+    "description": "Rapoo EV250 Silent Wireless Vertical Ergonomic Mouse - Overview The Rapoo EV250 is a wireless optical mouse built in a vertical shape, so the hand rests on its side in a handshake position instead of lying flat on the desk. Rapoo describes the fully ergonomic, vertical form as a choice for users who already have wrist strain or who sit at",
+    "specs": [
+      "Rapoo describes the fully ergonomic, vertical form as a choice for users who already have wrist strain or who sit at"
+    ]
+  },
+  {
+    "id": "prod-sml-168847",
+    "name": "Rapoo 8000M Multi-Mode Wireless Keyboard and Mouse Combo, Black",
+    "shortName": "Rapoo 8000M Multi-Mode Wireless Keyboard and Mouse Com…",
+    "slug": "sml-rapoo-8000m-multi-mode-wireless-keyboard-and-mouse-combo-black",
+    "sku": "8000M",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1006,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/8000m-01-hero-01M38YGSQHYC300Z961TK0SNGX-01M3B9YZ7BH2X5DZD76RVB09P3.webp",
+    "images": [
+      "https://media.sama-link.com/8000m-01-hero-01M38YGSQHYC300Z961TK0SNGX-01M3B9YZ7BH2X5DZD76RVB09P3.webp",
+      "https://media.sama-link.com/8000m-02-angle-01M38YGT8JFDVWAFXBJRJAZXES-01M3B9YZEWN6MMBF31QB0KN7XH.webp",
+      "https://media.sama-link.com/8000m-03-lifestyle-01M38YGTW5CZJWSZQ53B83BQCP-01M3B9YZNAABCF0695EJAN222N.webp",
+      "https://media.sama-link.com/8000m-04-angle-01M38YGVDJ72V9YB43YT8BAB9A-01M3B9YZX6VA2BRFMV9SGF4PPQ.webp"
+    ],
+    "imageAlt": "Rapoo 8000M Multi-Mode Wireless Keyboard and Mouse Combo, Black",
+    "description": "Rapoo 8000M Multi-Mode Wireless Keyboard and Mouse Combo - Overview The Rapoo 8000M is a compact wireless desktop set made of a keyboard and a matching mouse. Its defining feature is multi-mode wireless: the set can connect through Rapoo's 2.4 GHz nano USB receiver or directly over Bluetooth, and Rapoo states that it works with devices su",
+    "specs": [
+      "Its defining feature is multi-mode wireless: the set can connect through Rapoo's 2",
+      "4 GHz nano USB receiver or directly over Bluetooth, and Rapoo states that it works with devices su"
+    ]
+  },
+  {
+    "id": "prod-sml-d9be74",
+    "name": "GOLDTOOL TTK-012 Punch Down Tool with Automatic Impact and 66/110 Blade",
+    "shortName": "GOLDTOOL TTK-012 Punch Down Tool with Automatic Impact…",
+    "slug": "sml-goldtool-ttk-012-punch-down-tool-with-automatic-impact-and-66-110-blade",
+    "sku": "TTK-012",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 184,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/TTK-012-01M39CSSH9JS5KN3GBYFQHG5JP-01M3B9Z42X232H1V6RJNE8QPZ8.webp",
+    "images": [
+      "https://media.sama-link.com/TTK-012-01M39CSSH9JS5KN3GBYFQHG5JP-01M3B9Z42X232H1V6RJNE8QPZ8.webp"
+    ],
+    "imageAlt": "GOLDTOOL TTK-012 Punch Down Tool with Automatic Impact and 66/110 Blade",
+    "description": "GOLDTOOL TTK-012 Impact Punch Down Tool - Overview The GOLDTOOL TTK-012 is the manufacturer's Punch Down Tool With Automatic Impact. It seats conductors into insulation displacement contacts with a spring-loaded impact mechanism, and it carries a 66/110 blade that GOLDTOOL describes as being for terminating and sharp cutting, so the wire ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-7103ac",
+    "name": "Rapoo C200 HD 720p USB Webcam with Built-in Microphones",
+    "shortName": "Rapoo C200 HD 720p USB Webcam with Built-in Microphones",
+    "slug": "sml-rapoo-c200-hd-720p-usb-webcam-with-built-in-microphones",
+    "sku": "Rapoo C200",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1150,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/rapoo-c200-01-hero-01M4PKQ19870GWQK659B2VCFVM.webp",
+    "images": [
+      "https://media.sama-link.com/rapoo-c200-01-hero-01M4PKQ19870GWQK659B2VCFVM.webp",
+      "https://media.sama-link.com/rapoo-c200-02-angle-01M4PKQ2BVAF41E89GWR6MDKV8.webp",
+      "https://media.sama-link.com/rapoo-c200-03-side-01M4PKQ2YHHEQWDDK4MP3S9F86.webp",
+      "https://media.sama-link.com/rapoo-c200-04-side-01M4PKQ3GRQZWCM0MMB4A6SGQQ.webp",
+      "https://media.sama-link.com/rapoo-c200-05-ports-01M4PKQ41YM326QP484HXRQY64.webp"
+    ],
+    "imageAlt": "Rapoo C200 HD 720p USB Webcam with Built-in Microphones",
+    "description": "Rapoo C200 HD 720p USB Webcam - Overview The Rapoo C200 is a USB web camera for video calls, online classes and remote meetings from a desktop PC or a laptop whose built-in camera is poor or missing. It records HD 720p video at 30 frames per second through a fixed-focus lens with a 90° diagonal field of view, wide enough to show more than",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-c6a28a",
+    "name": "Rapoo H120 USB Wired Stereo Headset with Microphone, Black",
+    "shortName": "Rapoo H120 USB Wired Stereo Headset with Microphone, B…",
+    "slug": "sml-rapoo-h120-usb-wired-stereo-headset-with-microphone-black",
+    "sku": "H120",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 747,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/h120-01-hero-01M4PKSC6FS2FW1YY680867MXZ.webp",
+    "images": [
+      "https://media.sama-link.com/h120-01-hero-01M4PKSC6FS2FW1YY680867MXZ.webp",
+      "https://media.sama-link.com/h120-02-angle-01M4PKSCR8SE3MP1R0B21RABS3.webp",
+      "https://media.sama-link.com/h120-03-ports-01M4PKSD8J9F1DJG9RAQ0MWHE8.webp",
+      "https://media.sama-link.com/h120-04-side-01M4PKSDQ79100JCPBT13V6AEK.webp"
+    ],
+    "imageAlt": "Rapoo H120 USB Wired Stereo Headset with Microphone, Black",
+    "description": "Rapoo H120 USB Wired Stereo Headset - Overview The Rapoo H120 is a wired on-ear stereo headset that connects through a single USB plug, which carries both the headphone audio and the microphone. That makes it a practical choice for office PCs, laptops and call-centre desks that have USB ports but no separate audio jacks, and for users who",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-d09a78",
+    "name": "Arctic Hunter B00120C 15.6-Inch Laptop Backpack with USB Charging Port",
+    "shortName": "Arctic Hunter B00120C 15.6-Inch Laptop Backpack with U…",
+    "slug": "sml-arctic-hunter-b00120c-15-6-inch-laptop-backpack-with-usb-charging-port",
+    "sku": "B00120C",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1570,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/b00120c-01-hero-01M4PKR885V9DS575SQ3BESCVP.webp",
+    "images": [
+      "https://media.sama-link.com/b00120c-01-hero-01M4PKR885V9DS575SQ3BESCVP.webp",
+      "https://media.sama-link.com/b00120c-02-angle-01M4PKR9437H0313CAMKTMJA7J.webp",
+      "https://media.sama-link.com/b00120c-03-rear-01M4PKR9P4FT66XPYXPYYNT6QX.webp",
+      "https://media.sama-link.com/b00120c-04-angle-01M4PKRA5KHSZWHXK2W2T9Z1TA.webp",
+      "https://media.sama-link.com/b00120c-05-lifestyle-01M4PKRAVG0N1JKB8NZZAWJERK.webp"
+    ],
+    "imageAlt": "Arctic Hunter B00120C 15.6-Inch Laptop Backpack with USB Charging Port",
+    "description": "Arctic Hunter B00120C Laptop Backpack - Overview The Arctic Hunter B00120C is a laptop backpack sized for laptops up to 15.6 inches. Arctic Hunter is a bag brand established in 2009 and headquartered in Guangzhou, China, and B00120C is one of the styles in its classic laptop backpack range. The Arctic Hunter Sri Lanka Official store sells",
+    "specs": [
+      "Arctic Hunter B00120C Laptop Backpack - Overview The Arctic Hunter B00120C is a laptop backpack sized for laptops up to 15",
+      "6 inches",
+      "The Arctic Hunter Sri Lanka Official store sells"
+    ]
+  },
+  {
+    "id": "prod-sml-1084f9",
+    "name": "Rapoo B30 Silent Wireless Optical Mouse, 3200 DPI, Black",
+    "shortName": "Rapoo B30 Silent Wireless Optical Mouse, 3200 DPI, Black",
+    "slug": "sml-rapoo-b30-silent-wireless-optical-mouse-3200-dpi-black",
+    "sku": "B30",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 448,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/b30-01-hero-01M4PKRYZZ29FS2G5G15W8PGPD.webp",
+    "images": [
+      "https://media.sama-link.com/b30-01-hero-01M4PKRYZZ29FS2G5G15W8PGPD.webp",
+      "https://media.sama-link.com/b30-02-angle-01M4PKRZEHZRNFCF1DPXFG5PKS.webp",
+      "https://media.sama-link.com/b30-03-side-01M4PKRZY18TJAS119PEQBA7XA.webp",
+      "https://media.sama-link.com/b30-04-lifestyle-01M4PKS0E2PFBTNYA75S8PT0ZA.webp"
+    ],
+    "imageAlt": "Rapoo B30 Silent Wireless Optical Mouse, 3200 DPI, Black",
+    "description": "Rapoo B30 Silent Wireless Optical Mouse - Overview The Rapoo B30 is a silent wireless optical mouse with a symmetric shape sized for a medium palm. Its switches are designed to click quietly, so it can be used late at night at home, in shared offices, libraries and while travelling without disturbing people nearby. Rapoo lists four button",
+    "specs": [
+      "Rapoo lists four button"
+    ]
+  },
+  {
+    "id": "prod-sml-a5d0c1",
+    "name": "Rapoo 1620 Wireless Optical Mouse, 2.4 GHz, 1000 DPI, Black",
+    "shortName": "Rapoo 1620 Wireless Optical Mouse, 2.4 GHz, 1000 DPI, …",
+    "slug": "sml-rapoo-1620-wireless-optical-mouse-2-4-ghz-1000-dpi-black",
+    "sku": "1620",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 334,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/1620-01-hero-01M4PKRFHJPVXT75K41FQTRRQ8.webp",
+    "images": [
+      "https://media.sama-link.com/1620-01-hero-01M4PKRFHJPVXT75K41FQTRRQ8.webp",
+      "https://media.sama-link.com/1620-02-angle-01M4PKRG30DAA9FN7FHXD9NVA5.webp",
+      "https://media.sama-link.com/1620-03-side-01M4PKRGJRXS9XZFWYD907ADS8.webp",
+      "https://media.sama-link.com/1620-04-rear-01M4PKRH41WVKXGWTTS7JFM0RH.webp"
+    ],
+    "imageAlt": "Rapoo 1620 Wireless Optical Mouse, 2.4 GHz, 1000 DPI, Black",
+    "description": "Rapoo 1620 Wireless Optical Mouse - Overview The Rapoo 1620 is a three-button wireless optical mouse for everyday office, home and laptop use. Its symmetric, slightly elongated body is designed for both right-handed and left-handed users, and Rapoo positions it for people who work on the go with a notebook but want a mouse that fills the ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-c49f0b",
+    "name": "BAGbell lapshirt Laptop Bag 14-inch",
+    "shortName": "BAGbell lapshirt Laptop Bag 14-inch",
+    "slug": "sml-bagbell-lapshirt-laptop-bag-14-inch",
+    "sku": "SL-14018",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 345,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/BAGbell%20lapshirt%20Laptop%20Bag%2014-inch-01M55180N303X0RQCXQCB61Q83.webp",
+    "images": [
+      "https://media.sama-link.com/BAGbell%20lapshirt%20Laptop%20Bag%2014-inch-01M55180N303X0RQCXQCB61Q83.webp"
+    ],
+    "imageAlt": "BAGbell lapshirt Laptop Bag 14-inch",
+    "description": "BAGbell lapshirt Laptop Bag 14-inch - Overview This laptop bag 14-inch (style lapshirt) is suited to students and professionals carrying a laptop daily. It works with laptops up to 14 inches.",
+    "specs": [
+      "It works with laptops up to 14 inches"
+    ]
+  },
+  {
+    "id": "prod-sml-fb57c9",
+    "name": "Logitech MX Keys Mini 920-010503 Illuminated Bluetooth Keyboard, Arabic Layout, Graphite",
+    "shortName": "Logitech MX Keys Mini 920-010503 Illuminated Bluetooth…",
+    "slug": "sml-logitech-mx-keys-mini-920-010503-illuminated-bluetooth-keyboard-arabic-layout-gr",
+    "sku": "920-010503",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 7475,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/920-010503-01-hero-01M4PKVN6R5YT7D289BFKVJFQA.webp",
+    "images": [
+      "https://media.sama-link.com/920-010503-01-hero-01M4PKVN6R5YT7D289BFKVJFQA.webp",
+      "https://media.sama-link.com/920-010503-02-angle-01M4PKVNPQ93EB7JEGWEN0K76S.webp",
+      "https://media.sama-link.com/920-010503-03-side-01M4PKVP6R5CHR0E156MDSQABD.webp",
+      "https://media.sama-link.com/920-010503-04-rear-01M4PKVPPNJ24PK2MCG74E375K.webp"
+    ],
+    "imageAlt": "Logitech MX Keys Mini 920-010503 Illuminated Bluetooth Keyboard, Arabic Layout, Graphite",
+    "description": "Logitech MX Keys Mini 920-010503 - Overview The Logitech MX Keys Mini is a compact, minimalist wireless keyboard in Logitech's MX (Master Series) range, and part number 920-010503 is the Graphite version with the Arabic (QWERTY) layout, carrying Arabic and English legends. It drops the numeric keypad to save space: Logitech explains that ",
+    "specs": [
+      "It drops the numeric keypad to save space: Logitech explains that"
+    ]
+  },
+  {
+    "id": "prod-sml-44f752",
+    "name": "Rapoo N100 Wired Optical Mouse, 1600 DPI, Ambidextrous USB",
+    "shortName": "Rapoo N100 Wired Optical Mouse, 1600 DPI, Ambidextrous…",
+    "slug": "sml-rapoo-n100-wired-optical-mouse-1600-dpi-ambidextrous-usb",
+    "sku": "N100",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 207,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/n100-01-hero-01M38Y8Q6SMWSC0JR3C8N37RZM.webp",
+    "images": [
+      "https://media.sama-link.com/n100-01-hero-01M38Y8Q6SMWSC0JR3C8N37RZM.webp",
+      "https://media.sama-link.com/n100-02-angle-01M38Y8QR6N1KY1Y8WAERG6FD2.webp",
+      "https://media.sama-link.com/n100-03-lifestyle-01M38Y8RHQ6H57HSYTWWCYBGYA.webp"
+    ],
+    "imageAlt": "Rapoo N100 Wired Optical Mouse, 1600 DPI, Ambidextrous USB",
+    "description": "Rapoo N100 Wired Optical Mouse - Overview The Rapoo N100 is a full-size wired optical mouse with a symmetric, ambidextrous body. Rapoo designs the shape to be comfortable for right-handed and left-handed users alike, which makes the N100 a practical choice for shared computers in offices, schools, training rooms, internet cafés and front ",
+    "specs": [
+      "Rapoo N100 Wired Optical Mouse - Overview The Rapoo N100 is a full-size wired optical mouse with a symmetric, ambidextrous body"
+    ]
+  },
+  {
+    "id": "prod-sml-aeccec",
+    "name": "Logitech Pebble Mouse 2 M350s 910-007013 Bluetooth Mouse, Tonal White",
+    "shortName": "Logitech Pebble Mouse 2 M350s 910-007013 Bluetooth Mou…",
+    "slug": "sml-logitech-pebble-mouse-2-m350s-910-007013-bluetooth-mouse-tonal-white",
+    "sku": "910-007013",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-007013-01-hero-01M4PM33TM9K1YQN446PVEP6HH.webp",
+    "images": [
+      "https://media.sama-link.com/910-007013-01-hero-01M4PM33TM9K1YQN446PVEP6HH.webp",
+      "https://media.sama-link.com/910-007013-02-angle-01M4PM34C00A6X6H95002TWK3E.webp",
+      "https://media.sama-link.com/910-007013-03-angle-01M4PM34Y12PHRV45D5BXF5KW6.webp",
+      "https://media.sama-link.com/910-007013-04-rear-01M4PM35D2ESX1WDEA7JVR2DAA.webp",
+      "https://media.sama-link.com/910-007013-05-side-01M4PM35W9DVKYRYDG6GP6ASNV.webp"
+    ],
+    "imageAlt": "Logitech Pebble Mouse 2 M350s 910-007013 Bluetooth Mouse, Tonal White",
+    "description": "Logitech Pebble Mouse 2 M350s 910-007013 - Overview The Logitech Pebble Mouse 2 M350s is a slim, round Bluetooth mouse for laptops, tablets and desktops, and part number 910-007013 is the Tonal White colour. Logitech makes the Pebble Mouse 2 colours with more than 50% recycled plastic. The body measures 106 mm high, 58.7 mm wide and 26.62",
+    "specs": [
+      "Logitech makes the Pebble Mouse 2 colours with more than 50% recycled plastic",
+      "The body measures 106 mm high, 58",
+      "7 mm wide and 26"
+    ]
+  },
+  {
+    "id": "prod-sml-107128",
+    "name": "Logitech M171 910-004640 Wireless Mouse, Blue/Black",
+    "shortName": "Logitech M171 910-004640 Wireless Mouse, Blue/Black",
+    "slug": "sml-logitech-m171-910-004640-wireless-mouse-blue-black",
+    "sku": "910-004640",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 546,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-004640-01-hero-01M4PM2FXNDXXJGHBN0SPFB4CM.webp",
+    "images": [
+      "https://media.sama-link.com/910-004640-01-hero-01M4PM2FXNDXXJGHBN0SPFB4CM.webp",
+      "https://media.sama-link.com/910-004640-02-angle-01M4PM2GDS5WPNWY4A2YA76AA1.webp",
+      "https://media.sama-link.com/910-004640-03-angle-01M4PM2GWV1E2B8CDG50HJH724.webp",
+      "https://media.sama-link.com/910-004640-04-side-01M4PM2HCB41QCHR3SEM031WA3.webp"
+    ],
+    "imageAlt": "Logitech M171 910-004640 Wireless Mouse, Blue/Black",
+    "description": "Logitech M171 910-004640 Wireless Mouse - Overview The Logitech M171 is a compact wireless optical mouse, and part number 910-004640 is the Blue/Black colourway. Logitech gives it a fully ambidextrous shape, so it suits left- and right-handed users equally, and the small body fits in a laptop bag next to a notebook computer. The mouse mea",
+    "specs": [
+      "The mouse mea"
+    ]
+  },
+  {
+    "id": "prod-sml-fdb716",
+    "name": "Logitech M171 910-004641 Wireless Mouse, Red/Black",
+    "shortName": "Logitech M171 910-004641 Wireless Mouse, Red/Black",
+    "slug": "sml-logitech-m171-910-004641-wireless-mouse-red-black",
+    "sku": "910-004641",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 546,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-004641-01-hero-01M4PM28VC23CW1G7M2EJC513C.webp",
+    "images": [
+      "https://media.sama-link.com/910-004641-01-hero-01M4PM28VC23CW1G7M2EJC513C.webp",
+      "https://media.sama-link.com/910-004641-02-angle-01M4PM299ZYBT53ZVDEM98N1GR.webp",
+      "https://media.sama-link.com/910-004641-03-angle-01M4PM29SST60EP42CEEQZP9C1.webp",
+      "https://media.sama-link.com/910-004641-04-side-01M4PM2A882A6WVEA364HV8D4N.webp"
+    ],
+    "imageAlt": "Logitech M171 910-004641 Wireless Mouse, Red/Black",
+    "description": "Logitech M171 910-004641 Wireless Mouse - Overview The Logitech M171 is a compact wireless optical mouse, and part number 910-004641 is the Red/Black colourway. Logitech gives it a fully ambidextrous shape, so it suits left- and right-handed users equally, and the small body fits in a laptop bag next to a notebook computer. The mouse meas",
+    "specs": [
+      "The mouse meas"
+    ]
+  },
+  {
+    "id": "prod-sml-03238a",
+    "name": "Rapoo XR200 Wireless Presenter Pen with Red Laser and Touch Nib",
+    "shortName": "Rapoo XR200 Wireless Presenter Pen with Red Laser and …",
+    "slug": "sml-rapoo-xr200-wireless-presenter-pen-with-red-laser-and-touch-nib",
+    "sku": "XR200",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 834,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/xr200-01-hero-01M4PM16MJV7NEE55Z9ZMZNCTV.webp",
+    "images": [
+      "https://media.sama-link.com/xr200-01-hero-01M4PM16MJV7NEE55Z9ZMZNCTV.webp",
+      "https://media.sama-link.com/xr200-02-side-01M4PM17423DN7HJ1AM8DSENXR.webp",
+      "https://media.sama-link.com/xr200-03-angle-01M4PM17M3SXRBSCGPXH33Z50H.webp",
+      "https://media.sama-link.com/xr200-04-pack-01M4PM1867HSMFPH4FE240YXHZ.webp"
+    ],
+    "imageAlt": "Rapoo XR200 Wireless Presenter Pen with Red Laser and Touch Nib",
+    "description": "Rapoo XR200 Wireless Presenter Pen - Overview The Rapoo XR200 is a wireless presenter shaped like a ballpoint pen, which Rapoo calls a touchable page-turning pen. It controls slides over a 2.4 GHz wireless connection with low latency through a plug-and-play receiver; Rapoo's specification lists a wireless range of up to 30 m, while its fe",
+    "specs": [
+      "It controls slides over a 2"
+    ]
+  },
+  {
+    "id": "prod-sml-5e96b9",
+    "name": "Logitech G435 981-001050 Wireless Gaming Headset, Black and Neon Yellow",
+    "shortName": "Logitech G435 981-001050 Wireless Gaming Headset, Blac…",
+    "slug": "sml-logitech-g435-981-001050-wireless-gaming-headset-black-and-neon-yellow",
+    "sku": "981-001050",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 4025,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/981-001050-01-hero-01M4PKVD4JBD912EMCN9PVMFWT.webp",
+    "images": [
+      "https://media.sama-link.com/981-001050-01-hero-01M4PKVD4JBD912EMCN9PVMFWT.webp",
+      "https://media.sama-link.com/981-001050-02-angle-01M4PKVDTNXQQGJA57PT5JDT38.webp",
+      "https://media.sama-link.com/981-001050-03-rear-01M4PKVESGYQE91F6Y6P2WSSXX.webp",
+      "https://media.sama-link.com/981-001050-04-side-01M4PKVF9GR34V85ZQMPV1J1PY.webp",
+      "https://media.sama-link.com/981-001050-05-pack-01M4PKVFTQ0CAYGT47DA1930CF.webp"
+    ],
+    "imageAlt": "Logitech G435 981-001050 Wireless Gaming Headset, Black and Neon Yellow",
+    "description": "Logitech G435 981-001050 Wireless Gaming Headset - Overview The Logitech G435 is a lightweight wireless gaming headset, and part number 981-001050 is the Black and Neon Yellow colourway. At 165 g it is light enough for long sessions, and Logitech notes that it fits a wide range of players while being optimized for younger players and smal",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-4a66a4",
+    "name": "Rapoo M20 Wireless Optical Mouse, 2.4 GHz, 1000 DPI",
+    "shortName": "Rapoo M20 Wireless Optical Mouse, 2.4 GHz, 1000 DPI",
+    "slug": "sml-rapoo-m20-wireless-optical-mouse-2-4-ghz-1000-dpi",
+    "sku": "M20",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 339,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/m20-01-hero-01M4PKT4HCCCFVZBDAXYSV0Q3F.webp",
+    "images": [
+      "https://media.sama-link.com/m20-01-hero-01M4PKT4HCCCFVZBDAXYSV0Q3F.webp"
+    ],
+    "imageAlt": "Rapoo M20 Wireless Optical Mouse, 2.4 GHz, 1000 DPI",
+    "description": "Rapoo M20 Wireless Optical Mouse - Overview The Rapoo M20 is an entry-level three-button wireless optical mouse for everyday computing at home, at school and in the office. Rapoo's regional site for India describes a compact, ergonomic body of 100 × 60 × 35 mm with left and right buttons and a scroll wheel, and lists the M20 in black. The",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-9ee148",
+    "name": "Logitech MX Master 3S 910-006559 Performance Wireless Mouse, Graphite",
+    "shortName": "Logitech MX Master 3S 910-006559 Performance Wireless …",
+    "slug": "sml-logitech-mx-master-3s-910-006559-performance-wireless-mouse-graphite",
+    "sku": "910-006559",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 7475,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-006559-01-hero-01M4PKWP657WPX013RR9227SP7.webp",
+    "images": [
+      "https://media.sama-link.com/910-006559-01-hero-01M4PKWP657WPX013RR9227SP7.webp",
+      "https://media.sama-link.com/910-006559-02-angle-01M4PKWPNKHQX2D2SP39YPQMVV.webp",
+      "https://media.sama-link.com/910-006559-03-side-01M4PKWQ38FWEXQ5AA8F1NS4EG.webp",
+      "https://media.sama-link.com/910-006559-04-rear-01M4PKWQH8XP45B208P3K3SMZH.webp"
+    ],
+    "imageAlt": "Logitech MX Master 3S 910-006559 Performance Wireless Mouse, Graphite",
+    "description": "Logitech MX Master 3S 910-006559 Performance Wireless Mouse - Overview The Logitech MX Master 3S is the performance mouse of Logitech's MX (Master Series) range, and this listing is the Graphite colour under part number 910-006559. Its sculpted shape supports the palm and fingers, textured surfaces give a firm grip, and Logitech says its ",
+    "specs": [
+      "Its sculpted shape supports the palm and fingers, textured surfaces give a firm grip, and Logitech says its"
+    ]
+  },
+  {
+    "id": "prod-sml-0370eb",
+    "name": "Rapoo NX1600 Wired Keyboard and Mouse Combo with Palm Rest, Black",
+    "shortName": "Rapoo NX1600 Wired Keyboard and Mouse Combo with Palm …",
+    "slug": "sml-rapoo-nx1600-wired-keyboard-and-mouse-combo-with-palm-rest-black",
+    "sku": "NX1600",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 575,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/nx1600-01-hero-01M4PKYS25Y08TWRFBXJDR5694.webp",
+    "images": [
+      "https://media.sama-link.com/nx1600-01-hero-01M4PKYS25Y08TWRFBXJDR5694.webp",
+      "https://media.sama-link.com/nx1600-02-angle-01M4PKYSJ0AK0GT3XZBGNKMCBV.webp",
+      "https://media.sama-link.com/nx1600-03-angle-01M4PKYT2A7CS4NHQHM0J58TBA.webp"
+    ],
+    "imageAlt": "Rapoo NX1600 Wired Keyboard and Mouse Combo with Palm Rest, Black",
+    "description": "Rapoo NX1600 Wired Keyboard and Mouse Combo - Overview The Rapoo NX1600 is a wired keyboard and mouse set in black, built around a full-sized ergonomic keyboard with an integrated palm rest. Rapoo lists a 104-key full-size layout with a numeric keypad and multimedia functions reached through FN hotkeys, so the set covers typing, spreadshe",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-7ce91e",
+    "name": "Rapoo X130PRO Wired Keyboard and Mouse Combo, Spill-Resistant, 1000 DPI",
+    "shortName": "Rapoo X130PRO Wired Keyboard and Mouse Combo, Spill-Re…",
+    "slug": "sml-rapoo-x130pro-wired-keyboard-and-mouse-combo-spill-resistant-1000-dpi",
+    "sku": "X130PRO",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 690,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/x130pro-01-hero-01M4PKYHEB68C8ZYTB88HMY4CK.webp",
+    "images": [
+      "https://media.sama-link.com/x130pro-01-hero-01M4PKYHEB68C8ZYTB88HMY4CK.webp",
+      "https://media.sama-link.com/x130pro-02-angle-01M4PKYHYZ6VESWNJ7PMN41GBJ.webp",
+      "https://media.sama-link.com/x130pro-03-angle-01M4PKYJGSTY7AE71ZJ65T6X1N.webp",
+      "https://media.sama-link.com/x130pro-04-angle-01M4PKYK0EKKPWFRCWF4EDPKRJ.webp",
+      "https://media.sama-link.com/x130pro-05-lifestyle-01M4PKYKFW0ZEPV06BNPXN58KS.webp",
+      "https://media.sama-link.com/x130pro-06-lifestyle-01M4PKYM1H59GZ1BJA3E7F7D8A.webp"
+    ],
+    "imageAlt": "Rapoo X130PRO Wired Keyboard and Mouse Combo, Spill-Resistant, 1000 DPI",
+    "description": "Rapoo X130PRO Wired Keyboard and Mouse Combo - Overview The Rapoo X130PRO is a wired desktop set that pairs a full-size keyboard with a matching optical mouse, both in black. Rapoo lists the keyboard as a 104-key, full-size layout with a numeric keypad and multimedia keys, which suits data entry, accounting and general office work where t",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-28d15c",
+    "name": "Logitech G502 X 910-006147 Wired Gaming Mouse, White",
+    "shortName": "Logitech G502 X 910-006147 Wired Gaming Mouse, White",
+    "slug": "sml-logitech-g502-x-910-006147-wired-gaming-mouse-white",
+    "sku": "910-006147",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 4945,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-006147-01-hero-01M4PKWX33HDYS6RJZ5DHA9Z75.webp",
+    "images": [
+      "https://media.sama-link.com/910-006147-01-hero-01M4PKWX33HDYS6RJZ5DHA9Z75.webp",
+      "https://media.sama-link.com/910-006147-02-side-01M4PKWXJRV2CA9JQ3HK38E63P.webp",
+      "https://media.sama-link.com/910-006147-03-angle-01M4PKWY1DG2C4621A63723JV3.webp",
+      "https://media.sama-link.com/910-006147-04-rear-01M4PKWYFWK2HHF64DD6V2YFPF.webp",
+      "https://media.sama-link.com/910-006147-05-side-01M4PKWZ2M137T2TNYYNZH77R1.webp"
+    ],
+    "imageAlt": "Logitech G502 X 910-006147 Wired Gaming Mouse, White",
+    "description": "Logitech G502 X 910-006147 Wired Gaming Mouse - Overview The Logitech G502 X is the corded member of the G502 X family, a redesign of the long-running G502 gaming mouse. Part number 910-006147 is the White colourway; Logitech states that the G502 X was the first G502 offered in both black and white. Logitech cut the weight to 89 g with a ",
+    "specs": [
+      "Part number 910-006147 is the White colourway; Logitech states that the G502 X was the first G502 offered in both black and white",
+      "Logitech cut the weight to 89 g with a"
+    ]
+  },
+  {
+    "id": "prod-sml-858f06",
+    "name": "Rapoo C260 Full HD 1080p USB Webcam with Built-in Microphones",
+    "shortName": "Rapoo C260 Full HD 1080p USB Webcam with Built-in Micr…",
+    "slug": "sml-rapoo-c260-full-hd-1080p-usb-webcam-with-built-in-microphones",
+    "sku": "C260",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1380,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/c260-01-hero-01M4PKY6NQVD7FZ7RMFSXSKGHX.webp",
+    "images": [
+      "https://media.sama-link.com/c260-01-hero-01M4PKY6NQVD7FZ7RMFSXSKGHX.webp",
+      "https://media.sama-link.com/c260-02-angle-01M4PKY7670MY07SKKS7BGZG8M.webp",
+      "https://media.sama-link.com/c260-03-side-01M4PKY7NK5YAXG2E6TDVASFD0.webp",
+      "https://media.sama-link.com/c260-04-side-01M4PKY887VDAM6GRX1WHW8126.webp"
+    ],
+    "imageAlt": "Rapoo C260 Full HD 1080p USB Webcam with Built-in Microphones",
+    "description": "Rapoo C260 Full HD 1080p USB Webcam - Overview The Rapoo C260 is a Full HD USB web camera for video conferencing, online teaching, interviews and streaming from a desktop PC or laptop. It records 1080p video at 30 frames per second, and 720p is also supported, through a fixed-focus lens with a 95° diagonal field of view that fits several ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-53c774",
+    "name": "Logitech Pebble Mouse 2 M350s 910-007015 Bluetooth Mouse, Tonal Graphite",
+    "shortName": "Logitech Pebble Mouse 2 M350s 910-007015 Bluetooth Mou…",
+    "slug": "sml-logitech-pebble-mouse-2-m350s-910-007015-bluetooth-mouse-tonal-graphite",
+    "sku": "910-007015",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-007015-01-hero-01M4PKX42PXYVXCFH0E68HVX9N.webp",
+    "images": [
+      "https://media.sama-link.com/910-007015-01-hero-01M4PKX42PXYVXCFH0E68HVX9N.webp",
+      "https://media.sama-link.com/910-007015-02-angle-01M4PKX4V4WG7D9DQPFJP5K014.webp",
+      "https://media.sama-link.com/910-007015-03-angle-01M4PKX5AVR2YVFGRFGF1WZ8RH.webp",
+      "https://media.sama-link.com/910-007015-04-rear-01M4PKX5V8XNWZFY11CZD1BGYZ.webp",
+      "https://media.sama-link.com/910-007015-05-side-01M4PKX6BS0K7YDZC935CJFW4R.webp"
+    ],
+    "imageAlt": "Logitech Pebble Mouse 2 M350s 910-007015 Bluetooth Mouse, Tonal Graphite",
+    "description": "Logitech Pebble Mouse 2 M350s 910-007015 - Overview The Logitech Pebble Mouse 2 M350s is a slim, round Bluetooth mouse for laptops, tablets and desktops, and part number 910-007015 is the Tonal Graphite colour. Logitech makes the Pebble Mouse 2 colours with more than 50% recycled plastic. The body measures 106 mm high, 58.7 mm wide and 26",
+    "specs": [
+      "Logitech makes the Pebble Mouse 2 colours with more than 50% recycled plastic",
+      "The body measures 106 mm high, 58",
+      "7 mm wide and 26"
+    ]
+  },
+  {
+    "id": "prod-sml-e9717c",
+    "name": "Logitech M185 910-002235 Wireless Mouse, Grey",
+    "shortName": "Logitech M185 910-002235 Wireless Mouse, Grey",
+    "slug": "sml-logitech-m185-910-002235-wireless-mouse-grey",
+    "sku": "910-002235",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 575,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-002235-01-hero-01M4PKWEZCP3RJV0KP0PR350DY.webp",
+    "images": [
+      "https://media.sama-link.com/910-002235-01-hero-01M4PKWEZCP3RJV0KP0PR350DY.webp",
+      "https://media.sama-link.com/910-002235-02-angle-01M4PKWFH16Q9272V8939N7WYF.webp",
+      "https://media.sama-link.com/910-002235-03-angle-01M4PKWG13NQAJAZ0M0FHNB5C2.webp",
+      "https://media.sama-link.com/910-002235-04-side-01M4PKWGMMV8V5XAFPCFRF6CD1.webp"
+    ],
+    "imageAlt": "Logitech M185 910-002235 Wireless Mouse, Grey",
+    "description": "Logitech M185 910-002235 Wireless Mouse - Overview The Logitech M185 is a compact wireless optical mouse, and part number 910-002235 is the Grey version, which Logitech's photos show with a dark charcoal top shell and light grey side trim. Logitech describes a contoured shape that follows the natural curve of the hand and is designed to b",
+    "specs": [
+      "Logitech describes a contoured shape that follows the natural curve of the hand and is designed to b"
+    ]
+  },
+  {
+    "id": "prod-sml-86098d",
+    "name": "Logitech MX Master 3S 910-006560 Performance Wireless Mouse, Pale Gray",
+    "shortName": "Logitech MX Master 3S 910-006560 Performance Wireless …",
+    "slug": "sml-logitech-mx-master-3s-910-006560-performance-wireless-mouse-pale-gray",
+    "sku": "910-006560",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 7475,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-006560-01-hero-01M4PM21QD4DQACGW7N6TSGY2Z.webp",
+    "images": [
+      "https://media.sama-link.com/910-006560-01-hero-01M4PM21QD4DQACGW7N6TSGY2Z.webp",
+      "https://media.sama-link.com/910-006560-02-angle-01M4PM2280F3FTNJD47QCB679M.webp",
+      "https://media.sama-link.com/910-006560-03-side-01M4PM22P807BTTA80C5WZ106H.webp",
+      "https://media.sama-link.com/910-006560-04-rear-01M4PM23C7SQEYGCMH1CGX075Y.webp"
+    ],
+    "imageAlt": "Logitech MX Master 3S 910-006560 Performance Wireless Mouse, Pale Gray",
+    "description": "Logitech MX Master 3S 910-006560 Performance Wireless Mouse - Overview The Logitech MX Master 3S is the performance mouse of Logitech's MX (Master Series) range, and this listing is the Pale Gray colour under part number 910-006560. Its sculpted shape supports the palm and fingers, textured surfaces give a firm grip, and Logitech says its",
+    "specs": [
+      "Its sculpted shape supports the palm and fingers, textured surfaces give a firm grip, and Logitech says its"
+    ]
+  },
+  {
+    "id": "prod-sml-a065e9",
+    "name": "Rapoo K10 Wired USB Numeric Keypad, 23 Keys, Black",
+    "shortName": "Rapoo K10 Wired USB Numeric Keypad, 23 Keys, Black",
+    "slug": "sml-rapoo-k10-wired-usb-numeric-keypad-23-keys-black",
+    "sku": "K10",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 322,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/k10-01-hero-01M4PM0ZF6KABKXRQJ0M05P8SJ.webp",
+    "images": [
+      "https://media.sama-link.com/k10-01-hero-01M4PM0ZF6KABKXRQJ0M05P8SJ.webp",
+      "https://media.sama-link.com/k10-02-angle-01M4PM1025N0YW7GDHES2RJ08M.webp",
+      "https://media.sama-link.com/k10-03-side-01M4PM10K5VBMCR56BETK7FTX3.webp",
+      "https://media.sama-link.com/k10-04-angle-01M4PM112KNCF08NJE0397A59A.webp",
+      "https://media.sama-link.com/k10-05-angle-01M4PM11M5CE9CTT4N5RVZEZDN.webp"
+    ],
+    "imageAlt": "Rapoo K10 Wired USB Numeric Keypad, 23 Keys, Black",
+    "description": "Rapoo K10 Wired USB Numeric Keypad - Overview The Rapoo K10 is a wired number pad rather than a full keyboard: a compact, black keypad that adds a numeric keypad to a laptop or to a compact keyboard without one. Rapoo lists 23 keys in a compact layout that includes a Delete key and a Tab key, so a user can move between spreadsheet cells a",
+    "specs": [
+      "Rapoo lists 23 keys in a compact layout that includes a Delete key and a Tab key, so a user can move between spreadsheet cells a"
+    ]
+  },
+  {
+    "id": "prod-sml-1ae836",
+    "name": "Rapoo V500PRO Wired Backlit Mechanical Gaming Keyboard, Black",
+    "shortName": "Rapoo V500PRO Wired Backlit Mechanical Gaming Keyboard…",
+    "slug": "sml-rapoo-v500pro-wired-backlit-mechanical-gaming-keyboard-black",
+    "sku": "V500PRO",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1495,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/v500pro-01-hero-01M4PKZNTC26FZTBFCYWKSCNWP.webp",
+    "images": [
+      "https://media.sama-link.com/v500pro-01-hero-01M4PKZNTC26FZTBFCYWKSCNWP.webp",
+      "https://media.sama-link.com/v500pro-02-angle-01M4PKZPB3J7CPRCT6X8XC7W9N.webp",
+      "https://media.sama-link.com/v500pro-03-angle-01M4PKZPVWD2JYT656EGD3TDF2.webp",
+      "https://media.sama-link.com/v500pro-04-angle-01M4PKZQEPBY3KW6J7Y82V3WQQ.webp"
+    ],
+    "imageAlt": "Rapoo V500PRO Wired Backlit Mechanical Gaming Keyboard, Black",
+    "description": "Rapoo V500PRO Wired Backlit Mechanical Gaming Keyboard - Overview The Rapoo V500PRO is a wired, full-size mechanical gaming keyboard with 104 keys and individually backlit keys, in black. Rapoo builds it with a frosted aluminium alloy cover over its own mechanical switches, which Rapoo rates for up to 60 million operations per key, and Ra",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-d42226",
+    "name": "Rapoo V50S Wired Backlit Gaming Keyboard, Black",
+    "shortName": "Rapoo V50S Wired Backlit Gaming Keyboard, Black",
+    "slug": "sml-rapoo-v50s-wired-backlit-gaming-keyboard-black",
+    "sku": "V50S",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/v50s-01-hero-01M4PKZEVDK81FHCV45QP0MPHN.webp",
+    "images": [
+      "https://media.sama-link.com/v50s-01-hero-01M4PKZEVDK81FHCV45QP0MPHN.webp",
+      "https://media.sama-link.com/v50s-02-angle-01M4PKZFH180KZGYVS7KMFWDEF.webp",
+      "https://media.sama-link.com/v50s-03-angle-01M4PKZG0538S0RJYDD16P5M88.webp",
+      "https://media.sama-link.com/v50s-04-angle-01M4PKZGHFERQVPR55EH9873P0.webp"
+    ],
+    "imageAlt": "Rapoo V50S Wired Backlit Gaming Keyboard, Black",
+    "description": "Rapoo V50S Wired Backlit Gaming Keyboard - Overview The Rapoo V50S is a wired, full-size gaming keyboard with membrane keys and an adjustable backlight, in black. Rapoo lists 104 keys on a full-size layout, a keyboard base made of aluminium alloy, and overall dimensions of 440 × 163 × 40 mm at 647 g. The keycaps are ABS with laser-carved ",
+    "specs": [
+      "The keycaps are ABS with laser-carved"
+    ]
+  },
+  {
+    "id": "prod-sml-a64f54",
+    "name": "Rapoo NX2000 Wired Keyboard and Mouse Combo, Spill-Resistant, Black",
+    "shortName": "Rapoo NX2000 Wired Keyboard and Mouse Combo, Spill-Res…",
+    "slug": "sml-rapoo-nx2000-wired-keyboard-and-mouse-combo-spill-resistant-black",
+    "sku": "NX2000",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 690,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/nx2000-01-hero-01M4PKYYZTH5B8N49CD533R330.webp",
+    "images": [
+      "https://media.sama-link.com/nx2000-01-hero-01M4PKYYZTH5B8N49CD533R330.webp",
+      "https://media.sama-link.com/nx2000-02-angle-01M4PKYZF2Q6A8AE2REG0S2Y7Y.webp",
+      "https://media.sama-link.com/nx2000-03-side-01M4PKYZY6ECQGFS3YNH6FR5KR.webp",
+      "https://media.sama-link.com/nx2000-04-angle-01M4PKZ0E617QB6TN7BAPKRKCR.webp",
+      "https://media.sama-link.com/nx2000-05-angle-01M4PKZ0WMCRN85B7F6KAR2VAW.webp"
+    ],
+    "imageAlt": "Rapoo NX2000 Wired Keyboard and Mouse Combo, Spill-Resistant, Black",
+    "description": "Rapoo NX2000 Wired Keyboard and Mouse Combo - Overview The Rapoo NX2000 is a black wired desktop set made of a full-size keyboard with a numeric keypad and an ambidextrous optical mouse. Rapoo's global specification lists the keyboard at 450 × 186 × 23 mm and 606 g, with ABS keycaps whose legends are laser-carved so that the printing does",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-086e59",
+    "name": "Rapoo V500PRO-87 Wired TKL Backlit Mechanical Gaming Keyboard, Black",
+    "shortName": "Rapoo V500PRO-87 Wired TKL Backlit Mechanical Gaming K…",
+    "slug": "sml-rapoo-v500pro-87-wired-tkl-backlit-mechanical-gaming-keyboard-black",
+    "sku": "V500PRO-87",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1265,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/v500pro-87-01-hero-01M4PM0AER92QWAHXA6H38SX5V.webp",
+    "images": [
+      "https://media.sama-link.com/v500pro-87-01-hero-01M4PM0AER92QWAHXA6H38SX5V.webp",
+      "https://media.sama-link.com/v500pro-87-02-angle-01M4PM0B0ZEKH44ZEANFBBTQND.webp",
+      "https://media.sama-link.com/v500pro-87-03-angle-01M4PM0BHA7WZTVZSKKKRNBP8P.webp",
+      "https://media.sama-link.com/v500pro-87-04-angle-01M4PM0C1QJ6QE7B1V3GVDCZ28.webp"
+    ],
+    "imageAlt": "Rapoo V500PRO-87 Wired TKL Backlit Mechanical Gaming Keyboard, Black",
+    "description": "Rapoo V500PRO-87 Wired TKL Mechanical Gaming Keyboard - Overview The Rapoo V500PRO-87 is the tenkeyless member of the V500PRO family: an 87-key mechanical gaming keyboard without the numeric keypad, so the mouse can sit closer to the body and the keyboard takes less desk width. Rapoo Middle East lists it with blue mechanical switches, a k",
+    "specs": [
+      "Rapoo Middle East lists it with blue mechanical switches, a k"
+    ]
+  },
+  {
+    "id": "prod-sml-fd0da2",
+    "name": "Rapoo V11S Wired Optical Gaming Mouse, 1600 DPI, Black",
+    "shortName": "Rapoo V11S Wired Optical Gaming Mouse, 1600 DPI, Black",
+    "slug": "sml-rapoo-v11s-wired-optical-gaming-mouse-1600-dpi-black",
+    "sku": "V11S",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 345,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/v11s-02-angle-01M4PM3JTWFZ6JRMZRP5C48XNS.webp",
+    "images": [
+      "https://media.sama-link.com/v11s-02-angle-01M4PM3JTWFZ6JRMZRP5C48XNS.webp",
+      "https://media.sama-link.com/v11s-01-hero-01M4PM3JB1JDF41419JPRQKGEK.webp",
+      "https://media.sama-link.com/v11s-03-side-01M4PM3K9W1HFW7YBQ7XYRY5N9.webp",
+      "https://media.sama-link.com/v11s-04-rear-01M4PM3KW6H2165097MXA7XZET.webp",
+      "https://media.sama-link.com/v11s-05-angle-01M4PM3MDKW7YN2387YD3B07E9.webp"
+    ],
+    "imageAlt": "Rapoo V11S Wired Optical Gaming Mouse, 1600 DPI, Black",
+    "description": "Rapoo V11S Wired Optical Gaming Mouse - Overview The Rapoo V11S is a wired optical gaming mouse in black with an ambidextrous ergonomic shape, so it can be used in either hand. Rapoo lists the body at 116 × 63 × 39 mm and rates it for medium and large hands. The surface has a skin-like coating with a soft, delicate feel, and a lighting st",
+    "specs": [
+      "Rapoo lists the body at 116 × 63 × 39 mm and rates it for medium and large hands",
+      "The surface has a skin-like coating with a soft, delicate feel, and a lighting st"
+    ]
+  },
+  {
+    "id": "prod-sml-930653",
+    "name": "Logitech M190 910-005907 Full-Size Wireless Mouse, Blue",
+    "shortName": "Logitech M190 910-005907 Full-Size Wireless Mouse, Blue",
+    "slug": "sml-logitech-m190-910-005907-full-size-wireless-mouse-blue",
+    "sku": "910-005907",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 805,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-005907-01-hero-01M4PM2QB1HA6JK5GM1QW187JD.webp",
+    "images": [
+      "https://media.sama-link.com/910-005907-01-hero-01M4PM2QB1HA6JK5GM1QW187JD.webp",
+      "https://media.sama-link.com/910-005907-02-angle-01M4PM2RJ7NV4QJVF4NPN3W4GW.webp",
+      "https://media.sama-link.com/910-005907-03-angle-01M4PM2T3YNQVCWW4RG7D7BYC7.webp",
+      "https://media.sama-link.com/910-005907-04-angle-01M4PM2TQD5SQNB5ZA948SXJA9.webp"
+    ],
+    "imageAlt": "Logitech M190 910-005907 Full-Size Wireless Mouse, Blue",
+    "description": "Logitech M190 910-005907 Full-Size Wireless Mouse - Overview The Logitech M190 is a full-size wireless optical mouse with a contoured shape that Logitech designed to follow the natural curve of medium to large hands. Part number 910-005907 is the Blue colourway. Specially scooped buttons guide the fingers into place and extra palm support",
+    "specs": [
+      "Part number 910-005907 is the Blue colourway",
+      "Specially scooped buttons guide the fingers into place and extra palm support"
+    ]
+  },
+  {
+    "id": "prod-sml-08e274",
+    "name": "Logitech R500s 910-006520 Laser Presentation Remote, Mid Grey",
+    "shortName": "Logitech R500s 910-006520 Laser Presentation Remote, M…",
+    "slug": "sml-logitech-r500s-910-006520-laser-presentation-remote-mid-grey",
+    "sku": "910-006520",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 2128,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-006520-01-hero-01M4PM1V3528EN3451BFWXVB06.webp",
+    "images": [
+      "https://media.sama-link.com/910-006520-01-hero-01M4PM1V3528EN3451BFWXVB06.webp",
+      "https://media.sama-link.com/910-006520-02-angle-01M4PM1VH8SPDRQK1ST0Y8XD6G.webp",
+      "https://media.sama-link.com/910-006520-03-angle-01M4PM1W260BWYSZ4GWBZNWCAB.webp",
+      "https://media.sama-link.com/910-006520-04-side-01M4PM1WJ4B4NDR5WVQVYGNS07.webp"
+    ],
+    "imageAlt": "Logitech R500s 910-006520 Laser Presentation Remote, Mid Grey",
+    "description": "Logitech R500s 910-006520 Laser Presentation Remote - Overview The Logitech R500s is a compact presentation remote for running slides from across the room, and part number 910-006520 is the Mid Grey version. Its three-button design is laid out so that slides can be advanced and reversed without looking down to find the right button. The r",
+    "specs": [
+      "Its three-button design is laid out so that slides can be advanced and reversed without looking down to find the right button"
+    ]
+  },
+  {
+    "id": "prod-sml-0f9235",
+    "name": "Rapoo VH650 Virtual 7.1 RGB USB Gaming Headset, Black",
+    "shortName": "Rapoo VH650 Virtual 7.1 RGB USB Gaming Headset, Black",
+    "slug": "sml-rapoo-vh650-virtual-7-1-rgb-usb-gaming-headset-black",
+    "sku": "VH650",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1984,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/vh650-01-hero-01M4PM0QJ22VQS3H4QKB83S32J.webp",
+    "images": [
+      "https://media.sama-link.com/vh650-01-hero-01M4PM0QJ22VQS3H4QKB83S32J.webp",
+      "https://media.sama-link.com/vh650-02-angle-01M4PM0R219N2QBZW0FGBAZCKV.webp",
+      "https://media.sama-link.com/vh650-03-side-01M4PM0RJGVMX911WA9SDXQ5DP.webp",
+      "https://media.sama-link.com/vh650-04-side-01M4PM0S25XYVFNCXT6DA7QDWM.webp",
+      "https://media.sama-link.com/vh650-05-rear-01M4PM0SHA00JQRZBXZ3E117VD.webp"
+    ],
+    "imageAlt": "Rapoo VH650 Virtual 7.1 RGB USB Gaming Headset, Black",
+    "description": "Rapoo VH650 Virtual 7.1 RGB Gaming Headset - Overview The Rapoo VH650 is a wired over-ear gaming headset with virtual 7.1 channel surround sound for positional audio and a USB wired connection, as listed by Rapoo Middle East. It uses 50 mm drivers with a 20 Hz to 20 kHz frequency response, an impedance of 32 Ω and a sensitivity of 103±3 d",
+    "specs": [
+      "Rapoo VH650 Virtual 7",
+      "1 RGB Gaming Headset - Overview The Rapoo VH650 is a wired over-ear gaming headset with virtual 7",
+      "1 channel surround sound for positional audio and a USB wired connection, as listed by Rapoo Middle East",
+      "It uses 50 mm drivers with a 20 Hz to 20 kHz frequency response, an impedance of 32 Ω and a sensitivity of 103±3 d"
+    ]
+  },
+  {
+    "id": "prod-sml-e22b7b",
+    "name": "Rapoo VH500C Virtual 7.1 RGB Gaming Headset with ENC Microphone",
+    "shortName": "Rapoo VH500C Virtual 7.1 RGB Gaming Headset with ENC M…",
+    "slug": "sml-rapoo-vh500c-virtual-7-1-rgb-gaming-headset-with-enc-microphone",
+    "sku": "VH500C",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1495,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/vh500c-01-hero-01M4PM0GB8016WY3F9PTZBRCMF.webp",
+    "images": [
+      "https://media.sama-link.com/vh500c-01-hero-01M4PM0GB8016WY3F9PTZBRCMF.webp",
+      "https://media.sama-link.com/vh500c-02-angle-01M4PM0H27T51NX00ZBR6726BN.webp",
+      "https://media.sama-link.com/vh500c-03-side-01M4PM0HNA9YPA2F68BNGSAHAZ.webp",
+      "https://media.sama-link.com/vh500c-04-angle-01M4PM0J4PQC5SZ1RKTFZK7XPA.webp",
+      "https://media.sama-link.com/vh500c-05-angle-01M4PM0JKF2TSHVVZT4JAYAN2T.webp"
+    ],
+    "imageAlt": "Rapoo VH500C Virtual 7.1 RGB Gaming Headset with ENC Microphone",
+    "description": "Rapoo VH500C Virtual 7.1 RGB Gaming Headset - Overview The Rapoo VH500C is a wired, over-ear gaming headset in black that adds virtual 7.1 channel surround sound for positional audio, so footsteps and effects can be placed around the player. It uses 50 mm drivers with a frequency response of 20 Hz to 20 kHz, an impedance of 32 Ω and a sen",
+    "specs": [
+      "Rapoo VH500C Virtual 7",
+      "1 RGB Gaming Headset - Overview The Rapoo VH500C is a wired, over-ear gaming headset in black that adds virtual 7",
+      "1 channel surround sound for positional audio, so footsteps and effects can be placed around the player",
+      "It uses 50 mm drivers with a frequency response of 20 Hz to 20 kHz, an impedance of 32 Ω and a sen"
+    ]
+  },
+  {
+    "id": "prod-sml-ce5ead",
+    "name": "Logitech MK470 920-010069 Slim Wireless Keyboard and Mouse Combo, Arabic Layout, Graphite",
+    "shortName": "Logitech MK470 920-010069 Slim Wireless Keyboard and M…",
+    "slug": "sml-logitech-mk470-920-010069-slim-wireless-keyboard-and-mouse-combo-arabic-layout-g",
+    "sku": "920-010069",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 3450,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Logitech%20MK470%20920-010069%20Slim%20Wireless%20Keyboard%20and%20Mouse%20Combo%2C%20Arabic%20Layout%2C%20Graphite-01M4ZRDP372N99WZX190FJBKCR.webp",
+    "images": [
+      "https://media.sama-link.com/Logitech%20MK470%20920-010069%20Slim%20Wireless%20Keyboard%20and%20Mouse%20Combo%2C%20Arabic%20Layout%2C%20Graphite-01M4ZRDP372N99WZX190FJBKCR.webp",
+      "https://media.sama-link.com/02-Logitech%20MK470%20920-010069%20Slim%20Wireless%20Keyboard%20and%20Mouse%20Combo%2C%20Arabic%20Layout%2C%20Graphite-01M4ZRDVVZCNKE4DEX3DZJNHCT.webp",
+      "https://media.sama-link.com/03-Logitech%20MK470%20920-010069%20Slim%20Wireless%20Keyboard%20and%20Mouse%20Combo%2C%20Arabic%20Layout%2C%20Graphite-01M4ZRDYFMZ0QDDW0BFTG3Q37Z.webp"
+    ],
+    "imageAlt": "Logitech MK470 920-010069 Slim Wireless Keyboard and Mouse Combo, Arabic Layout, Graphite",
+    "description": "Logitech MK470 920-010069 Slim Wireless Combo - Overview The Logitech MK470 Slim Wireless Combo pairs an ultra-thin keyboard with a matching slim mouse, and part number 920-010069 is the Graphite set with the Arabic (QWERTY) layout, so the keyboard carries Arabic and English legends. The compact keyboard keeps a number pad and 12 Fn short",
+    "specs": [
+      "The compact keyboard keeps a number pad and 12 Fn short"
+    ]
+  },
+  {
+    "id": "prod-sml-ed4dcc",
+    "name": "Logitech H340 981-000475 USB Computer Headset with Noise-Cancelling Mic",
+    "shortName": "Logitech H340 981-000475 USB Computer Headset with Noi…",
+    "slug": "sml-logitech-h340-981-000475-usb-computer-headset-with-noise-cancelling-mic",
+    "sku": "981-000475",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1093,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/981-000475-01-hero-01M4PKVW9BBMDGVPJNBC5KWNKK.webp",
+    "images": [
+      "https://media.sama-link.com/981-000475-01-hero-01M4PKVW9BBMDGVPJNBC5KWNKK.webp",
+      "https://media.sama-link.com/981-000475-02-angle-01M4PKVWS283GSFN4PHABWBVHF.webp",
+      "https://media.sama-link.com/981-000475-03-angle-01M4PKVX7NS7WQTYF30WW4X0NH.webp",
+      "https://media.sama-link.com/981-000475-04-side-01M4PKVXP974J5NZW7FSYA09R0.webp",
+      "https://media.sama-link.com/981-000475-05-angle-01M4PKVY68MRTBHVS6NYP1PH6E.webp"
+    ],
+    "imageAlt": "Logitech H340 981-000475 USB Computer Headset with Noise-Cancelling Mic",
+    "description": "Logitech H340 981-000475 USB Computer Headset - Overview The Logitech H340 is a wired stereo headset for everyday computer audio, and part number 981-000475 is the black model. It connects with a single USB-A plug and delivers digital audio without installing software, so it works on any PC or Mac with a USB-A port or adapter. Logitech po",
+    "specs": [
+      "Logitech po"
+    ]
+  },
+  {
+    "id": "prod-sml-9ec4bf",
+    "name": "Rapoo NK1900 Wired Spill-Resistant Keyboard, Arabic, Black",
+    "shortName": "Rapoo NK1900 Wired Spill-Resistant Keyboard, Arabic, B…",
+    "slug": "sml-rapoo-nk1900-wired-spill-resistant-keyboard-arabic-black",
+    "sku": "NK1900",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/Rapoo%20NK1900%20Wired%20Spill-Resistant%20Keyboard%2C%20Arabic%2C%20Black-01M4XFX3EV1ZJGPGRJDAV999Y3.webp",
+    "images": [
+      "https://media.sama-link.com/Rapoo%20NK1900%20Wired%20Spill-Resistant%20Keyboard%2C%20Arabic%2C%20Black-01M4XFX3EV1ZJGPGRJDAV999Y3.webp",
+      "https://media.sama-link.com/02-Rapoo%20NK1900%20Wired%20Spill-Resistant%20Keyboard%2C%20Arabic%2C%20Black-01M4XFX6P2B1PVVWAD1ETYHM7J.webp"
+    ],
+    "imageAlt": "Rapoo NK1900 Wired Spill-Resistant Keyboard, Arabic, Black",
+    "description": "Rapoo NK1900 Wired Spill-Resistant Keyboard - Overview The Rapoo NK1900 is a full-size wired USB keyboard with 104 keys, including a numeric keypad, built for office desks, schools, accounting and data-entry work, and home PCs. Rapoo publishes the body at 460.66 × 188.60 × 25.05 mm with a weight of 525 g, and both the keycaps and the base",
+    "specs": [
+      "Rapoo publishes the body at 460",
+      "66 × 188",
+      "60 × 25",
+      "05 mm with a weight of 525 g, and both the keycaps and the base"
+    ]
+  },
+  {
+    "id": "prod-sml-191da5",
+    "name": "Logitech M190 910-005906 Full-Size Wireless Mouse, Mid Grey",
+    "shortName": "Logitech M190 910-005906 Full-Size Wireless Mouse, Mid…",
+    "slug": "sml-logitech-m190-910-005906-full-size-wireless-mouse-mid-grey",
+    "sku": "910-005906",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 805,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-005906-01-hero-01M4PKW837YKADBXN53WBVB112.webp",
+    "images": [
+      "https://media.sama-link.com/910-005906-01-hero-01M4PKW837YKADBXN53WBVB112.webp",
+      "https://media.sama-link.com/910-005906-02-angle-01M4PKW8JEEDQERSYDF09HAHK1.webp",
+      "https://media.sama-link.com/910-005906-03-angle-01M4PKW9110ZTPTJQPCPTNDXTG.webp",
+      "https://media.sama-link.com/910-005906-04-angle-01M4PKW9FF08E3B9EY369F7HY1.webp"
+    ],
+    "imageAlt": "Logitech M190 910-005906 Full-Size Wireless Mouse, Mid Grey",
+    "description": "Logitech M190 910-005906 Full-Size Wireless Mouse - Overview The Logitech M190 is a full-size wireless optical mouse with a contoured shape that Logitech designed to follow the natural curve of medium to large hands. Part number 910-005906 is the Mid Grey colourway. Specially scooped buttons guide the fingers into place and extra palm sup",
+    "specs": [
+      "Part number 910-005906 is the Mid Grey colourway",
+      "Specially scooped buttons guide the fingers into place and extra palm sup"
+    ]
+  },
+  {
+    "id": "prod-sml-a8c965",
+    "name": "Logitech Pebble Keys 2 K380s 920-011867 Bluetooth Keyboard, Arabic Layout, Tonal Graphite",
+    "shortName": "Logitech Pebble Keys 2 K380s 920-011867 Bluetooth Keyb…",
+    "slug": "sml-logitech-pebble-keys-2-k380s-920-011867-bluetooth-keyboard-arabic-layout-tonal-g",
+    "sku": "920-011867",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 2875,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/920-011867-01-hero-01M4PKV5EGY9DJKGHR3466TMPJ.webp",
+    "images": [
+      "https://media.sama-link.com/920-011867-01-hero-01M4PKV5EGY9DJKGHR3466TMPJ.webp",
+      "https://media.sama-link.com/920-011867-02-angle-01M4PKV62EWZSACQMT64R07CAW.webp",
+      "https://media.sama-link.com/920-011867-03-angle-01M4PKV6HDF94JH7XHFEEJBHMS.webp",
+      "https://media.sama-link.com/920-011867-04-rear-01M4PKV6Z9REA9V0RGVQX0YZX8.webp",
+      "https://media.sama-link.com/920-011867-05-side-01M4PKV7DY0GT845YYWJZVK4P2.webp"
+    ],
+    "imageAlt": "Logitech Pebble Keys 2 K380s 920-011867 Bluetooth Keyboard, Arabic Layout, Tonal Graphite",
+    "description": "Logitech Pebble Keys 2 K380s 920-011867 - Overview The Logitech Pebble Keys 2 K380s is a slim, compact Bluetooth keyboard, and part number 920-011867 is the Tonal Graphite version with the Arabic (QWERTY) layout, so the keys carry both Arabic and English legends. It is a compact board without a numeric keypad; Logitech lists it at 124 mm ",
+    "specs": [
+      "It is a compact board without a numeric keypad; Logitech lists it at 124 mm"
+    ]
+  },
+  {
+    "id": "prod-sml-ecd5a6",
+    "name": "Rapoo H100 Wired Stereo Headset with Microphone, 3.5 mm, Black",
+    "shortName": "Rapoo H100 Wired Stereo Headset with Microphone, 3.5 m…",
+    "slug": "sml-rapoo-h100-wired-stereo-headset-with-microphone-3-5-mm-black",
+    "sku": "H100",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 529,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/h100-01-hero-01M4PKS5P3ABS05AE9QZN1DH0D.webp",
+    "images": [
+      "https://media.sama-link.com/h100-01-hero-01M4PKS5P3ABS05AE9QZN1DH0D.webp",
+      "https://media.sama-link.com/h100-02-angle-01M4PKS679CP40ME84H6PKT788.webp",
+      "https://media.sama-link.com/h100-03-ports-01M4PKS6NQ1E2XBEZ49K1R4P3Z.webp",
+      "https://media.sama-link.com/h100-04-side-01M4PKS7443MP9VK0RDQWGFDTZ.webp"
+    ],
+    "imageAlt": "Rapoo H100 Wired Stereo Headset with Microphone, 3.5 mm, Black",
+    "description": "Rapoo H100 Wired Stereo Headset - Overview The Rapoo H100 is a wired on-ear stereo headset with a boom microphone, made for video calls, online classes, call-centre work and everyday listening at a desk. It weighs 105 g, and Rapoo describes the semi-open earcups as reducing pressure on the ears, with memory foam earpads and a headband tha",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-ba94a1",
+    "name": "Rapoo N200 Wired Optical Mouse, Ambidextrous, USB, Black",
+    "shortName": "Rapoo N200 Wired Optical Mouse, Ambidextrous, USB, Black",
+    "slug": "sml-rapoo-n200-wired-optical-mouse-ambidextrous-usb-black",
+    "sku": "N200",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 207,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/n200-01-hero-01M4PKTEFT6RM2ZZ5JJSKX271W.webp",
+    "images": [
+      "https://media.sama-link.com/n200-01-hero-01M4PKTEFT6RM2ZZ5JJSKX271W.webp",
+      "https://media.sama-link.com/n200-02-angle-01M4PKTEYX2ZSMSP99BMWFP81T.webp",
+      "https://media.sama-link.com/n200-03-side-01M4PKTFEJYENMEZRHH7MSSY18.webp"
+    ],
+    "imageAlt": "Rapoo N200 Wired Optical Mouse, Ambidextrous, USB, Black",
+    "description": "Rapoo N200 Wired Optical Mouse - Overview The Rapoo N200 is a full-size wired optical mouse with a symmetric shape that works equally well for right-handed and left-handed users. Rapoo describes the design as comfortable and reducing hand strain over long working days, which makes the N200 a common choice for office desks, schools, intern",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-sml-a9748d",
+    "name": "Rapoo MT750L Multi-Mode Rechargeable Wireless Laser Mouse, 3200 DPI, Black",
+    "shortName": "Rapoo MT750L Multi-Mode Rechargeable Wireless Laser Mo…",
+    "slug": "sml-rapoo-mt750l-multi-mode-rechargeable-wireless-laser-mouse-3200-dpi-black",
+    "sku": "MT750L",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 1920,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/mt750l-01-hero-01M4PKT9HS4SRSTDB9JX5VQE65.webp",
+    "images": [
+      "https://media.sama-link.com/mt750l-01-hero-01M4PKT9HS4SRSTDB9JX5VQE65.webp"
+    ],
+    "imageAlt": "Rapoo MT750L Multi-Mode Rechargeable Wireless Laser Mouse, 3200 DPI, Black",
+    "description": "Rapoo MT750L Multi-Mode Rechargeable Wireless Laser Mouse - Overview The Rapoo MT750L is the large, right-handed model of Rapoo's MT750 multi-mode business mouse. It is shaped to the palm with a thumb rest and textured side grips, and Rapoo sizes it for medium to large hands. Rapoo's official store lists the black version under SKU MT750L",
+    "specs": [
+      "It is shaped to the palm with a thumb rest and textured side grips, and Rapoo sizes it for medium to large hands",
+      "Rapoo's official store lists the black version under SKU MT750L"
+    ]
+  },
+  {
+    "id": "prod-sml-c29ea8",
+    "name": "Rapoo M100 Silent Multi-Mode Wireless Mouse, Bluetooth and 2.4 GHz, Dark Grey",
+    "shortName": "Rapoo M100 Silent Multi-Mode Wireless Mouse, Bluetooth…",
+    "slug": "sml-rapoo-m100-silent-multi-mode-wireless-mouse-bluetooth-and-2-4-ghz-dark-grey",
+    "sku": "M100 Silent",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 489,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/m100-silent-01-hero-01M4PKSK05S3AT1H8Q1FNB5J3N.webp",
+    "images": [
+      "https://media.sama-link.com/m100-silent-01-hero-01M4PKSK05S3AT1H8Q1FNB5J3N.webp",
+      "https://media.sama-link.com/m100-silent-02-angle-01M4PKSKJSEG2EM72G8QXRMC78.webp",
+      "https://media.sama-link.com/m100-silent-03-side-01M4PKSM3YHVFHKGW9BKX4FVWP.webp",
+      "https://media.sama-link.com/m100-silent-04-rear-01M4PKSMMVXHGBA4RNBW3Y9MJ3.webp"
+    ],
+    "imageAlt": "Rapoo M100 Silent Multi-Mode Wireless Mouse, Bluetooth and 2.4 GHz, Dark Grey",
+    "description": "Rapoo M100 Silent Multi-Mode Wireless Mouse - Overview The Rapoo M100 Silent is a compact, ambidextrous wireless optical mouse with silent switches and Rapoo's multi-mode connection, which lets one mouse work with a laptop, a desktop, a tablet and a phone. Its silent clicks make it suitable for libraries, cafés, shared offices and late-ni",
+    "specs": [
+      "Its silent clicks make it suitable for libraries, cafés, shared offices and late-ni"
+    ]
+  },
+  {
+    "id": "prod-sml-c74341",
+    "name": "Logitech M171 910-004424 Wireless Mouse, Black/Grey",
+    "shortName": "Logitech M171 910-004424 Wireless Mouse, Black/Grey",
+    "slug": "sml-logitech-m171-910-004424-wireless-mouse-black-grey",
+    "sku": "910-004424",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 546,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/910-004424-01-hero-01M4PKP65H56NQ6NJ7Y070B8SK.webp",
+    "images": [
+      "https://media.sama-link.com/910-004424-01-hero-01M4PKP65H56NQ6NJ7Y070B8SK.webp",
+      "https://media.sama-link.com/910-004424-02-angle-01M4PKP7V13RRB3DZW73M9B98K.webp",
+      "https://media.sama-link.com/910-004424-03-angle-01M4PKP8D3Z5ZHACMFM5Z5QTSA.webp",
+      "https://media.sama-link.com/910-004424-04-side-01M4PKP8ZFD124QW655QEKP98P.webp"
+    ],
+    "imageAlt": "Logitech M171 910-004424 Wireless Mouse, Black/Grey",
+    "description": "Logitech M171 910-004424 Wireless Mouse - Overview The Logitech M171 is a compact wireless optical mouse, and part number 910-004424 is the Black/Grey colourway. Logitech gives it a fully ambidextrous shape, so it suits left- and right-handed users equally, and the small body fits in a laptop bag next to a notebook computer. The mouse mea",
+    "specs": [
+      "The mouse mea"
+    ]
+  },
+  {
+    "id": "prod-sml-8de6b2",
+    "name": "BAGbell #1090 Laptop Backpack",
+    "shortName": "BAGbell #1090 Laptop Backpack",
+    "slug": "sml-bagbell-1090-laptop-backpack",
+    "sku": "SL-14017",
+    "categoryId": "gen-pc-webcams",
+    "mainCategoryId": "general-electronics",
+    "price": 431,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://media.sama-link.com/BAGbell%201090%20Laptop%20Backpack-01M550YQ32SAHGZKQ6A8DWPNA1.webp",
+    "images": [
+      "https://media.sama-link.com/BAGbell%201090%20Laptop%20Backpack-01M550YQ32SAHGZKQ6A8DWPNA1.webp",
+      "https://media.sama-link.com/02-BAGbell%201090%20Laptop%20Backpack-01M550YTH484MX033JFQT2JKA5.webp",
+      "https://media.sama-link.com/03-BAGbell%201090%20Laptop%20Backpack-01M550YX89GBYFKN5RBQ5FRRE5.webp"
+    ],
+    "imageAlt": "BAGbell #1090 Laptop Backpack",
+    "description": "BAGbell #1090 Laptop Backpack - Overview This laptop backpack (style #1090) is suited to students and professionals carrying a laptop daily. It works with laptops (the supported screen size is to be confirmed). What to know before buying This page lists only the details we have confirmed for this item. Contact our team for photos and full",
+    "specs": [
+      "It works with laptops (the supported screen size is to be confirmed)",
+      "What to know before buying This page lists only the details we have confirmed for this item",
+      "Contact our team for photos and full"
+    ]
+  },
+  {
+    "id": "prod-lmp-a68dc2",
+    "name": "[MD-06] Ultra small 3.7V Charging Module – USB Type-C",
+    "shortName": "[MD-06] Ultra small 3.7V Charging Module – USB Type-C",
+    "slug": "lmp-md-06-ultra-small-3-7v-charging-module-usb-type-c",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 29,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10302/conversions/typecc-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10302/conversions/typecc-cover.png",
+      "https://lampatronics.com/storage/10302/typecc.png",
+      "https://lampatronics.com/storage/10303/type-c.jpg",
+      "https://lampatronics.com/storage/10304/type-c1.jpg",
+      "https://lampatronics.com/storage/10305/type-c2.jpg",
+      "https://lampatronics.com/storage/10306/Makerbazar-USB_Type-C_Lithium_Battery_Charging_Board_Module-6_1024x.jpg",
+      "https://lampatronics.com/storage/10307/OIP-C.5pKCnu-6OrY99ohaNw470wHaHa.jpg"
+    ],
+    "imageAlt": "[MD-06] Ultra small 3.7V Charging Module – USB Type-C",
+    "description": "Description Super-Small 18650 3.7V 4.2V Type-C USB Lithium Battery Charging Module Pad with Protection The USB Type-C Lithium Battery Charging Board Module is a compact and high-efficiency charger designed to safely charge 3.7V Li-ion or Li-Polymer batteries . It features a Type-C USB input port and an onboard charging control chip that m",
+    "specs": [
+      "Description Super-Small 18650 3",
+      "7V Li-ion or Li-Polymer batteries",
+      "It features a Type-C USB input port and an onboard charging control chip that m"
+    ]
+  },
+  {
+    "id": "prod-lmp-1bfc68",
+    "name": "[MD-07] Small Lithium Battery Charge Module Type-C",
+    "shortName": "[MD-07] Small Lithium Battery Charge Module Type-C",
+    "slug": "lmp-md-07-small-lithium-battery-charge-module-type-c",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10293/conversions/small-type-c-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10293/conversions/small-type-c-cover.png",
+      "https://lampatronics.com/storage/10293/small-type-c.png",
+      "https://lampatronics.com/storage/10294/S8828aec0218d4be786e42a867ff2efeci.jpg",
+      "https://lampatronics.com/storage/10295/S77789b6a7d6944ad95ddb62225bf7c7cM.jpg",
+      "https://lampatronics.com/storage/10296/Se69a7f02bfec412f8e5fb7bd1a909909F.jpg"
+    ],
+    "imageAlt": "[MD-07] Small Lithium Battery Charge Module Type-C",
+    "description": "Features: 1.Use high-quality materials with guaranteed quality 2.Ultra small volume, smaller than similar products 3.Easy to use, with reverse connection protection at the battery end, the battery will not damage the charging module if reversed4.Stable performance, product with impulse over discharge protection, over discharge protection ",
+    "specs": [
+      "Features: 1",
+      "Use high-quality materials with guaranteed quality 2",
+      "Ultra small volume, smaller than similar products 3",
+      "Easy to use, with reverse connection protection at the battery end, the battery will not damage the charging module if reversed4"
+    ]
+  },
+  {
+    "id": "prod-lmp-c0aa09",
+    "name": "[MD-24] Power Bank Module Type-C USB (5V-2A) Step Up Boost Converter with USB Charger",
+    "shortName": "[MD-24] Power Bank Module Type-C USB (5V-2A) Step Up B…",
+    "slug": "lmp-md-24-power-bank-module-type-c-usb-5v-2a-step-up-boost-converter-with-usb-charge",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3528/conversions/70e4c93a-9943-4dd3-806b-49a4d73d0dc9-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3528/conversions/70e4c93a-9943-4dd3-806b-49a4d73d0dc9-cover.png",
+      "https://lampatronics.com/storage/3528/70e4c93a-9943-4dd3-806b-49a4d73d0dc9.png",
+      "https://lampatronics.com/storage/3529/bb8cf21e-22a9-4a35-9737-227bbf425d1a.jpg",
+      "https://lampatronics.com/storage/3530/d9858e6e-e2c5-49dc-a532-e17214d8a137.jpg",
+      "https://lampatronics.com/storage/3531/bc85b437-627b-4c1a-ba5d-c8f6f2580b0c.jpg",
+      "https://lampatronics.com/storage/8074/Power-Bank-Module-Type-C-USB-(5V-2A)-Step-Up-Boost-Converter-with-USB-Charger.jpg"
+    ],
+    "imageAlt": "[MD-24] Power Bank Module Type-C USB (5V-2A) Step Up Boost Converter with USB Charger",
+    "description": "This is a Type-C USB 5V 2A Step-Up Boost Converter with a USB Charger. Great Step-up Module with 5V input, output 5V for many digital devices, so this is really a great module for designing a portable charger. Useful for your USB charger projects and onboard USB device supply solutions. Function: When the load current is less than 50mA co",
+    "specs": [
+      "This is a Type-C USB 5V 2A Step-Up Boost Converter with a USB Charger",
+      "Useful for your USB charger projects and onboard USB device supply solutions",
+      "Function: When the load current is less than 50mA co"
+    ]
+  },
+  {
+    "id": "prod-lmp-e77189",
+    "name": "USB Female Socket With Type-C Charging Socket Power Socket with Cable Connector USB Charger Port",
+    "shortName": "USB Female Socket With Type-C Charging Socket Power So…",
+    "slug": "lmp-usb-female-socket-with-type-c-charging-socket-power-socket-with-cable-connector-",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10092/conversions/1005006243942939-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10092/conversions/1005006243942939-cover.jpg",
+      "https://lampatronics.com/storage/10092/1005006243942939.jpg",
+      "https://lampatronics.com/storage/10093/11.png",
+      "https://lampatronics.com/storage/10094/22.png"
+    ],
+    "imageAlt": "USB Female Socket With Type-C Charging Socket Power Socket with Cable Connector USB Charger Port",
+    "description": "Features: 1.made of environmentally friendly pvc material, the interface is tightly connected and not easily disconnected 2. Red positive electrode and black negative electrode, easy to operate 3. Rated voltage 5v, maximum current 2a 4. Stable performance, convenient insertion and removal, not easy to detach 5.widely used in led desk ligh",
+    "specs": [
+      "Features: 1",
+      "made of environmentally friendly pvc material, the interface is tightly connected and not easily disconnected 2",
+      "Red positive electrode and black negative electrode, easy to operate 3",
+      "Rated voltage 5v, maximum current 2a 4"
+    ]
+  },
+  {
+    "id": "prod-lmp-4cb51b",
+    "name": "[MD-532] Charger Type-C For Li-ion Battery 18650 & 14500 - 1S With Male JST Cable",
+    "shortName": "[MD-532] Charger Type-C For Li-ion Battery 18650 & 145…",
+    "slug": "lmp-md-532-charger-type-c-for-li-ion-battery-18650-14500-1s-with-male-jst-cable",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9127/conversions/TYPE-C-CHARGER-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9127/conversions/TYPE-C-CHARGER-cover.png",
+      "https://lampatronics.com/storage/9127/TYPE-C-CHARGER.png",
+      "https://lampatronics.com/storage/9128/TYPE-C-CHARGER---1.png"
+    ],
+    "imageAlt": "[MD-532] Charger Type-C For Li-ion Battery 18650 & 14500 - 1S With Male JST Cable",
+    "description": "Charger For Li-ion Battery 18650 & 14500 - (1S ) With Male JST Cable Input : 5V Type C-USB Output : 3.7V to 4.2V For Lithium Battery + Protection Dual Functions TP4056 This is a miniature battery charger based on the TP4056 integrated circuit. It is ideal for adding an embedded battery charger to your new project. Charge Li-Ion batteries ",
+    "specs": [
+      "Charger For Li-ion Battery 18650 & 14500 - (1S ) With Male JST Cable Input : 5V Type C-USB Output : 3",
+      "7V to 4",
+      "It is ideal for adding an embedded battery charger to your new project",
+      "Charge Li-Ion batteries"
+    ]
+  },
+  {
+    "id": "prod-lmp-644e84",
+    "name": "Pair DC Plug Jack Connector - 3A (Male + Female) with Wire 5.5×2.1mm",
+    "shortName": "Pair DC Plug Jack Connector - 3A (Male + Female) with …",
+    "slug": "lmp-pair-dc-plug-jack-connector-male-female-with-wire-5-5-2-1mm",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 15,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9408/conversions/3A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9408/conversions/3A-cover.png",
+      "https://lampatronics.com/storage/9408/3A.png",
+      "https://lampatronics.com/storage/9409/1-5-5x2-1-5-5-2.jpg_.jpg",
+      "https://lampatronics.com/storage/9410/61vWyYdpg7L._AC_SX679_.jpg",
+      "https://lampatronics.com/storage/9411/Ahua-5-5-2-1mm-20AWG-DC-Power-Plug-Socket-Jack-Male-Female-Connector.jpg"
+    ],
+    "imageAlt": "Pair DC Plug Jack Connector - 3A (Male + Female) with Wire 5.5×2.1mm",
+    "description": "Features/Specs: Material: PVC DC power jack: FeMale +Male Voltage Rating: 1V to 300V Current Rating: 3A Great for short distance connection Simply & Professional appearance for cabling Easier for installation save time and money Connector Type: 5.5mm X 2.1mm 2.1mm inner diameter 5.5mm outer diameter Weight: 5gm",
+    "specs": [
+      "5mm X 2",
+      "1mm inner diameter 5",
+      "5mm outer diameter Weight: 5gm"
+    ]
+  },
+  {
+    "id": "prod-lmp-69fcbc",
+    "name": "Female DC jack Connector with 20cm Wire",
+    "shortName": "Female DC jack Connector with 20cm Wire",
+    "slug": "lmp-female-dc-jack-connector-with-20cm-wire",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3687/conversions/73aa64fe-6899-4b79-a326-fb05ee954319-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3687/conversions/73aa64fe-6899-4b79-a326-fb05ee954319-cover.png",
+      "https://lampatronics.com/storage/3687/73aa64fe-6899-4b79-a326-fb05ee954319.png"
+    ],
+    "imageAlt": "Female DC jack Connector with 20cm Wire",
+    "description": "DC 5.5mm x 2.1mm female DC jack connector with 20 cm wire. Connect any of our single colored / white ledstrip with a DC power supply or dimmer controller.",
+    "specs": [
+      "5mm x 2",
+      "1mm female DC jack connector with 20 cm wire",
+      "Connect any of our single colored / white ledstrip with a DC power supply or dimmer controller"
+    ]
+  },
+  {
+    "id": "prod-lmp-406255",
+    "name": "Male DC jack Connector with 20cm wire",
+    "shortName": "Male DC jack Connector with 20cm wire",
+    "slug": "lmp-male-dc-jack-connector-with-20cm-wire",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3688/conversions/30ec7de4-93c3-453b-88af-bdd79f24c513-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3688/conversions/30ec7de4-93c3-453b-88af-bdd79f24c513-cover.png",
+      "https://lampatronics.com/storage/3688/30ec7de4-93c3-453b-88af-bdd79f24c513.png"
+    ],
+    "imageAlt": "Male DC jack Connector with 20cm wire",
+    "description": "DC 5.5mm x 2.1mm male DC jack connector with 20 cm wire. Connect any of our single colored / white ledstrip with a DC power supply or dimmer controller.",
+    "specs": [
+      "5mm x 2",
+      "1mm male DC jack connector with 20 cm wire",
+      "Connect any of our single colored / white ledstrip with a DC power supply or dimmer controller"
+    ]
+  },
+  {
+    "id": "prod-lmp-5ab8ff",
+    "name": "Pair DC Plug Jack Connector (Male + Female) With Wire (With Lock) 5.5×2.1mm",
+    "shortName": "Pair DC Plug Jack Connector (Male + Female) With Wire …",
+    "slug": "lmp-pair-dc-plug-jack-connector-male-female-with-wire-with-lock-5-5-2-1mm",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 15,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3429/conversions/3f4c4eb4-9cf8-4b59-bf18-503ac1de8b42-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3429/conversions/3f4c4eb4-9cf8-4b59-bf18-503ac1de8b42-cover.jpg",
+      "https://lampatronics.com/storage/3429/3f4c4eb4-9cf8-4b59-bf18-503ac1de8b42.jpg",
+      "https://lampatronics.com/storage/3430/a5f75a36-fe08-4585-98ec-7c5cc0946892.jpg"
+    ],
+    "imageAlt": "Pair DC Plug Jack Connector (Male + Female) With Wire (With Lock) 5.5×2.1mm",
+    "description": "Specification: Item Name: DC Male head +Female head Connector Size: Male head 13cm,Female head 12cm Color: White Material: Copper and PVC Feature: 1.100% Brand New & High Quality. 2.This adapter with mark polarity, no more cutting and soldering, easy to use. 3.Time-saving, smoothly,and easy. 4.DC button the rotatable projections groove fi",
+    "specs": [
+      "100% Brand New & High Quality",
+      "This adapter with mark polarity, no more cutting and soldering, easy to use",
+      "Time-saving, smoothly,and easy",
+      "DC button the rotatable projections groove fi"
+    ]
+  },
+  {
+    "id": "prod-lmp-ba444b",
+    "name": "[MD-09] BMS 1S TP4056 (5V -1A) Lithium Battery Charger Board With Protection (Micro USB )",
+    "shortName": "[MD-09] BMS 1S TP4056 (5V -1A) Lithium Battery Charger…",
+    "slug": "lmp-md-09-bms-1s-tp4056-5v-1a-lithium-battery-charger-board-with-protection-micro-us",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 15,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1218/conversions/871d0b53-109d-4f98-8813-3e97b8ca9deb-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1218/conversions/871d0b53-109d-4f98-8813-3e97b8ca9deb-cover.png",
+      "https://lampatronics.com/storage/1218/871d0b53-109d-4f98-8813-3e97b8ca9deb.png",
+      "https://lampatronics.com/storage/1219/a4081883-f559-4eed-a529-bea592798600.jpg",
+      "https://lampatronics.com/storage/1220/bf10649c-5315-49c3-8282-3aed9d86ed07.jpg"
+    ],
+    "imageAlt": "[MD-09] BMS 1S TP4056 (5V -1A) Lithium Battery Charger Board With Protection (Micro USB )",
+    "description": "Description: The TP4056 Board Module is a compact and efficient solution for charging lithium-ion and lithium-polymer batteries through a Micro USB port. It features integrated battery protection, ensuring safety against overcharging, overcurrent, and short circuits. The module is designed for easy integration into DIY projects, providing",
+    "specs": [
+      "It features integrated battery protection, ensuring safety against overcharging, overcurrent, and short circuits",
+      "The module is designed for easy integration into DIY projects, providing"
+    ]
+  },
+  {
+    "id": "prod-lmp-0a5190",
+    "name": "Female Micro USB Connector (Type B) 2Pin",
+    "shortName": "Female Micro USB Connector (Type B) 2Pin",
+    "slug": "lmp-female-micro-usb-connector-type-b-2pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/711/conversions/09333e32-d7ea-4d13-98ad-a9aab1f3df68-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/711/conversions/09333e32-d7ea-4d13-98ad-a9aab1f3df68-cover.png",
+      "https://lampatronics.com/storage/711/09333e32-d7ea-4d13-98ad-a9aab1f3df68.png",
+      "https://lampatronics.com/storage/7730/Cwqeqwapture.jpg"
+    ],
+    "imageAlt": "Female Micro USB Connector (Type B) 2Pin",
+    "description": "Specifications Attribute Value Category USB Connectors Standard USB 2.0 Current Rating – Power (Max) 1.5A Number of Ports 1 Mounting Style Surface Mount Number of Contacts 2P Gender Female Connector Type Micro-B",
+    "specs": [
+      "Specifications Attribute Value Category USB Connectors Standard USB 2",
+      "0 Current Rating – Power (Max) 1",
+      "5A Number of Ports 1 Mounting Style Surface Mount Number of Contacts 2P Gender Female Connector Type Micro-B"
+    ]
+  },
+  {
+    "id": "prod-lmp-6b96bf",
+    "name": "Female Micro USB Connector (Type B) SMD",
+    "shortName": "Female Micro USB Connector (Type B) SMD",
+    "slug": "lmp-female-micro-usb-connector-type-b-smd",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 4,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/710/conversions/5e28334a-f00b-41fb-a64c-2850d5ac34f6-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/710/conversions/5e28334a-f00b-41fb-a64c-2850d5ac34f6-cover.png",
+      "https://lampatronics.com/storage/710/5e28334a-f00b-41fb-a64c-2850d5ac34f6.png"
+    ],
+    "imageAlt": "Female Micro USB Connector (Type B) SMD",
+    "description": "USB \"A\" type connector, right angle through hole PCB mount..",
+    "specs": [
+      "USB \"A\" type connector, right angle through hole PCB mount"
+    ]
+  },
+  {
+    "id": "prod-lmp-5937c4",
+    "name": "[MD-05] Small Type C Charge and Boost 5V Module 3.7V - 4.2V 18650 Lithium Battery Charging",
+    "shortName": "[MD-05] Small Type C Charge and Boost 5V Module 3.7V -…",
+    "slug": "lmp-md-05-small-type-c-charge-and-boost-5v-module-3-7v-4-2v-18650-lithium-battery-ch",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10315/conversions/small-type-c-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10315/conversions/small-type-c-cover.png",
+      "https://lampatronics.com/storage/10315/small-type-c.png",
+      "https://lampatronics.com/storage/10316/51L5ZO3iYGL._AC_.jpg",
+      "https://lampatronics.com/storage/10317/51UTMRfbYZL._AC_SL1198_.jpg",
+      "https://lampatronics.com/storage/10318/71fIwbQQuUL._AC_SL1500_.jpg"
+    ],
+    "imageAlt": "[MD-05] Small Type C Charge and Boost 5V Module 3.7V - 4.2V 18650 Lithium Battery Charging",
+    "description": "Product Features： 1. Small volume. Smaller than similar products. 2. 4.5-5.5V power supply, applicable to a single lithium battery (unlimited in parallel), with a maximum of 1.2A. It can be used to stabilize 1A current as required. 3. Applicable to all types of 3.7V lithium batteries, including 18650 and aggregate batteries. 4. With overs",
+    "specs": [
+      "Product Features： 1",
+      "Small volume",
+      "Smaller than similar products",
+      "5V power supply, applicable to a single lithium battery (unlimited in parallel), with a maximum of 1"
+    ]
+  },
+  {
+    "id": "prod-lmp-59c073",
+    "name": "Battery Holder (1x18650)",
+    "shortName": "Battery Holder (1x18650)",
+    "slug": "lmp-battery-holder-1x18650",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7736/conversions/1X18650-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7736/conversions/1X18650-cover.png",
+      "https://lampatronics.com/storage/7736/1X18650.png"
+    ],
+    "imageAlt": "Battery Holder (1x18650)",
+    "description": "18650 Battery Case Holder 1 cells for battery 3.7v li-i0n",
+    "specs": [
+      "18650 Battery Case Holder 1 cells for battery 3",
+      "7v li-i0n"
+    ]
+  },
+  {
+    "id": "prod-lmp-69223a",
+    "name": "Battery Holder (2x18650)",
+    "shortName": "Battery Holder (2x18650)",
+    "slug": "lmp-battery-holder-2x18650",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 13,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7735/conversions/2X18650-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7735/conversions/2X18650-cover.png",
+      "https://lampatronics.com/storage/7735/2X18650.png"
+    ],
+    "imageAlt": "Battery Holder (2x18650)",
+    "description": "18650 Battery Case Holder 2 cells for battery 3.7v li-i0n",
+    "specs": [
+      "18650 Battery Case Holder 2 cells for battery 3",
+      "7v li-i0n"
+    ]
+  },
+  {
+    "id": "prod-lmp-a7d224",
+    "name": "Battery Holder (3x18650)",
+    "shortName": "Battery Holder (3x18650)",
+    "slug": "lmp-battery-holder-3x18650",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7734/conversions/3X18650-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7734/conversions/3X18650-cover.png",
+      "https://lampatronics.com/storage/7734/3X18650.png"
+    ],
+    "imageAlt": "Battery Holder (3x18650)",
+    "description": "18650 Battery Case Holder 3 cells for battery 3.7v li-i0n",
+    "specs": [
+      "18650 Battery Case Holder 3 cells for battery 3",
+      "7v li-i0n"
+    ]
+  },
+  {
+    "id": "prod-lmp-8341c9",
+    "name": "Battery Holder (4x18650)",
+    "shortName": "Battery Holder (4x18650)",
+    "slug": "lmp-battery-holder-4x18650",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7733/conversions/4x18650-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7733/conversions/4x18650-cover.png",
+      "https://lampatronics.com/storage/7733/4x18650.png"
+    ],
+    "imageAlt": "Battery Holder (4x18650)",
+    "description": "18650 Battery Case Holder 4 cells for battery 3.7v li-i0n",
+    "specs": [
+      "18650 Battery Case Holder 4 cells for battery 3",
+      "7v li-i0n"
+    ]
+  },
+  {
+    "id": "prod-lmp-97bcde",
+    "name": "[MD-12] Lithium Battery Charger Module (3S 18650 - 12.6V - 2A) USB Type C",
+    "shortName": "[MD-12] Lithium Battery Charger Module (3S 18650 - 12.…",
+    "slug": "lmp-md-12-lithium-battery-charger-module-3s-18650-12-6v-2a-usb-type-c",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 69,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10038/conversions/3S-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10038/conversions/3S-cover.png",
+      "https://lampatronics.com/storage/10038/3S.png",
+      "https://lampatronics.com/storage/10039/61KnvxnbArL.jpg",
+      "https://lampatronics.com/storage/10040/2s-1a-18650-polymer-lithium-ion-charger-type-c-to-2s-8-4v-1a-original-imahensact7kzs6s.jpg",
+      "https://lampatronics.com/storage/10041/3s-li-ion-type-c-charger-module.jpg"
+    ],
+    "imageAlt": "[MD-12] Lithium Battery Charger Module (3S 18650 - 12.6V - 2A) USB Type C",
+    "description": "3S 12.6V 2A 18650 Lithium Battery Charger Module USB‑C This compact charging board is designed to charge a 3S (three-cell) 18650 lithium-ion battery pack in series. The module uses USB Type‑C for easy power connection and features a step-up boost converter to reach the required 12.6V charging level, making it an excellent choice for DIY p",
+    "specs": [
+      "The module uses USB Type‑C for easy power connection and features a step-up boost converter to reach the required 12",
+      "6V charging level, making it an excellent choice for DIY p"
+    ]
+  },
+  {
+    "id": "prod-lmp-107db5",
+    "name": "[MD-13] Lithium Battery Charger Module (2S 18650 - 8.4V - 2A) USB Type C",
+    "shortName": "[MD-13] Lithium Battery Charger Module (2S 18650 - 8.4…",
+    "slug": "lmp-md-13-lithium-battery-charger-module-2s-18650-8-4v-2a-usb-type-c",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10034/conversions/2S-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10034/conversions/2S-cover.png",
+      "https://lampatronics.com/storage/10034/2S.png",
+      "https://lampatronics.com/storage/10035/2s-4a-18650-lithium-ion-charger-type-c-to-2s-8-4v-4a-booster-at-best-price-in-pakistan.jpg",
+      "https://lampatronics.com/storage/10036/2s-1a-18650-polymer-lithium-ion-charger-type-c-to-2s-8-4v-1a-original-imahensact7kzs6s.jpg",
+      "https://lampatronics.com/storage/10037/61KnvxnbArL.jpg"
+    ],
+    "imageAlt": "[MD-13] Lithium Battery Charger Module (2S 18650 - 8.4V - 2A) USB Type C",
+    "description": "2S 8.4V 2A 18650 Lithium Battery Charger Module Type C This charger module is designed for charging 18650 lithium-ion batteries connected in series (2S configuration) with a total charging voltage of 8.4V. It features a USB Type-C input, compact size, and user-friendly operation, making it ideal for DIY power banks, portable electronics, ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-e29de8",
+    "name": "[MD-18] TP4056 Lithium Li-ion 18650 Battery Charger Board With Step-Up Board Module",
+    "shortName": "[MD-18] TP4056 Lithium Li-ion 18650 Battery Charger Bo…",
+    "slug": "lmp-md-18-tp4056-lithium-li-ion-18650-battery-charger-board-with-step-up-board-modul",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1145/conversions/ff46e41f-9129-483d-a75d-0d6c08f74190-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1145/conversions/ff46e41f-9129-483d-a75d-0d6c08f74190-cover.png",
+      "https://lampatronics.com/storage/1145/ff46e41f-9129-483d-a75d-0d6c08f74190.png",
+      "https://lampatronics.com/storage/1146/f99cb4d9-f866-4d49-9164-62bc2fed4865.png"
+    ],
+    "imageAlt": "[MD-18] TP4056 Lithium Li-ion 18650 Battery Charger Board With Step-Up Board Module",
+    "description": "Before use, before debugging, the default output is about 9V. Input voltage 4.5-8V The output voltage can be continuously adjusted 4.3-27V (4.3V or more, 27V or less, any voltage can be output, you can adjust the voltage counterclockwise) Charging voltage 4.2V Charging current is 1A Discharge current 2A output current to calculate Output ",
+    "specs": [
+      "Before use, before debugging, the default output is about 9V",
+      "Input voltage 4",
+      "5-8V The output voltage can be continuously adjusted 4",
+      "3-27V (4"
+    ]
+  },
+  {
+    "id": "prod-lmp-06be3c",
+    "name": "[BA-07] Battery Li-ion Battery Cell 3.7v (New) (Real Capacity :2000mah) 1Pcs",
+    "shortName": "[BA-07] Battery Li-ion Battery Cell 3.7v (New) (Real C…",
+    "slug": "lmp-ba-07-battery-li-ion-battery-cell-3-7v-new-real-capacity-2000mah-1pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 92,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/852/conversions/9a34a139-d129-4d35-bafa-3c3d14966c78-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/852/conversions/9a34a139-d129-4d35-bafa-3c3d14966c78-cover.jpg",
+      "https://lampatronics.com/storage/852/9a34a139-d129-4d35-bafa-3c3d14966c78.jpg"
+    ],
+    "imageAlt": "[BA-07] Battery Li-ion Battery Cell 3.7v (New) (Real Capacity :2000mah) 1Pcs",
+    "description": "Battery Li-ion Battery Cell 3.7v (New) (Real Capacity :2000mah) Price for 1pcs",
+    "specs": [
+      "Battery Li-ion Battery Cell 3",
+      "7v (New) (Real Capacity :2000mah) Price for 1pcs"
+    ]
+  },
+  {
+    "id": "prod-lmp-734ada",
+    "name": "3D Holder for Grinding and Polishing Old 18650 Battery (Stable with Mini Craft Total and Ingco and other)",
+    "shortName": "3D Holder for Grinding and Polishing Old 18650 Battery…",
+    "slug": "lmp-3d-holder-for-grinding-and-polishing-old-18650-battery-stable-with-mini-craft-to",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9684/conversions/3D-Holder-for-Grinding-and-Polishing--Old-18650-Battery-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9684/conversions/3D-Holder-for-Grinding-and-Polishing--Old-18650-Battery-cover.png",
+      "https://lampatronics.com/storage/9684/3D-Holder-for-Grinding-and-Polishing--Old-18650-Battery.png",
+      "https://lampatronics.com/storage/9685/3D-Holder-for-Grinding-and-Polishing--Old-18650-Battery-1.png",
+      "https://lampatronics.com/storage/9686/3D-Holder-for-Grinding-and-Polishing--Old-18650-Battery-2.png",
+      "https://lampatronics.com/storage/9687/Photoroom_20260808_201643.jpeg",
+      "https://lampatronics.com/storage/9688/Photoroom_20260808_201709.jpeg"
+    ],
+    "imageAlt": "3D Holder for Grinding and Polishing Old 18650 Battery (Stable with Mini Craft Total and Ingco and other)",
+    "description": "3D Holder for Grinding and Polishing Old 18650 Battery (Stable with Mini Craft Total and Ingco and other)",
+    "specs": [
+      "3D Holder for Grinding and Polishing Old 18650 Battery (Stable with Mini Craft Total and Ingco and other)"
+    ]
+  },
+  {
+    "id": "prod-lmp-9a38d8",
+    "name": "[BA-37] Battery Insulation Paper Hollow Square (4S x 18650) (1pcs )",
+    "shortName": "[BA-37] Battery Insulation Paper Hollow Square (4S x 1…",
+    "slug": "lmp-ba-37-battery-insulation-paper-hollow-square-4s-x-18650-1pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7926/conversions/Battery-Insulation-Paper-Hollow-Square-(4S-x-18650)-(1pcs-)-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7926/conversions/Battery-Insulation-Paper-Hollow-Square-(4S-x-18650)-(1pcs-)-cover.png",
+      "https://lampatronics.com/storage/7926/Battery-Insulation-Paper-Hollow-Square-(4S-x-18650)-(1pcs-).png"
+    ],
+    "imageAlt": "[BA-37] Battery Insulation Paper Hollow Square (4S x 18650) (1pcs )",
+    "description": "Product Description : 1.Good insulation, flexibility, water resistance, wear resistance, oil resistance, aging resistance, good gap material. 2..It has the functions of insulation, shielding and anti-interference, providing high electrical insulation, mechanical strength, softness and elasticity. 3.It is especially resistant to the corros",
+    "specs": [
+      "Product Description : 1",
+      "Good insulation, flexibility, water resistance, wear resistance, oil resistance, aging resistance, good gap material",
+      "It is especially resistant to the corros"
+    ]
+  },
+  {
+    "id": "prod-lmp-f76814",
+    "name": "[BA-68] Battery Bracket Spacer ( 2x18650 ) (1Pcs)",
+    "shortName": "[BA-68] Battery Bracket Spacer ( 2x18650 ) (1Pcs)",
+    "slug": "lmp-ba-68-battery-bracket-spacer-2x18650-1pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7786/conversions/Battery-Bracket-Spacer-(-2x18650-)-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7786/conversions/Battery-Bracket-Spacer-(-2x18650-)-cover.jpg",
+      "https://lampatronics.com/storage/7786/Battery-Bracket-Spacer-(-2x18650-).jpg",
+      "https://lampatronics.com/storage/7784/4ebc9e93-66c9-484f-82e3-261423a18134.jpg",
+      "https://lampatronics.com/storage/7923/1070838_2pcs-2-cell-battery-hold.jpg"
+    ],
+    "imageAlt": "[BA-68] Battery Bracket Spacer ( 2x18650 ) (1Pcs)",
+    "description": "Description: 18650 Lithium Cell Battery Case Holder Two Bracket This is 18650 cell container specially used for assembling 18650 li-ion battery. Very good flexibility. With this holder, we can make different battery pack , which can be used as electric bike battery, electric tools battery, storage battery and electric car battery, etc. Hi",
+    "specs": [
+      "Very good flexibility"
+    ]
+  },
+  {
+    "id": "prod-lmp-c6de72",
+    "name": "High Quality Battery Charger 2 Cell For 18650 Battery (MD-202A)",
+    "shortName": "High Quality Battery Charger 2 Cell For 18650 Battery …",
+    "slug": "lmp-high-quality-battery-charger-2-cell-for-18650-battery-md-202a",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 155,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1709/conversions/60b585af-8367-4efc-a006-f2365739356b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1709/conversions/60b585af-8367-4efc-a006-f2365739356b-cover.jpg",
+      "https://lampatronics.com/storage/1709/60b585af-8367-4efc-a006-f2365739356b.jpg",
+      "https://lampatronics.com/storage/1710/1458d1d0-2129-438a-a45e-92f20db4e42a.jpg"
+    ],
+    "imageAlt": "High Quality Battery Charger 2 Cell For 18650 Battery (MD-202A)",
+    "description": "Features: Special charger for 1 or 2 18650 Li-ion Battery. With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged. With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections. Independent circuit designed, 2 slots independent fast charging. Made of q",
+    "specs": [
+      "Features: Special charger for 1 or 2 18650 Li-ion Battery",
+      "With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged",
+      "With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections",
+      "Independent circuit designed, 2 slots independent fast charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-1b273c",
+    "name": "High Quality Battery Charger 3 Cell For 18650 Battery (MS-303A)",
+    "shortName": "High Quality Battery Charger 3 Cell For 18650 Battery …",
+    "slug": "lmp-high-quality-battery-charger-3-cell-for-18650-battery-ms-303a",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 259,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1708/conversions/cd153840-3fe9-463d-a13a-a77e8e3dc18a-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1708/conversions/cd153840-3fe9-463d-a13a-a77e8e3dc18a-cover.jpg",
+      "https://lampatronics.com/storage/1708/cd153840-3fe9-463d-a13a-a77e8e3dc18a.jpg"
+    ],
+    "imageAlt": "High Quality Battery Charger 3 Cell For 18650 Battery (MS-303A)",
+    "description": "Features: Special charger for 1 or 2 or 3 18650 Li-ion Battery. With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged. With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections. Independent circuit designed, 3 slots independent fast charging. Made",
+    "specs": [
+      "Features: Special charger for 1 or 2 or 3 18650 Li-ion Battery",
+      "With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged",
+      "With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections",
+      "Independent circuit designed, 3 slots independent fast charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-614350",
+    "name": "High Quality Battery Charger 4 Cell For 18650 Battery (MS-404A)",
+    "shortName": "High Quality Battery Charger 4 Cell For 18650 Battery …",
+    "slug": "lmp-high-quality-battery-charger-4-cell-for-18650-battery-ms-404a",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 316,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1705/conversions/37892af5-aa70-469d-9958-179ec44089fb-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1705/conversions/37892af5-aa70-469d-9958-179ec44089fb-cover.jpg",
+      "https://lampatronics.com/storage/1705/37892af5-aa70-469d-9958-179ec44089fb.jpg",
+      "https://lampatronics.com/storage/1706/3a0860ed-556e-44db-a0f9-840cd57f7be3.jpg",
+      "https://lampatronics.com/storage/1707/93397306-d044-4674-9d22-80cfe9281bec.jpg"
+    ],
+    "imageAlt": "High Quality Battery Charger 4 Cell For 18650 Battery (MS-404A)",
+    "description": "Features: Special charger for 1 or 2 or 3 or 4 18650 Li-ion Battery. With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged. With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections. Independent circuit designed, 4 slots independent fast charging.",
+    "specs": [
+      "Features: Special charger for 1 or 2 or 3 or 4 18650 Li-ion Battery",
+      "With the charging indicator light, a red light is displayed when charging, and a green light turns when fully charged",
+      "With overcharge, overcurrent, over-heat, short-circuit, and over-discharge protections",
+      "Independent circuit designed, 4 slots independent fast charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-3f4cb0",
+    "name": "[MD-08] BMS 1S TP4056 (5V - 1A) Lithium Battery Charger Board ( Type C ) With Protection",
+    "shortName": "[MD-08] BMS 1S TP4056 (5V - 1A) Lithium Battery Charge…",
+    "slug": "lmp-md-08-bms-1s-tp4056-5v-1a-lithium-battery-charger-board-type-c-with-protection",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1216/conversions/55323ba5-67da-4c7d-97ee-25f981b5c40b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1216/conversions/55323ba5-67da-4c7d-97ee-25f981b5c40b-cover.jpg",
+      "https://lampatronics.com/storage/1216/55323ba5-67da-4c7d-97ee-25f981b5c40b.jpg",
+      "https://lampatronics.com/storage/1217/1ff08e06-e2e7-4252-b198-87ba86c3aa72.jpg"
+    ],
+    "imageAlt": "[MD-08] BMS 1S TP4056 (5V - 1A) Lithium Battery Charger Board ( Type C ) With Protection",
+    "description": "Product Description: Li-Pol TP4056 Single Cell 1S 3.7V USB Type C Battery Charger with Safety Features Single-cell charger for lithium polymer batteries with a voltage of 3.7 V. The module is based on the TP4056 chip . The chip is powered via a USB Type C connector. The charger has built-in protection against discharging the battery below",
+    "specs": [
+      "Product Description: Li-Pol TP4056 Single Cell 1S 3",
+      "7V USB Type C Battery Charger with Safety Features Single-cell charger for lithium polymer batteries with a voltage of 3",
+      "The module is based on the TP4056 chip",
+      "The chip is powered via a USB Type C connector"
+    ]
+  },
+  {
+    "id": "prod-lmp-cb305b",
+    "name": "[MD-23] Boost Converter 150W DC-DC (10-32V to 12-35V) Step-Up Voltage Charger Module",
+    "shortName": "[MD-23] Boost Converter 150W DC-DC (10-32V to 12-35V) …",
+    "slug": "lmp-md-23-boost-converter-150w-dc-dc-10-32v-to-12-35v-step-up-voltage-charger-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 201,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1933/conversions/03d732b6-ec39-49a1-9a7e-731c62cad277-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1933/conversions/03d732b6-ec39-49a1-9a7e-731c62cad277-cover.png",
+      "https://lampatronics.com/storage/1933/03d732b6-ec39-49a1-9a7e-731c62cad277.png",
+      "https://lampatronics.com/storage/1934/c0246ba7-3913-4b87-bb32-d88f4c4f0053.jpg",
+      "https://lampatronics.com/storage/1935/353ab20a-80e7-4d11-8a2c-342600a0df7b.jpg",
+      "https://lampatronics.com/storage/1936/048c3f7e-af79-43b2-a641-d6203cbdcf82.jpg"
+    ],
+    "imageAlt": "[MD-23] Boost Converter 150W DC-DC (10-32V to 12-35V) Step-Up Voltage Charger Module",
+    "description": "This versatile DC-DC boost power supply/converter module steps up any input voltage from 10V to 32V to any output voltage from 12V to 35V at up to 150W output power and 6A current. This 150W DC-DC Boost Converter 10-32V to 12-35V 6A Step-Up Adjustable Power Supply is well into the heavy-duty end of the spectrum @ 150W; as you can tell by ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-ec925a",
+    "name": "[BA-11] Lithium Battery Charger 2S - 8.4V - 2A Adapter 5.5X2.1mm",
+    "shortName": "[BA-11] Lithium Battery Charger 2S - 8.4V - 2A Adapter…",
+    "slug": "lmp-ba-11-lithium-battery-charger-2s-8-4v-2a-adapter-5-5x2-1mm",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 213,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9378/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9378/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+      "https://lampatronics.com/storage/9378/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2.jpg",
+      "https://lampatronics.com/storage/9375/imgi_58_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-1.png",
+      "https://lampatronics.com/storage/9376/imgi_61_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_.png",
+      "https://lampatronics.com/storage/9377/imgi_64_61meODMNOL-1200x1200-1.jpg"
+    ],
+    "imageAlt": "[BA-11] Lithium Battery Charger 2S - 8.4V - 2A Adapter 5.5X2.1mm",
+    "description": "The 2S Lithium Battery Charger Adapter 8.4V 2A 5.5X2.1mm is a reliable and efficient charger designed for 2-cell lithium-ion batteries, providing a constant 8.4VDC output at 2A. It features built-in safety protections against overcharge, overcurrent, short circuits, and overheating, supports universal AC input (100-240V), and includes an ",
+    "specs": [
+      "The 2S Lithium Battery Charger Adapter 8",
+      "4V 2A 5",
+      "1mm is a reliable and efficient charger designed for 2-cell lithium-ion batteries, providing a constant 8",
+      "4VDC output at 2A"
+    ]
+  },
+  {
+    "id": "prod-lmp-c51d6c",
+    "name": "[BA-12] Lithium Battery Charger 3S - 12.6V - 2A Adapter 5.5X2.1mm",
+    "shortName": "[BA-12] Lithium Battery Charger 3S - 12.6V - 2A Adapte…",
+    "slug": "lmp-ba-12-lithium-battery-charger-3s-12-6v-2a-adapter-5-5x2-1mm",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 213,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9373/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9373/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+      "https://lampatronics.com/storage/9373/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2.jpg",
+      "https://lampatronics.com/storage/9370/imgi_58_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-1.png",
+      "https://lampatronics.com/storage/9371/imgi_61_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_.png",
+      "https://lampatronics.com/storage/9372/imgi_64_61meODMNOL-1200x1200-1.jpg"
+    ],
+    "imageAlt": "[BA-12] Lithium Battery Charger 3S - 12.6V - 2A Adapter 5.5X2.1mm",
+    "description": "The 3S Lithium Battery Charger Adapter 12.6V 2A 5.5×2.1mm plug is a reliable and efficient charger designed for 3-cell lithium-ion batteries, providing a constant 12.6VDC output at 2A. It features built-in safety protections against overcharge, overcurrent, short circuits, and overheating, supports universal AC input (100-240V), and inclu",
+    "specs": [
+      "The 3S Lithium Battery Charger Adapter 12",
+      "6V 2A 5",
+      "1mm plug is a reliable and efficient charger designed for 3-cell lithium-ion batteries, providing a constant 12",
+      "6VDC output at 2A"
+    ]
+  },
+  {
+    "id": "prod-lmp-50181e",
+    "name": "[BA-13] Lithium Battery Charger 4S - 16.8V - 2A Adapter 5.5X2.1mm",
+    "shortName": "[BA-13] Lithium Battery Charger 4S - 16.8V - 2A Adapte…",
+    "slug": "lmp-ba-13-lithium-battery-charger-4s-16-8v-2a-adapter-5-5x2-1mm",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 218,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9368/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9368/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+      "https://lampatronics.com/storage/9368/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2.jpg",
+      "https://lampatronics.com/storage/9365/imgi_58_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-1.png",
+      "https://lampatronics.com/storage/9366/imgi_61_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_.png",
+      "https://lampatronics.com/storage/9367/imgi_64_61meODMNOL-1200x1200-1.jpg"
+    ],
+    "imageAlt": "[BA-13] Lithium Battery Charger 4S - 16.8V - 2A Adapter 5.5X2.1mm",
+    "description": "The 4S Lithium Battery Charger Adapter 16.8VDC 2A 5.5×2.1mm is designed for charging 4-cell lithium battery packs that require a 16.8V DC charging voltage. It is suitable for electronic projects, portable battery packs, DIY power systems, and rechargeable lithium battery applications where a stable and dedicated charger is required. This ",
+    "specs": [
+      "The 4S Lithium Battery Charger Adapter 16",
+      "8VDC 2A 5",
+      "1mm is designed for charging 4-cell lithium battery packs that require a 16",
+      "8V DC charging voltage"
+    ]
+  },
+  {
+    "id": "prod-lmp-f90502",
+    "name": "[BA-14] Lithium Battery Charger 5S - 21V - 2A Adapter 5.5X2.1mm",
+    "shortName": "[BA-14] Lithium Battery Charger 5S - 21V - 2A Adapter …",
+    "slug": "lmp-ba-14-lithium-battery-charger-5s-21v-2a-adapter-5-5x2-1mm",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 230,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9363/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9363/conversions/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2-cover.jpg",
+      "https://lampatronics.com/storage/9363/imgi_148_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-2.jpg",
+      "https://lampatronics.com/storage/9360/imgi_58_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_-1.png",
+      "https://lampatronics.com/storage/9361/imgi_61_Ac-100-240-12v-dc-21v-2A-lithium-ion-5-5-2.jpg_.png",
+      "https://lampatronics.com/storage/9362/imgi_64_61meODMNOL-1200x1200-1.jpg"
+    ],
+    "imageAlt": "[BA-14] Lithium Battery Charger 5S - 21V - 2A Adapter 5.5X2.1mm",
+    "description": "5S Lithium Battery Charger Adapter 21V 2A 5.5X2.1mm The 5S Lithium Battery Charger Adapter 21V 2A 5.5X2.1mm is a compact, efficient charger designed for 5-cell lithium-ion battery packs (18V-21V). It features a constant current-constant voltage (CC-CV) charging mode with built-in safety protections including over-voltage, over-current, ov",
+    "specs": [
+      "5S Lithium Battery Charger Adapter 21V 2A 5",
+      "1mm The 5S Lithium Battery Charger Adapter 21V 2A 5",
+      "1mm is a compact, efficient charger designed for 5-cell lithium-ion battery packs (18V-21V)"
+    ]
+  },
+  {
+    "id": "prod-lmp-6bcba8",
+    "name": "[BA-16] Vehicle Scooter Battery Charger 72V For Battery 20Ah (MC-7200)",
+    "shortName": "[BA-16] Vehicle Scooter Battery Charger 72V For Batter…",
+    "slug": "lmp-ba-16-vehicle-scooter-battery-charger-72v-for-battery-20ah-mc-7200",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 805,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/183/conversions/1b0ebaa7-76d9-4222-a4f8-cdff5e537881-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/183/conversions/1b0ebaa7-76d9-4222-a4f8-cdff5e537881-cover.png",
+      "https://lampatronics.com/storage/183/1b0ebaa7-76d9-4222-a4f8-cdff5e537881.png"
+    ],
+    "imageAlt": "[BA-16] Vehicle Scooter Battery Charger 72V For Battery 20Ah (MC-7200)",
+    "description": "Product Description Vehicle Scooter Battery Charger 72V For Battery 20Ah (MC-7200) Specification: Excessive discharge will also lead to insufficient voltage and low voltage, So that the charger will not be able to charge. The battery cannot be charged if the voltage less than 30V. Input AC power code: EU standard Output connector: Univers",
+    "specs": [
+      "The battery cannot be charged if the voltage less than 30V",
+      "Input AC power code: EU standard Output connector: Univers"
+    ]
+  },
+  {
+    "id": "prod-lmp-95d6af",
+    "name": "AC/DC Charger (42V-2A) For Electric Power Scooter & Hoverboard",
+    "shortName": "AC/DC Charger (42V-2A) For Electric Power Scooter & Ho…",
+    "slug": "lmp-acdc-charger-42v-2a-for-electric-power-scooter-hoverboard",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 518,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6621/conversions/55cc5ce8-9630-49ef-aaf9-138a2e234cb2-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/6621/conversions/55cc5ce8-9630-49ef-aaf9-138a2e234cb2-cover.png",
+      "https://lampatronics.com/storage/6621/55cc5ce8-9630-49ef-aaf9-138a2e234cb2.png",
+      "https://lampatronics.com/storage/6622/f4f4959e-2d66-4bc3-9cdd-e32d3d19dfef.webp",
+      "https://lampatronics.com/storage/6623/4545b667-e9d9-427d-bb1f-0d7ee0067c33.webp"
+    ],
+    "imageAlt": "AC/DC Charger (42V-2A) For Electric Power Scooter & Hoverboard",
+    "description": "Charger for Electric Power Scooter 42V 2A شاحن 42 فولت 2 أمبير للسكوتر الكهربائي Overview: The 42V 2A charger is specifically engineered for electric power scooters equipped with lithium-ion battery packs. This charger plays a crucial role in efficiently converting standard AC power from household outlets into 42 volts of direct current (",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-e21b4f",
+    "name": "RELIFE (RL-304P) Smart 6-Port Digital Display Lightning Charger",
+    "shortName": "RELIFE (RL-304P) Smart 6-Port Digital Display Lightnin…",
+    "slug": "lmp-relife-rl-304p-smart-6-port-digital-display-lightning-charger",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1093,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/362/conversions/bcc4f1dc-b637-40e2-8a5d-30c192528a6c-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/362/conversions/bcc4f1dc-b637-40e2-8a5d-30c192528a6c-cover.png",
+      "https://lampatronics.com/storage/362/bcc4f1dc-b637-40e2-8a5d-30c192528a6c.png",
+      "https://lampatronics.com/storage/363/8e65b3f9-06a1-41a6-8a66-966d40fcad13.jpg",
+      "https://lampatronics.com/storage/364/a6d2f388-1144-4513-b5dc-805ef15b0cc0.jpg",
+      "https://lampatronics.com/storage/365/fdac813c-0c41-42a2-95b2-1fae5c6498f8.jpg"
+    ],
+    "imageAlt": "RELIFE (RL-304P) Smart 6-Port Digital Display Lightning Charger",
+    "description": "RELIFE RL-304P Smart 6-Port Charger : Efficient Fast Charging Hub with LCD Display and Multiple Protection Features for Home and Office Features: 6-port design with 5 USB-A ports and 1 USB-C port for simultaneous charging. Smart LCD screen displays output voltage and current in real time. Wide input voltage range : AC 100-240V for global ",
+    "specs": [
+      "Smart LCD screen displays output voltage and current in real time",
+      "Wide input voltage range : AC 100-240V for global"
+    ]
+  },
+  {
+    "id": "prod-lmp-403397",
+    "name": "[MD-543] DC-DC Boost Step Up Module (0.9~5V to 5V / 600ma) USB Output charger Module",
+    "shortName": "[MD-543] DC-DC Boost Step Up Module (0.9~5V to 5V / 60…",
+    "slug": "lmp-md-543-dc-dc-boost-step-up-module-0-9-5v-to-5v-600ma-usb-output-charger-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8071/conversions/DC-DC-Boost-Step-Up-Module-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8071/conversions/DC-DC-Boost-Step-Up-Module-cover.jpg",
+      "https://lampatronics.com/storage/8071/DC-DC-Boost-Step-Up-Module.jpg",
+      "https://lampatronics.com/storage/8072/24_57_0fd126f2-0155-4706-a64a-f4.jpg"
+    ],
+    "imageAlt": "[MD-543] DC-DC Boost Step Up Module (0.9~5V to 5V / 600ma) USB Output charger Module",
+    "description": "DC-DC Boost Module 0.9V ~ 5V to 5V 600MA USB Mobile Power Boost Circuit Board Description: Input voltage: 0.9V ~ 5V Output voltage: 5V Output Current: 500mA PCB size: 25*18mm 1. input any DC voltage of 0.9V ~ 5V, output 5V DC voltage is stable, the input to the output current of 500 ~ 600MA with two AA batteries, a single AA battery power",
+    "specs": [
+      "DC-DC Boost Module 0",
+      "9V ~ 5V to 5V 600MA USB Mobile Power Boost Circuit Board Description: Input voltage: 0",
+      "9V ~ 5V Output voltage: 5V Output Current: 500mA PCB size: 25*18mm 1",
+      "input any DC voltage of 0"
+    ]
+  },
+  {
+    "id": "prod-lmp-444747",
+    "name": "[BA-90] MP Battery Charger For 4 Battery (AA/AAA/9V/Ni-MH/Ni-Cd) MP-908",
+    "shortName": "[BA-90] MP Battery Charger For 4 Battery (AA/AAA/9V/Ni…",
+    "slug": "lmp-ba-90-mp-battery-charger-for-4-battery-aa-aaa-9v-ni-mh-ni-cd-mp-908",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 230,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4573/conversions/cb03f8a4-296d-4c04-8d05-4e2397cd9a6e-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4573/conversions/cb03f8a4-296d-4c04-8d05-4e2397cd9a6e-cover.png",
+      "https://lampatronics.com/storage/4573/cb03f8a4-296d-4c04-8d05-4e2397cd9a6e.png",
+      "https://lampatronics.com/storage/4574/7ba7a12e-7c77-4e90-9bdd-3d627554f92f.png"
+    ],
+    "imageAlt": "[BA-90] MP Battery Charger For 4 Battery (AA/AAA/9V/Ni-MH/Ni-Cd) MP-908",
+    "description": "Multi-functional Smart Battery Charger Specifications : - supported batteries : AA / AAA / 9V Battery Charger - Input: 100V-240V, AC 50/60HZ - Output: 2.4V DC AA/AAA, 400MA 9V 20MA Model number : C801B charger Input parameters : 100-240V AC 50/60Hz Output parameters: 2.4V DC 400mA 9V DC 20mA AA 200mA * 4 AAA 200mA * 4 Charging time : Capa",
+    "specs": [
+      "4V DC AA/AAA, 400MA 9V 20MA Model number : C801B charger Input parameters : 100-240V AC 50/60Hz Output parameters: 2",
+      "4V DC 400mA 9V DC 20mA AA 200mA * 4 AAA 200mA * 4 Charging time : Capa"
+    ]
+  },
+  {
+    "id": "prod-lmp-ebdc69",
+    "name": "[BA-91] MP Battery Charger For ( AAA & AA & 9V) MP-704",
+    "shortName": "[BA-91] MP Battery Charger For ( AAA & AA & 9V) MP-704",
+    "slug": "lmp-ba-91-mp-battery-charger-for-aaa-aa-9v-mp-704",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4572/conversions/308a4c0a-2008-48eb-bf94-ec524d194732-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/4572/conversions/308a4c0a-2008-48eb-bf94-ec524d194732-cover.jpg",
+      "https://lampatronics.com/storage/4572/308a4c0a-2008-48eb-bf94-ec524d194732.jpg"
+    ],
+    "imageAlt": "[BA-91] MP Battery Charger For ( AAA & AA & 9V) MP-704",
+    "description": "Multi-functional Smart Battery Charger Specifications : - supported batteries : AA / AAA / 9V Battery Charger - Input: 100V-240V, AC 50/60HZ - Output: 2.4V DC AA/AAA, 400MA 9V 20MA Model number : MP-704 Charger Input parameters : 100-240V AC 50/60Hz Output parameters: 1.4V DC 120mA 9V DC 30mA Charging time : Capacity x1.25 / current (h) D",
+    "specs": [
+      "4V DC AA/AAA, 400MA 9V 20MA Model number : MP-704 Charger Input parameters : 100-240V AC 50/60Hz Output parameters: 1",
+      "4V DC 120mA 9V DC 30mA Charging time : Capacity x1",
+      "25 / current (h) D"
+    ]
+  },
+  {
+    "id": "prod-lmp-4d8b58",
+    "name": "AC to USB Adapter Charger (5VDC - 330mA)",
+    "shortName": "AC to USB Adapter Charger (5VDC - 330mA)",
+    "slug": "lmp-ac-to-usb-adapter-charger-6vdc-330ma",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 29,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3474/conversions/c1fd80d0-00e7-4974-8e67-b1baf2fe67a2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3474/conversions/c1fd80d0-00e7-4974-8e67-b1baf2fe67a2-cover.jpg",
+      "https://lampatronics.com/storage/3474/c1fd80d0-00e7-4974-8e67-b1baf2fe67a2.jpg",
+      "https://lampatronics.com/storage/3475/283de637-24a3-4eab-959f-8a3ae13f798d.jpg",
+      "https://lampatronics.com/storage/3476/ab19df4d-62e5-444f-8ea9-5bae6da8d6d7.jpg"
+    ],
+    "imageAlt": "AC to USB Adapter Charger (5VDC - 330mA)",
+    "description": "This adapter Charger works well with many 5V applications. Specifications Model : YJ-2001 Input: 100-220V AC 50/60Hz Output : 5V, 300mA (USB) With out Cable",
+    "specs": [
+      "This adapter Charger works well with many 5V applications",
+      "Specifications Model : YJ-2001 Input: 100-220V AC 50/60Hz Output : 5V, 300mA (USB) With out Cable"
+    ]
+  },
+  {
+    "id": "prod-lmp-9e829f",
+    "name": "LiitoKala Lii-600 LCD Battery Charger and Capacity Tester 4 Slots For (Li-ion 3.7V) (NiMH&NiCd 1.2V)",
+    "shortName": "LiitoKala Lii-600 LCD Battery Charger and Capacity Tes…",
+    "slug": "lmp-liitokala-lii-600-lcd-battery-charger-and-capacity-tester-4-slots-for-li-ion-3-7",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2530,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1704/conversions/e1d15af0-5370-462b-b253-fa6c091365df-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1704/conversions/e1d15af0-5370-462b-b253-fa6c091365df-cover.jpg",
+      "https://lampatronics.com/storage/1704/e1d15af0-5370-462b-b253-fa6c091365df.jpg",
+      "https://lampatronics.com/storage/9483/Hc80126f89fd24257a3d0106e625729559.jpg",
+      "https://lampatronics.com/storage/9484/Hf8a3fcb4916f4c63901af3241e92bb46f.jpg",
+      "https://lampatronics.com/storage/9485/H3e83297cf5bc4ee6a23d6b9b13b7aa5cy.jpg",
+      "https://lampatronics.com/storage/9486/H651a3c8583b74c348af270198e5de6e26.jpg",
+      "https://lampatronics.com/storage/9487/Hbe920bb9a5d84b8e836eb43d8f4b4ec1q.jpg"
+    ],
+    "imageAlt": "LiitoKala Lii-600 LCD Battery Charger and Capacity Tester 4 Slots For (Li-ion 3.7V) (NiMH&NiCd 1.2V)",
+    "description": "Features: Various protection functions, overcharge and overdischarge, short circuit, temperature, 0V voltage activation function, intelligent identification of bad battery and reverse battery detection protection. With 4 kinds of charge current adjustment (250mA/500mA/1000mA/1500mA/2000m/3000mA), it can be used to charge different sizes (",
+    "specs": [
+      "With 4 kinds of charge current adjustment (250mA/500mA/1000mA/1500mA/2000m/3000mA), it can be used to charge different sizes ("
+    ]
+  },
+  {
+    "id": "prod-lmp-42c30a",
+    "name": "[BA-01] Apple AirPods Pro LIR1154 Li-ion 3.7V - 55mah Replacement Battery Pair 2Pcs",
+    "shortName": "[BA-01] Apple AirPods Pro LIR1154 Li-ion 3.7V - 55mah …",
+    "slug": "lmp-ba-01-apple-airpods-pro-lir1154-li-ion-3-7v-55mah-replacement-battery-pair-2pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10644/conversions/airpods-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10644/conversions/airpods-cover.png",
+      "https://lampatronics.com/storage/10644/airpods.png",
+      "https://lampatronics.com/storage/10645/1hPIVkyZAXN4ZKki.jpg"
+    ],
+    "imageAlt": "[BA-01] Apple AirPods Pro LIR1154 Li-ion 3.7V - 55mah Replacement Battery Pair 2Pcs",
+    "description": "The LIR1154 Li-ion Replacement Battery is designed for repairing and replacing worn-out or degraded batteries in compatible Apple AirPods Pro wireless earbuds. These compact batteries provide a rechargeable power source for earbuds that experience reduced battery life, charging problems, or loss of operating time due to battery aging. Fea",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-9ecc7c",
+    "name": "[BA-02] Battery Polymer (3.7V–50mAh) For Airpods or Bluetooth speaker",
+    "shortName": "[BA-02] Battery Polymer (3.7V–50mAh) For Airpods or Bl…",
+    "slug": "lmp-ba-02-battery-polymer-3-7v-50mah-for-airpods-or-bluetooth-speaker",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 31,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3717/conversions/47456212-78e0-448b-b56a-527f2f90bd47-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3717/conversions/47456212-78e0-448b-b56a-527f2f90bd47-cover.jpg",
+      "https://lampatronics.com/storage/3717/47456212-78e0-448b-b56a-527f2f90bd47.jpg",
+      "https://lampatronics.com/storage/3718/45005ee3-d912-4359-82e9-ad124b94f13d.png",
+      "https://lampatronics.com/storage/3719/7017b64c-562d-4750-ab1f-0f17a42546e9.png",
+      "https://lampatronics.com/storage/3720/26b98462-d116-49d0-aebc-929793aa4bec.png"
+    ],
+    "imageAlt": "[BA-02] Battery Polymer (3.7V–50mAh) For Airpods or Bluetooth speaker",
+    "description": "Battery 3.7V-50mAh Apple Airpods Earbuds Tws Earphone Size: (10x9x4.5)mm",
+    "specs": [
+      "Battery 3",
+      "7V-50mAh Apple Airpods Earbuds Tws Earphone Size: (10x9x4"
+    ]
+  },
+  {
+    "id": "prod-lmp-029cf5",
+    "name": "[BA-03] Battery Polymer (3.7V – 600mAh) Li-Ion Single Cell (30x20x6mm) 602030",
+    "shortName": "[BA-03] Battery Polymer (3.7V – 600mAh) Li-Ion Single …",
+    "slug": "lmp-ba-03-battery-polymer-3-7v-600mah-li-ion-single-cell-30x20x6mm-602030",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9271/conversions/c052f606-f213-491b-b474-a09ef92d2b33-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/9271/conversions/c052f606-f213-491b-b474-a09ef92d2b33-cover.jpeg",
+      "https://lampatronics.com/storage/9271/c052f606-f213-491b-b474-a09ef92d2b33.jpeg"
+    ],
+    "imageAlt": "[BA-03] Battery Polymer (3.7V – 600mAh) Li-Ion Single Cell (30x20x6mm) 602030",
+    "description": "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry. This is the highest energy density currently in production. Each cells outputs a nominal 3.7V at 600mAh Dimentions 30x20x6mm mm (Length x Width x Thickness) These batteries require special charging. Do not attempt to charge these with any",
+    "specs": [
+      "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry",
+      "This is the highest energy density currently in production",
+      "Each cells outputs a nominal 3",
+      "7V at 600mAh Dimentions 30x20x6mm mm (Length x Width x Thickness) These batteries require special charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-cd0712",
+    "name": "[BA-04] Battery Polymer (3.7V – 600mAh) Li-Ion Single Cell (20x18x5mm) 502018",
+    "shortName": "[BA-04] Battery Polymer (3.7V – 600mAh) Li-Ion Single …",
+    "slug": "lmp-ba-04-battery-polymer-3-7v-600mah-li-ion-single-cell-20x18x5mm-502018",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8846/conversions/502018--600mah-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8846/conversions/502018--600mah-cover.png",
+      "https://lampatronics.com/storage/8846/502018--600mah.png"
+    ],
+    "imageAlt": "[BA-04] Battery Polymer (3.7V – 600mAh) Li-Ion Single Cell (20x18x5mm) 502018",
+    "description": "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry. This is the highest energy density currently in production. Each cells outputs a nominal 3.7V at 600mAh Dimentions 20x18x5mm mm (Length x Width x Thickness) These batteries require special charging. Do not attempt to charge these with any",
+    "specs": [
+      "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry",
+      "This is the highest energy density currently in production",
+      "Each cells outputs a nominal 3",
+      "7V at 600mAh Dimentions 20x18x5mm mm (Length x Width x Thickness) These batteries require special charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-71eaf5",
+    "name": "[BA-05] Battery Polymer (3.7V – 1000mAh) Li-Ion Single Cell (35x30x6mm) 603035",
+    "shortName": "[BA-05] Battery Polymer (3.7V – 1000mAh) Li-Ion Single…",
+    "slug": "lmp-ba-05-battery-polymer-3-7v-1000mah-li-ion-single-cell-35x30x6mm-603035",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10638/conversions/1000mah-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10638/conversions/1000mah-cover.png",
+      "https://lampatronics.com/storage/10638/1000mah.png"
+    ],
+    "imageAlt": "[BA-05] Battery Polymer (3.7V – 1000mAh) Li-Ion Single Cell (35x30x6mm) 603035",
+    "description": "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry. This is the highest energy density currently in production. Each cells outputs a nominal 3.7V at 1000mAh Dimentions 35x30x6mm (Length x Width x Thickness) These batteries require special charging. Do not attempt to charge these with anyth",
+    "specs": [
+      "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry",
+      "This is the highest energy density currently in production",
+      "Each cells outputs a nominal 3",
+      "7V at 1000mAh Dimentions 35x30x6mm (Length x Width x Thickness) These batteries require special charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-aec036",
+    "name": "[BA-06] Battery Polymer (3.7V – 1200mAh) Li-Ion Single Cell (50x34x5mm) 503450",
+    "shortName": "[BA-06] Battery Polymer (3.7V – 1200mAh) Li-Ion Single…",
+    "slug": "lmp-ba-06-battery-polymer-3-7v-1200mah-li-ion-single-cell-50x34x5mm-503450",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 195,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/267/conversions/f69b932e-7d0b-4d58-815d-8a6337112436-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/267/conversions/f69b932e-7d0b-4d58-815d-8a6337112436-cover.png",
+      "https://lampatronics.com/storage/267/f69b932e-7d0b-4d58-815d-8a6337112436.png"
+    ],
+    "imageAlt": "[BA-06] Battery Polymer (3.7V – 1200mAh) Li-Ion Single Cell (50x34x5mm) 503450",
+    "description": "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry. This is the highest energy density currently in production. Each cells outputs a nominal 3.7V at 1200mAh Dimentions 50x34x5mm (Length x Width x Thickness) These batteries require special charging. Do not attempt to charge these with anyth",
+    "specs": [
+      "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry",
+      "This is the highest energy density currently in production",
+      "Each cells outputs a nominal 3",
+      "7V at 1200mAh Dimentions 50x34x5mm (Length x Width x Thickness) These batteries require special charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-e7f256",
+    "name": "Coin Cell Battery holder Case For CR2025 & CR2032",
+    "shortName": "Coin Cell Battery holder Case For CR2025 & CR2032",
+    "slug": "lmp-coin-cell-battery-holder-case-for-cr2025-cr2032",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7750/conversions/Battery-holder-Case-For-CR2025-&-CR2032-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7750/conversions/Battery-holder-Case-For-CR2025-&-CR2032-cover.jpg",
+      "https://lampatronics.com/storage/7750/Battery-holder-Case-For-CR2025-&-CR2032.jpg",
+      "https://lampatronics.com/storage/7930/6e4a7725b03c86b66cb412b903.jpg"
+    ],
+    "imageAlt": "Coin Cell Battery holder Case For CR2025 & CR2032",
+    "description": "Product Description Coin Cell Thru-Hole Mount Holders for CR2032 Batteries Specifications 1,Material: a.Housing:PBTVO + GF BF b.Contact:C2680 2,Electric: a.Contact Resistiance:30m ohms Max b.Insulation Resistance:1000M OHMS Min c.Dielectric Voltage:500V AC One Sea Level d.Operating Temperature: -55℃ To 105℃",
+    "specs": [
+      "Product Description Coin Cell Thru-Hole Mount Holders for CR2032 Batteries Specifications 1,Material: a",
+      "Housing:PBTVO + GF BF b",
+      "Contact:C2680 2,Electric: a",
+      "Contact Resistiance:30m ohms Max b"
+    ]
+  },
+  {
+    "id": "prod-lmp-b07ad3",
+    "name": "Coin Cell Battery holder Case DIP Vertical For CR2025 & CR2032",
+    "shortName": "Coin Cell Battery holder Case DIP Vertical For CR2025 …",
+    "slug": "lmp-coin-cell-battery-holder-case-dip-vertical-for-cr2025-cr2032",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7757/conversions/COIN-VERTICAL-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7757/conversions/COIN-VERTICAL-cover.png",
+      "https://lampatronics.com/storage/7757/COIN-VERTICAL.png",
+      "https://lampatronics.com/storage/7754/Battery-holder-Case-DIP-Vertical-For-CR2025-&-CR2032-1.jpg",
+      "https://lampatronics.com/storage/7755/Battery-holder-Case-DIP-Vertical-For-CR2025-&-CR2032-2.jpg",
+      "https://lampatronics.com/storage/7929/51N-EinajdL._AC_UF350,350_QL80.jpg"
+    ],
+    "imageAlt": "Coin Cell Battery holder Case DIP Vertical For CR2025 & CR2032",
+    "description": "CR 2032 CR 2025 Coin Battery Socket Holder This battery holder is a durable and reliable holder for a single CR2032 battery. Made from high-quality PAT material and nickel-plated spring steel, it ensures long-lasting use. The holder comes with PCB terminals, making it easy to integrate into electronic devices. It has a standard color of b",
+    "specs": [
+      "CR 2032 CR 2025 Coin Battery Socket Holder This battery holder is a durable and reliable holder for a single CR2032 battery",
+      "Made from high-quality PAT material and nickel-plated spring steel, it ensures long-lasting use",
+      "The holder comes with PCB terminals, making it easy to integrate into electronic devices",
+      "It has a standard color of b"
+    ]
+  },
+  {
+    "id": "prod-lmp-47b269",
+    "name": "Coin Cell Battery holder Case DIP For CR1220",
+    "shortName": "Coin Cell Battery holder Case DIP For CR1220",
+    "slug": "lmp-coin-cell-battery-holder-case-dip-for-cr1220",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7769/conversions/cr1220-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7769/conversions/cr1220-cover.png",
+      "https://lampatronics.com/storage/7769/cr1220.png",
+      "https://lampatronics.com/storage/7928/85f0fd74406840b2c5b01751c0.jpg"
+    ],
+    "imageAlt": "Coin Cell Battery holder Case DIP For CR1220",
+    "description": "Product Description Antenk's DIP Horizontal Coin Cell Holder for CR1220 Battery Specifications 1.Material: a.Housing:PBT V-O+GF BK b.Contact:C5191 2.Electric: a.Contact Resistance:30 Mlliohms Max. b.Insulation Resistance:1000 Mega Ohms Min. c.Dielectnic Voltage:500 V AC One Sec Level d.Operating Temperature:-55℃ To +105℃",
+    "specs": [
+      "Product Description Antenk's DIP Horizontal Coin Cell Holder for CR1220 Battery Specifications 1",
+      "Material: a",
+      "Housing:PBT V-O+GF BK b",
+      "Contact:C5191 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-f1a1ff",
+    "name": "Coin Cell Battery holder Case DIP For CR1220 - SMD",
+    "shortName": "Coin Cell Battery holder Case DIP For CR1220 - SMD",
+    "slug": "lmp-coin-cell-battery-holder-case-dip-for-cr1220-smd",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7780/conversions/CR1220---SMD-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7780/conversions/CR1220---SMD-cover.png",
+      "https://lampatronics.com/storage/7780/CR1220---SMD.png",
+      "https://lampatronics.com/storage/7927/1220.jpg"
+    ],
+    "imageAlt": "Coin Cell Battery holder Case DIP For CR1220 - SMD",
+    "description": "Description The CR1220 Coin Cell Battery Holder SMD is an indispensable component for powering your small electronic devices. Designed with utmost precision and reliability, this battery holder is specifically crafted to accommodate CR1220 coin cell batteries, ensuring seamless compatibility and optimal performance. Crafted with the utmos",
+    "specs": [
+      "Description The CR1220 Coin Cell Battery Holder SMD is an indispensable component for powering your small electronic devices",
+      "Crafted with the utmos"
+    ]
+  },
+  {
+    "id": "prod-lmp-c72c28",
+    "name": "Coin Cell Battery Holder 1x CR2032 + On/Off Switch",
+    "shortName": "Coin Cell Battery Holder 1x CR2032 + On/Off Switch",
+    "slug": "lmp-coin-cell-battery-holder-1x-cr2032-onoff-switch",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2913/conversions/e98314f2-5fd3-4cc1-815f-5ff34968a57a-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/2913/conversions/e98314f2-5fd3-4cc1-815f-5ff34968a57a-cover.webp",
+      "https://lampatronics.com/storage/2913/e98314f2-5fd3-4cc1-815f-5ff34968a57a.webp",
+      "https://lampatronics.com/storage/2914/402f8965-d493-47e9-aa4d-f9cdb3c545fa.webp",
+      "https://lampatronics.com/storage/2915/66fae0b4-8a6e-4011-b4a8-56bd6a987ce4.jpg",
+      "https://lampatronics.com/storage/2916/56597c6f-ccf7-4485-9b3a-4554ee15271f.jpg"
+    ],
+    "imageAlt": "Coin Cell Battery Holder 1x CR2032 + On/Off Switch",
+    "description": "Description Single black plastic CR2032 lithium coin cell battery holder with fitted wires and small on/off switch built into housing giving an output of 3v. Cell is held in position by the positive phosphor bronze contacts. These are ideal for powering many small low consumption electronic and electrical projects including LEDs and small",
+    "specs": [
+      "Cell is held in position by the positive phosphor bronze contacts",
+      "These are ideal for powering many small low consumption electronic and electrical projects including LEDs and small"
+    ]
+  },
+  {
+    "id": "prod-lmp-0aef7a",
+    "name": "Double Coin Cell Battery Holder 2x CR2032 + On/Off Switch (6V)",
+    "shortName": "Double Coin Cell Battery Holder 2x CR2032 + On/Off Swi…",
+    "slug": "lmp-double-coin-cell-battery-holder-2x-cr2032-onoff-switch-6v",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2909/conversions/c4d8cc9b-3605-4b61-907c-487f7ecf9888-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2909/conversions/c4d8cc9b-3605-4b61-907c-487f7ecf9888-cover.jpg",
+      "https://lampatronics.com/storage/2909/c4d8cc9b-3605-4b61-907c-487f7ecf9888.jpg",
+      "https://lampatronics.com/storage/2910/5d6dd7b9-e3d3-47b4-8d0a-0b91c8903830.jpg",
+      "https://lampatronics.com/storage/2911/22694d1f-df2f-4208-a21a-6e337a8d1658.jpg",
+      "https://lampatronics.com/storage/2912/a3ee2d9e-3a18-48ce-a195-7b11cd43a03e.jpg"
+    ],
+    "imageAlt": "Double Coin Cell Battery Holder 2x CR2032 + On/Off Switch (6V)",
+    "description": "Description Plastic holder for use with 2 x CR2032 lithium coin cell batteries with wires and small on/off switch built into housing giving an output of 6v. Cells are held in position by the positive phosphor bronze contacts. These are ideal for powering many small low consumption electronic and electrical projects including LEDs and smal",
+    "specs": [
+      "Cells are held in position by the positive phosphor bronze contacts",
+      "These are ideal for powering many small low consumption electronic and electrical projects including LEDs and smal"
+    ]
+  },
+  {
+    "id": "prod-lmp-991606",
+    "name": "[MD-11] BMS 3S (12.6V - 20A ) Lithium Battery Protection Module",
+    "shortName": "[MD-11] BMS 3S (12.6V - 20A ) Lithium Battery Protecti…",
+    "slug": "lmp-md-11-bms-3s-12-6v-20a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1209/conversions/feb45b02-11d7-4388-b8dd-7934123aa2fb-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1209/conversions/feb45b02-11d7-4388-b8dd-7934123aa2fb-cover.png",
+      "https://lampatronics.com/storage/1209/feb45b02-11d7-4388-b8dd-7934123aa2fb.png",
+      "https://lampatronics.com/storage/1210/330e8acc-3549-4ee4-a6e6-bc118301f72c.png"
+    ],
+    "imageAlt": "[MD-11] BMS 3S (12.6V - 20A ) Lithium Battery Protection Module",
+    "description": "Description: The 3S 20A 12.6V Battery Management System (BMS) PCB Board is designed to protect and charge 3-series lithium-ion battery packs . It ensures overcharge, over-discharge, and short-circuit protection , making it an essential safety component for battery-powered applications. This lightweight and compact module supports 18650, 2",
+    "specs": [
+      "Description: The 3S 20A 12",
+      "6V Battery Management System (BMS) PCB Board is designed to protect and charge 3-series lithium-ion battery packs",
+      "This lightweight and compact module supports 18650, 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-4c8186",
+    "name": "[MD-14] BMS 1S (3.7V -3A) Lithium Battery Protection Board with Solder Belt",
+    "shortName": "[MD-14] BMS 1S (3.7V -3A) Lithium Battery Protection B…",
+    "slug": "lmp-md-14-bms-1s-3-7v-3a-lithium-battery-protection-board-with-solder-belt",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10153/conversions/51x-wPVzLfL._SL1400_-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10153/conversions/51x-wPVzLfL._SL1400_-cover.jpg",
+      "https://lampatronics.com/storage/10153/51x-wPVzLfL._SL1400_.jpg",
+      "https://lampatronics.com/storage/10154/51a9RpFN6iL._SL1400_.jpg",
+      "https://lampatronics.com/storage/10155/Se90753e40ff4488894284dfed29d663bb.jpg_960x960q75.jpg_-510x510.jpeg"
+    ],
+    "imageAlt": "[MD-14] BMS 1S (3.7V -3A) Lithium Battery Protection Board with Solder Belt",
+    "description": "The main function: Overcharge protection, overdischarge protection, short circuit protection, overcurrent protection Wiring Instructions: B+ is connected to the positive pole of the battery B- connect to the negative pole of the battery P+ is the output and input positive pole of the battery pack P- is the output and input negative pole o",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-fd57bc",
+    "name": "[MD-15] BMS 2S (8.4V - 20A) Lithium Battery Protection Module with Cell Balancing",
+    "shortName": "[MD-15] BMS 2S (8.4V - 20A) Lithium Battery Protection…",
+    "slug": "lmp-md-15-bms-2s-8-4v-20a-lithium-battery-protection-module-with-cell-balancing",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 69,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3360/conversions/ae0e93b0-0186-4131-a969-c33284114961-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3360/conversions/ae0e93b0-0186-4131-a969-c33284114961-cover.png",
+      "https://lampatronics.com/storage/3360/ae0e93b0-0186-4131-a969-c33284114961.png",
+      "https://lampatronics.com/storage/3361/d2d36a3f-786c-434c-93f9-9a9113808033.jpg",
+      "https://lampatronics.com/storage/3362/888ac7c5-e07b-4df4-b8e2-6c373e8e0cc1.jpg",
+      "https://lampatronics.com/storage/3363/f332a154-9dd1-4a78-bb89-335c45545cc1.png"
+    ],
+    "imageAlt": "[MD-15] BMS 2S (8.4V - 20A) Lithium Battery Protection Module with Cell Balancing",
+    "description": "NOTE: after batteries connected to BMS please connect charging voltage for short time to the BMS to activate it. Suitable for lithium batteries with nominal voltage of 3.7V and full voltage of 4.2V (including 18650, 26650, polymer lithium batteries, without limitation on the dimensions) Product Size: 45*15*3.4mm (Standard), 48*20*3.4mm (B",
+    "specs": [
+      "NOTE: after batteries connected to BMS please connect charging voltage for short time to the BMS to activate it",
+      "Suitable for lithium batteries with nominal voltage of 3",
+      "7V and full voltage of 4",
+      "2V (including 18650, 26650, polymer lithium batteries, without limitation on the dimensions) Product Size: 45*15*3"
+    ]
+  },
+  {
+    "id": "prod-lmp-fe1006",
+    "name": "[MD-16] BMS 2S (7.4V - 5A) Lithium Battery Protection Module",
+    "shortName": "[MD-16] BMS 2S (7.4V - 5A) Lithium Battery Protection …",
+    "slug": "lmp-md-16-bms-2s-7-4v-5a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1221/conversions/0df15027-f553-4396-90ec-bb2832ac4dbb-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1221/conversions/0df15027-f553-4396-90ec-bb2832ac4dbb-cover.png",
+      "https://lampatronics.com/storage/1221/0df15027-f553-4396-90ec-bb2832ac4dbb.png",
+      "https://lampatronics.com/storage/1222/7268ba70-3225-4c1e-bcbc-5fb7f158b8ca.jpg",
+      "https://lampatronics.com/storage/1223/fbf7244d-c738-43c1-83e4-ff21e98c1e47.jpg"
+    ],
+    "imageAlt": "[MD-16] BMS 2S (7.4V - 5A) Lithium Battery Protection Module",
+    "description": "Features: High-accuracy voltage detection circuit Terminal of the charger using high voltage device Built-in three-stage over-current detection circuit (over-current 1, over-current 2, or load short circuit) MOS transistor can control the battery charge and discharge Low standby current consumption. Protections: Short circuit protection. ",
+    "specs": [
+      "Protections: Short circuit protection"
+    ]
+  },
+  {
+    "id": "prod-lmp-385674",
+    "name": "[BA-08] Battery Polymer (3.7V – 400mAh) Li-Ion Single Cell (30x9x4mm) 400930",
+    "shortName": "[BA-08] Battery Polymer (3.7V – 400mAh) Li-Ion Single …",
+    "slug": "lmp-ba-08-battery-polymer-3-7v-400mah-li-ion-single-cell-30x9x4mm-400930",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8843/conversions/400930--400mah-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8843/conversions/400930--400mah-cover.png",
+      "https://lampatronics.com/storage/8843/400930--400mah.png"
+    ],
+    "imageAlt": "[BA-08] Battery Polymer (3.7V – 400mAh) Li-Ion Single Cell (30x9x4mm) 400930",
+    "description": "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry. This is the highest energy density currently in production. Each cells outputs a nominal 3.7V at 400mAh Dimentions 30x9x4mm mm (Length x Width x Thickness) These batteries require special charging. Do not attempt to charge these with anyt",
+    "specs": [
+      "These are very slim, extremely light weight batteries based on the new Polymer Lithium Ion chemistry",
+      "This is the highest energy density currently in production",
+      "Each cells outputs a nominal 3",
+      "7V at 400mAh Dimentions 30x9x4mm mm (Length x Width x Thickness) These batteries require special charging"
+    ]
+  },
+  {
+    "id": "prod-lmp-37ca8b",
+    "name": "[BA-19] Battery AAA 1.5V (GP) 2Pcs",
+    "shortName": "[BA-19] Battery AAA 1.5V (GP) 2Pcs",
+    "slug": "lmp-ba-19-battery-aaa-1-5v-gp-2pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9138/conversions/AAA-1.5V-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9138/conversions/AAA-1.5V-cover.png",
+      "https://lampatronics.com/storage/9138/AAA-1.5V.png"
+    ],
+    "imageAlt": "[BA-19] Battery AAA 1.5V (GP) 2Pcs",
+    "description": "Description GP Batteries GP24C-IGNNSNS2 PowerPlus AAA Cell R03 Power your electronics with confidence using GP Batteries 1.5V AAA Non-Rechargeable Cells . Key Features: Type: Non-rechargeable (primary) batteries Sizes: AAA (R03) Voltage: 1.5V nominal Dimensions: AA: 14.5 x 50.5 mm, 24g AAA: 10.5 x 44.5 mm, 10g Compatible with all standard",
+    "specs": [
+      "Description GP Batteries GP24C-IGNNSNS2 PowerPlus AAA Cell R03 Power your electronics with confidence using GP Batteries 1",
+      "5V AAA Non-Rechargeable Cells",
+      "Key Features: Type: Non-rechargeable (primary) batteries Sizes: AAA (R03) Voltage: 1",
+      "5V nominal Dimensions: AA: 14"
+    ]
+  },
+  {
+    "id": "prod-lmp-aec549",
+    "name": "[BA-20] Battery AA 1.5V (GP) 2Pcs",
+    "shortName": "[BA-20] Battery AA 1.5V (GP) 2Pcs",
+    "slug": "lmp-ba-20-battery-aa-1-5v-gp-2pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9135/conversions/AA-1.5V-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9135/conversions/AA-1.5V-cover.png",
+      "https://lampatronics.com/storage/9135/AA-1.5V.png"
+    ],
+    "imageAlt": "[BA-20] Battery AA 1.5V (GP) 2Pcs",
+    "description": "Description GP Batteries GP15C-IGNNSNS2 PowerPlus AA Cell R6S Power your electronics with confidence using GP Batteries 1.5V AA Non-Rechargeable Cells . Key Features: Type: Non-rechargeable (primary) batteries Sizes: AA (R6S) Voltage: 1.5V nominal Dimensions: AA: 14.5 x 50.5 mm, 24g Compatible with all standard devices requiring AA or AAA",
+    "specs": [
+      "Description GP Batteries GP15C-IGNNSNS2 PowerPlus AA Cell R6S Power your electronics with confidence using GP Batteries 1",
+      "5V AA Non-Rechargeable Cells",
+      "Key Features: Type: Non-rechargeable (primary) batteries Sizes: AA (R6S) Voltage: 1",
+      "5V nominal Dimensions: AA: 14"
+    ]
+  },
+  {
+    "id": "prod-lmp-e0c1e5",
+    "name": "[BA-21] Battery 9V Westinghouse",
+    "shortName": "[BA-21] Battery 9V Westinghouse",
+    "slug": "lmp-ba-21-battery-9v-westinghouse",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5215/conversions/942064bf-5a2d-496f-ac90-9257710e495b-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5215/conversions/942064bf-5a2d-496f-ac90-9257710e495b-cover.png",
+      "https://lampatronics.com/storage/5215/942064bf-5a2d-496f-ac90-9257710e495b.png"
+    ],
+    "imageAlt": "[BA-21] Battery 9V Westinghouse",
+    "description": "[BA-21] Battery 9V Westinghouse — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-19d894",
+    "name": "[MD-542] Step Up Power Module 5V For Lithium Battery Charging Protection Board USB For DIY Power Bank",
+    "shortName": "[MD-542] Step Up Power Module 5V For Lithium Battery C…",
+    "slug": "lmp-md-542-step-up-power-module-5v-for-lithium-battery-charging-protection-board-usb",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3532/conversions/40be486c-a1b0-4744-8d5d-66f5437e20f8-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3532/conversions/40be486c-a1b0-4744-8d5d-66f5437e20f8-cover.png",
+      "https://lampatronics.com/storage/3532/40be486c-a1b0-4744-8d5d-66f5437e20f8.png",
+      "https://lampatronics.com/storage/3533/ff5ccc44-1f9b-425a-836f-47339c21f751.jpg",
+      "https://lampatronics.com/storage/8073/41wZ-z7ZCTL._AC_UF894,1000_QL80.jpg"
+    ],
+    "imageAlt": "[MD-542] Step Up Power Module 5V For Lithium Battery Charging Protection Board USB For DIY Power Bank",
+    "description": "Product Introduction: 1.Input Voltage:3.7V~5.5V 2.Charging Current:1A(max) 3.Output Current:1A(max) 4.Output voltage:5V 5.BAT Discharging Stop Voltage:2.9V 6.Discharging Efficiency:85%(input 3.7V output 5V/1A) Features: 1.Charging and discharging indication 2.Internally installed charging and discharging power MOS 3.Preset 4.2V charging v",
+    "specs": [
+      "Product Introduction: 1",
+      "Input Voltage:3",
+      "Charging Current:1A(max) 3",
+      "Output Current:1A(max) 4"
+    ]
+  },
+  {
+    "id": "prod-lmp-ec136a",
+    "name": "[MD-343] BMS 13S (48V - 15A )Lithium Battery Protection Module with Passive Balance",
+    "shortName": "[MD-343] BMS 13S (48V - 15A )Lithium Battery Protectio…",
+    "slug": "lmp-md-343-bms-13s-48v-15a-lithium-battery-protection-module-with-passive-balance",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 862,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8061/conversions/BMS-13S---15A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8061/conversions/BMS-13S---15A-cover.png",
+      "https://lampatronics.com/storage/8061/BMS-13S---15A.png",
+      "https://lampatronics.com/storage/8062/BMS13S.png",
+      "https://lampatronics.com/storage/8063/BMS13S-CONN.jpg"
+    ],
+    "imageAlt": "[MD-343] BMS 13S (48V - 15A )Lithium Battery Protection Module with Passive Balance",
+    "description": "Overview of this 48V 13S 15A Lithium Ion Bms Battery Protection Board Introducing the Roboway 48V 15A 13S BMS Li-Ion Battery Protection Board at best price in India with Roboway. This BMS is made for battery packs with 13 cells connected in series and which together give a nominal voltage of 48V. It can safely handle up to 15A of continuo",
+    "specs": [
+      "This BMS is made for battery packs with 13 cells connected in series and which together give a nominal voltage of 48V",
+      "It can safely handle up to 15A of continuo"
+    ]
+  },
+  {
+    "id": "prod-lmp-71d65a",
+    "name": "[MD-104] BMS 10S (42V-15A ) Ternary Lithium Battery Protection Module",
+    "shortName": "[MD-104] BMS 10S (42V-15A ) Ternary Lithium Battery Pr…",
+    "slug": "lmp-md-104-bms-10s-42v-15a-ternary-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 633,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8058/conversions/BMS-10S-(42V-15A-)-Ternary-Lithium-Battery-Protection-Module-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8058/conversions/BMS-10S-(42V-15A-)-Ternary-Lithium-Battery-Protection-Module-cover.png",
+      "https://lampatronics.com/storage/8058/BMS-10S-(42V-15A-)-Ternary-Lithium-Battery-Protection-Module.png",
+      "https://lampatronics.com/storage/8059/bms-10s-15A-1.jpg",
+      "https://lampatronics.com/storage/8060/bms-10s-15A-CONN.jpg"
+    ],
+    "imageAlt": "[MD-104] BMS 10S (42V-15A ) Ternary Lithium Battery Protection Module",
+    "description": "Product sellpoints Robust Battery Protection:With its robust design, the TZT 10S BMS provides reliable battery protection for your electronic devices. Versatile Application:Ideal for a range of applications, from computer storage to Segway batteries, the TZT 10S BMS adapts seamlessly. Customizable Design:The TZT 10S BMS is customizable, a",
+    "specs": [
+      "Customizable Design:The TZT 10S BMS is customizable, a"
+    ]
+  },
+  {
+    "id": "prod-lmp-97b33e",
+    "name": "[MD-105] BMS 10S (36V - 30A) Lithium Battery Protection Module",
+    "shortName": "[MD-105] BMS 10S (36V - 30A) Lithium Battery Protectio…",
+    "slug": "lmp-md-105-bms-10s-36v-30a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 920,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1968/conversions/eddbd4dd-33af-4ea3-9029-ec22dcada5ec-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1968/conversions/eddbd4dd-33af-4ea3-9029-ec22dcada5ec-cover.jpg",
+      "https://lampatronics.com/storage/1968/eddbd4dd-33af-4ea3-9029-ec22dcada5ec.jpg",
+      "https://lampatronics.com/storage/7977/square-image.jpg"
+    ],
+    "imageAlt": "[MD-105] BMS 10S (36V - 30A) Lithium Battery Protection Module",
+    "description": "Lithium Battery Charger Protection Module (BMS) 10S 30A Ensure the safety and longevity of your lithium battery packs with this robust 10S 30A BMS. Specifically designed for 3.7V Li-ion/Ternary cells (like 18650), this module acts as the “brain” of your battery, managing power flow and protecting against critical failures. It features a s",
+    "specs": [
+      "Specifically designed for 3",
+      "It features a s"
+    ]
+  },
+  {
+    "id": "prod-lmp-2b6dc3",
+    "name": "[MD-107] BMS 4S (16.8V-30A ) Lithium Battery Protection Module With NTC For Electric Drill",
+    "shortName": "[MD-107] BMS 4S (16.8V-30A ) Lithium Battery Protectio…",
+    "slug": "lmp-md-107-bms-4s-16-8v-30a-lithium-battery-protection-module-with-ntc-for-electric-",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 213,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8042/conversions/BMS-4S-30A-DRILL-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8042/conversions/BMS-4S-30A-DRILL-cover.png",
+      "https://lampatronics.com/storage/8042/BMS-4S-30A-DRILL.png",
+      "https://lampatronics.com/storage/8043/bms-4s-30a-for-drill-1.jpg",
+      "https://lampatronics.com/storage/8044/bms-4s-30a-for-drill-2.jpg",
+      "https://lampatronics.com/storage/8045/bms-4s-30a-for-drill.jpg",
+      "https://lampatronics.com/storage/8046/bms-4s-30a-for-drill3.jpg"
+    ],
+    "imageAlt": "[MD-107] BMS 4S (16.8V-30A ) Lithium Battery Protection Module With NTC For Electric Drill",
+    "description": "The protection board uses a mature 4 string dedicated lithium battery protection chip, with high integration, high sensitivity characteristics, through the detection of the battery voltage, charge and discharge current and ambient temperature and other information on the battery overcharge, over discharge , Discharge over-current, short c",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-fa6a52",
+    "name": "[MD-108] BMS 7S (30A ) Lithium Battery Protection Module",
+    "shortName": "[MD-108] BMS 7S (30A ) Lithium Battery Protection Module",
+    "slug": "lmp-md-108-bms-7s-30a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 460,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8037/conversions/BMS-7S-30A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8037/conversions/BMS-7S-30A-cover.png",
+      "https://lampatronics.com/storage/8037/BMS-7S-30A.png",
+      "https://lampatronics.com/storage/8038/BMS-7S-30A-CONN.png"
+    ],
+    "imageAlt": "[MD-108] BMS 7S (30A ) Lithium Battery Protection Module",
+    "description": "Features Supports Continuous Discharge Current up to 30A: This BMS handle a continuous discharge current of up to 30A. It is suitable for high demand applications & provide stable and reliable power output. Provides Overcharge and Over-discharge Protection: It include robust protection against overcharging and over discharging to safeguar",
+    "specs": [
+      "Features Supports Continuous Discharge Current up to 30A: This BMS handle a continuous discharge current of up to 30A",
+      "It is suitable for high demand applications & provide stable and reliable power output"
+    ]
+  },
+  {
+    "id": "prod-lmp-82ca2a",
+    "name": "[MD-109] BMS 7S (20A ) Lithium Battery Protection Module",
+    "shortName": "[MD-109] BMS 7S (20A ) Lithium Battery Protection Module",
+    "slug": "lmp-md-109-bms-7s-20a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 368,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8035/conversions/BMS-7S-20A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8035/conversions/BMS-7S-20A-cover.png",
+      "https://lampatronics.com/storage/8035/BMS-7S-20A.png",
+      "https://lampatronics.com/storage/8036/BMS-7S-CONNE.jpg"
+    ],
+    "imageAlt": "[MD-109] BMS 7S (20A ) Lithium Battery Protection Module",
+    "description": "Features Supports Continuous Discharge Current up to 20A: This BMS handle a continuous discharge current of up to 20A. It is suitable for high demand applications & provide stable and reliable power output. Provides Overcharge and Over-discharge Protection: It include robust protection against overcharging and over discharging to safeguar",
+    "specs": [
+      "Features Supports Continuous Discharge Current up to 20A: This BMS handle a continuous discharge current of up to 20A",
+      "It is suitable for high demand applications & provide stable and reliable power output"
+    ]
+  },
+  {
+    "id": "prod-lmp-bcbe46",
+    "name": "[MD-110] BMS 7S (10A ) Lithium Battery Protection Module",
+    "shortName": "[MD-110] BMS 7S (10A ) Lithium Battery Protection Module",
+    "slug": "lmp-md-110-bms-7s-10a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 316,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8033/conversions/BMS-7S-10A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8033/conversions/BMS-7S-10A-cover.png",
+      "https://lampatronics.com/storage/8033/BMS-7S-10A.png",
+      "https://lampatronics.com/storage/8034/BMS-7S-10A-CONN.png"
+    ],
+    "imageAlt": "[MD-110] BMS 7S (10A ) Lithium Battery Protection Module",
+    "description": "Features Supports Continuous Discharge Current up to 10A: This BMS handle a continuous discharge current of up to 10A. It is suitable for high demand applications & provide stable and reliable power output. Provides Overcharge and Over-discharge Protection: It include robust protection against overcharging and over discharging to safeguar",
+    "specs": [
+      "Features Supports Continuous Discharge Current up to 10A: This BMS handle a continuous discharge current of up to 10A",
+      "It is suitable for high demand applications & provide stable and reliable power output"
+    ]
+  },
+  {
+    "id": "prod-lmp-894e55",
+    "name": "[MD-112] BMS 6S (24V-20A ) Lithium Battery Protection Module",
+    "shortName": "[MD-112] BMS 6S (24V-20A ) Lithium Battery Protection …",
+    "slug": "lmp-md-112-bms-6s-24v-20a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8008/conversions/BMS-6S-20A-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8008/conversions/BMS-6S-20A-cover.png",
+      "https://lampatronics.com/storage/8008/BMS-6S-20A.png",
+      "https://lampatronics.com/storage/8009/BMS-6S-20A-DIMEN.jpg",
+      "https://lampatronics.com/storage/8010/BMS-6S-CONNECTION.jpg",
+      "https://lampatronics.com/storage/8011/BMS6S.jpg"
+    ],
+    "imageAlt": "[MD-112] BMS 6S (24V-20A ) Lithium Battery Protection Module",
+    "description": "High accuracy voltage detection circuit, exquisite workmanship for maximum durability and convenient size. Over discharge protection, over current protection, over charge protection, high charge and discharge current. The MOS tube can control the charge and discharge of the battery, and the standby current consumption is low. Suitable for",
+    "specs": [
+      "High accuracy voltage detection circuit, exquisite workmanship for maximum durability and convenient size",
+      "Over discharge protection, over current protection, over charge protection, high charge and discharge current",
+      "The MOS tube can control the charge and discharge of the battery, and the standby current consumption is low",
+      "Suitable for"
+    ]
+  },
+  {
+    "id": "prod-lmp-85f7cd",
+    "name": "[MD-113] BMS 6S (24V-14A ) Lithium Battery Protection Module",
+    "shortName": "[MD-113] BMS 6S (24V-14A ) Lithium Battery Protection …",
+    "slug": "lmp-md-113-bms-6s-24v-14a-lithium-battery-protection-module",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 184,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8003/conversions/bms-6s-14a-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8003/conversions/bms-6s-14a-cover.jpg",
+      "https://lampatronics.com/storage/8003/bms-6s-14a.jpg",
+      "https://lampatronics.com/storage/8004/18650-BMS-6S-PIC-3.jpg"
+    ],
+    "imageAlt": "[MD-113] BMS 6S (24V-14A ) Lithium Battery Protection Module",
+    "description": "A protective and charging module (BMS) for 6 Li-Ion cells, monitoring each cell individually. Suitable for nominal lithium battery voltages of 3.6V, 3.7V (including 18650, 26650). Technical Specifications: Model: HXYP-6S-JW12 Charging Voltage: 25V Continuous Discharge Current: 14A Maximum Discharge Current: 22A Overcharge Voltage (per cel",
+    "specs": [
+      "A protective and charging module (BMS) for 6 Li-Ion cells, monitoring each cell individually",
+      "Suitable for nominal lithium battery voltages of 3",
+      "7V (including 18650, 26650)"
+    ]
+  },
+  {
+    "id": "prod-lmp-264514",
+    "name": "[BA-78] Battery CR2032 Panasonic (3V Coin Type)",
+    "shortName": "[BA-78] Battery CR2032 Panasonic (3V Coin Type)",
+    "slug": "lmp-ba-78-battery-cr2032-panasonic-3v-coin-type",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5775/conversions/87865a11-a247-453b-9528-c8edcafb3fc6-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/5775/conversions/87865a11-a247-453b-9528-c8edcafb3fc6-cover.jpg",
+      "https://lampatronics.com/storage/5775/87865a11-a247-453b-9528-c8edcafb3fc6.jpg"
+    ],
+    "imageAlt": "[BA-78] Battery CR2032 Panasonic (3V Coin Type)",
+    "description": "Small but mighty, the Panasonic CR2032 Lithium Coin Cell is a perfect replacement battery for a wide range of devices. Featuring a powerful Lithium Manganese Dioxide chemistry, this impressive battery produces 3 Volts of power and holds a sizable , providing all the power needed to run your small high-performance electronics. The CR2016 a",
+    "specs": [
+      "Small but mighty, the Panasonic CR2032 Lithium Coin Cell is a perfect replacement battery for a wide range of devices",
+      "The CR2016 a"
+    ]
+  },
+  {
+    "id": "prod-lmp-9255db",
+    "name": "[BA-100] Battery CR2032 (3V Coin Type) (1PCS)",
+    "shortName": "[BA-100] Battery CR2032 (3V Coin Type) (1PCS)",
+    "slug": "lmp-ba-100-battery-cr2032-3v-coin-type-1pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3443/conversions/20f56def-252b-470e-b8d0-ba86e7bf375b-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3443/conversions/20f56def-252b-470e-b8d0-ba86e7bf375b-cover.webp",
+      "https://lampatronics.com/storage/3443/20f56def-252b-470e-b8d0-ba86e7bf375b.webp"
+    ],
+    "imageAlt": "[BA-100] Battery CR2032 (3V Coin Type) (1PCS)",
+    "description": "Description Battery Type: Li-ion Material: Lithium Model Number: cr2032 button cells Nominal voltage: 3V Size: 2cm / 0.78'' Use For: PDAs, remote controls, electronic instruments, MP3 players Voltage: 3V Qty: 1 X Batteries",
+    "specs": [
+      "Description Battery Type: Li-ion Material: Lithium Model Number: cr2032 button cells Nominal voltage: 3V Size: 2cm / 0",
+      "78'' Use For: PDAs, remote controls, electronic instruments, MP3 players Voltage: 3V Qty: 1 X Batteries"
+    ]
+  },
+  {
+    "id": "prod-lmp-89815e",
+    "name": "[BA-101] Battery CR2032 (3V Coin Type) (5PCS)",
+    "shortName": "[BA-101] Battery CR2032 (3V Coin Type) (5PCS)",
+    "slug": "lmp-ba-101-battery-cr2032-3v-coin-type-5pcs",
+    "sku": "",
+    "categoryId": "parts-batteries-chargers",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3442/conversions/23a20e38-3db3-4523-9865-e8ab96d95b93-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3442/conversions/23a20e38-3db3-4523-9865-e8ab96d95b93-cover.webp",
+      "https://lampatronics.com/storage/3442/23a20e38-3db3-4523-9865-e8ab96d95b93.webp"
+    ],
+    "imageAlt": "[BA-101] Battery CR2032 (3V Coin Type) (5PCS)",
+    "description": "Description Battery Type: Li-ion Material: Lithium Model Number: cr2032 button cells Nominal voltage: 3V Size: 2cm / 0.78'' Use For: PDAs, remote controls, electronic instruments, MP3 players Voltage: 3V Qty: 5 X Batteries",
+    "specs": [
+      "Description Battery Type: Li-ion Material: Lithium Model Number: cr2032 button cells Nominal voltage: 3V Size: 2cm / 0",
+      "78'' Use For: PDAs, remote controls, electronic instruments, MP3 players Voltage: 3V Qty: 5 X Batteries"
+    ]
+  },
+  {
+    "id": "prod-lmp-48b537",
+    "name": "Power Adapter 24V-2A (60W) For Electric Scooter Electric Bicycle Electric Vehicle Female 3-Pin XLR",
+    "shortName": "Power Adapter 24V-2A (60W) For Electric Scooter Electr…",
+    "slug": "lmp-power-adapter-24v-2a-60w-for-electric-scooter-electric-bicycle-electric-vehicle-",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 518,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/184/conversions/66028e99-bacc-41b0-bc11-75918998bfb6-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/184/conversions/66028e99-bacc-41b0-bc11-75918998bfb6-cover.png",
+      "https://lampatronics.com/storage/184/66028e99-bacc-41b0-bc11-75918998bfb6.png",
+      "https://lampatronics.com/storage/185/6ed3acbd-89d7-4ec8-be67-00ba6709a6ab.jpg"
+    ],
+    "imageAlt": "Power Adapter 24V-2A (60W) For Electric Scooter Electric Bicycle Electric Vehicle Female 3-Pin XLR",
+    "description": "Product Description 24V 2A (60W) Power Adapter for electric scooter electric bicycle electric vehicle Female 3-Pin XLR Specification: Input : 100 - 240 VAC Output: 60W(24V/2A) DC tip: 6.8*5.8*2.5mm Outlet: GX-16 - 3PIN Power Cord: EU Color: Black Operating Temperature: 0°C to 40°C 32°F to 104°F Humidity: 20% to 85%RH",
+    "specs": [
+      "5mm Outlet: GX-16 - 3PIN Power Cord: EU Color: Black Operating Temperature: 0°C to 40°C 32°F to 104°F Humidity: 20% to 85%RH"
+    ]
+  },
+  {
+    "id": "prod-lmp-cf7382",
+    "name": "DC Plug Power Adapter Cable Male to Male - 30cm - 5.5mm x 2.1mm",
+    "shortName": "DC Plug Power Adapter Cable Male to Male - 30cm - 5.5m…",
+    "slug": "lmp-dc-plug-power-adapter-cable-male-to-male-30cm-5-5mm-x-2-1mm",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 21,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9397/conversions/S4c87a07aa8e04f4592a9f79f618a8110R-1000x1000-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9397/conversions/S4c87a07aa8e04f4592a9f79f618a8110R-1000x1000-cover.jpg",
+      "https://lampatronics.com/storage/9397/S4c87a07aa8e04f4592a9f79f618a8110R-1000x1000.jpg",
+      "https://lampatronics.com/storage/9398/1-5-5x2-1-5-5-2.jpg_.jpg",
+      "https://lampatronics.com/storage/9399/square-image-1-510x510.jpg"
+    ],
+    "imageAlt": "DC Plug Power Adapter Cable Male to Male - 30cm - 5.5mm x 2.1mm",
+    "description": "The DC Power Adapter Cable Male to Male 5.5mm x 2.1mm Plug (30cm) is designed to facilitate a secure connection between devices that require a standard DC power supply. The 30cm length offers a compact yet flexible solution for connecting two devices without excess cable clutter. It provides a straightforward way to power up electronics w",
+    "specs": [
+      "The DC Power Adapter Cable Male to Male 5",
+      "5mm x 2",
+      "1mm Plug (30cm) is designed to facilitate a secure connection between devices that require a standard DC power supply",
+      "The 30cm length offers a compact yet flexible solution for connecting two devices without excess cable clutter"
+    ]
+  },
+  {
+    "id": "prod-lmp-639ec4",
+    "name": "DC Power Adapter (9VDC - 1A)",
+    "shortName": "DC Power Adapter (9VDC - 1A)",
+    "slug": "lmp-dc-power-adapter-9vdc-1a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6519/conversions/9981743e-80d3-43b4-817c-c2447c6c8814-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6519/conversions/9981743e-80d3-43b4-817c-c2447c6c8814-cover.jpg",
+      "https://lampatronics.com/storage/6519/9981743e-80d3-43b4-817c-c2447c6c8814.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (9VDC - 1A)",
+    "description": "DC Power Adapter 9V 1A – Reliable Power Supply for Electronics & DIY Projects Features: Dual Jack Design: Equipped with dual output jacks for powering multiple devices simultaneously. Compact and Lightweight: Easy to carry and install in different electronic setups. Overload Protection: Built-in protection to prevent damage from overcurre",
+    "specs": [
+      "Compact and Lightweight: Easy to carry and install in different electronic setups",
+      "Overload Protection: Built-in protection to prevent damage from overcurre"
+    ]
+  },
+  {
+    "id": "prod-lmp-fe9e36",
+    "name": "DC Power Adapter (12VDC - 1A)",
+    "shortName": "DC Power Adapter (12VDC - 1A)",
+    "slug": "lmp-dc-power-adapter-12vdc-1a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9162/conversions/image_1776531860590-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9162/conversions/image_1776531860590-cover.jpg",
+      "https://lampatronics.com/storage/9162/image_1776531860590.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (12VDC - 1A)",
+    "description": "Description :- 12V 1A AC/DC Adapter with 5.5×2.5mm DC Plug Features: Universal Compatibility: Designed to power devices such as monitors, routers, TVs, toys, battery chargers, printers, scanners, and cash registers. Safety Protections: Equipped with overvoltage, overload, short-circuit, and thermal protections to ensure safe operation. En",
+    "specs": [
+      "Description :- 12V 1A AC/DC Adapter with 5",
+      "Safety Protections: Equipped with overvoltage, overload, short-circuit, and thermal protections to ensure safe operation"
+    ]
+  },
+  {
+    "id": "prod-lmp-e2b66b",
+    "name": "DC Power Adapter (12VDC - 2A)",
+    "shortName": "DC Power Adapter (12VDC - 2A)",
+    "slug": "lmp-dc-power-adapter-12vdc-2a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9266/conversions/421374-93287-1000x1000-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9266/conversions/421374-93287-1000x1000-cover.jpg",
+      "https://lampatronics.com/storage/9266/421374-93287-1000x1000.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (12VDC - 2A)",
+    "description": "12V 2A Adapter Versatile Power Solution for Multiple Devices Features:- Output Voltage: 12V DC, stable and reliable for a range of devices. Current Rating: 2A, suitable for powering low to moderate power devices. Dual Jack: Two output jacks allow powering multiple devices at once. Compact Design: Space-saving, lightweight for easy install",
+    "specs": [
+      "Current Rating: 2A, suitable for powering low to moderate power devices",
+      "Dual Jack: Two output jacks allow powering multiple devices at once",
+      "Compact Design: Space-saving, lightweight for easy install"
+    ]
+  },
+  {
+    "id": "prod-lmp-85a01e",
+    "name": "DC Power Adapter (5VDC - 1A)",
+    "shortName": "DC Power Adapter (5VDC - 1A)",
+    "slug": "lmp-dc-power-adapter-5vdc-1a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6466/conversions/add4c0e1-6076-4d64-b801-eb91a05eeda8-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6466/conversions/add4c0e1-6076-4d64-b801-eb91a05eeda8-cover.jpg",
+      "https://lampatronics.com/storage/6466/add4c0e1-6076-4d64-b801-eb91a05eeda8.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (5VDC - 1A)",
+    "description": "Description: Adapter 5V 1A Power Adapter for Versatile Device Charging Features: Output Voltage: 5V DC, stable and reliable for a range of devices. Current Rating: 1A, suitable for powering low to moderate power devices. Dual Jack: Two output jacks allow powering multiple devices at once. Compact Design: Space-saving, lightweight for easy",
+    "specs": [
+      "Current Rating: 1A, suitable for powering low to moderate power devices",
+      "Dual Jack: Two output jacks allow powering multiple devices at once",
+      "Compact Design: Space-saving, lightweight for easy"
+    ]
+  },
+  {
+    "id": "prod-lmp-e272f0",
+    "name": "DC Power Adapter (5VDC - 2A)",
+    "shortName": "DC Power Adapter (5VDC - 2A)",
+    "slug": "lmp-dc-power-adapter-5vdc-2a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9267/conversions/8ME0004_D-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9267/conversions/8ME0004_D-cover.jpg",
+      "https://lampatronics.com/storage/9267/8ME0004_D.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (5VDC - 2A)",
+    "description": "Description: Power Adapter 5V 2A – Reliable Power Supply for Electronic Devices Specifications : Input Voltage: AC 100-240V Input Frequency: 50-60Hz Input Connector Standard: 2 Pin Plug (EU Plug) Output Voltage: DC 5V 2A Connecter Size: Barrel tip Cable Length: 90 cm Color: Black DC plug Dimension: 5.5mmx2.5mm and 4mmx1.7mm DC conduction ",
+    "specs": [
+      "5mm and 4mmx1",
+      "7mm DC conduction"
+    ]
+  },
+  {
+    "id": "prod-lmp-11ab6b",
+    "name": "DC Power Adapter (24VDC - 0.5A)",
+    "shortName": "DC Power Adapter (24VDC - 0.5A)",
+    "slug": "lmp-dc-power-adapter-24vdc-0-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 92,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8859/conversions/image_1774356187438-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8859/conversions/image_1774356187438-cover.jpg",
+      "https://lampatronics.com/storage/8859/image_1774356187438.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (24VDC - 0.5A)",
+    "description": "This is industry quality DC power adapter with 24V, 1.5A output. It has barrel jack connector. This adapter works well with many 24V applications. Specifications Input: 100-240V AC 50/60Hz Output : 24V, 1.5A Cable length: about 110CM Output adaptor : Barrel Jack Internal diameter of the plug: 2.1mm External diameter of the plug: 5.5mm",
+    "specs": [
+      "This is industry quality DC power adapter with 24V, 1",
+      "5A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 24V applications"
+    ]
+  },
+  {
+    "id": "prod-lmp-72c71d",
+    "name": "DC Power Adapter (6VDC - 2A)",
+    "shortName": "DC Power Adapter (6VDC - 2A)",
+    "slug": "lmp-dc-power-adapter-6vdc-2a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6017/conversions/5c01c9d5-8bd3-4d7c-ba44-ee0d2e799302-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/6017/conversions/5c01c9d5-8bd3-4d7c-ba44-ee0d2e799302-cover.png",
+      "https://lampatronics.com/storage/6017/5c01c9d5-8bd3-4d7c-ba44-ee0d2e799302.png"
+    ],
+    "imageAlt": "DC Power Adapter (6VDC - 2A)",
+    "description": "This is industry quality DC power adapter with 12V, 1A output. It has barrel jack connector. This adapter works well with many 12V applications. Specifications Input: 100-240V AC 50/60Hz Output : 6V, 2.0A Dimensions:80(L) x 45(W) x 30(H) mm Cable length: about 110CM Output adaptor : Barrel Jack Internal diameter of the plug: 2.1mm Externa",
+    "specs": [
+      "This is industry quality DC power adapter with 12V, 1A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 12V applications",
+      "Specifications Input: 100-240V AC 50/60Hz Output : 6V, 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-7669bc",
+    "name": "DC Power Adapter (12VDC - 5A)",
+    "shortName": "DC Power Adapter (12VDC - 5A)",
+    "slug": "lmp-dc-power-adapter-12vdc-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 218,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4590/conversions/0066aabf-d604-4250-8106-ce6da21b3483-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/4590/conversions/0066aabf-d604-4250-8106-ce6da21b3483-cover.jpg",
+      "https://lampatronics.com/storage/4590/0066aabf-d604-4250-8106-ce6da21b3483.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (12VDC - 5A)",
+    "description": "AC 100-240V to DC 12V 5A 60W Power Supply Adapter LED Transformer for 5M 5050 Light Lamp Strip Specifications: Type:12V 5A Input: 100-240V AC 50/60Hz Output : 12V - 5.0A Dimensions:115(L) x 48(W) x 30(H) mm Cable length: about 110CM Output adaptor : 5.5 mm x 2.1mm Condition: Brand New 100% Features: Easier for camera installation, save ti",
+    "specs": [
+      "0A Dimensions:115(L) x 48(W) x 30(H) mm Cable length: about 110CM Output adaptor : 5",
+      "5 mm x 2",
+      "1mm Condition: Brand New 100% Features: Easier for camera installation, save ti"
+    ]
+  },
+  {
+    "id": "prod-lmp-640a65",
+    "name": "DC Power Adapter (9VDC -4A) Original",
+    "shortName": "DC Power Adapter (9VDC -4A) Original",
+    "slug": "lmp-dc-power-adapter-9vdc-4a-original",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3664/conversions/560d6747-c2f7-4285-bea1-b1203daaab06-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3664/conversions/560d6747-c2f7-4285-bea1-b1203daaab06-cover.png",
+      "https://lampatronics.com/storage/3664/560d6747-c2f7-4285-bea1-b1203daaab06.png"
+    ],
+    "imageAlt": "DC Power Adapter (9VDC -4A) Original",
+    "description": "9 Volt 4 Amp Power Adapter takes an AC INPUT of 100-240V and gives 9V 4A DC output Features:- Excellent Quality Short Circuit, Over Voltage & Over Current Protection Incredibly Low Fault Rates No Minimum Load This power supply is a regulated Center Positive power supply It's plug design is for Indian power socket so, no plug converter is ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-47ffd9",
+    "name": "Screw Terminal Block To Male DC Power Adapter – 2.1mm Plug",
+    "shortName": "Screw Terminal Block To Male DC Power Adapter – 2.1mm …",
+    "slug": "lmp-screw-terminal-block-to-male-dc-power-adapter-2-1mm-plug",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3579/conversions/1b29e6ec-9998-4ee9-a462-de1e572641a4-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3579/conversions/1b29e6ec-9998-4ee9-a462-de1e572641a4-cover.png",
+      "https://lampatronics.com/storage/3579/1b29e6ec-9998-4ee9-a462-de1e572641a4.png"
+    ],
+    "imageAlt": "Screw Terminal Block To Male DC Power Adapter – 2.1mm Plug",
+    "description": "Product Description This adapter allows you to connect a barrel jack connector to bare wires. One end has screw terminals and the other has a 5.5x2.1mm, center-positive male barrel jack. If you need to connect bare wires to a barrel jack on an Arduino or a development board, this might be the simple solution. Brand new and high quality Si",
+    "specs": [
+      "Product Description This adapter allows you to connect a barrel jack connector to bare wires",
+      "One end has screw terminals and the other has a 5",
+      "1mm, center-positive male barrel jack",
+      "If you need to connect bare wires to a barrel jack on an Arduino or a development board, this might be the simple solution"
+    ]
+  },
+  {
+    "id": "prod-lmp-f395df",
+    "name": "Screw Terminal Block To FeMale DC Power Adapter – 2.1mm Plug",
+    "shortName": "Screw Terminal Block To FeMale DC Power Adapter – 2.1m…",
+    "slug": "lmp-screw-terminal-block-to-female-dc-power-adapter-2-1mm-plug",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3578/conversions/720658dc-8af0-4107-9b4e-339a66633ecd-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3578/conversions/720658dc-8af0-4107-9b4e-339a66633ecd-cover.png",
+      "https://lampatronics.com/storage/3578/720658dc-8af0-4107-9b4e-339a66633ecd.png"
+    ],
+    "imageAlt": "Screw Terminal Block To FeMale DC Power Adapter – 2.1mm Plug",
+    "description": "Product Description This adapter allows you to connect a barrel jack connector to bare wires. One end has screw terminals and the other has a 5.5x2.1mm, center-positive female barrel jack. If you have a power supply with a barrel jack and want to plug it into a breadboard, this might be the simple solution.",
+    "specs": [
+      "Product Description This adapter allows you to connect a barrel jack connector to bare wires",
+      "One end has screw terminals and the other has a 5",
+      "1mm, center-positive female barrel jack",
+      "If you have a power supply with a barrel jack and want to plug it into a breadboard, this might be the simple solution"
+    ]
+  },
+  {
+    "id": "prod-lmp-0483b7",
+    "name": "DC Power Adapter (20VDC - 1A)",
+    "shortName": "DC Power Adapter (20VDC - 1A)",
+    "slug": "lmp-dc-power-adapter-20vdc-1a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3498/conversions/4f080050-f0ea-4cfe-acce-1ac79e631545-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3498/conversions/4f080050-f0ea-4cfe-acce-1ac79e631545-cover.jpg",
+      "https://lampatronics.com/storage/3498/4f080050-f0ea-4cfe-acce-1ac79e631545.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (20VDC - 1A)",
+    "description": "This is industry quality DC power adapter with 20V, 1A output. It has barrel jack connector. This adapter works well with many 18V applications. Specifications Input: 100-240V AC 50/60Hz Output : 20V, 1.0A Dimensions:80(L) x 45(W) x 30(H) mm Cable length: about 110CM Output adaptor : Barrel Jack Internal diameter of the plug: 2.1mm Extern",
+    "specs": [
+      "This is industry quality DC power adapter with 20V, 1A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 18V applications",
+      "Specifications Input: 100-240V AC 50/60Hz Output : 20V, 1"
+    ]
+  },
+  {
+    "id": "prod-lmp-147655",
+    "name": "DC Power Adapter (9VDC - 2A)",
+    "shortName": "DC Power Adapter (9VDC - 2A)",
+    "slug": "lmp-dc-power-adapter-9vdc-2a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3223/conversions/c92fea4e-2eff-4a3b-b099-91b2b1229ede-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3223/conversions/c92fea4e-2eff-4a3b-b099-91b2b1229ede-cover.jpg",
+      "https://lampatronics.com/storage/3223/c92fea4e-2eff-4a3b-b099-91b2b1229ede.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (9VDC - 2A)",
+    "description": "This is industry quality DC power adapter with 9V, 2A output. It has barrel jack connector. This adapter works well with many 9V applications. Specifications Input: 100-240V AC 50/60Hz Output : 9V, 2.0A Dimensions:80(L) x 45(W) x 30(H) mm Cable length: about 110CM Output adaptor : Barrel Jack",
+    "specs": [
+      "This is industry quality DC power adapter with 9V, 2A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 9V applications",
+      "Specifications Input: 100-240V AC 50/60Hz Output : 9V, 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-2bd6f5",
+    "name": "Used Original DC Power Adapter (12VDC - 2.5A) (HW-120250E0A)",
+    "shortName": "Used Original DC Power Adapter (12VDC - 2.5A) (HW-1202…",
+    "slug": "lmp-used-original-dc-power-adapter-12vdc-2-5a-hw-120250e0a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 109,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1749/conversions/adf9c757-8823-41a5-8d02-8e8f4edeb15a-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1749/conversions/adf9c757-8823-41a5-8d02-8e8f4edeb15a-cover.jpg",
+      "https://lampatronics.com/storage/1749/adf9c757-8823-41a5-8d02-8e8f4edeb15a.jpg",
+      "https://lampatronics.com/storage/1750/614efbac-094a-4348-9ba1-96d5bcbe5092.jpg",
+      "https://lampatronics.com/storage/1751/a214a9df-e745-47e6-a4e1-b66f726c4118.jpg",
+      "https://lampatronics.com/storage/1752/e73c5d84-4711-44a1-8469-0d53b893745b.jpg"
+    ],
+    "imageAlt": "Used Original DC Power Adapter (12VDC - 2.5A) (HW-120250E0A)",
+    "description": "AC 220-240V to DC 12V 2.5A 30W Power Supply Adapter Specifications: Type:12V 2.5A Input: 220-240V AC 50/60Hz Output : 12V - 2.5A Cable length: about 110CM Output adaptor : 5.5 mm x 2.1mm Condition: Brand (Used Original) Features: Easier for camera installation, save time and more securer cable connection Internal diameter of the plug: 2.1",
+    "specs": [
+      "AC 220-240V to DC 12V 2",
+      "5A 30W Power Supply Adapter Specifications: Type:12V 2",
+      "5A Input: 220-240V AC 50/60Hz Output : 12V - 2",
+      "5A Cable length: about 110CM Output adaptor : 5"
+    ]
+  },
+  {
+    "id": "prod-lmp-266294",
+    "name": "DC Power Adapter (6VDC - 1A)",
+    "shortName": "DC Power Adapter (6VDC - 1A)",
+    "slug": "lmp-dc-power-adapter-6vdc-1a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1298/conversions/58db9e9a-aacb-4335-a111-f88c4ce1aab8-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1298/conversions/58db9e9a-aacb-4335-a111-f88c4ce1aab8-cover.jpg",
+      "https://lampatronics.com/storage/1298/58db9e9a-aacb-4335-a111-f88c4ce1aab8.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (6VDC - 1A)",
+    "description": "This 6V 1A power adapter is useful for many applications, such as CCTV, security camera systems surveillance equipment, and routers. It also is a good replacement for the old or broken CCTV camera power adapter. Features: Power Input: 100-240V AC, 50/60Hz Output: 6V 1A Power Output: 6V DC 1A Power Supply / Adapter DC Male Connector Size: ",
+    "specs": [
+      "It also is a good replacement for the old or broken CCTV camera power adapter",
+      "Features: Power Input: 100-240V AC, 50/60Hz Output: 6V 1A Power Output: 6V DC 1A Power Supply / Adapter DC Male Connector Size:"
+    ]
+  },
+  {
+    "id": "prod-lmp-7967b5",
+    "name": "DC Power Adapter (3VDC - 2A)",
+    "shortName": "DC Power Adapter (3VDC - 2A)",
+    "slug": "lmp-dc-power-adapter-3vdc-2a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1297/conversions/8f0210f5-c501-4572-8923-a9e3a3653fa3-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1297/conversions/8f0210f5-c501-4572-8923-a9e3a3653fa3-cover.jpg",
+      "https://lampatronics.com/storage/1297/8f0210f5-c501-4572-8923-a9e3a3653fa3.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (3VDC - 2A)",
+    "description": "Features of the 3V 2A Adapter with Dual Jack: Output Voltage: 3V DC, stable and reliable for a range of devices. Current Rating: 2A, suitable for powering low to moderate power devices. Dual Jack: Two output jacks allow powering multiple devices at once. Compact Design: Space-saving, lightweight for easy installation and portability. Over",
+    "specs": [
+      "Features of the 3V 2A Adapter with Dual Jack: Output Voltage: 3V DC, stable and reliable for a range of devices",
+      "Current Rating: 2A, suitable for powering low to moderate power devices",
+      "Dual Jack: Two output jacks allow powering multiple devices at once",
+      "Compact Design: Space-saving, lightweight for easy installation and portability"
+    ]
+  },
+  {
+    "id": "prod-lmp-05cb77",
+    "name": "DC Power Adapter (5VDC - 2A) (LG U+ Original)",
+    "shortName": "DC Power Adapter (5VDC - 2A) (LG U+ Original)",
+    "slug": "lmp-dc-power-adapter-5vdc-2a-lg-u-original",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1030/conversions/6f538e69-8e2e-486f-80fa-9d359955b6fe-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1030/conversions/6f538e69-8e2e-486f-80fa-9d359955b6fe-cover.jpg",
+      "https://lampatronics.com/storage/1030/6f538e69-8e2e-486f-80fa-9d359955b6fe.jpg",
+      "https://lampatronics.com/storage/1031/bf5c9c98-1407-49ed-912a-de7f0a4583c3.jpg",
+      "https://lampatronics.com/storage/1032/5e55541d-fcb8-4940-bb09-97c2255d7b01.jpg",
+      "https://lampatronics.com/storage/1033/41e518e1-d9a9-4e7d-9721-ff204a0ca01d.jpg",
+      "https://lampatronics.com/storage/1034/eea02acd-2a5e-4b57-baf8-fa87313a2023.jpg",
+      "https://lampatronics.com/storage/1035/b7892b3f-2e07-4924-ae00-43888d0ba5ec.jpg"
+    ],
+    "imageAlt": "DC Power Adapter (5VDC - 2A) (LG U+ Original)",
+    "description": "This is industry quality DC power adapter with 5V, 2A output. It has barrel jack connector. This adapter works well with many 5V applications. Specifications Input: 100-240V AC 50/60Hz Output : 5V, 2A Output adaptor : Barrel Jack",
+    "specs": [
+      "This is industry quality DC power adapter with 5V, 2A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 5V applications",
+      "Specifications Input: 100-240V AC 50/60Hz Output : 5V, 2A Output adaptor : Barrel Jack"
+    ]
+  },
+  {
+    "id": "prod-lmp-9dcdc2",
+    "name": "DC Power Adapter (12VDC - 3A)",
+    "shortName": "DC Power Adapter (12VDC - 3A)",
+    "slug": "lmp-dc-power-adapter-12vdc-3a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 144,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/668/conversions/bbb0f4ce-1a5c-4827-aceb-acb8899257b8-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/668/conversions/bbb0f4ce-1a5c-4827-aceb-acb8899257b8-cover.png",
+      "https://lampatronics.com/storage/668/bbb0f4ce-1a5c-4827-aceb-acb8899257b8.png"
+    ],
+    "imageAlt": "DC Power Adapter (12VDC - 3A)",
+    "description": "12V 3A Adapter Versatile Power Solution for Multiple Devices Features:- Output Voltage: 12V DC, stable and reliable for a range of devices. Current Rating: 3A, suitable for powering low to moderate power devices. Dual Jack: Two output jacks allow powering multiple devices at once. Compact Design: Space-saving, lightweight for easy install",
+    "specs": [
+      "Current Rating: 3A, suitable for powering low to moderate power devices",
+      "Dual Jack: Two output jacks allow powering multiple devices at once",
+      "Compact Design: Space-saving, lightweight for easy install"
+    ]
+  },
+  {
+    "id": "prod-lmp-b75d7a",
+    "name": "DC Power Adapter (24VDC - 2A) High Quality (Tested)",
+    "shortName": "DC Power Adapter (24VDC - 2A) High Quality (Tested)",
+    "slug": "lmp-dc-power-adapter-24vdc-2a-high-quality-tested",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 190,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/311/conversions/8632e04d-a288-4a60-a220-12f2da907b54-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/311/conversions/8632e04d-a288-4a60-a220-12f2da907b54-cover.png",
+      "https://lampatronics.com/storage/311/8632e04d-a288-4a60-a220-12f2da907b54.png"
+    ],
+    "imageAlt": "DC Power Adapter (24VDC - 2A) High Quality (Tested)",
+    "description": "This is industry quality DC power adapter with 24V, 2A output. It has barrel jack connector. This adapter works well with many 24V applications. Specifications Input: 100-240V AC 50/60Hz Output : 24V, 2A Cable length: about 110CM Output adaptor : Barrel Jack Internal diameter of the plug: 2.1mm External diameter of the plug: 5.5mm",
+    "specs": [
+      "This is industry quality DC power adapter with 24V, 2A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 24V applications",
+      "1mm External diameter of the plug: 5"
+    ]
+  },
+  {
+    "id": "prod-lmp-5f1894",
+    "name": "DC Power Adapter (24VDC - 5A)",
+    "shortName": "DC Power Adapter (24VDC - 5A)",
+    "slug": "lmp-dc-power-adapter-24vdc-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 448,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/260/conversions/72bade57-b36c-4c00-b910-9ebc5b27763d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/260/conversions/72bade57-b36c-4c00-b910-9ebc5b27763d-cover.png",
+      "https://lampatronics.com/storage/260/72bade57-b36c-4c00-b910-9ebc5b27763d.png"
+    ],
+    "imageAlt": "DC Power Adapter (24VDC - 5A)",
+    "description": "This is industry quality DC power adapter with 24V, 5A output. It has barrel jack connector. This adapter works well with many 24V applications. Specifications Input: 100-240V AC 50/60Hz Output : 24V, 5A Cable length: about 110CM Output adaptor : Barrel Jack Internal diameter of the plug: 2.1mm External diameter of the plug: 5.5mm",
+    "specs": [
+      "This is industry quality DC power adapter with 24V, 5A output",
+      "It has barrel jack connector",
+      "This adapter works well with many 24V applications",
+      "1mm External diameter of the plug: 5"
+    ]
+  },
+  {
+    "id": "prod-lmp-59b7c8",
+    "name": "[MD-519] DS0088 LCD 12-18V Universal Power Supply Board Module Switch Tube 300V For LCD Display TV Maintenance",
+    "shortName": "[MD-519] DS0088 LCD 12-18V Universal Power Supply Boar…",
+    "slug": "lmp-md-519-ds0088-lcd-12-18v-universal-power-supply-board-module-switch-tube-300v-fo",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/612/conversions/00e91a73-c19f-45fd-94f0-f355cd5a7042-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/612/conversions/00e91a73-c19f-45fd-94f0-f355cd5a7042-cover.jpg",
+      "https://lampatronics.com/storage/612/00e91a73-c19f-45fd-94f0-f355cd5a7042.jpg",
+      "https://lampatronics.com/storage/613/806b3893-0fb9-4a1b-ae60-5bee8b473560.png"
+    ],
+    "imageAlt": "[MD-519] DS0088 LCD 12-18V Universal Power Supply Board Module Switch Tube 300V For LCD Display TV Maintenance",
+    "description": "Application: 32-inch LED LCD TV/15-21-inch LCD power module substitution Pin Definition 1 foot yellow line: DRAIN, power control terminal, connected to the original high-power MOS power supply D pole. Usually the middle foot of the power switch tube 2 feet black or pink wire: GND, module ground wire 300v, capacitor negative, the same line",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-f4d631",
+    "name": "[MD-521] CA-901 General Power Module for LCD TV Switching Power Supply",
+    "shortName": "[MD-521] CA-901 General Power Module for LCD TV Switch…",
+    "slug": "lmp-md-521-ca-901-general-power-module-for-lcd-tv-switching-power-supply",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 103,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/596/conversions/99d1d220-a9bd-4829-962f-563565664a76-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/596/conversions/99d1d220-a9bd-4829-962f-563565664a76-cover.jpg",
+      "https://lampatronics.com/storage/596/99d1d220-a9bd-4829-962f-563565664a76.jpg",
+      "https://lampatronics.com/storage/597/84891967-2906-46d8-b744-a8e5e103e372.jpg"
+    ],
+    "imageAlt": "[MD-521] CA-901 General Power Module for LCD TV Switching Power Supply",
+    "description": "Description Main features of THE CA-901 REV: 02 module: 1. Adopt DC sampling to drink TL431 voltage stabilizing feedback, so that it has good voltage stabilizing performance. 2. This module adopts 12V/24 selective output, only need to link the corresponding pad, can output 12V or 24V. 3. Reasonable design, easy to install (as shown below)",
+    "specs": [
+      "Description Main features of THE CA-901 REV: 02 module: 1",
+      "Adopt DC sampling to drink TL431 voltage stabilizing feedback, so that it has good voltage stabilizing performance",
+      "This module adopts 12V/24 selective output, only need to link the corresponding pad, can output 12V or 24V",
+      "Reasonable design, easy to install (as shown below)"
+    ]
+  },
+  {
+    "id": "prod-lmp-f37a3d",
+    "name": "Luowei D4 Adjustable DC Power Supply (30V / 5A) Four-Channel Storage High-Frequency Output Curved Color Screen",
+    "shortName": "Luowei D4 Adjustable DC Power Supply (30V / 5A) Four-C…",
+    "slug": "lmp-luowei-d4-adjustable-dc-power-supply-30v-5a-four-channel-storage-high-frequency-",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6497,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10655/conversions/H0528f737ad324ffdafdd400f1c3ef35da-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10655/conversions/H0528f737ad324ffdafdd400f1c3ef35da-cover.jpg",
+      "https://lampatronics.com/storage/10655/H0528f737ad324ffdafdd400f1c3ef35da.jpg",
+      "https://lampatronics.com/storage/10656/H093177e519da45618b74c3d084868700W.png",
+      "https://lampatronics.com/storage/10657/H8d5f0080502343659c112e3c5a9b2a67O.jpg",
+      "https://lampatronics.com/storage/10658/H347bffabc86446808d6d0728d044fc7fa.png",
+      "https://lampatronics.com/storage/10659/Hfc29b77f138a4e2c8666eabf733ba479i.png",
+      "https://lampatronics.com/storage/10660/images1.jpeg"
+    ],
+    "imageAlt": "Luowei D4 Adjustable DC Power Supply (30V / 5A) Four-Channel Storage High-Frequency Output Curved Color Screen",
+    "description": "Product details Description Luowei D4 30V / 5A Four-Channel Storage High-Frequency Output Curved Color Screen DC Power Supply Features: Precise temperature control, one-click start: Built-in factory mode supports user-independent operation, allowing precise calibration of system temperature Precise adjustment performance upgrade: Supports",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-327e24",
+    "name": "M&R Adjustable DC Power Supply 1505DD (0-15V & 5A)",
+    "shortName": "M&R Adjustable DC Power Supply 1505DD (0-15V & 5A)",
+    "slug": "lmp-m-r-adjustable-dc-power-supply-1505td-0-15v-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3162,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10650/conversions/e8bb1b69-a2f8-4b4a-9aa8-b7335ee2ae38-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10650/conversions/e8bb1b69-a2f8-4b4a-9aa8-b7335ee2ae38-cover.png",
+      "https://lampatronics.com/storage/10650/e8bb1b69-a2f8-4b4a-9aa8-b7335ee2ae38.png",
+      "https://lampatronics.com/storage/10651/m&r.png"
+    ],
+    "imageAlt": "M&R Adjustable DC Power Supply 1505DD (0-15V & 5A)",
+    "description": "The M&R 1505DD is a regulated DC power supply designed to provide a stable 15V output with a maximum current of 5A. It's particularly useful for powering devices like LED strips, mobile phone repair tools, and other electronics that demand higher current levels. The unit boasts a compact design, making it easy to integrate into various wo",
+    "specs": [
+      "The M&R 1505DD is a regulated DC power supply designed to provide a stable 15V output with a maximum current of 5A",
+      "The unit boasts a compact design, making it easy to integrate into various wo"
+    ]
+  },
+  {
+    "id": "prod-lmp-4b20bb",
+    "name": "[MD-91] Adjustable Buck Power Module CA-1239 Step-Down Power Supply",
+    "shortName": "[MD-91] Adjustable Buck Power Module CA-1239 Step-Down…",
+    "slug": "lmp-md-91-adjustable-buck-power-module-ca-1239-step-down-power-supply",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9931/conversions/GLC-(1)-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9931/conversions/GLC-(1)-cover.jpg",
+      "https://lampatronics.com/storage/9931/GLC-(1).jpg",
+      "https://lampatronics.com/storage/9932/sale-48671177-step-down-power-module-ca-1239-adjustable-buck-converter-5-15v-input-1-25v-1-5v-1-8v-2-5v-3-3v-5v-ou.jpg"
+    ],
+    "imageAlt": "[MD-91] Adjustable Buck Power Module CA-1239 Step-Down Power Supply",
+    "description": "Products Description",
+    "specs": [
+      "Products Description"
+    ]
+  },
+  {
+    "id": "prod-lmp-ca3800",
+    "name": "Slim LED Power Supply 220VAC to 12VDC (2A - 24W)",
+    "shortName": "Slim LED Power Supply 220VAC to 12VDC (2A - 24W)",
+    "slug": "lmp-slim-led-power-supply-220vac-to-12vdc-2a-24w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 103,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3120/conversions/fb3cd781-4ea5-4522-ab7d-fdcdbebea2a0-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3120/conversions/fb3cd781-4ea5-4522-ab7d-fdcdbebea2a0-cover.webp",
+      "https://lampatronics.com/storage/3120/fb3cd781-4ea5-4522-ab7d-fdcdbebea2a0.webp"
+    ],
+    "imageAlt": "Slim LED Power Supply 220VAC to 12VDC (2A - 24W)",
+    "description": "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case. The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc. The device converts the incoming alternating voltage from the central electrical network (230 V) and supplies the connected consumer",
+    "specs": [
+      "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case",
+      "The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-610a1f",
+    "name": "Slim LED Power Supply 220VAC to 12VDC (3A - 36W)",
+    "shortName": "Slim LED Power Supply 220VAC to 12VDC (3A - 36W)",
+    "slug": "lmp-slim-led-power-supply-220vac-to-12vdc-3a-36w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 121,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3119/conversions/0fe5b70a-f99c-4538-8a61-930810d7e8f1-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3119/conversions/0fe5b70a-f99c-4538-8a61-930810d7e8f1-cover.webp",
+      "https://lampatronics.com/storage/3119/0fe5b70a-f99c-4538-8a61-930810d7e8f1.webp"
+    ],
+    "imageAlt": "Slim LED Power Supply 220VAC to 12VDC (3A - 36W)",
+    "description": "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case. The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc. The device converts the incoming alternating voltage from the central electrical network (230 V) and supplies the connected consumer",
+    "specs": [
+      "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case",
+      "The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-39197b",
+    "name": "Slim LED Power Supply 220VAC to 12VDC (4A - 48W)",
+    "shortName": "Slim LED Power Supply 220VAC to 12VDC (4A - 48W)",
+    "slug": "lmp-slim-led-power-supply-220vac-to-12vdc-4a-48w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3118/conversions/007bab21-cd77-4c11-be62-07a3ec150247-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3118/conversions/007bab21-cd77-4c11-be62-07a3ec150247-cover.webp",
+      "https://lampatronics.com/storage/3118/007bab21-cd77-4c11-be62-07a3ec150247.webp"
+    ],
+    "imageAlt": "Slim LED Power Supply 220VAC to 12VDC (4A - 48W)",
+    "description": "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case. The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc. The device converts the incoming alternating voltage from the central electrical network (230 V) and supplies the connected consumer",
+    "specs": [
+      "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case",
+      "The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-c8835f",
+    "name": "Slim LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "shortName": "Slim LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "slug": "lmp-slim-led-power-supply-220vac-to-12vdc-5a-60w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 167,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3117/conversions/14c28fc3-96fa-4918-aa67-821c351f467d-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3117/conversions/14c28fc3-96fa-4918-aa67-821c351f467d-cover.webp",
+      "https://lampatronics.com/storage/3117/14c28fc3-96fa-4918-aa67-821c351f467d.webp"
+    ],
+    "imageAlt": "Slim LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "description": "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case. The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc. The device converts the incoming alternating voltage from the central electrical network (230 V) and supplies the connected consumer",
+    "specs": [
+      "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case",
+      "The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-89ebf5",
+    "name": "Slim LED Power Supply 220VAC to 12VDC (6A - 72W)",
+    "shortName": "Slim LED Power Supply 220VAC to 12VDC (6A - 72W)",
+    "slug": "lmp-slim-led-power-supply-220vac-to-12vdc-6a-72w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 190,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3116/conversions/33f42a51-b95a-41f0-89ae-cc4338fa7f99-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3116/conversions/33f42a51-b95a-41f0-89ae-cc4338fa7f99-cover.webp",
+      "https://lampatronics.com/storage/3116/33f42a51-b95a-41f0-89ae-cc4338fa7f99.webp"
+    ],
+    "imageAlt": "Slim LED Power Supply 220VAC to 12VDC (6A - 72W)",
+    "description": "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case. The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc. The device converts the incoming alternating voltage from the central electrical network (230 V) and supplies the connected consumer",
+    "specs": [
+      "The power supply in question is one of the non-waterproof models (IP20) and is implemented in a durable metal case",
+      "The adapter is often used to power various LED strips, CCTV cameras, wireless routers, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-d588c2",
+    "name": "Ultra Thin LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "shortName": "Ultra Thin LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "slug": "lmp-ultra-thin-led-power-supply-220vac-to-12vdc-5a-60w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3115/conversions/8fcc318e-6318-4e4b-8fcd-73849fbbb8cb-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3115/conversions/8fcc318e-6318-4e4b-8fcd-73849fbbb8cb-cover.jpg",
+      "https://lampatronics.com/storage/3115/8fcc318e-6318-4e4b-8fcd-73849fbbb8cb.jpg"
+    ],
+    "imageAlt": "Ultra Thin LED Power Supply 220VAC to 12VDC (5A - 60W)",
+    "description": "Description Ultra Thin LED Power Supply DC 12V Lighting Transformers 60W 100W 200W 300W 400W AC180-260V Driver For LED Strip Lights Package Content: 1 * Ultra thin Power Supply Specifications: Input Voltage: AC180V-264V Output Voltage: DC 12V Output Current : DC 5A Output Power: 60W Shell Material: Metal case / Aluminum case Working Tempe",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-b88352",
+    "name": "Ultra Thin LED Power Supply 220VAC to 12VDC (8.3A - 100W)",
+    "shortName": "Ultra Thin LED Power Supply 220VAC to 12VDC (8.3A - 10…",
+    "slug": "lmp-ultra-thin-led-power-supply-220vac-to-12vdc-8-3a-100w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 230,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3114/conversions/94b21acc-4bea-4fda-a192-30d7f865cbeb-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3114/conversions/94b21acc-4bea-4fda-a192-30d7f865cbeb-cover.jpg",
+      "https://lampatronics.com/storage/3114/94b21acc-4bea-4fda-a192-30d7f865cbeb.jpg"
+    ],
+    "imageAlt": "Ultra Thin LED Power Supply 220VAC to 12VDC (8.3A - 100W)",
+    "description": "Description Ultra Thin LED Power Supply DC 12V Lighting Transformers 60W 100W 200W 300W 400W AC180-260V Driver For LED Strip Lights Package Content: 1 * Ultra thin Power Supply Specifications: Input Voltage: AC180V-264V Output Voltage: DC 12V Output Current : DC 8.3A Output Power: 100W Shell Material: Metal case / Aluminum case Working Te",
+    "specs": [
+      "3A Output Power: 100W Shell Material: Metal case / Aluminum case Working Te"
+    ]
+  },
+  {
+    "id": "prod-lmp-1f2fff",
+    "name": "Ultra Thin LED Power Supply 220VAC to 12VDC (16.7A - 200W)",
+    "shortName": "Ultra Thin LED Power Supply 220VAC to 12VDC (16.7A - 2…",
+    "slug": "lmp-ultra-thin-led-power-supply-220vac-to-12vdc-16-7a-200w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3113/conversions/93f15f9f-1a68-4eaf-b427-1ff4681fab2c-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3113/conversions/93f15f9f-1a68-4eaf-b427-1ff4681fab2c-cover.jpg",
+      "https://lampatronics.com/storage/3113/93f15f9f-1a68-4eaf-b427-1ff4681fab2c.jpg"
+    ],
+    "imageAlt": "Ultra Thin LED Power Supply 220VAC to 12VDC (16.7A - 200W)",
+    "description": "Description Ultra Thin LED Power Supply DC 12V Lighting Transformers 60W 100W 200W 300W 400W AC180-260V Driver For LED Strip Lights Package Content: 1 * Ultra thin Power Supply Specifications: Input Voltage: AC180V-264V Output Voltage: DC 12V Output Current : DC 16.7A Output Power: 200W Shell Material: Metal case / Aluminum case Working T",
+    "specs": [
+      "7A Output Power: 200W Shell Material: Metal case / Aluminum case Working T"
+    ]
+  },
+  {
+    "id": "prod-lmp-3211b1",
+    "name": "Ultra Thin LED Power Supply 220VAC to 12VDC (25A - 300W) With Fan",
+    "shortName": "Ultra Thin LED Power Supply 220VAC to 12VDC (25A - 300…",
+    "slug": "lmp-ultra-thin-led-power-supply-220vac-to-12vdc-25a-300w-with-fan",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 431,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3112/conversions/63df96ac-6d80-488c-b29e-3a5cabed8d16-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3112/conversions/63df96ac-6d80-488c-b29e-3a5cabed8d16-cover.jpg",
+      "https://lampatronics.com/storage/3112/63df96ac-6d80-488c-b29e-3a5cabed8d16.jpg"
+    ],
+    "imageAlt": "Ultra Thin LED Power Supply 220VAC to 12VDC (25A - 300W) With Fan",
+    "description": "Description Ultra Thin LED Power Supply DC 12V Lighting Transformers 60W 100W 200W 300W 400W AC180-260V Driver For LED Strip Lights Package Content: 1 * Ultra thin Power Supply Specifications: Input Voltage: AC180V-264V Output Voltage: DC 12V Output Current : DC 25A Output Power: 300W Shell Material: Metal case / Aluminum case Working Tem",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-dd1744",
+    "name": "Ultra Thin LED Power Supply 220VAC to 12VDC (33.3A - 400W) With Fan",
+    "shortName": "Ultra Thin LED Power Supply 220VAC to 12VDC (33.3A - 4…",
+    "slug": "lmp-ultra-thin-led-power-supply-220vac-to-12vdc-33-3a-400w-with-fan",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 454,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3111/conversions/01a7f5bb-10a4-4f69-90ac-a61bc05ac0ae-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3111/conversions/01a7f5bb-10a4-4f69-90ac-a61bc05ac0ae-cover.jpg",
+      "https://lampatronics.com/storage/3111/01a7f5bb-10a4-4f69-90ac-a61bc05ac0ae.jpg"
+    ],
+    "imageAlt": "Ultra Thin LED Power Supply 220VAC to 12VDC (33.3A - 400W) With Fan",
+    "description": "Description Ultra Thin LED Power Supply DC 12V Lighting Transformers 60W 100W 200W 300W 400W AC180-260V Driver For LED Strip Lights Package Content: 1 * Ultra thin Power Supply Specifications: Input Voltage: AC180V-264V Output Voltage: DC 12V Output Current : DC 33.3A Output Power: 400W Shell Material: Metal case / Aluminum case Working T",
+    "specs": [
+      "3A Output Power: 400W Shell Material: Metal case / Aluminum case Working T"
+    ]
+  },
+  {
+    "id": "prod-lmp-2011f7",
+    "name": "Rainproof LED Power Supply 220VAC to 12VDC (8.3A - 100W)",
+    "shortName": "Rainproof LED Power Supply 220VAC to 12VDC (8.3A - 100W)",
+    "slug": "lmp-rainproof-led-power-supply-220vac-to-12vdc-8-3a-100w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 374,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3110/conversions/c7d4b898-505a-4661-8e76-11d6bfdc1821-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3110/conversions/c7d4b898-505a-4661-8e76-11d6bfdc1821-cover.jpg",
+      "https://lampatronics.com/storage/3110/c7d4b898-505a-4661-8e76-11d6bfdc1821.jpg"
+    ],
+    "imageAlt": "Rainproof LED Power Supply 220VAC to 12VDC (8.3A - 100W)",
+    "description": "Description: 100% Brand New And High Quality Case Material: Metal Output Voltage: DC 12V Product Name: Rainproof Switching Power Supply Output Power: 100W The interior will be cooled by a fan. Screw Terminals for connecting in and out cables. An reliable switching power supply with high quality material, durable and safety in use low nois",
+    "specs": [
+      "Screw Terminals for connecting in and out cables",
+      "An reliable switching power supply with high quality material, durable and safety in use low nois"
+    ]
+  },
+  {
+    "id": "prod-lmp-d1b108",
+    "name": "Rainproof LED Power Supply 220VAC to 12VDC (16.6A - 200W)",
+    "shortName": "Rainproof LED Power Supply 220VAC to 12VDC (16.6A - 20…",
+    "slug": "lmp-rainproof-led-power-supply-220vac-to-12vdc-16-6a-200w",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 448,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3109/conversions/78feb166-fb8e-418b-82b3-0b5ee27f2dc4-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3109/conversions/78feb166-fb8e-418b-82b3-0b5ee27f2dc4-cover.jpg",
+      "https://lampatronics.com/storage/3109/78feb166-fb8e-418b-82b3-0b5ee27f2dc4.jpg"
+    ],
+    "imageAlt": "Rainproof LED Power Supply 220VAC to 12VDC (16.6A - 200W)",
+    "description": "Description: 100% Brand New And High Quality Case Material: Metal Output Voltage: DC 12V Product Name: Rainproof Switching Power Supply Output Power: 200W The interior will be cooled by a fan. Screw Terminals for connecting in and out cables. An reliable switching power supply with high quality material, durable and safety in use low nois",
+    "specs": [
+      "Screw Terminals for connecting in and out cables",
+      "An reliable switching power supply with high quality material, durable and safety in use low nois"
+    ]
+  },
+  {
+    "id": "prod-lmp-440615",
+    "name": "Power Supply (24VDC-5A)",
+    "shortName": "Power Supply (24VDC-5A)",
+    "slug": "lmp-power-supply-24vdc-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 448,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2497/conversions/47fe845e-873b-4c76-b6b4-d778d89c6776-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2497/conversions/47fe845e-873b-4c76-b6b4-d778d89c6776-cover.png",
+      "https://lampatronics.com/storage/2497/47fe845e-873b-4c76-b6b4-d778d89c6776.png"
+    ],
+    "imageAlt": "Power Supply (24VDC-5A)",
+    "description": "Product Name : Switch Power Supply Input : AC 110-220V Output : DC 24V, 5A Material : Alloy, Electronic Parts) Main Color : Silver Tone Net Weight : 211g Package Content : 1 x Switch Power Supply",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-1e04d1",
+    "name": "Power Supply (5VDC -5A)",
+    "shortName": "Power Supply (5VDC -5A)",
+    "slug": "lmp-power-supply-5vdc-5a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 259,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2491/conversions/15bbbe48-bea3-4fd4-acf5-11ffb88aeb84-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2491/conversions/15bbbe48-bea3-4fd4-acf5-11ffb88aeb84-cover.jpg",
+      "https://lampatronics.com/storage/2491/15bbbe48-bea3-4fd4-acf5-11ffb88aeb84.jpg",
+      "https://lampatronics.com/storage/2492/1dd254d9-8b33-4f3b-99fd-323672aa57a1.jpg"
+    ],
+    "imageAlt": "Power Supply (5VDC -5A)",
+    "description": "Features: Switch power supply, convert AC 100V～240V to DC 5V. Wide input voltage range, steady and precise output voltage. Shortage protection, overload protection(105%～150%), over voltage protection(115%～135%). Widely used as the power adapter for Led strip, LED display, billboard, industrial equipment, etc. IN-DOOR USE ONLY! Specificati",
+    "specs": [
+      "Features: Switch power supply, convert AC 100V～240V to DC 5V",
+      "Wide input voltage range, steady and precise output voltage",
+      "Shortage protection, overload protection(105%～150%), over voltage protection(115%～135%)",
+      "Widely used as the power adapter for Led strip, LED display, billboard, industrial equipment, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-a30c20",
+    "name": "Power Supply (5VDC -10A)",
+    "shortName": "Power Supply (5VDC -10A)",
+    "slug": "lmp-power-supply-5vdc-10a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 345,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2487/conversions/6d1089fb-dcfa-45f8-bf8c-57ac4401877d-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2487/conversions/6d1089fb-dcfa-45f8-bf8c-57ac4401877d-cover.jpg",
+      "https://lampatronics.com/storage/2487/6d1089fb-dcfa-45f8-bf8c-57ac4401877d.jpg",
+      "https://lampatronics.com/storage/2488/26423581-863c-439e-a789-41802ef1a680.jpg"
+    ],
+    "imageAlt": "Power Supply (5VDC -10A)",
+    "description": "Features: Switch power supply, convert AC 100V～240V to DC 5V. Wide input voltage range, steady and precise output voltage. Shortage protection, overload protection(105%～150%), over voltage protection(115%～135%). Widely used as the power adapter for Led strip, LED display, billboard, industrial equipment, etc. IN-DOOR USE ONLY! Specificati",
+    "specs": [
+      "Features: Switch power supply, convert AC 100V～240V to DC 5V",
+      "Wide input voltage range, steady and precise output voltage",
+      "Shortage protection, overload protection(105%～150%), over voltage protection(115%～135%)",
+      "Widely used as the power adapter for Led strip, LED display, billboard, industrial equipment, etc"
+    ]
+  },
+  {
+    "id": "prod-lmp-02e756",
+    "name": "Power Supply (5VDC-20A)",
+    "shortName": "Power Supply (5VDC-20A)",
+    "slug": "lmp-power-supply-5vdc-20a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 402,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2486/conversions/6877bd02-65af-499c-a3e1-cc2e1f37017b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2486/conversions/6877bd02-65af-499c-a3e1-cc2e1f37017b-cover.jpg",
+      "https://lampatronics.com/storage/2486/6877bd02-65af-499c-a3e1-cc2e1f37017b.jpg"
+    ],
+    "imageAlt": "Power Supply (5VDC-20A)",
+    "description": "Features Universal AC input range selectable by a switch Protections: short circuit and overload Cooling by free air convection LED indicator for power on 100% full load burn-in test Low cost and high reliability Note 1. All parameters NOT specially mentioned are measured at 230V AC input, rated load and 25°C of ambient temperature. 2. Ri",
+    "specs": [
+      "All parameters NOT specially mentioned are measured at 230V AC input, rated load and 25°C of ambient temperature"
+    ]
+  },
+  {
+    "id": "prod-lmp-7a54bf",
+    "name": "Power Supply (24VDC -10A)",
+    "shortName": "Power Supply (24VDC -10A)",
+    "slug": "lmp-power-supply-24vdc-10a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 633,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2477/conversions/47f06714-5c20-45b2-ab5d-447e06d444dd-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2477/conversions/47f06714-5c20-45b2-ab5d-447e06d444dd-cover.png",
+      "https://lampatronics.com/storage/2477/47f06714-5c20-45b2-ab5d-447e06d444dd.png"
+    ],
+    "imageAlt": "Power Supply (24VDC -10A)",
+    "description": "Input voltage: 85～264VAC. Input frequency: 47/63hZ. Output voltage: 24V. Output current: 10A. Output voltage adjustment range: ±10%. 24V 10A Single Output Switch Switching Power Supply. The 24V 10A Switch Power Supply has wide input voltage range, steady and precise output voltage. Full load burn-in test. Safety Compliance: CCC/ FCC / CE.",
+    "specs": [
+      "Input voltage: 85～264VAC",
+      "Input frequency: 47/63hZ",
+      "Output voltage: 24V",
+      "Output current: 10A"
+    ]
+  },
+  {
+    "id": "prod-lmp-52f75e",
+    "name": "Power Supply (24VDC -20A)",
+    "shortName": "Power Supply (24VDC -20A)",
+    "slug": "lmp-power-supply-24vdc-20a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 834,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2473/conversions/56c1ece6-73b0-4af2-8159-bf943cd9fb62-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2473/conversions/56c1ece6-73b0-4af2-8159-bf943cd9fb62-cover.jpg",
+      "https://lampatronics.com/storage/2473/56c1ece6-73b0-4af2-8159-bf943cd9fb62.jpg"
+    ],
+    "imageAlt": "Power Supply (24VDC -20A)",
+    "description": "Input voltage: 85～264VAC. Input frequency: 47/63hZ. Output voltage: 24V. Output current: 20A. Output voltage adjustment range: ±10%. 24V 21A Single Output Switch Switching Power Supply. The 24V 21A Switch Power Supply has wide input voltage range, steady and precise output voltage. Full load burn-in test. Safety Compliance: CCC/ FCC / CE.",
+    "specs": [
+      "Input voltage: 85～264VAC",
+      "Input frequency: 47/63hZ",
+      "Output voltage: 24V",
+      "Output current: 20A"
+    ]
+  },
+  {
+    "id": "prod-lmp-aa1e19",
+    "name": "Power Supply (12VDC -30A)",
+    "shortName": "Power Supply (12VDC -30A)",
+    "slug": "lmp-power-supply-12vdc-30a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 483,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2464/conversions/a5e843b3-5d6a-4c58-937c-3bd1b980f471-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2464/conversions/a5e843b3-5d6a-4c58-937c-3bd1b980f471-cover.jpg",
+      "https://lampatronics.com/storage/2464/a5e843b3-5d6a-4c58-937c-3bd1b980f471.jpg"
+    ],
+    "imageAlt": "Power Supply (12VDC -30A)",
+    "description": "Specifications: Product Name : Switching Power Supply Safety Compliance : CCC/ FCC / CE Input : AC110V/220V Output : DC 12V 30A Output Power : 360W Working temperature : from -10 ℃ to 60 ℃ Start Rise Hold Time : 200ms 50ms 20ms Material : Metal, Electronic Parts Size : 8.42 inch x 4.44 inch x 1.92 inch Main Color : Silver Tone",
+    "specs": [
+      "42 inch x 4",
+      "44 inch x 1",
+      "92 inch Main Color : Silver Tone"
+    ]
+  },
+  {
+    "id": "prod-lmp-a8ac9a",
+    "name": "Power Supply (12VDC -20A)",
+    "shortName": "Power Supply (12VDC -20A)",
+    "slug": "lmp-power-supply-12vdc-20a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 368,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2463/conversions/8dd9cfba-4f07-4d0c-9bce-8be4c340a2a0-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2463/conversions/8dd9cfba-4f07-4d0c-9bce-8be4c340a2a0-cover.jpg",
+      "https://lampatronics.com/storage/2463/8dd9cfba-4f07-4d0c-9bce-8be4c340a2a0.jpg"
+    ],
+    "imageAlt": "Power Supply (12VDC -20A)",
+    "description": "Specification: Size: 20*11*5cm(L*W*H) Input Voltage: 110V/220V ±15% Output Voltage: 12V DC Output Current: 0~20.0A Shell Material: Metal case /Aluminum base Protection: Shortage Protection, Overload Protection, Over Voltage Protection Please ensure safety using within carrying capacity. Widely used in Industrial automation, LED display, c",
+    "specs": [
+      "Specification: Size: 20*11*5cm(L*W*H) Input Voltage: 110V/220V ±15% Output Voltage: 12V DC Output Current: 0~20",
+      "Widely used in Industrial automation, LED display, c"
+    ]
+  },
+  {
+    "id": "prod-lmp-6d194f",
+    "name": "[MD-22] DC-DC Buck Converter 300W Step Down Power Module 7-32V to 0.8-28V (12A)",
+    "shortName": "[MD-22] DC-DC Buck Converter 300W Step Down Power Modu…",
+    "slug": "lmp-md-22-dc-dc-buck-converter-300w-step-down-power-module-7-32v-to-0-8-28v-12a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 253,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10047/conversions/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w1-1100x1100h-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10047/conversions/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w1-1100x1100h-cover.jpg",
+      "https://lampatronics.com/storage/10047/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w1-1100x1100h.jpg",
+      "https://lampatronics.com/storage/10048/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w4-1100x1100.jpg",
+      "https://lampatronics.com/storage/10049/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w2-1100x1100.jpg",
+      "https://lampatronics.com/storage/10050/dc-dc-buck-converter-step-down-power-module-7-32v-0.8-28v-12a-300w6-1100x1100.jpg"
+    ],
+    "imageAlt": "[MD-22] DC-DC Buck Converter 300W Step Down Power Module 7-32V to 0.8-28V (12A)",
+    "description": "DC-DC Step-down Adjustable Constant Voltage Module can be used to get adjustable output voltage ranges. The module provides a wide range of current output up to 12 A. With the heat sink mounted it can easily manage to run high power applications continuously (provided that for continuous high power output you need to use a cooling fan on ",
+    "specs": [
+      "DC-DC Step-down Adjustable Constant Voltage Module can be used to get adjustable output voltage ranges",
+      "The module provides a wide range of current output up to 12 A"
+    ]
+  },
+  {
+    "id": "prod-lmp-90c22d",
+    "name": "[MD-25] DC-DC Step Down Buck Converter LM2596 (3A )",
+    "shortName": "[MD-25] DC-DC Step Down Buck Converter LM2596 (3A )",
+    "slug": "lmp-md-25-dc-dc-step-down-buck-converter-lm2596-3a",
+    "sku": "",
+    "categoryId": "parts-power-supplies",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1903/conversions/56d99414-e337-4f00-8de1-4084397bb06e-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1903/conversions/56d99414-e337-4f00-8de1-4084397bb06e-cover.jpg",
+      "https://lampatronics.com/storage/1903/56d99414-e337-4f00-8de1-4084397bb06e.jpg"
+    ],
+    "imageAlt": "[MD-25] DC-DC Step Down Buck Converter LM2596 (3A )",
+    "description": "Description LM2596S DC-DC 4.5-40V adjustable step-down power Supply module Specifications: Module property:Non-isolation buck Rectification mode:Non-synchronous rectifier Input voltage:3V-40V Output voltage:1.3V-35V Output current:Rated current is 2A,maximum 3A(Additional heatsink is required) Conversion efficiency:92%( highest ) Switchin",
+    "specs": [
+      "Description LM2596S DC-DC 4"
+    ]
+  },
+  {
+    "id": "prod-lmp-e0d5b0",
+    "name": "Soudabond Instant Kit Fast Strong Adhesive Glue - 100g/400ml (Soudal)",
+    "shortName": "Soudabond Instant Kit Fast Strong Adhesive Glue - 100g…",
+    "slug": "lmp-soudabond-instant-kit-fast-strong-adhesive-glue-100g-400ml-soudal",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 190,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10740/conversions/177482-Soudabond-Instant-Kit-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10740/conversions/177482-Soudabond-Instant-Kit-cover.jpg",
+      "https://lampatronics.com/storage/10740/177482-Soudabond-Instant-Kit.jpg",
+      "https://lampatronics.com/storage/10741/400ml.png"
+    ],
+    "imageAlt": "Soudabond Instant Kit Fast Strong Adhesive Glue - 100g/400ml (Soudal)",
+    "description": "Made in Turkye Complete Glue Kit: Includes 400 mL instant spray activator and cyanoacrylate adhesive for fast, professional bonding. Instant Strong Bond: Creates a powerful bond within seconds, reducing waiting time and improving work efficiency. Multi-Purpose Use: Ideal for wood, MDF, plywood, laminate, rubber, leather, plastics, foam, a",
+    "specs": [
+      "Instant Strong Bond: Creates a powerful bond within seconds, reducing waiting time and improving work efficiency",
+      "Multi-Purpose Use: Ideal for wood, MDF, plywood, laminate, rubber, leather, plastics, foam, a"
+    ]
+  },
+  {
+    "id": "prod-lmp-efbbbf",
+    "name": "Epobond Super Glue 20gm (GP-2000)",
+    "shortName": "Epobond Super Glue 20gm (GP-2000)",
+    "slug": "lmp-epobond-super-glue-20gm-gp-2000",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9923/conversions/gp-2000-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9923/conversions/gp-2000-cover.png",
+      "https://lampatronics.com/storage/9923/gp-2000.png"
+    ],
+    "imageAlt": "Epobond Super Glue 20gm (GP-2000)",
+    "description": "Epobond Super Glue 20gm (GP-2000) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-8545e8",
+    "name": "Epobond Super Glue 3gm",
+    "shortName": "Epobond Super Glue 3gm",
+    "slug": "lmp-epobond-super-glue-3gm",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2276/conversions/14f3f582-d083-4326-bb8a-a7f2f1df00c0-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2276/conversions/14f3f582-d083-4326-bb8a-a7f2f1df00c0-cover.png",
+      "https://lampatronics.com/storage/2276/14f3f582-d083-4326-bb8a-a7f2f1df00c0.png"
+    ],
+    "imageAlt": "Epobond Super Glue 3gm",
+    "description": "Epobond Super Glue 3gm — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-90fdf7",
+    "name": "Epobond Epoxy Steel With Super Glue",
+    "shortName": "Epobond Epoxy Steel With Super Glue",
+    "slug": "lmp-epobond-epoxy-steel-with-super-glue",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5962/conversions/53daefda-6a8f-4a79-b3c4-21c40ecefa26-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5962/conversions/53daefda-6a8f-4a79-b3c4-21c40ecefa26-cover.png",
+      "https://lampatronics.com/storage/5962/53daefda-6a8f-4a79-b3c4-21c40ecefa26.png"
+    ],
+    "imageAlt": "Epobond Epoxy Steel With Super Glue",
+    "description": "Epobond Epoxy Steel With Super Glue — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-42ed50",
+    "name": "Glass Syringe 10ml For adhesive application, cleaning solvents, UV glue, OCA gel, and chemical handling",
+    "shortName": "Glass Syringe 10ml For adhesive application, cleaning …",
+    "slug": "lmp-glass-syringe-10ml-for-adhesive-application-cleaning-solvents-uv-glue-oca-gel-an",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 184,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10672/conversions/61qMPzGM0nL-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10672/conversions/61qMPzGM0nL-cover.jpg",
+      "https://lampatronics.com/storage/10672/61qMPzGM0nL.jpg",
+      "https://lampatronics.com/storage/10673/610-OtyHmtL.jpg",
+      "https://lampatronics.com/storage/10674/61iFEsxmIHL.jpg",
+      "https://lampatronics.com/storage/10675/91y8sknWURL.jpg"
+    ],
+    "imageAlt": "Glass Syringe 10ml For adhesive application, cleaning solvents, UV glue, OCA gel, and chemical handling",
+    "description": "Glass Syringe Luer With Needle 10ML Glass Luer Syringe For Repair And Laboratory Use This Glass Syringe 10ml is designed for technicians who need accurate liquid control for adhesive application, cleaning solvents, UV glue, OCA gel, and chemical handling. The clear glass tube offers high visibility, smooth piston movement, and accurate me",
+    "specs": [
+      "The clear glass tube offers high visibility, smooth piston movement, and accurate me"
+    ]
+  },
+  {
+    "id": "prod-lmp-edb37d",
+    "name": "RELIFE B7000 Transparent Glue Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "shortName": "RELIFE B7000 Transparent Glue Multipurpose Adhesive (M…",
+    "slug": "lmp-relife-b7000-transparent-glue-multipurpose-adhesive-medium-viscosity-50ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10599/conversions/B7000-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10599/conversions/B7000-cover.png",
+      "https://lampatronics.com/storage/10599/B7000.png"
+    ],
+    "imageAlt": "RELIFE B7000 Transparent Glue Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "description": "RELIFE B7000 Multifunction Adhesive – 50 ml RELIFE B7000 50ml is a high-strength, transparent adhesive designed for professional repairs in electronics, telephony, accessories, crafts, and other applications requiring a flexible and durable bond. Its medium viscosity formula allows for controlled flow, ideal for bonding screens, frames, h",
+    "specs": [
+      "Its medium viscosity formula allows for controlled flow, ideal for bonding screens, frames, h"
+    ]
+  },
+  {
+    "id": "prod-lmp-a0f827",
+    "name": "KATEX E8000 Transparent Glue Multipurpose Adhesive (Medium Viscosity) - 110ml",
+    "shortName": "KATEX E8000 Transparent Glue Multipurpose Adhesive (Me…",
+    "slug": "lmp-katex-e8000-transparent-glue-multipurpose-adhesive-medium-viscosity-110ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 126,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10596/conversions/e8000---katex-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10596/conversions/e8000---katex-cover.png",
+      "https://lampatronics.com/storage/10596/e8000---katex.png"
+    ],
+    "imageAlt": "KATEX E8000 Transparent Glue Multipurpose Adhesive (Medium Viscosity) - 110ml",
+    "description": "Description KATEX E8000 Multipurpose Adhesive For Mobile Screen Repair, DIY Jewelry, Art and Resin Crafts This KATEX E-8000 110ml High-performance Glue outperforms Silicones, Acrylics, Rubber, and cement because it adheres to more surfaces with greater durability. High performance: Concentration Self leveling Adhesive with High Elasticity",
+    "specs": [
+      "High performance: Concentration Self leveling Adhesive with High Elasticity"
+    ]
+  },
+  {
+    "id": "prod-lmp-f22767",
+    "name": "KATEX T7000 Black GLUE Multipurpose Adhesive (Medium Viscosity) - 110ml",
+    "shortName": "KATEX T7000 Black GLUE Multipurpose Adhesive (Medium V…",
+    "slug": "lmp-katex-t7000-black-glue-multipurpose-adhesive-medium-viscosity-110ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 126,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10587/conversions/A6DF8798-9EB4-49F9-A320-12B208DF3068-cover.PNG",
+    "images": [
+      "https://lampatronics.com/storage/10587/conversions/A6DF8798-9EB4-49F9-A320-12B208DF3068-cover.PNG",
+      "https://lampatronics.com/storage/10587/A6DF8798-9EB4-49F9-A320-12B208DF3068.PNG",
+      "https://lampatronics.com/storage/10588/KATEX-T7000-Black-Glue-Packaging.png"
+    ],
+    "imageAlt": "KATEX T7000 Black GLUE Multipurpose Adhesive (Medium Viscosity) - 110ml",
+    "description": "Description Katex T7000 glue is a black, industrial-grade multi-purpose adhesive that mobile repair technicians rely on for jobs where a strong, semi-flexible bond matters more than a rigid one. Unlike epoxy or super glue that hardens brittle and cracks under stress, T7000 cures into a rubber-like bond that flexes slightly with the materi",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-edfc94",
+    "name": "Hot Melt Glue Gun 100W - HH-HJ019 - Yellow",
+    "shortName": "Hot Melt Glue Gun 100W - HH-HJ019 - Yellow",
+    "slug": "lmp-hot-melt-glue-gun-100w-hh-hj019-yellow",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 311,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10136/conversions/100w-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10136/conversions/100w-cover.png",
+      "https://lampatronics.com/storage/10136/100w.png"
+    ],
+    "imageAlt": "Hot Melt Glue Gun 100W - HH-HJ019 - Yellow",
+    "description": "Product description This powerful 100W hot glue gun is the perfect tool for all your crafting, DIY, and repair projects. Designed for both home and professional use, it operates on AC 100-240V at 50/60Hz, making it compatible with a wide range of power outlets. The bright yellow body is easy to spot in any workspace, while the ergonomic g",
+    "specs": [
+      "Product description This powerful 100W hot glue gun is the perfect tool for all your crafting, DIY, and repair projects",
+      "The bright yellow body is easy to spot in any workspace, while the ergonomic g"
+    ]
+  },
+  {
+    "id": "prod-lmp-de7b59",
+    "name": "Hot Melt Glue Gun 60W - Model YB-709",
+    "shortName": "Hot Melt Glue Gun 60W - Model YB-709",
+    "slug": "lmp-hot-melt-glue-gun-60w-model-yb-709",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10119/conversions/60w-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10119/conversions/60w-cover.png",
+      "https://lampatronics.com/storage/10119/60w.png",
+      "https://lampatronics.com/storage/10120/2.jpg",
+      "https://lampatronics.com/storage/10121/images-(1).jpeg",
+      "https://lampatronics.com/storage/10122/411bAqdK1uL.jpg",
+      "https://lampatronics.com/storage/10123/41BeAIHhP2L._SX679_.jpg"
+    ],
+    "imageAlt": "Hot Melt Glue Gun 60W - Model YB-709",
+    "description": "🔥 Professional 60W Hot Melt Glue Gun for DIY, Crafts & Repairs Complete all your creative and repair projects with this premium quality 60W Hot Melt Glue Gun, designed for fast heating, smooth glue dispensing and comfortable handling. Whether you are working on DIY crafts, home decoration, school projects, furniture repair or hobby activ",
+    "specs": [
+      "Whether you are working on DIY crafts, home decoration, school projects, furniture repair or hobby activ"
+    ]
+  },
+  {
+    "id": "prod-lmp-3ed4c3",
+    "name": "Hot Melt Glue Gun 100W (HSL-517)",
+    "shortName": "Hot Melt Glue Gun 100W (HSL-517)",
+    "slug": "lmp-hot-melt-glue-gun-100w-hsl-517",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 184,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10373/conversions/100w-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10373/conversions/100w-cover.png",
+      "https://lampatronics.com/storage/10373/100w.png",
+      "https://lampatronics.com/storage/10374/He911daad5d6146e5a0264ff49c69561ai.jpg",
+      "https://lampatronics.com/storage/10375/H162cb1361fca444794a81f4724a8f92fC.jpg"
+    ],
+    "imageAlt": "Hot Melt Glue Gun 100W (HSL-517)",
+    "description": "100 Watts Hot Melt Glue Gun (HSL-517) Full Size Power 100 Watts Hot Melt Glue Gun for Construction,DIY&Crafts,Chandler Tool High Temperature Large Glue Gun,Preheat within 90s,Use the Diameter 11mm/0.43\" Glue Sticks,Perfect for Home Repairing,Arts and Crafts This electric hot melt glue gun is very useful for great for smaller craft project",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-1a4592",
+    "name": "Glue Gun Stick 11mm For (Large Size Glue Gun) 1Pcs",
+    "shortName": "Glue Gun Stick 11mm For (Large Size Glue Gun) 1Pcs",
+    "slug": "lmp-glue-gun-stick-11mm-for-large-size-glue-gun-1pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3279/conversions/d0209a4f-500d-429a-a4dc-e067944b7970-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3279/conversions/d0209a4f-500d-429a-a4dc-e067944b7970-cover.png",
+      "https://lampatronics.com/storage/3279/d0209a4f-500d-429a-a4dc-e067944b7970.png"
+    ],
+    "imageAlt": "Glue Gun Stick 11mm For (Large Size Glue Gun) 1Pcs",
+    "description": "length : 190mm = 19CM Diameter : 11mm",
+    "specs": [
+      "length : 190mm = 19CM Diameter : 11mm"
+    ]
+  },
+  {
+    "id": "prod-lmp-81aa50",
+    "name": "Glue Gun Stick 7mm For (Meduim and Small Size Glue Gun) 1Pcs",
+    "shortName": "Glue Gun Stick 7mm For (Meduim and Small Size Glue Gun…",
+    "slug": "lmp-glue-gun-stick-7mm-for-meduim-and-small-size-glue-gun-1pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3273/conversions/d89bcf05-9b40-4934-9da4-5ac5ca867d4f-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3273/conversions/d89bcf05-9b40-4934-9da4-5ac5ca867d4f-cover.jpg",
+      "https://lampatronics.com/storage/3273/d89bcf05-9b40-4934-9da4-5ac5ca867d4f.jpg"
+    ],
+    "imageAlt": "Glue Gun Stick 7mm For (Meduim and Small Size Glue Gun) 1Pcs",
+    "description": "length : 190mm = 19CM Diameter : 7mm Qty : 1Pcs",
+    "specs": [
+      "length : 190mm = 19CM Diameter : 7mm Qty : 1Pcs"
+    ]
+  },
+  {
+    "id": "prod-lmp-765ab9",
+    "name": "Epobond instant adhesive (CX-495) For high-speed, high-strength welding of various types of plastics and rubber",
+    "shortName": "Epobond instant adhesive (CX-495) For high-speed, high…",
+    "slug": "lmp-epobond-instant-adhesive-cx-495-for-high-speed-high-strength-welding-of-various-",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10734/conversions/CX-495-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10734/conversions/CX-495-cover.png",
+      "https://lampatronics.com/storage/10734/CX-495.png"
+    ],
+    "imageAlt": "Epobond instant adhesive (CX-495) For high-speed, high-strength welding of various types of plastics and rubber",
+    "description": "اللزوجة : عالية (مخلوط مع مطاط صناعى) السطح : متجانسين نوع السطح المناسب : سيور مطاطية إيبوبوند سى أكس ٤٩٥ هو لاصق سيانو أكريليت الأثيل منخفض الى متوسط اللزوجة إيبوبوند سى أكس ٤٩٥ مصمم خصيصاً للحامات عالية السرعة وعالية القوة لأنواع البلاستيك والمطاط عندما تلحم مع بعضها البعض أو مع أسطح شائعة أخرى التطبيقات المفضلة إيبوبوند سى أكس ٤٩٥ مصم",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-4eaafc",
+    "name": "Epobond instant adhesive (CX-480) For Rubber",
+    "shortName": "Epobond instant adhesive (CX-480) For Rubber",
+    "slug": "lmp-epobond-instant-adhesive-cx-480-for-rubber",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10731/conversions/cx-480-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10731/conversions/cx-480-cover.png",
+      "https://lampatronics.com/storage/10731/cx-480.png"
+    ],
+    "imageAlt": "Epobond instant adhesive (CX-480) For Rubber",
+    "description": "اللزوجة : عالية (مخلوط مع مطاط صناعى) السطح : متجانسين نوع السطح المناسب : سيور مطاطية التطبيقات المفضلة إيبوبوند سى أكس ٤٨٠ مصمم خصيصاً لتوفير وصلة أكثر مرونة من مركبات سيانو أكريليت الأخرى ويمكن إستعمالة حتى ١٠٥م مع مقاومة للتغيرات الحرارية حتى ١٢٥م. يستعمل للحام تشكيلة واسعة من المواد كالمعادن البلاستيكات ، المطاط والمواد الأخرى شائعة ",
+    "specs": [
+      "يستعمل للحام تشكيلة واسعة من المواد كالمعادن البلاستيكات ، المطاط والمواد الأخرى شائعة"
+    ]
+  },
+  {
+    "id": "prod-lmp-c23042",
+    "name": "Epobond instant adhesive (CX-415) For Metal and Plastic and Rubber",
+    "shortName": "Epobond instant adhesive (CX-415) For Metal and Plasti…",
+    "slug": "lmp-epobond-instant-adhesive-cx-415-for-metal-and-plastic-and-rubber",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10728/conversions/cx-4151-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10728/conversions/cx-4151-cover.png",
+      "https://lampatronics.com/storage/10728/cx-4151.png"
+    ],
+    "imageAlt": "Epobond instant adhesive (CX-415) For Metal and Plastic and Rubber",
+    "description": "اللزوجة : عالية السطح : متجانسين نوع السطح المناسب : معدن × معدن و خشب × خشب الاصق اللحظى إيبوبوند سى أكس ٤١٥ الاصق متوسط الى عالى اللزوجة ذو أساس من إثيل سيانو أكريليت المعدل. والمركب إيبوبوند سى أكس ٤١٥ مصمم خصيصا لتوفير أداء متميز عند لحام المعادن مع معادن أو مع مواد أخرى. التطبيقات المفضلة إيبوبوند-سى أكس ٤١٥ مصمم خصيصاً للحام المعادن",
+    "specs": [
+      "والمركب إيبوبوند سى أكس ٤١٥ مصمم خصيصا لتوفير أداء متميز عند لحام المعادن مع معادن أو مع مواد أخرى",
+      "التطبيقات المفضلة إيبوبوند-سى أكس ٤١٥ مصمم خصيصاً للحام المعادن"
+    ]
+  },
+  {
+    "id": "prod-lmp-69f91c",
+    "name": "Epobond instant adhesive (CX-406) For Plastic and Rubber",
+    "shortName": "Epobond instant adhesive (CX-406) For Plastic and Rubber",
+    "slug": "lmp-epobond-instant-adhesive-cx-406",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/453/conversions/fc4d6fec-219e-422b-a5a1-5c1d69f47013-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/453/conversions/fc4d6fec-219e-422b-a5a1-5c1d69f47013-cover.png",
+      "https://lampatronics.com/storage/453/fc4d6fec-219e-422b-a5a1-5c1d69f47013.png",
+      "https://lampatronics.com/storage/454/80b98673-ecc4-4e79-9baa-e2c90b6ed271.jpg"
+    ],
+    "imageAlt": "Epobond instant adhesive (CX-406) For Plastic and Rubber",
+    "description": "اللزوجة : خفيف جدا السطح : متجانسين نوع السطح المناسب : بلاستيك × بلاستيك و مطاط × مطاط إيبوبوند سى أكس ٤٠٦ إثيل سيانو أكريليت منخفض اللزوجة. إيبوبوند سى أكس ٤٠٦ مصمم خصيصا لحام عالي السرعة. وعالى القوة لأنواع البلاستك والمطاط . ولهذا المركب أداء متميز مع كل أنواع أسطح البلاستيك والمطاط عندما تلحم مع بعضها أو مع أسطح شائعة أخرى. التطبيقات",
+    "specs": [
+      "إيبوبوند سى أكس ٤٠٦ مصمم خصيصا لحام عالي السرعة",
+      "وعالى القوة لأنواع البلاستك والمطاط",
+      "ولهذا المركب أداء متميز مع كل أنواع أسطح البلاستيك والمطاط عندما تلحم مع بعضها أو مع أسطح شائعة أخرى",
+      "التطبيقات"
+    ]
+  },
+  {
+    "id": "prod-lmp-39b51d",
+    "name": "Epobond instant adhesive (CX-401) For Paper and Leather and Wood and Rubber",
+    "shortName": "Epobond instant adhesive (CX-401) For Paper and Leathe…",
+    "slug": "lmp-epobond-instant-adhesive-cx-401",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 138,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/455/conversions/f85dc033-8371-40ed-991a-930e66cea8b0-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/455/conversions/f85dc033-8371-40ed-991a-930e66cea8b0-cover.png",
+      "https://lampatronics.com/storage/455/f85dc033-8371-40ed-991a-930e66cea8b0.png",
+      "https://lampatronics.com/storage/456/842da3c1-58cc-4392-bf0e-0ffbaac63a71.jpg"
+    ],
+    "imageAlt": "Epobond instant adhesive (CX-401) For Paper and Leather and Wood and Rubber",
+    "description": "اللزوجة : متوسطة السطح : مختلفين نوع السطح المناسب : مطاط × معدن و مطاط × بلاستيك إيبوبوند سى أكس ٤٠١ هو لاصق سريع التصلب جدا متوسط الى منخفض اللزوجة ذو أساس من إثيل سيانو أكريليت إيبوبوند سى أكس ٤٠١ مصمم خصيصا لحام تشكيلة واسعة من المواد، بما في ذلك الأسطح الحمضية وبعض الأسطح المسامية، حيث يحتاج الأمر الى أزمنة تصلب سريعة. التطبيقات المف",
+    "specs": [
+      "التطبيقات المف"
+    ]
+  },
+  {
+    "id": "prod-lmp-b32f1d",
+    "name": "Mechanic E8000 Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "shortName": "Mechanic E8000 Multipurpose Adhesive (Medium Viscosity…",
+    "slug": "lmp-mechanic-e8000-multipurpose-adhesive-medium-viscosity-50ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1768/conversions/0b9361ad-2df5-4a72-a862-0391aa5b9f28-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1768/conversions/0b9361ad-2df5-4a72-a862-0391aa5b9f28-cover.jpg",
+      "https://lampatronics.com/storage/1768/0b9361ad-2df5-4a72-a862-0391aa5b9f28.jpg",
+      "https://lampatronics.com/storage/1769/7a938e4f-4fef-4e55-aabd-c1664498c983.jpg"
+    ],
+    "imageAlt": "Mechanic E8000 Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "description": "Description Mechanic® E8000 Multipurpose Adhesive For Mobile Screen Repair, DIY Jewelry, Art and Resin Crafts This Mechanic E-8000 50ml High-performance Glue outperforms Silicones, Acrylics, Rubber, and cement because it adheres to more surfaces with greater durability. High performance: Concentration Self leveling Adhesive with High Elas",
+    "specs": [
+      "High performance: Concentration Self leveling Adhesive with High Elas"
+    ]
+  },
+  {
+    "id": "prod-lmp-009663",
+    "name": "Mechanic T7000 Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "shortName": "Mechanic T7000 Multipurpose Adhesive (Medium Viscosity…",
+    "slug": "lmp-mechanic-t7000-multipurpose-adhesive-medium-viscosity-50ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1770/conversions/c891b45a-5048-48c0-93e7-ffab3a446edd-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1770/conversions/c891b45a-5048-48c0-93e7-ffab3a446edd-cover.jpg",
+      "https://lampatronics.com/storage/1770/c891b45a-5048-48c0-93e7-ffab3a446edd.jpg",
+      "https://lampatronics.com/storage/1771/b29180c8-8960-42ec-a375-9a70a52f7279.jpg"
+    ],
+    "imageAlt": "Mechanic T7000 Multipurpose Adhesive (Medium Viscosity) - 50ml",
+    "description": "Description Mechanic® T7000 Multipurpose Adhesive For Mobile Screen Repair, DIY Jewelry, Art and Resin Crafts This Mechanic T-7000 50ml High-performance Glue outperforms Silicones, Acrylics, Rubber, and cement because it adheres to more surfaces with greater durability. High performance: Concentration Self leveling Adhesive with High Elas",
+    "specs": [
+      "High performance: Concentration Self leveling Adhesive with High Elas"
+    ]
+  },
+  {
+    "id": "prod-lmp-7a0cec",
+    "name": "Self-Adhesive PTFE Teflon Tape 15mm x 10M - High Temp 300°C - Anti-Static Glass Fiber Insulation",
+    "shortName": "Self-Adhesive PTFE Teflon Tape 15mm x 10M - High Temp …",
+    "slug": "lmp-self-adhesive-ptfe-teflon-tape-15mm-x-10m-high-temp-300-c-anti-static-glass-fibe",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10582/conversions/51bdzchDD7L._AC_UL450_SY450_QL70_-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10582/conversions/51bdzchDD7L._AC_UL450_SY450_QL70_-cover.jpg",
+      "https://lampatronics.com/storage/10582/51bdzchDD7L._AC_UL450_SY450_QL70_.jpg",
+      "https://lampatronics.com/storage/10583/588.jpg"
+    ],
+    "imageAlt": "Self-Adhesive PTFE Teflon Tape 15mm x 10M - High Temp 300°C - Anti-Static Glass Fiber Insulation",
+    "description": "Self-Adhesive PTFE Teflon Tape is engineered for superior performance in high-temperature environments. It can endure temperatures ranging from -180°C to 300°C, making it ideal for various industrial applications such as vacuum sealing, 3D printing, and high-speed packaging machines. High-Temperature Resistance: Withstands -180°C to 300°C",
+    "specs": [
+      "Self-Adhesive PTFE Teflon Tape is engineered for superior performance in high-temperature environments",
+      "High-Temperature Resistance: Withstands -180°C to 300°C"
+    ]
+  },
+  {
+    "id": "prod-lmp-36d761",
+    "name": "Double Face Mounting Adhesive Tape (15mm x 3M)",
+    "shortName": "Double Face Mounting Adhesive Tape (15mm x 3M)",
+    "slug": "lmp-double-face-mounting-adhesive-tape-15mm-x-3m",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1596/conversions/6c1d63f4-8019-4924-8a3b-ebaedd3fde50-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1596/conversions/6c1d63f4-8019-4924-8a3b-ebaedd3fde50-cover.jpg",
+      "https://lampatronics.com/storage/1596/6c1d63f4-8019-4924-8a3b-ebaedd3fde50.jpg"
+    ],
+    "imageAlt": "Double Face Mounting Adhesive Tape (15mm x 3M)",
+    "description": "DESCRIPTION: Safer than Screws or Nails Strong Double-Sided Foam Tape Wall-Mount Pictures, Decorations Use On Most Types of Walls, Ceramic Tiles & Wood Surfaces Type : Lanyard Brand : null",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-ed50a6",
+    "name": "Evergreen Clear Nano Double Face Mounting Adhesive Tape Transparent (24mm Wide x 3M )",
+    "shortName": "Evergreen Clear Nano Double Face Mounting Adhesive Tap…",
+    "slug": "lmp-evergreen-clear-nano-double-face-mounting-adhesive-tape-transparent-24mm-wide-x-",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1595/conversions/bf916754-4bf5-4259-bad5-d0f81888a458-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1595/conversions/bf916754-4bf5-4259-bad5-d0f81888a458-cover.jpg",
+      "https://lampatronics.com/storage/1595/bf916754-4bf5-4259-bad5-d0f81888a458.jpg"
+    ],
+    "imageAlt": "Evergreen Clear Nano Double Face Mounting Adhesive Tape Transparent (24mm Wide x 3M )",
+    "description": "Multifunctional Nano-tech Tape - This nano double-sided tape made from the latest acrylic-gel material. By using the most advanced nano-technology, our heavy duty two sided adhesive tape has incredibly strong adhesion and excellent durability. The load-bearing capacity can reach 15kg. Easy to Use - No Tools Required. Powerful 2-Way Bond c",
+    "specs": [
+      "Multifunctional Nano-tech Tape - This nano double-sided tape made from the latest acrylic-gel material",
+      "The load-bearing capacity can reach 15kg",
+      "Easy to Use - No Tools Required",
+      "Powerful 2-Way Bond c"
+    ]
+  },
+  {
+    "id": "prod-lmp-724017",
+    "name": "Evergreen Clear Nano Double Face Mounting Adhesive Tape Transparent (12mm Wide x 3M )",
+    "shortName": "Evergreen Clear Nano Double Face Mounting Adhesive Tap…",
+    "slug": "lmp-evergreen-clear-nano-double-face-mounting-adhesive-tape-transparent-12mm-wide-x-",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1594/conversions/5124819e-4385-496b-910f-a958da222094-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1594/conversions/5124819e-4385-496b-910f-a958da222094-cover.jpg",
+      "https://lampatronics.com/storage/1594/5124819e-4385-496b-910f-a958da222094.jpg"
+    ],
+    "imageAlt": "Evergreen Clear Nano Double Face Mounting Adhesive Tape Transparent (12mm Wide x 3M )",
+    "description": "Multifunctional Nano-tech Tape - This nano double-sided tape made from the latest acrylic-gel material. By using the most advanced nano-technology, our heavy duty two sided adhesive tape has incredibly strong adhesion and excellent durability. The load-bearing capacity can reach 15kg. Easy to Use - No Tools Required. Powerful 2-Way Bond c",
+    "specs": [
+      "Multifunctional Nano-tech Tape - This nano double-sided tape made from the latest acrylic-gel material",
+      "The load-bearing capacity can reach 15kg",
+      "Easy to Use - No Tools Required",
+      "Powerful 2-Way Bond c"
+    ]
+  },
+  {
+    "id": "prod-lmp-0b84b5",
+    "name": "A4 Self-adhesive White Sticker Paper",
+    "shortName": "A4 Self-adhesive White Sticker Paper",
+    "slug": "lmp-a4-self-adhesive-sticker-label",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1313/conversions/d50c376a-d36e-4099-a973-70c9a2e51f03-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1313/conversions/d50c376a-d36e-4099-a973-70c9a2e51f03-cover.jpg",
+      "https://lampatronics.com/storage/1313/d50c376a-d36e-4099-a973-70c9a2e51f03.jpg",
+      "https://lampatronics.com/storage/1314/b11fd94f-b3e0-49c5-8e0d-58c7b5b4f39d.jpg",
+      "https://lampatronics.com/storage/1315/fc12c172-094e-4398-86cd-53e9e507c7da.jpg",
+      "https://lampatronics.com/storage/1316/c02644f2-fedd-45c1-a7ba-71ccd42f5f2d.jpg",
+      "https://lampatronics.com/storage/1317/00081563-a63e-41ae-89d9-14a85cddb996.jpg"
+    ],
+    "imageAlt": "A4 Self-adhesive White Sticker Paper",
+    "description": "A4 Self-Adhesive White Sticker Paper refers to a type of white adhesive paper that comes in an A4 size (210mm x 297mm) format, which is the standard paper size used in many countries. This type of paper is coated with adhesive on the back, allowing it to be easily peeled off and stuck to various surfaces. It is often used for creating cus",
+    "specs": [
+      "This type of paper is coated with adhesive on the back, allowing it to be easily peeled off and stuck to various surfaces",
+      "It is often used for creating cus"
+    ]
+  },
+  {
+    "id": "prod-lmp-dfca75",
+    "name": "Blue Heat Shrink (2mm) 1meter",
+    "shortName": "Blue Heat Shrink (2mm) 1meter",
+    "slug": "lmp-blue-heat-shrink-2mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8952/conversions/2mm-blue-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8952/conversions/2mm-blue-cover.jpg",
+      "https://lampatronics.com/storage/8952/2mm-blue.jpg"
+    ],
+    "imageAlt": "Blue Heat Shrink (2mm) 1meter",
+    "description": "Price for one meter Diameter: 2mm Diameter After Shrink: 1mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli"
+    ]
+  },
+  {
+    "id": "prod-lmp-16abde",
+    "name": "Red Heat Shrink (2mm) 1meter",
+    "shortName": "Red Heat Shrink (2mm) 1meter",
+    "slug": "lmp-red-heat-shrink-2mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8949/conversions/2mm-red-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8949/conversions/2mm-red-cover.jpg",
+      "https://lampatronics.com/storage/8949/2mm-red.jpg"
+    ],
+    "imageAlt": "Red Heat Shrink (2mm) 1meter",
+    "description": "Price for one meter Diameter: 2mm Diameter After Shrink: 1mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli"
+    ]
+  },
+  {
+    "id": "prod-lmp-fdf8c3",
+    "name": "Black Heat Shrink (2mm) 1meter",
+    "shortName": "Black Heat Shrink (2mm) 1meter",
+    "slug": "lmp-black-heat-shrink-2mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 4,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8946/conversions/2mm-black-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8946/conversions/2mm-black-cover.jpg",
+      "https://lampatronics.com/storage/8946/2mm-black.jpg"
+    ],
+    "imageAlt": "Black Heat Shrink (2mm) 1meter",
+    "description": "Price for one meter Diameter: 2mm Diameter After Shrink: 1mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Appli"
+    ]
+  },
+  {
+    "id": "prod-lmp-7cf5bf",
+    "name": "Yellow Heat Shrink (3mm) 1meter",
+    "shortName": "Yellow Heat Shrink (3mm) 1meter",
+    "slug": "lmp-yellow-heat-shrink-3mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8944/conversions/3mm-yellow-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8944/conversions/3mm-yellow-cover.jpg",
+      "https://lampatronics.com/storage/8944/3mm-yellow.jpg"
+    ],
+    "imageAlt": "Yellow Heat Shrink (3mm) 1meter",
+    "description": "Price for one meter Diameter: 3mm Diameter After Shrink: 1.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App",
+    "specs": [
+      "Price for one meter Diameter: 3mm Diameter After Shrink: 1",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App"
+    ]
+  },
+  {
+    "id": "prod-lmp-8b299e",
+    "name": "Blue Heat Shrink (3mm) 1meter",
+    "shortName": "Blue Heat Shrink (3mm) 1meter",
+    "slug": "lmp-blue-heat-shrink-3mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8941/conversions/3mm-blue-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8941/conversions/3mm-blue-cover.png",
+      "https://lampatronics.com/storage/8941/3mm-blue.png"
+    ],
+    "imageAlt": "Blue Heat Shrink (3mm) 1meter",
+    "description": "Price for one meter Diameter: 3mm Diameter After Shrink: 1.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App",
+    "specs": [
+      "Price for one meter Diameter: 3mm Diameter After Shrink: 1",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App"
+    ]
+  },
+  {
+    "id": "prod-lmp-42f376",
+    "name": "Red Heat Shrink (3mm) 1meter",
+    "shortName": "Red Heat Shrink (3mm) 1meter",
+    "slug": "lmp-red-heat-shrink-3mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8938/conversions/3mm-red-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8938/conversions/3mm-red-cover.jpg",
+      "https://lampatronics.com/storage/8938/3mm-red.jpg"
+    ],
+    "imageAlt": "Red Heat Shrink (3mm) 1meter",
+    "description": "Price for one meter Diameter: 3mm Diameter After Shrink: 1.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App",
+    "specs": [
+      "Price for one meter Diameter: 3mm Diameter After Shrink: 1",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App"
+    ]
+  },
+  {
+    "id": "prod-lmp-ff4e93",
+    "name": "Black Heat Shrink (3mm) 1meter",
+    "shortName": "Black Heat Shrink (3mm) 1meter",
+    "slug": "lmp-black-heat-shrink-3mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8935/conversions/3mm-black-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8935/conversions/3mm-black-cover.jpg",
+      "https://lampatronics.com/storage/8935/3mm-black.jpg"
+    ],
+    "imageAlt": "Black Heat Shrink (3mm) 1meter",
+    "description": "Price for one meter Diameter: 3mm Diameter After Shrink: 1.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App",
+    "specs": [
+      "Price for one meter Diameter: 3mm Diameter After Shrink: 1",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) App"
+    ]
+  },
+  {
+    "id": "prod-lmp-c9f379",
+    "name": "Heat Shrink (4mm) 1meter",
+    "shortName": "Heat Shrink (4mm) 1meter",
+    "slug": "lmp-heat-shrink-4mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2641/conversions/49470010-cd5c-4b70-9367-c689614e97ee-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/2641/conversions/49470010-cd5c-4b70-9367-c689614e97ee-cover.jpeg",
+      "https://lampatronics.com/storage/2641/49470010-cd5c-4b70-9367-c689614e97ee.jpeg"
+    ],
+    "imageAlt": "Heat Shrink (4mm) 1meter",
+    "description": "Diameter: 4mm Diameter After Shrink: 2mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P"
+    ]
+  },
+  {
+    "id": "prod-lmp-55830c",
+    "name": "Yellow Heat Shrink (5mm) 1meter",
+    "shortName": "Yellow Heat Shrink (5mm) 1meter",
+    "slug": "lmp-yellow-heat-shrink-5mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8791/conversions/5mm-yellow-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8791/conversions/5mm-yellow-cover.png",
+      "https://lampatronics.com/storage/8791/5mm-yellow.png"
+    ],
+    "imageAlt": "Yellow Heat Shrink (5mm) 1meter",
+    "description": "Diameter: 5mm Diameter After Shrink: 2.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation",
+    "specs": [
+      "Diameter: 5mm Diameter After Shrink: 2",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation"
+    ]
+  },
+  {
+    "id": "prod-lmp-14b8bd",
+    "name": "Blue Heat Shrink (5mm) 1meter",
+    "shortName": "Blue Heat Shrink (5mm) 1meter",
+    "slug": "lmp-blue-heat-shrink-5mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8794/conversions/5mm-blue-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8794/conversions/5mm-blue-cover.jpg",
+      "https://lampatronics.com/storage/8794/5mm-blue.jpg"
+    ],
+    "imageAlt": "Blue Heat Shrink (5mm) 1meter",
+    "description": "Diameter: 5mm Diameter After Shrink: 2.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation",
+    "specs": [
+      "Diameter: 5mm Diameter After Shrink: 2",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation"
+    ]
+  },
+  {
+    "id": "prod-lmp-9b47eb",
+    "name": "Red Heat Shrink (5mm) 1meter",
+    "shortName": "Red Heat Shrink (5mm) 1meter",
+    "slug": "lmp-red-heat-shrink-5mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8788/conversions/5mm-red-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8788/conversions/5mm-red-cover.jpg",
+      "https://lampatronics.com/storage/8788/5mm-red.jpg"
+    ],
+    "imageAlt": "Red Heat Shrink (5mm) 1meter",
+    "description": "Diameter: 5mm Diameter After Shrink: 2.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation",
+    "specs": [
+      "Diameter: 5mm Diameter After Shrink: 2",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation"
+    ]
+  },
+  {
+    "id": "prod-lmp-a849ea",
+    "name": "Black Heat Shrink (5mm) 1meter",
+    "shortName": "Black Heat Shrink (5mm) 1meter",
+    "slug": "lmp-black-heat-shrink-5mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8795/conversions/5mm-black-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/8795/conversions/5mm-black-cover.jpg",
+      "https://lampatronics.com/storage/8795/5mm-black.jpg"
+    ],
+    "imageAlt": "Black Heat Shrink (5mm) 1meter",
+    "description": "Diameter: 5mm Diameter After Shrink: 2.5mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation",
+    "specs": [
+      "Diameter: 5mm Diameter After Shrink: 2",
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation"
+    ]
+  },
+  {
+    "id": "prod-lmp-e4b132",
+    "name": "Yellow Heat Shrink (6mm) 1meter",
+    "shortName": "Yellow Heat Shrink (6mm) 1meter",
+    "slug": "lmp-yellow-heat-shrink-6mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7014/conversions/6mm-yellow-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7014/conversions/6mm-yellow-cover.jpg",
+      "https://lampatronics.com/storage/7014/6mm-yellow.jpg"
+    ],
+    "imageAlt": "Yellow Heat Shrink (6mm) 1meter",
+    "description": "Diameter: 6mm Diameter After Shrink: 3mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P"
+    ]
+  },
+  {
+    "id": "prod-lmp-0aa0d7",
+    "name": "Blue Heat Shrink (6mm) 1meter",
+    "shortName": "Blue Heat Shrink (6mm) 1meter",
+    "slug": "lmp-blue-heat-shrink-6mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7011/conversions/6mm-blue-e-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7011/conversions/6mm-blue-e-cover.png",
+      "https://lampatronics.com/storage/7011/6mm-blue-e.png"
+    ],
+    "imageAlt": "Blue Heat Shrink (6mm) 1meter",
+    "description": "Diameter: 6mm Diameter After Shrink: 3mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P"
+    ]
+  },
+  {
+    "id": "prod-lmp-f513a4",
+    "name": "Red Heat Shrink (6mm) 1meter",
+    "shortName": "Red Heat Shrink (6mm) 1meter",
+    "slug": "lmp-red-heat-shrink-6mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7006/conversions/6mm-red-d-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7006/conversions/6mm-red-d-cover.jpg",
+      "https://lampatronics.com/storage/7006/6mm-red-d.jpg",
+      "https://lampatronics.com/storage/7007/6mm-red.jpg"
+    ],
+    "imageAlt": "Red Heat Shrink (6mm) 1meter",
+    "description": "Diameter: 6mm Diameter After Shrink: 3mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P"
+    ]
+  },
+  {
+    "id": "prod-lmp-0449a1",
+    "name": "Black Heat Shrink (6mm) 1meter",
+    "shortName": "Black Heat Shrink (6mm) 1meter",
+    "slug": "lmp-black-heat-shrink-6mm-1meter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7003/conversions/6mm-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7003/conversions/6mm-cover.jpg",
+      "https://lampatronics.com/storage/7003/6mm.jpg"
+    ],
+    "imageAlt": "Black Heat Shrink (6mm) 1meter",
+    "description": "Diameter: 6mm Diameter After Shrink: 3mm Material properties Material: Flexible Flame Retardant & Cross-Linked Polyolefin Shrink Temperature: 90°C Operating Temperature: -55°C ~ 125°C Radial Shrinkage: 50% Min Longitudinal Shrinkage: 5 % Max Tensile Strength: ≥10.4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P",
+    "specs": [
+      "4Mpa Flammability: VW-1 (Vertical Flame Test Pass) Applications Insulation P"
+    ]
+  },
+  {
+    "id": "prod-lmp-5a48fb",
+    "name": "LED Strip Connector for 10mm Single Color Tape Lights Fixed Clamps",
+    "shortName": "LED Strip Connector for 10mm Single Color Tape Lights …",
+    "slug": "lmp-led-strip-connector-for-10mm-single-color-tape-lights-fixed-clamps",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10704/conversions/10mm-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10704/conversions/10mm-cover.png",
+      "https://lampatronics.com/storage/10704/10mm.png",
+      "https://lampatronics.com/storage/10705/6-inch-any-angle-10-pack-2pin-10mm-solderless-led-light-strip-connector-single-color-con-10s-cs10-10pk-hitlights-39218454200560.jpg",
+      "https://lampatronics.com/storage/10706/6-inch-any-angle-10-pack-2pin-10mm-solderless-led-light-strip-connector-single-color-con-10s-cs10-10pk-hitlights-39218454135024.jpg",
+      "https://lampatronics.com/storage/10707/ledmag-400-001-cob-1-9eea68ebb982_08f0dc4d-df8b-4275-84ed-6e29798df811.webp",
+      "https://lampatronics.com/storage/10708/2x-cob-led-strip-light-8mm-power-cable-connector-bare-wire-1059913_1024x.jpg",
+      "https://lampatronics.com/storage/10709/Sbdb92886d7b845f490a3468c33d31ebdX.jpg"
+    ],
+    "imageAlt": "LED Strip Connector for 10mm Single Color Tape Lights Fixed Clamps",
+    "description": "Product Description Simplify your custom LED lighting projects with our 10mm 2-Pin LED Strip to Cable Connector . Built specifically for 10mm-wide single-color LED tape lights (such as high-output 5050, 2835, and 5630 SMD or COB strips), this solderless adapter creates a tight, reliable electrical link between your cut LED strip and power",
+    "specs": [
+      "Product Description Simplify your custom LED lighting projects with our 10mm 2-Pin LED Strip to Cable Connector"
+    ]
+  },
+  {
+    "id": "prod-lmp-209a6e",
+    "name": "LED Strip Connector for 8mm Single Color Tape Lights Fixed Clamps",
+    "shortName": "LED Strip Connector for 8mm Single Color Tape Lights F…",
+    "slug": "lmp-led-strip-connector-8mm",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10696/conversions/8MM-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10696/conversions/8MM-cover.png",
+      "https://lampatronics.com/storage/10696/8MM.png",
+      "https://lampatronics.com/storage/10698/agge_strip_to_strip_8mm_10cm_3_normal.jpg",
+      "https://lampatronics.com/storage/10699/61feor2Ux-L.jpg",
+      "https://lampatronics.com/storage/10702/universal-connector-for-two-mono-strips-of-8-and-10mm.jpg",
+      "https://lampatronics.com/storage/10703/51y1C5oNndL._AC_SL1100_.jpg"
+    ],
+    "imageAlt": "LED Strip Connector for 8mm Single Color Tape Lights Fixed Clamps",
+    "description": "Product Description Make custom LED lighting installations fast, clean, and reliable with our 8mm 2-Pin LED Strip to Cable Connector . Designed for 8mm-wide single-color LED tape lights, this solderless clip creates a secure electrical bond between your cut LED strip and bare power cables. Simply open the clasp, align the polarity (+/-), ",
+    "specs": [
+      "Simply open the clasp, align the polarity (+/-),"
+    ]
+  },
+  {
+    "id": "prod-lmp-27a9c2",
+    "name": "High Temperature (Kapton) Tape 20mm Width - 30m Length",
+    "shortName": "High Temperature (Kapton) Tape 20mm Width - 30m Length",
+    "slug": "lmp-high-temperature-kapton-tape-20mm-width-30m-length",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 173,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/838/conversions/d2050867-35e5-48cc-ad1e-113b3b12b2d4-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/838/conversions/d2050867-35e5-48cc-ad1e-113b3b12b2d4-cover.png",
+      "https://lampatronics.com/storage/838/d2050867-35e5-48cc-ad1e-113b3b12b2d4.png",
+      "https://lampatronics.com/storage/839/37949ecf-c10a-428e-b6d4-d13a55c60eb7.jpg"
+    ],
+    "imageAlt": "High Temperature (Kapton) Tape 20mm Width - 30m Length",
+    "description": "DESCRIPTION: This Product is a high temperature resistant adhesive tape. This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range. Kapton tape with silicone adhesive exhibits better adhesion to \"difficult surfaces\", but at the same time the high adhesive film bond greatl",
+    "specs": [
+      "DESCRIPTION: This Product is a high temperature resistant adhesive tape",
+      "This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range"
+    ]
+  },
+  {
+    "id": "prod-lmp-6a3186",
+    "name": "High Temperature (Kapton) Tape 15mm Width - 30m Length",
+    "shortName": "High Temperature (Kapton) Tape 15mm Width - 30m Length",
+    "slug": "lmp-high-temperature-kapton-tape-15mm-width-30m-length",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 155,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/840/conversions/6574b022-4224-424a-b71c-83a9e492dbe7-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/840/conversions/6574b022-4224-424a-b71c-83a9e492dbe7-cover.png",
+      "https://lampatronics.com/storage/840/6574b022-4224-424a-b71c-83a9e492dbe7.png",
+      "https://lampatronics.com/storage/841/d120272e-eb18-48cc-ab15-bbc6efddd781.jpg"
+    ],
+    "imageAlt": "High Temperature (Kapton) Tape 15mm Width - 30m Length",
+    "description": "DESCRIPTION: This Product is a high temperature resistant adhesive tape. This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range. Kapton tape with silicone adhesive exhibits better adhesion to \"difficult surfaces\", but at the same time the high adhesive film bond greatl",
+    "specs": [
+      "DESCRIPTION: This Product is a high temperature resistant adhesive tape",
+      "This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range"
+    ]
+  },
+  {
+    "id": "prod-lmp-b46fca",
+    "name": "High Temperature (Kapton) Tape 10mm Width - 30m Length",
+    "shortName": "High Temperature (Kapton) Tape 10mm Width - 30m Length",
+    "slug": "lmp-high-temperature-kapton-tape-10mm-width-30m-length",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 126,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1055/conversions/b678b861-d9ae-4a36-82e8-d6822bf85132-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1055/conversions/b678b861-d9ae-4a36-82e8-d6822bf85132-cover.jpg",
+      "https://lampatronics.com/storage/1055/b678b861-d9ae-4a36-82e8-d6822bf85132.jpg",
+      "https://lampatronics.com/storage/1056/294c3505-3309-4063-b056-b7ac73543bad.jpg"
+    ],
+    "imageAlt": "High Temperature (Kapton) Tape 10mm Width - 30m Length",
+    "description": "DESCRIPTION: This Product is a high temperature resistant adhesive tape. This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range. Kapton tape with silicone adhesive exhibits better adhesion to \"difficult surfaces\", but at the same time the high adhesive film bond greatl",
+    "specs": [
+      "DESCRIPTION: This Product is a high temperature resistant adhesive tape",
+      "This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range"
+    ]
+  },
+  {
+    "id": "prod-lmp-96e725",
+    "name": "High Temperature (Kapton) Tape 6mm Width - 30m Length",
+    "shortName": "High Temperature (Kapton) Tape 6mm Width - 30m Length",
+    "slug": "lmp-high-temperature-kapton-tape-6mm-width-30m-length",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1078/conversions/c76481aa-f0c9-45c4-a79b-4524b383949d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1078/conversions/c76481aa-f0c9-45c4-a79b-4524b383949d-cover.png",
+      "https://lampatronics.com/storage/1078/c76481aa-f0c9-45c4-a79b-4524b383949d.png",
+      "https://lampatronics.com/storage/1079/0d9ceb0e-7cd8-4ff0-a4fa-41e741e57c7e.jpg"
+    ],
+    "imageAlt": "High Temperature (Kapton) Tape 6mm Width - 30m Length",
+    "description": "DESCRIPTION: This Product is a high temperature resistant adhesive tape. This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range. Kapton tape with silicone adhesive exhibits better adhesion to \"difficult surfaces\", but at the same time the high adhesive film bond greatl",
+    "specs": [
+      "DESCRIPTION: This Product is a high temperature resistant adhesive tape",
+      "This single sided tape consists of a Kapton polyimide film with a silicone adhesive, compatible with a wide temperature range"
+    ]
+  },
+  {
+    "id": "prod-lmp-c5d23f",
+    "name": "Hss Step Cone Taper Drill Titanium (3PCS)",
+    "shortName": "Hss Step Cone Taper Drill Titanium (3PCS)",
+    "slug": "lmp-hss-step-cone-taper-drill-titanium-3pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 345,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3997/conversions/9f67c947-3b48-49bd-94a4-c64c2a301445-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3997/conversions/9f67c947-3b48-49bd-94a4-c64c2a301445-cover.png",
+      "https://lampatronics.com/storage/3997/9f67c947-3b48-49bd-94a4-c64c2a301445.png",
+      "https://lampatronics.com/storage/3998/a3e72cac-32ed-4bbe-9f3e-1bb81867b5d2.png"
+    ],
+    "imageAlt": "Hss Step Cone Taper Drill Titanium (3PCS)",
+    "description": "APPLICATIONS Specialty step drill designed to machine a large number of different hole diameters with a single tool. Single cutting edge creates perfectly round holes in metal, plastic, and wood without center punching. For use with thin materials. Two general variations are available for either self-starting holes or for enlarging existi",
+    "specs": [
+      "APPLICATIONS Specialty step drill designed to machine a large number of different hole diameters with a single tool",
+      "Single cutting edge creates perfectly round holes in metal, plastic, and wood without center punching",
+      "For use with thin materials",
+      "Two general variations are available for either self-starting holes or for enlarging existi"
+    ]
+  },
+  {
+    "id": "prod-lmp-fc253a",
+    "name": "PVC Insulating Tape 0.13mm x 18mm x 10Yard",
+    "shortName": "PVC Insulating Tape 0.13mm x 18mm x 10Yard",
+    "slug": "lmp-pvc-insulating-tape-0-13mm-x-18mm-x-10yard",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6837/conversions/69e10fac-dbbf-4219-ab48-2ec2b2e7f7dc-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6837/conversions/69e10fac-dbbf-4219-ab48-2ec2b2e7f7dc-cover.jpg",
+      "https://lampatronics.com/storage/6837/69e10fac-dbbf-4219-ab48-2ec2b2e7f7dc.jpg"
+    ],
+    "imageAlt": "PVC Insulating Tape 0.13mm x 18mm x 10Yard",
+    "description": "PVC Insulating Tape - 0.13mm x 18mm x 10Yard Random Color : If you need special color please contact us or write in the note, thank you Made in china",
+    "specs": [
+      "PVC Insulating Tape - 0",
+      "13mm x 18mm x 10Yard Random Color : If you need special color please contact us or write in the note, thank you Made in china"
+    ]
+  },
+  {
+    "id": "prod-lmp-b8c398",
+    "name": "Rotary Taper Potentiometer POT (2K Ohm) (RV24YN20SB202)",
+    "shortName": "Rotary Taper Potentiometer POT (2K Ohm) (RV24YN20SB202)",
+    "slug": "lmp-rotary-taper-potentiometer-pot-2k-ohm-rv24yn20sb202",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4079/conversions/9028c18b-e3f1-4679-bcbb-3b19fa9ba972-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4079/conversions/9028c18b-e3f1-4679-bcbb-3b19fa9ba972-cover.png",
+      "https://lampatronics.com/storage/4079/9028c18b-e3f1-4679-bcbb-3b19fa9ba972.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (2K Ohm) (RV24YN20SB202)",
+    "description": "RV24YN 20S B202 2K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 2K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance Value",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance Value"
+    ]
+  },
+  {
+    "id": "prod-lmp-d7c2a7",
+    "name": "Rotary Taper Potentiometer POT (5K Ohm) (RV24YN20SB502)",
+    "shortName": "Rotary Taper Potentiometer POT (5K Ohm) (RV24YN20SB502)",
+    "slug": "lmp-rotary-taper-potentiometer-pot-5k-ohm-rv24yn20sb502",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4078/conversions/80f05af2-f998-4d1b-a59e-b1d4ab7b2693-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4078/conversions/80f05af2-f998-4d1b-a59e-b1d4ab7b2693-cover.png",
+      "https://lampatronics.com/storage/4078/80f05af2-f998-4d1b-a59e-b1d4ab7b2693.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (5K Ohm) (RV24YN20SB502)",
+    "description": "RV24YN 20S B502 5K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 5K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance Value",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance Value"
+    ]
+  },
+  {
+    "id": "prod-lmp-d61235",
+    "name": "Rotary Taper Potentiometer POT (10K Ohm) (RV24YN20SB103)",
+    "shortName": "Rotary Taper Potentiometer POT (10K Ohm) (RV24YN20SB103)",
+    "slug": "lmp-rotary-taper-potentiometer-pot-10k-ohm-rv24yn20sb103",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4077/conversions/4bd41bbf-0833-47e5-b2b6-893d2164f4f0-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4077/conversions/4bd41bbf-0833-47e5-b2b6-893d2164f4f0-cover.png",
+      "https://lampatronics.com/storage/4077/4bd41bbf-0833-47e5-b2b6-893d2164f4f0.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (10K Ohm) (RV24YN20SB103)",
+    "description": "RV24YN 20S B103 10K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 10K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance Val",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance Val"
+    ]
+  },
+  {
+    "id": "prod-lmp-7c937c",
+    "name": "Rotary Taper Potentiometer POT (20K Ohm) (RV24YN20SB203)",
+    "shortName": "Rotary Taper Potentiometer POT (20K Ohm) (RV24YN20SB203)",
+    "slug": "lmp-rotary-taper-potentiometer-pot-20k-ohm-rv24yn20sb203",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4076/conversions/a781da3c-b684-444d-8281-20896298a14c-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4076/conversions/a781da3c-b684-444d-8281-20896298a14c-cover.png",
+      "https://lampatronics.com/storage/4076/a781da3c-b684-444d-8281-20896298a14c.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (20K Ohm) (RV24YN20SB203)",
+    "description": "RV24YN 20S B203 20K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 10K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance Val",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance Val"
+    ]
+  },
+  {
+    "id": "prod-lmp-bb5445",
+    "name": "Rotary Taper Potentiometer POT (50K Ohm) (RV24YN20SB503)",
+    "shortName": "Rotary Taper Potentiometer POT (50K Ohm) (RV24YN20SB503)",
+    "slug": "lmp-rotary-taper-potentiometer-pot-50k-ohm-rv24yn20sb503",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4075/conversions/d9bfb4af-cf0f-43b8-ba99-c51996a6f320-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4075/conversions/d9bfb4af-cf0f-43b8-ba99-c51996a6f320-cover.png",
+      "https://lampatronics.com/storage/4075/d9bfb4af-cf0f-43b8-ba99-c51996a6f320.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (50K Ohm) (RV24YN20SB503)",
+    "description": "RV24YN 20S B503 50K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 50K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance Val",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance Val"
+    ]
+  },
+  {
+    "id": "prod-lmp-db1fee",
+    "name": "Rotary Taper Potentiometer POT (100K Ohm) (RV24YN20SB104)",
+    "shortName": "Rotary Taper Potentiometer POT (100K Ohm) (RV24YN20SB1…",
+    "slug": "lmp-rotary-taper-potentiometer-pot-100k-ohm-rv24yn20sb104",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4074/conversions/94445b3e-817c-401e-bf8e-206ab4b37108-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4074/conversions/94445b3e-817c-401e-bf8e-206ab4b37108-cover.png",
+      "https://lampatronics.com/storage/4074/94445b3e-817c-401e-bf8e-206ab4b37108.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (100K Ohm) (RV24YN20SB104)",
+    "description": "RV24YN 20S B104 100K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 100K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance V",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance V"
+    ]
+  },
+  {
+    "id": "prod-lmp-15de97",
+    "name": "Rotary Taper Potentiometer POT (500K Ohm) (RV24YN20SB504)",
+    "shortName": "Rotary Taper Potentiometer POT (500K Ohm) (RV24YN20SB5…",
+    "slug": "lmp-rotary-taper-potentiometer-pot-500k-ohm-rv24yn20sb504",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4073/conversions/9a56d7ce-8bda-4052-82cc-0b112cfff03d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4073/conversions/9a56d7ce-8bda-4052-82cc-0b112cfff03d-cover.png",
+      "https://lampatronics.com/storage/4073/9a56d7ce-8bda-4052-82cc-0b112cfff03d.png"
+    ],
+    "imageAlt": "Rotary Taper Potentiometer POT (500K Ohm) (RV24YN20SB504)",
+    "description": "RV24YN 20S B504 500K Ohm Carbon Composition Rotary Taper Potentiometer Pots Describe 500K Ohm Resistance, 10% Tolerance, 3 Terminals Potentiometer, come with a Dial and a Control Knob. This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's. Product Name Potentiometer Model RV24YN-20S Resistance V",
+    "specs": [
+      "This Potentiometer is widely used to adjust timer, speed, temperature in all kinds of equipment's",
+      "Product Name Potentiometer Model RV24YN-20S Resistance V"
+    ]
+  },
+  {
+    "id": "prod-lmp-cb1c56",
+    "name": "T12-D+ Digital Display Adjustable Soldering Iron Station Kit 75W (OSS-TEAM)",
+    "shortName": "T12-D+ Digital Display Adjustable Soldering Iron Stati…",
+    "slug": "lmp-t12-d-digital-display-adjustable-soldering-iron-station-kit-75w-oss-team",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2415,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10627/conversions/T12-D+-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10627/conversions/T12-D+-cover.png",
+      "https://lampatronics.com/storage/10627/T12-D+.png"
+    ],
+    "imageAlt": "T12-D+ Digital Display Adjustable Soldering Iron Station Kit 75W (OSS-TEAM)",
+    "description": "The OSS TEAM T12-D+ Digital Soldering Station is a powerful and compact soldering solution built around the popular T12 cartridge system. With a power output of around 72W, it delivers extremely fast heat-up—reaching working temperature within seconds—making it ideal for both delicate and heavy soldering tasks. Its PID temperature control",
+    "specs": [
+      "Its PID temperature control"
+    ]
+  },
+  {
+    "id": "prod-lmp-c429d7",
+    "name": "T210 Digital Display Adjustable Soldering Iron Station Kit 75W (OSS-TEAM)",
+    "shortName": "T210 Digital Display Adjustable Soldering Iron Station…",
+    "slug": "lmp-t210-digital-display-adjustable-soldering-iron-station-kit-75w-oss-team",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3162,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/980/conversions/9223546e-7ed3-4760-a31b-d66007854dc1-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/980/conversions/9223546e-7ed3-4760-a31b-d66007854dc1-cover.jpg",
+      "https://lampatronics.com/storage/980/9223546e-7ed3-4760-a31b-d66007854dc1.jpg",
+      "https://lampatronics.com/storage/981/448f65c3-ee2e-470f-a348-23ad91de0702.jpg",
+      "https://lampatronics.com/storage/982/2ac0d15a-6bfb-4653-9d56-2dcdba3e2c45.jpg",
+      "https://lampatronics.com/storage/983/66dee936-5f77-4907-abe1-c7ac0369c83e.jpg",
+      "https://lampatronics.com/storage/984/2caefa5d-732d-4201-9440-76a3e3f89f06.jpg",
+      "https://lampatronics.com/storage/985/76b3d2c7-ae58-4f97-aa7f-a1e90b350720.png",
+      "https://lampatronics.com/storage/986/e241e002-a281-4bff-88db-482edabc6c66.jpg",
+      "https://lampatronics.com/storage/987/3a0b7984-f279-49c9-bf35-da7aafe95ac8.jpg"
+    ],
+    "imageAlt": "T210 Digital Display Adjustable Soldering Iron Station Kit 75W (OSS-TEAM)",
+    "description": "T210 Digital Soldering Iron Station Kit 75W The T210 Digital Soldering Iron Station Kit 75W is a high-performance soldering solution designed for precision electronics work and professional-grade soldering tasks. Featuring a sleek digital control interface, this station offers accurate temperature regulation, typically ranging from 100°C ",
+    "specs": [
+      "Featuring a sleek digital control interface, this station offers accurate temperature regulation, typically ranging from 100°C"
+    ]
+  },
+  {
+    "id": "prod-lmp-b1881f",
+    "name": "SMD Soldering Station Hot Air & Soldering Iron MR 852D+",
+    "shortName": "SMD Soldering Station Hot Air & Soldering Iron MR 852D+",
+    "slug": "lmp-smd-soldering-station-hot-air-soldering-iron-mr-852d-a",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3162,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9984/conversions/852d+-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/9984/conversions/852d+-cover.jpeg",
+      "https://lampatronics.com/storage/9984/852d+.jpeg"
+    ],
+    "imageAlt": "SMD Soldering Station Hot Air & Soldering Iron MR 852D+",
+    "description": "Soldering Stations, High Temperature Resistant Soldering Rework Station Hot Air for Components EU Plug AC220V Specification: Item Type: Hot Air Rework Station Shell Material: Aluminum alloy Fan Power Consumption: 700W Soldering Iron Power Consumption: 60W Temperature Adjustment Range: 100 degrees celsius-450 degrees celsius Display Form: ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-16766c",
+    "name": "KADA Solder Iron Handle for Soldering Station",
+    "shortName": "KADA Solder Iron Handle for Soldering Station",
+    "slug": "lmp-kada-solder-iron-handle-for-soldering-station",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 201,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1388/conversions/da81634b-be2d-4169-a761-81902ba18940-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1388/conversions/da81634b-be2d-4169-a761-81902ba18940-cover.png",
+      "https://lampatronics.com/storage/1388/da81634b-be2d-4169-a761-81902ba18940.png"
+    ],
+    "imageAlt": "KADA Solder Iron Handle for Soldering Station",
+    "description": "Solder Iron Handle for Soldering Station (5 Pin Female Plug )",
+    "specs": [
+      "Solder Iron Handle for Soldering Station (5 Pin Female Plug )"
+    ]
+  },
+  {
+    "id": "prod-lmp-2c4b22",
+    "name": "Solder Iron Handle for Soldering Station (M&R) Only",
+    "shortName": "Solder Iron Handle for Soldering Station (M&R) Only",
+    "slug": "lmp-solder-iron-handle-for-soldering-station-mr-only",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 316,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1799/conversions/4530dc71-e311-4f7d-9408-6e663dbe66ea-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1799/conversions/4530dc71-e311-4f7d-9408-6e663dbe66ea-cover.jpg",
+      "https://lampatronics.com/storage/1799/4530dc71-e311-4f7d-9408-6e663dbe66ea.jpg"
+    ],
+    "imageAlt": "Solder Iron Handle for Soldering Station (M&R) Only",
+    "description": "Solder Iron Handle for Soldering Station (5 Pin Female Plug )",
+    "specs": [
+      "Solder Iron Handle for Soldering Station (5 Pin Female Plug )"
+    ]
+  },
+  {
+    "id": "prod-lmp-c4fb3f",
+    "name": "Soldering Iron 80W With Digital Temperature Control MR-406K (M&R)",
+    "shortName": "Soldering Iron 80W With Digital Temperature Control MR…",
+    "slug": "lmp-soldering-iron-80w-with-digital-temperature-control-mr-406k-m-r",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 489,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10398/conversions/80w-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10398/conversions/80w-cover.png",
+      "https://lampatronics.com/storage/10398/80w.png"
+    ],
+    "imageAlt": "Soldering Iron 80W With Digital Temperature Control MR-406K (M&R)",
+    "description": "The M&R MR-406K is an 80W digital soldering iron designed for electronics repair, assembly, and general soldering applications. Its adjustable temperature control allows the user to select a suitable working temperature for different soldering tasks, while the integrated LCD display provides a clear view of the selected temperature. The h",
+    "specs": [
+      "The M&R MR-406K is an 80W digital soldering iron designed for electronics repair, assembly, and general soldering applications"
+    ]
+  },
+  {
+    "id": "prod-lmp-2c2dc3",
+    "name": "Soldering Iron 60W Temperature Adjustable - Brand : ABC",
+    "shortName": "Soldering Iron 60W Temperature Adjustable - Brand : ABC",
+    "slug": "lmp-soldering-iron-60w-temperature-adjustable-brand-abc",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 259,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10141/conversions/images-(2)-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/10141/conversions/images-(2)-cover.jpeg",
+      "https://lampatronics.com/storage/10141/images-(2).jpeg"
+    ],
+    "imageAlt": "Soldering Iron 60W Temperature Adjustable - Brand : ABC",
+    "description": "ABC ART871 60W Electric Soldering Iron This is a 60W soldering iron, a pencil-style soldering iron, the standard tool for hand soldering electronic components, suited to general-purpose electronics soldering — the most common wattage range for everyday through-hole and moderate-size joint work. How It Works Its heating element brings the ",
+    "specs": [
+      "How It Works Its heating element brings the"
+    ]
+  },
+  {
+    "id": "prod-lmp-3b3d24",
+    "name": "Soldering Iron 936 - 60W KATEX",
+    "shortName": "Soldering Iron 936 - 60W KATEX",
+    "slug": "lmp-soldering-iron-936-60w-katex",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 276,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10393/conversions/936-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10393/conversions/936-cover.png",
+      "https://lampatronics.com/storage/10393/936.png",
+      "https://lampatronics.com/storage/10394/China-Frogbro-Electric-12V-60W-DC-Portable-Electric-Soldering-Iron-Welding-Repair-Tools-Soldering.jpg"
+    ],
+    "imageAlt": "Soldering Iron 936 - 60W KATEX",
+    "description": "Description Portable and lightweight handle design, comfortable to touch Safe and rapid heating, anti-scalding and anti-skid, fast tinning Imported PTC ceramic heating core, high-quality chips, thick double-sided circuit boards Lead-free environmental protection soldering iron tip, fast heat conduction, easy to tin and anti-oxidation High",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-94239d",
+    "name": "Soldering Iron 60W Temperature Adjustable",
+    "shortName": "Soldering Iron 60W Temperature Adjustable",
+    "slug": "lmp-soldering-iron-60w-temperature-adjustable",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 276,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4132/conversions/acc2d0a7-e4da-4ca5-8df2-823e07a3029b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/4132/conversions/acc2d0a7-e4da-4ca5-8df2-823e07a3029b-cover.jpg",
+      "https://lampatronics.com/storage/4132/acc2d0a7-e4da-4ca5-8df2-823e07a3029b.jpg",
+      "https://lampatronics.com/storage/4133/f047cce7-e4ec-4020-8cf9-1ce0fe35d4d2.webp",
+      "https://lampatronics.com/storage/4134/a1219ad2-1c4f-4b61-9c57-d76bd2875156.png"
+    ],
+    "imageAlt": "Soldering Iron 60W Temperature Adjustable",
+    "description": "Descriptions: Adjustable Temperature Control 908 60W AC 220v Electric Soldering Iron 908 Soldering Iron Adjustable Soldering Iron 908 220V 60W Tatal Iron 60W Variable Temperature Control Soldering Iron 908 Electric Soldering Iron 60W Tools 100% brand new and high quality -Professional Soldering Tool is great for lead-free soldering semico",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-445b2a",
+    "name": "TOPLIA Soldering Iron 60W Temperature Adjustable (EH011003)",
+    "shortName": "TOPLIA Soldering Iron 60W Temperature Adjustable (EH01…",
+    "slug": "lmp-toplia-soldering-iron-60w-temperature-adjustable-eh011003",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 414,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6601/conversions/02c00975-7667-478b-9fe5-c86ce6fd5616-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6601/conversions/02c00975-7667-478b-9fe5-c86ce6fd5616-cover.jpg",
+      "https://lampatronics.com/storage/6601/02c00975-7667-478b-9fe5-c86ce6fd5616.jpg",
+      "https://lampatronics.com/storage/6606/50af6417-e674-406b-9341-12be4fa38ccd.jpg",
+      "https://lampatronics.com/storage/6607/e3ee5b58-92e8-4d4c-9353-f33c57d5cca3.jpg",
+      "https://lampatronics.com/storage/6610/82d6fd79-2fd7-4838-b515-27e16a9a3916.jpg",
+      "https://lampatronics.com/storage/6611/af94f854-2005-45c7-a7e3-66229c804a55.webp",
+      "https://lampatronics.com/storage/6612/b0a60c66-b4a9-463b-861d-73b2fda39830.png",
+      "https://lampatronics.com/storage/6613/55175d59-2f7b-4e47-bf6f-7452c9459bb0.png",
+      "https://lampatronics.com/storage/6614/9897fa3b-b6ed-479e-9fad-1a30baf38a07.png",
+      "https://lampatronics.com/storage/6615/18c52d49-178c-47c9-9242-4aefc4b65321.png",
+      "https://lampatronics.com/storage/6616/f184628c-1ae5-474f-9bcb-4f0e4faa7cb8.webp"
+    ],
+    "imageAlt": "TOPLIA Soldering Iron 60W Temperature Adjustable (EH011003)",
+    "description": "Description Key Features: Adjustable Temperature: 200° C to 450° C for precise heat control High Power: 60W for quick and efficient heating Ergonomic Design: Comfortable grip for extended use Replaceable Tips: Compatible with a variety of soldering tips Universal Voltage: Suitable for global use with 220- 240V AC Perfect for circuit board",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-107395",
+    "name": "Soldering Iron 60W Temperature Adjustable YK-406 (M&R)",
+    "shortName": "Soldering Iron 60W Temperature Adjustable YK-406 (M&R)",
+    "slug": "lmp-soldering-iron-60w-temperature-adjustable-yk-406-m-r",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 368,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10387/conversions/m-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10387/conversions/m-cover.png",
+      "https://lampatronics.com/storage/10387/m.png",
+      "https://lampatronics.com/storage/10388/3763-soldering-iron-mr-yk-406-220v-60w.jpg"
+    ],
+    "imageAlt": "Soldering Iron 60W Temperature Adjustable YK-406 (M&R)",
+    "description": "60W Soldering Iron Adjustable Temperature Controller This Temperature Controlled Soldering Iron is one of the best professional Soldering iron for quick and precise soldering of materials without making any kind of mess. Has features like adjustable heating and uses less power. It uses ceramic heating element which ensures less power cons",
+    "specs": [
+      "Has features like adjustable heating and uses less power",
+      "It uses ceramic heating element which ensures less power cons"
+    ]
+  },
+  {
+    "id": "prod-lmp-c98532",
+    "name": "Soldering Iron 220V/60W High Quality With Indicator Light",
+    "shortName": "Soldering Iron 220V/60W High Quality With Indicator Li…",
+    "slug": "lmp-soldering-iron-220v60w-high-quality-with-indicator-light",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 144,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/194/conversions/1cbf0c8b-c8fa-47b4-8680-a97d8769ca43-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/194/conversions/1cbf0c8b-c8fa-47b4-8680-a97d8769ca43-cover.png",
+      "https://lampatronics.com/storage/194/1cbf0c8b-c8fa-47b4-8680-a97d8769ca43.png",
+      "https://lampatronics.com/storage/195/f37ec18a-fbb5-4a42-87ae-a3ed0d5992f7.jpg",
+      "https://lampatronics.com/storage/196/b66292f5-ffc7-499a-b77c-baf50486908a.jpg"
+    ],
+    "imageAlt": "Soldering Iron 220V/60W High Quality With Indicator Light",
+    "description": "Description: 60W Soldering Iron Electric Solder Iron AC 220V 60W External Heat Hand Tools Pen Type With Indicator Light Features: Type: Soldering Iron Material: Iron + ABS Special function: Welding Voltage (V): 220V Wattage (W): 60W Heating Type: External Heating Package weight: 0.133 kg Features : 100% brand new and high quality Professi",
+    "specs": [
+      "133 kg Features : 100% brand new and high quality Professi"
+    ]
+  },
+  {
+    "id": "prod-lmp-a3554c",
+    "name": "Soldering Iron 220V/100W High Quality",
+    "shortName": "Soldering Iron 220V/100W High Quality",
+    "slug": "lmp-soldering-iron-220v100w-high-quality",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 201,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5855/conversions/0a079856-9b7e-4c39-9df4-6531a9b1251f-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5855/conversions/0a079856-9b7e-4c39-9df4-6531a9b1251f-cover.png",
+      "https://lampatronics.com/storage/5855/0a079856-9b7e-4c39-9df4-6531a9b1251f.png"
+    ],
+    "imageAlt": "Soldering Iron 220V/100W High Quality",
+    "description": "COLOR : Blue MATERIAL : Alloy SECONDARY MATERIAL : Plastic INPUT TYPE : AC 220V POWER CONSUMPTION : 100 W CABLE LENGTH : 150 cm DEPTH : 30 mm HEIGHT : 205 mm WIDTH : 30 mm PRODUCT WEIGHT : 117 g",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-b750e7",
+    "name": "Soldering Iron 220V/60W High Quality",
+    "shortName": "Soldering Iron 220V/60W High Quality",
+    "slug": "lmp-soldering-iron-220v60w-high-quality",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6444/conversions/a4da9cb5-e331-4e42-a075-99f8e500b85a-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/6444/conversions/a4da9cb5-e331-4e42-a075-99f8e500b85a-cover.png",
+      "https://lampatronics.com/storage/6444/a4da9cb5-e331-4e42-a075-99f8e500b85a.png",
+      "https://lampatronics.com/storage/6445/282bb43e-a75d-4d4a-9dc1-4ac66cc62de8.jpg"
+    ],
+    "imageAlt": "Soldering Iron 220V/60W High Quality",
+    "description": "Description: For any DIY electronics project, having the right soldering iron is essential. If you’re looking for a reliable solder with an output of 60W Features: High-quality, long-life Tips are supplied as standard tips. Soldering iron with 60W power and replaceable tip. Ergonomic Handle – Reduces Fatigue. New Ergonomic Design. Specifi",
+    "specs": [
+      "Description: For any DIY electronics project, having the right soldering iron is essential",
+      "If you’re looking for a reliable solder with an output of 60W Features: High-quality, long-life Tips are supplied as standard tips",
+      "Soldering iron with 60W power and replaceable tip",
+      "Ergonomic Handle – Reduces Fatigue"
+    ]
+  },
+  {
+    "id": "prod-lmp-5489cf",
+    "name": "Soldering Iron 220V/40W High Quality",
+    "shortName": "Soldering Iron 220V/40W High Quality",
+    "slug": "lmp-soldering-iron-220v40w-high-quality",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5969/conversions/16fafcdb-a4b5-437b-9e24-66c0b62fdc4b-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5969/conversions/16fafcdb-a4b5-437b-9e24-66c0b62fdc4b-cover.png",
+      "https://lampatronics.com/storage/5969/16fafcdb-a4b5-437b-9e24-66c0b62fdc4b.png",
+      "https://lampatronics.com/storage/5970/e714f278-167c-42f1-a5e2-12aa11f964c1.jpg"
+    ],
+    "imageAlt": "Soldering Iron 220V/40W High Quality",
+    "description": "• 40W on 220V • Compact and lightweight design for easy handling. • Available with Long life tip.",
+    "specs": [
+      "40W on 220V",
+      "Compact and lightweight design for easy handling",
+      "Available with Long life tip"
+    ]
+  },
+  {
+    "id": "prod-lmp-9d5b13",
+    "name": "Sponge 50x35mm for Soldering Iron Stand (1Pcs)",
+    "shortName": "Sponge 50x35mm for Soldering Iron Stand (1Pcs)",
+    "slug": "lmp-sponge-50x35mm-for-soldering-iron-stand-1pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1059/conversions/1f092c29-e986-4ff7-a189-c1cc8a00546d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1059/conversions/1f092c29-e986-4ff7-a189-c1cc8a00546d-cover.png",
+      "https://lampatronics.com/storage/1059/1f092c29-e986-4ff7-a189-c1cc8a00546d.png",
+      "https://lampatronics.com/storage/1060/3daef22f-8770-47d4-9156-f54e417003c6.png"
+    ],
+    "imageAlt": "Sponge 50x35mm for Soldering Iron Stand (1Pcs)",
+    "description": "Soldering Iron Solder Tip Welding Cleaning Sponge Remove Tin High Temperature Resistant Heatstable Features: 100% Brand New These Soldering Iron Sponges are ideal to be used as replacements for old sponges. Use to keep your soldering tip clean. Moisten slightly before use. When it wet water will be inflate, welding time soldering iron wil",
+    "specs": [
+      "Use to keep your soldering tip clean",
+      "Moisten slightly before use",
+      "When it wet water will be inflate, welding time soldering iron wil"
+    ]
+  },
+  {
+    "id": "prod-lmp-7338ee",
+    "name": "Sponge Large (55x55mm) for Soldering Iron Stand (1Pcs)",
+    "shortName": "Sponge Large (55x55mm) for Soldering Iron Stand (1Pcs)",
+    "slug": "lmp-sponge-large-55x55mm-for-soldering-iron-stand-1pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/500/conversions/4de7880a-c60d-4069-98dc-6c83d49701f5-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/500/conversions/4de7880a-c60d-4069-98dc-6c83d49701f5-cover.png",
+      "https://lampatronics.com/storage/500/4de7880a-c60d-4069-98dc-6c83d49701f5.png",
+      "https://lampatronics.com/storage/501/d9c6cf9d-d6d8-499d-8060-8263091c9dba.png"
+    ],
+    "imageAlt": "Sponge Large (55x55mm) for Soldering Iron Stand (1Pcs)",
+    "description": "Soldering Iron Solder Tip Welding Cleaning Sponge Remove Tin High Temperature Resistant Heatstable Features: 100% Brand New These Soldering Iron Sponges are ideal to be used as replacements for old sponges. Use to keep your soldering tip clean. Moisten slightly before use. When it wet water will be inflate, welding time soldering iron wil",
+    "specs": [
+      "Use to keep your soldering tip clean",
+      "Moisten slightly before use",
+      "When it wet water will be inflate, welding time soldering iron wil"
+    ]
+  },
+  {
+    "id": "prod-lmp-b504e0",
+    "name": "TOPLIA Soldering Iron Tip YS-60W-K",
+    "shortName": "TOPLIA Soldering Iron Tip YS-60W-K",
+    "slug": "lmp-toplia-soldering-iron-tip-ys-60w-k",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9824/conversions/ys-60w-k-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9824/conversions/ys-60w-k-cover.png",
+      "https://lampatronics.com/storage/9824/ys-60w-k.png"
+    ],
+    "imageAlt": "TOPLIA Soldering Iron Tip YS-60W-K",
+    "description": "The TOPLIA YS-60W-K Soldering Iron Tip is designed for precise and efficient soldering tasks. It is a high-quality, durable tip that ensures exceptional performance in various soldering applications. The tip is engineered to maintain high heat conductivity, ensuring that solder flows smoothly during the process. Made from premium material",
+    "specs": [
+      "The TOPLIA YS-60W-K Soldering Iron Tip is designed for precise and efficient soldering tasks",
+      "It is a high-quality, durable tip that ensures exceptional performance in various soldering applications",
+      "The tip is engineered to maintain high heat conductivity, ensuring that solder flows smoothly during the process",
+      "Made from premium material"
+    ]
+  },
+  {
+    "id": "prod-lmp-55a1b9",
+    "name": "MECHANIC Flux Soldering Paste 100g (AD-559)",
+    "shortName": "MECHANIC Flux Soldering Paste 100g (AD-559)",
+    "slug": "lmp-mechanic-flux-soldering-paste-100g-ad-559",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 448,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10634/conversions/1-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10634/conversions/1-cover.jpg",
+      "https://lampatronics.com/storage/10634/1.jpg",
+      "https://lampatronics.com/storage/10635/2.jpg",
+      "https://lampatronics.com/storage/10636/imagesd.jpg"
+    ],
+    "imageAlt": "MECHANIC Flux Soldering Paste 100g (AD-559)",
+    "description": "The MECHANIC Flux Soldering Paste AD-559 is a high-performance, lead-free, no-clean flux designed for precision soldering applications. With a 100g capacity, it’s ideal for BGA, PGA, and CSP package pin connections, as well as multi-layer PCB rework and repair. Its excellent solderability and strong adhesion make it a preferred choice for",
+    "specs": [
+      "With a 100g capacity, it’s ideal for BGA, PGA, and CSP package pin connections, as well as multi-layer PCB rework and repair",
+      "Its excellent solderability and strong adhesion make it a preferred choice for"
+    ]
+  },
+  {
+    "id": "prod-lmp-377f31",
+    "name": "RF-800 Liquid Flux 1Liter",
+    "shortName": "RF-800 Liquid Flux 1Liter",
+    "slug": "lmp-rf-800-liquid-flux-1liter",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 805,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10380/conversions/001-(1)-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10380/conversions/001-(1)-cover.jpg",
+      "https://lampatronics.com/storage/10380/001-(1).jpg",
+      "https://lampatronics.com/storage/10381/002.jpg",
+      "https://lampatronics.com/storage/10382/003.jpg"
+    ],
+    "imageAlt": "RF-800 Liquid Flux 1Liter",
+    "description": "RF-800 soldering liquid flux is designed to provide excellent soldering results during the assembly of electronic boards by manual, dip, or wave soldering; improves the soldering process, minimizes defects, ensures strong joints, enhancing quality and performance for through-hole and SMD components. Features No-Clean flux. No-residue post",
+    "specs": [
+      "Features No-Clean flux",
+      "No-residue post"
+    ]
+  },
+  {
+    "id": "prod-lmp-31e667",
+    "name": "RF-800 Liquid Flux 125mL",
+    "shortName": "RF-800 Liquid Flux 125mL",
+    "slug": "lmp-rf-800-liquid-flux-125ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 150,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9954/conversions/001-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9954/conversions/001-cover.jpg",
+      "https://lampatronics.com/storage/9954/001.jpg",
+      "https://lampatronics.com/storage/9955/002.jpg",
+      "https://lampatronics.com/storage/9956/003.jpg"
+    ],
+    "imageAlt": "RF-800 Liquid Flux 125mL",
+    "description": "RF-800 Soldering Liquid Flux 125mL for Electronics Flux, RF-800 soldering liquid flux is designed to provide excellent soldering results during the assembly of electronic boards by manual, dip, or wave soldering; improves the soldering process, minimizes defects, ensures strong joints, enhancing quality and performance for through-hole an",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a1c95d",
+    "name": "Acti Soldering Liquid Flux for Nickel & Stainless 15mL",
+    "shortName": "Acti Soldering Liquid Flux for Nickel & Stainless 15mL",
+    "slug": "lmp-acti-soldering-liquid-flux-for-nickel-stainless-15ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 63,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9961/conversions/001-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/9961/conversions/001-cover.jpg",
+      "https://lampatronics.com/storage/9961/001.jpg",
+      "https://lampatronics.com/storage/9962/002.jpg",
+      "https://lampatronics.com/storage/9963/003.jpg"
+    ],
+    "imageAlt": "Acti Soldering Liquid Flux for Nickel & Stainless 15mL",
+    "description": "ActiFlux 15mL for Stainless Steel & Nickel Alloys Flux, Tin soldering liquid ActiFlux 15mL for repairing electrical & industrial appliances and automotive by using only tin soldering iron. Features: ActiFlux, non-halogen and halide-free activators. Compatible with all tin alloy. It’s ideal for Sn63/Pb37 alloy and solder paste. High qualit",
+    "specs": [
+      "Features: ActiFlux, non-halogen and halide-free activators",
+      "Compatible with all tin alloy",
+      "It’s ideal for Sn63/Pb37 alloy and solder paste",
+      "High qualit"
+    ]
+  },
+  {
+    "id": "prod-lmp-79b285",
+    "name": "2UUL Eco Flux (SC11) Solder Flux for PCB Repair 10cc",
+    "shortName": "2UUL Eco Flux (SC11) Solder Flux for PCB Repair 10cc",
+    "slug": "lmp-2uul-eco-flux-sc11-solder-flux-for-pcb-repair-10cc",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 282,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10545/conversions/ECOFLUX-2UUL-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10545/conversions/ECOFLUX-2UUL-cover.png",
+      "https://lampatronics.com/storage/10545/ECOFLUX-2UUL.png",
+      "https://lampatronics.com/storage/10546/T0zYF7PG-800-800-450x450.jpg",
+      "https://lampatronics.com/storage/10547/20241008-171521_grande.jpg"
+    ],
+    "imageAlt": "2UUL Eco Flux (SC11) Solder Flux for PCB Repair 10cc",
+    "description": "2UUL SC11 EcoFlux Flux Paste The 2UUL SC11 EcoFlux Flux Paste is a workshop-friendly flux paste formulated for electronics soldering and rework . Use it to improve wetting, speed up joint formation, and make challenging connections—fine-pitch IC pins, oxidized pads, shield tabs, and wire terminations—behave predictably during both leaded ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-f990cf",
+    "name": "M&R Solder Eco Flux Paste Lead Free Smoke Free No-Clean Soldering (UA-78) 10CC",
+    "shortName": "M&R Solder Eco Flux Paste Lead Free Smoke Free No-Clea…",
+    "slug": "lmp-m-r-solder-eco-flux-paste-lead-free-smoke-free-no-clean-soldering-ua-78-10cc",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 253,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10542/conversions/eco-flux---m&r-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10542/conversions/eco-flux---m&r-cover.png",
+      "https://lampatronics.com/storage/10542/eco-flux---m&r.png"
+    ],
+    "imageAlt": "M&R Solder Eco Flux Paste Lead Free Smoke Free No-Clean Soldering (UA-78) 10CC",
+    "description": "M&R UA78 Eco Flux is a liquid soldering flux designed for electronics assembly and PCB repair work. Flux helps remove surface oxides and improves the ability of molten solder to spread across component leads, PCB pads, and solder joints, making it easier to create clean and reliable solder connections. Its compact 10cc format is convenien",
+    "specs": [
+      "M&R UA78 Eco Flux is a liquid soldering flux designed for electronics assembly and PCB repair work",
+      "Its compact 10cc format is convenien"
+    ]
+  },
+  {
+    "id": "prod-lmp-be6f6d",
+    "name": "M&R Flux Paste (AD-559) 10ml",
+    "shortName": "M&R Flux Paste (AD-559) 10ml",
+    "slug": "lmp-m-r-flux-paste-ad-559-10ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 201,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10533/conversions/AD559-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10533/conversions/AD559-cover.png",
+      "https://lampatronics.com/storage/10533/AD559.png",
+      "https://lampatronics.com/storage/10534/51iqcVmjXIL.jpg",
+      "https://lampatronics.com/storage/10535/61IazkRE1mL._SL1280_.jpg",
+      "https://lampatronics.com/storage/10536/1693804367.jpg"
+    ],
+    "imageAlt": "M&R Flux Paste (AD-559) 10ml",
+    "description": "The M&R Flux Paste AD-559 (10ml) is a high-performance, lead-free, no-clean soldering flux designed for precision electronics repair. Ideal for BGA, PGA, and SMD rework, it enhances solder joint strength and ensures excellent wettability. Its advanced RMA-559 formula provides strong adhesion, smooth surfaces, and minimal residue, reducing",
+    "specs": [
+      "Ideal for BGA, PGA, and SMD rework, it enhances solder joint strength and ensures excellent wettability",
+      "Its advanced RMA-559 formula provides strong adhesion, smooth surfaces, and minimal residue, reducing"
+    ]
+  },
+  {
+    "id": "prod-lmp-a7a2b8",
+    "name": "Radiocheck Rosin Soldering Flux (No-Spill Paste)",
+    "shortName": "Radiocheck Rosin Soldering Flux (No-Spill Paste)",
+    "slug": "lmp-radiocheck-rosin-soldering-flux-no-spill-paste",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 201,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1772/conversions/4e39002f-e86e-4db5-997a-4441622a98d0-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1772/conversions/4e39002f-e86e-4db5-997a-4441622a98d0-cover.jpg",
+      "https://lampatronics.com/storage/1772/4e39002f-e86e-4db5-997a-4441622a98d0.jpg"
+    ],
+    "imageAlt": "Radiocheck Rosin Soldering Flux (No-Spill Paste)",
+    "description": "Radiocheck Rosin Soldering Flux (No-Spill Paste) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-997404",
+    "name": "Welding Oil Booster For Flux Tube (Aluminum Alloy Material) TE-051",
+    "shortName": "Welding Oil Booster For Flux Tube (Aluminum Alloy Mate…",
+    "slug": "lmp-welding-oil-booster-for-flux-tube-aluminum-alloy-material-te-051",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 115,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/516/conversions/d99293ce-250f-41cf-95f8-250978927052-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/516/conversions/d99293ce-250f-41cf-95f8-250978927052-cover.png",
+      "https://lampatronics.com/storage/516/d99293ce-250f-41cf-95f8-250978927052.png",
+      "https://lampatronics.com/storage/517/bb75fff2-2c72-4603-b1d2-41f4e86924c2.jpg",
+      "https://lampatronics.com/storage/518/772273e1-04b0-438a-b25d-79307d9ef298.png",
+      "https://lampatronics.com/storage/519/c31dddec-fd4c-41e0-accb-af8ae7e1b283.png",
+      "https://lampatronics.com/storage/520/778b306d-0c52-4ed8-aa07-946bd34ccf41.jpg"
+    ],
+    "imageAlt": "Welding Oil Booster For Flux Tube (Aluminum Alloy Material) TE-051",
+    "description": "TE-051 Welding Oil Flux Tube – Aluminum Alloy Syringe Pusher Tool Features: Simple structure, not easy to damage, not easy to rust. Ergonomic Design Comfortable grip for ease of use during extended periods Withstands high temperatures encountered during welding processes. Protects against corrosion and ensures long-lasting performance. He",
+    "specs": [
+      "TE-051 Welding Oil Flux Tube – Aluminum Alloy Syringe Pusher Tool Features: Simple structure, not easy to damage, not easy to rust",
+      "Protects against corrosion and ensures long-lasting performance"
+    ]
+  },
+  {
+    "id": "prod-lmp-dc79c1",
+    "name": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap 180ML",
+    "shortName": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap …",
+    "slug": "lmp-plastic-alcohol-bottle-soldering-flux-press-metal-cap-180ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 81,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1002/conversions/e2b6f193-efa9-4dbe-a72b-01b7ab78fb68-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1002/conversions/e2b6f193-efa9-4dbe-a72b-01b7ab78fb68-cover.jpg",
+      "https://lampatronics.com/storage/1002/e2b6f193-efa9-4dbe-a72b-01b7ab78fb68.jpg",
+      "https://lampatronics.com/storage/1003/e92ba7e6-db55-467c-a9ba-1145f385fc8c.jpg",
+      "https://lampatronics.com/storage/1004/7d712b6f-5c97-476a-b2e7-f8e154c566b9.jpg",
+      "https://lampatronics.com/storage/1005/6af64c8e-5491-478d-b6a8-6fc8a7748a83.jpg"
+    ],
+    "imageAlt": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap 180ML",
+    "description": "120ML Clean Anti Static Liquid Plastic Alcohol Bottle, Plastic Liquid Alcohol Press Nail Polish Remover Dispenser Pumping Bottle with stainless steel bottle cap Features: Material of bottle: HDPE mixed with anti-static compound, ideal for use in EPA and clean room environments. Material of mechanical pump: Stainless steel Anti-Static gene",
+    "specs": [
+      "Material of mechanical pump: Stainless steel Anti-Static gene"
+    ]
+  },
+  {
+    "id": "prod-lmp-d31c31",
+    "name": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap 120ML",
+    "shortName": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap …",
+    "slug": "lmp-plastic-alcohol-bottle-soldering-flux-press-metal-cap-120ml",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 75,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/842/conversions/ada0624b-c5cf-44da-a2d3-b90e489872a6-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/842/conversions/ada0624b-c5cf-44da-a2d3-b90e489872a6-cover.png",
+      "https://lampatronics.com/storage/842/ada0624b-c5cf-44da-a2d3-b90e489872a6.png",
+      "https://lampatronics.com/storage/843/cebf0938-a63a-4ac4-aa9f-00e859021527.jpg",
+      "https://lampatronics.com/storage/844/2c7098f2-55e3-4a96-a8f8-8242cd6576a2.jpg"
+    ],
+    "imageAlt": "Plastic Alcohol Bottle Soldering Flux Press Metal Cap 120ML",
+    "description": "120ML Clean Anti Static Liquid Plastic Alcohol Bottle, Plastic Liquid Alcohol Press Nail Polish Remover Dispenser Pumping Bottle with stainless steel bottle cap Features: Material of bottle: HDPE mixed with anti-static compound, ideal for use in EPA and clean room environments. Material of mechanical pump: Stainless steel Anti-Static gene",
+    "specs": [
+      "Material of mechanical pump: Stainless steel Anti-Static gene"
+    ]
+  },
+  {
+    "id": "prod-lmp-4ebd31",
+    "name": "Super Paste Flux 40g for Multi-Purpose",
+    "shortName": "Super Paste Flux 40g for Multi-Purpose",
+    "slug": "lmp-super-paste-flux-40g-for-multi-purpose",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 184,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7200/conversions/FLUX-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7200/conversions/FLUX-cover.jpg",
+      "https://lampatronics.com/storage/7200/FLUX.jpg",
+      "https://lampatronics.com/storage/7199/FLUX-SUPER-E.jpg",
+      "https://lampatronics.com/storage/7201/FLUX-SUPER.jpg"
+    ],
+    "imageAlt": "Super Paste Flux 40g for Multi-Purpose",
+    "description": "Flux, Tin soldering paste flux 40g for repairing electric & electronic medical devices by using tin soldering iron, hot air soldering station and SMT/BGA rework station. Features: • Super Paste Flux, Multi-Purpose • Suitable to refill all types of paste flux syringes. • Compatible with all tin alloy and solder paste. • No residue solid af",
+    "specs": [
+      "Features:",
+      "Super Paste Flux, Multi-Purpose",
+      "Suitable to refill all types of paste flux syringes",
+      "Compatible with all tin alloy and solder paste"
+    ]
+  },
+  {
+    "id": "prod-lmp-b11cbb",
+    "name": "Soldering Flux Paste 150gm",
+    "shortName": "Soldering Flux Paste 150gm",
+    "slug": "lmp-soldering-flux-paste-150gm",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5849/conversions/54d1a68b-f5c0-4a32-8499-f250e2e60c7d-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/5849/conversions/54d1a68b-f5c0-4a32-8499-f250e2e60c7d-cover.jpg",
+      "https://lampatronics.com/storage/5849/54d1a68b-f5c0-4a32-8499-f250e2e60c7d.jpg",
+      "https://lampatronics.com/storage/5850/cd7040ec-79f5-41d6-90c9-c285c0a82219.png"
+    ],
+    "imageAlt": "Soldering Flux Paste 150gm",
+    "description": "Feature: 1.Fluxing excellent results,joint high intensity. 2.Good insulation. 3.Neutral PH 7 + 0.3. 4.No poison no corrosion,IC and PCB for no corrosive. 5.Smooth welding surface. 6.No deterioration no dry.",
+    "specs": [
+      "Feature: 1",
+      "Fluxing excellent results,joint high intensity",
+      "Good insulation",
+      "Neutral PH 7 + 0"
+    ]
+  },
+  {
+    "id": "prod-lmp-cbd857",
+    "name": "Soldering Flux Paste 50gm",
+    "shortName": "Soldering Flux Paste 50gm",
+    "slug": "lmp-soldering-flux-paste-50gm",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3667/conversions/3e2dad11-0e73-472b-ab65-f670909191b2-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3667/conversions/3e2dad11-0e73-472b-ab65-f670909191b2-cover.jpg",
+      "https://lampatronics.com/storage/3667/3e2dad11-0e73-472b-ab65-f670909191b2.jpg"
+    ],
+    "imageAlt": "Soldering Flux Paste 50gm",
+    "description": "Feature: 1.Fluxing excellent results,joint high intensity. 2.Good insulation. 3.Neutral PH 7 + 0.3. 4.No poison no corrosion,IC and PCB for no corrosive. 5.Smooth welding surface. 6.No deterioration no dry.",
+    "specs": [
+      "Feature: 1",
+      "Fluxing excellent results,joint high intensity",
+      "Good insulation",
+      "Neutral PH 7 + 0"
+    ]
+  },
+  {
+    "id": "prod-lmp-af8be3",
+    "name": "Joker PASTE FLUX 50g for Tin Soldering",
+    "shortName": "Joker PASTE FLUX 50g for Tin Soldering",
+    "slug": "lmp-joker-paste-flux-50g-for-tin-soldering",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 103,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3497/conversions/9cfb23d4-3f0d-4bd9-9e79-dc528d44ed90-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3497/conversions/9cfb23d4-3f0d-4bd9-9e79-dc528d44ed90-cover.jpg",
+      "https://lampatronics.com/storage/3497/9cfb23d4-3f0d-4bd9-9e79-dc528d44ed90.jpg"
+    ],
+    "imageAlt": "Joker PASTE FLUX 50g for Tin Soldering",
+    "description": "Joker PASTE FLUX 50g for Tin Soldering — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-84d849",
+    "name": "Weld Copper Soldering Solder 0.1mm PPA Enamelled Reel Wire",
+    "shortName": "Weld Copper Soldering Solder 0.1mm PPA Enamelled Reel …",
+    "slug": "lmp-weld-copper-soldering-solder-0-1mm-ppa-enamelled-reel-wire",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1802/conversions/17a24911-c581-4796-aedb-9906d012b11a-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1802/conversions/17a24911-c581-4796-aedb-9906d012b11a-cover.jpg",
+      "https://lampatronics.com/storage/1802/17a24911-c581-4796-aedb-9906d012b11a.jpg",
+      "https://lampatronics.com/storage/1803/e8c863b1-7153-499d-a24f-b43405807032.png"
+    ],
+    "imageAlt": "Weld Copper Soldering Solder 0.1mm PPA Enamelled Reel Wire",
+    "description": "0.1MM Copper Soldering Solder PPA Enamelled Repair Reel Wire Specification: 1 roll of 0.1 mm Enamelled wire. Diameter: 0.1 mm. Length: about 15m.It can be used to connect Fly line(Jump wire) for computer and mobile phone motherboard repair. No need to remove the lacquer,welding directly. Color: Copper Weight: 4g",
+    "specs": [
+      "1MM Copper Soldering Solder PPA Enamelled Repair Reel Wire Specification: 1 roll of 0",
+      "1 mm Enamelled wire",
+      "Diameter: 0",
+      "Length: about 15m"
+    ]
+  },
+  {
+    "id": "prod-lmp-4195c3",
+    "name": "Elostorah Solder Wire 100g High Quality (0.8mm - 63/37) For Soldering Iron",
+    "shortName": "Elostorah Solder Wire 100g High Quality (0.8mm - 63/37…",
+    "slug": "lmp-elostorah-solder-wire-100g-high-quality-0-8mm-63-37-for-soldering-iron",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 241,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9123/conversions/0.8mm-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9123/conversions/0.8mm-cover.png",
+      "https://lampatronics.com/storage/9123/0.8mm.png"
+    ],
+    "imageAlt": "Elostorah Solder Wire 100g High Quality (0.8mm - 63/37) For Soldering Iron",
+    "description": "Elostorah Solder Wire 100g High Quality (0.8mm -63/37) China For Soldering Iron Made in China",
+    "specs": [
+      "Elostorah Solder Wire 100g High Quality (0",
+      "8mm -63/37) China For Soldering Iron Made in China"
+    ]
+  },
+  {
+    "id": "prod-lmp-07b37b",
+    "name": "Elostorah Solder Wire 100g High Quality (0.6mm - 63/37) For Soldering Iron",
+    "shortName": "Elostorah Solder Wire 100g High Quality (0.6mm - 63/37…",
+    "slug": "lmp-elostorah-solder-wire-100g-high-quality-0-6mm-63-37-for-soldering-iron",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 241,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9120/conversions/0.6mm-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9120/conversions/0.6mm-cover.png",
+      "https://lampatronics.com/storage/9120/0.6mm.png"
+    ],
+    "imageAlt": "Elostorah Solder Wire 100g High Quality (0.6mm - 63/37) For Soldering Iron",
+    "description": "Elostorah Solder Wire100g High Quality (0.6mm -63/37) China For Soldering Iron Made in China",
+    "specs": [
+      "Elostorah Solder Wire100g High Quality (0",
+      "6mm -63/37) China For Soldering Iron Made in China"
+    ]
+  },
+  {
+    "id": "prod-lmp-5919fd",
+    "name": "KATEX BLACK UV Solder Mask 3S Quick-Drying Solder Resist Oil For Motherboard Jumping Wire repair",
+    "shortName": "KATEX BLACK UV Solder Mask 3S Quick-Drying Solder Resi…",
+    "slug": "lmp-katex-black-uv-solder-mask-3s-quick-drying-solder-resist-oil-for-motherboard-jum",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 132,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1767/conversions/de23d8e2-fb76-4799-93fb-fc7104295698-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1767/conversions/de23d8e2-fb76-4799-93fb-fc7104295698-cover.jpg",
+      "https://lampatronics.com/storage/1767/de23d8e2-fb76-4799-93fb-fc7104295698.jpg"
+    ],
+    "imageAlt": "KATEX BLACK UV Solder Mask 3S Quick-Drying Solder Resist Oil For Motherboard Jumping Wire repair",
+    "description": "KATEX BLACK UV Solder Mask 3S Quick-Drying Solder Resist Oil For Motherboard Jumping Wire repair Description KATEX BLACK UV Solder Mask 3S Quick-Drying Solder Resist Oil For Motherboard Jumping Wire repair It is suitable for repairing the peeling or partial damage of the solder mask layer of the PCB circuit board of the computer and mobil",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-386df6",
+    "name": "Solder Wire Singapore 250g (0.6mm -70/30) For Soldering Iron",
+    "shortName": "Solder Wire Singapore 250g (0.6mm -70/30) For Solderin…",
+    "slug": "lmp-solder-wire-singapore-250g-06mm-7030-for-soldering-iron",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 747,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2980/conversions/1982ce6e-3742-477d-9bcf-0053db6ff07d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2980/conversions/1982ce6e-3742-477d-9bcf-0053db6ff07d-cover.png",
+      "https://lampatronics.com/storage/2980/1982ce6e-3742-477d-9bcf-0053db6ff07d.png"
+    ],
+    "imageAlt": "Solder Wire Singapore 250g (0.6mm -70/30) For Soldering Iron",
+    "description": "Solder Wire (0.6mm - 60/40) Made in Singapore",
+    "specs": [
+      "Solder Wire (0",
+      "6mm - 60/40) Made in Singapore"
+    ]
+  },
+  {
+    "id": "prod-lmp-246d43",
+    "name": "Solder Wire Singapore 100g (0.6mm -70/30) For Soldering Iron",
+    "shortName": "Solder Wire Singapore 100g (0.6mm -70/30) For Solderin…",
+    "slug": "lmp-solder-wire-singapore-100g-06mm-7030-for-soldering-iron",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 334,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2979/conversions/2592411a-4a94-422c-8c44-1bb7ebbd531b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2979/conversions/2592411a-4a94-422c-8c44-1bb7ebbd531b-cover.jpg",
+      "https://lampatronics.com/storage/2979/2592411a-4a94-422c-8c44-1bb7ebbd531b.jpg"
+    ],
+    "imageAlt": "Solder Wire Singapore 100g (0.6mm -70/30) For Soldering Iron",
+    "description": "Solder Wire (0.6mm - 70/30) made in Singapore",
+    "specs": [
+      "Solder Wire (0",
+      "6mm - 70/30) made in Singapore"
+    ]
+  },
+  {
+    "id": "prod-lmp-11f5c9",
+    "name": "Solder Wire ( 1mm , 14gm)",
+    "shortName": "Solder Wire ( 1mm , 14gm)",
+    "slug": "lmp-solder-wire-1mm-14gm",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2977/conversions/79963ca1-c04f-44cc-8ea7-6c947354df22-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2977/conversions/79963ca1-c04f-44cc-8ea7-6c947354df22-cover.png",
+      "https://lampatronics.com/storage/2977/79963ca1-c04f-44cc-8ea7-6c947354df22.png"
+    ],
+    "imageAlt": "Solder Wire ( 1mm , 14gm)",
+    "description": "Solder Wire (1mm - 60/40) made in china",
+    "specs": [
+      "Solder Wire (1mm - 60/40) made in china"
+    ]
+  },
+  {
+    "id": "prod-lmp-381fe7",
+    "name": "Soldering Iron Stand + Solder Wire Stand",
+    "shortName": "Soldering Iron Stand + Solder Wire Stand",
+    "slug": "lmp-soldering-iron-stand-solder-wire-stand",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 81,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2843/conversions/4963a8f9-3f74-453e-9a80-026c34b9bf05-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2843/conversions/4963a8f9-3f74-453e-9a80-026c34b9bf05-cover.png",
+      "https://lampatronics.com/storage/2843/4963a8f9-3f74-453e-9a80-026c34b9bf05.png"
+    ],
+    "imageAlt": "Soldering Iron Stand + Solder Wire Stand",
+    "description": "Description: The soldering iron stand is for safe holding of irons and also helps to protect against accidental contact with the iron. Benchtop Soldering Iron Stand provides a safe place to set your hot soldering iron, easy to assemble. Features: Fixed Screw: Improve your DIY ability. Adjustable Height: Can hold a variety of solder irons ",
+    "specs": [
+      "Benchtop Soldering Iron Stand provides a safe place to set your hot soldering iron, easy to assemble",
+      "Features: Fixed Screw: Improve your DIY ability",
+      "Adjustable Height: Can hold a variety of solder irons"
+    ]
+  },
+  {
+    "id": "prod-lmp-8ceb8b",
+    "name": "HOT AIR Gun 2Wire + 1Wire Grounded For KADA & HAKOO Soldering Stations \"Spare Part\"",
+    "shortName": "HOT AIR Gun 2Wire + 1Wire Grounded For KADA & HAKOO So…",
+    "slug": "lmp-hot-air-gun-2wire-1wire-grounded-for-kada-hakoo-soldering-stations-spare-part",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1061/conversions/d19548ef-b3f5-4cfe-bbcc-be6bf0e611f1-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1061/conversions/d19548ef-b3f5-4cfe-bbcc-be6bf0e611f1-cover.jpg",
+      "https://lampatronics.com/storage/1061/d19548ef-b3f5-4cfe-bbcc-be6bf0e611f1.jpg"
+    ],
+    "imageAlt": "HOT AIR Gun 2Wire + 1Wire Grounded For KADA & HAKOO Soldering Stations \"Spare Part\"",
+    "description": "HOT AIR Gun 2Wire + 1Wire Grounded For KADA & HAKOO Soldering Stations \"Spare Part\" — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-1ae28c",
+    "name": "HOT AIR Gun Handle 6 Wire For M&R Soldering Stations (Spare Part)",
+    "shortName": "HOT AIR Gun Handle 6 Wire For M&R Soldering Stations (…",
+    "slug": "lmp-hot-air-gun-handle-6-wire-for-mr-soldering-stations-spare-part",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 518,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/388/conversions/f54e838d-9371-49ed-a900-21e80e7e6144-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/388/conversions/f54e838d-9371-49ed-a900-21e80e7e6144-cover.png",
+      "https://lampatronics.com/storage/388/f54e838d-9371-49ed-a900-21e80e7e6144.png",
+      "https://lampatronics.com/storage/389/45f25ff0-e5ad-45d4-9a03-4887d0bc64c6.jpg",
+      "https://lampatronics.com/storage/390/5c5dfbad-4523-408a-8f1e-1feb1ddd332b.jpg",
+      "https://lampatronics.com/storage/391/5428b04e-e952-4004-adf3-cc6c0f014a32.jpg"
+    ],
+    "imageAlt": "HOT AIR Gun Handle 6 Wire For M&R Soldering Stations (Spare Part)",
+    "description": "Features: Hot Air Hose Handle is a hose designed to transfer hot air from a heating device such as a Hot Air Station to the desired surface. The Handle Is made of Special Metal Alloy For Long Life Using . Suitable for M&R 850D and Variable Hot Air Station. Specification: Brand: M&R Length of the hose cover (6 Wires Include): 70cm Wires Co",
+    "specs": [
+      "The Handle Is made of Special Metal Alloy For Long Life Using",
+      "Suitable for M&R 850D and Variable Hot Air Station",
+      "Specification: Brand: M&R Length of the hose cover (6 Wires Include): 70cm Wires Co"
+    ]
+  },
+  {
+    "id": "prod-lmp-2dab0e",
+    "name": "HOT AIR Gun Handle 4Wire + 1Wire Grounded For KADA Soldering Stations (Spare Part)",
+    "shortName": "HOT AIR Gun Handle 4Wire + 1Wire Grounded For KADA Sol…",
+    "slug": "lmp-hot-air-gun-handle-4wire-1wire-grounded-for-kada-soldering-stations-spare-part",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 253,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/387/conversions/bdea19c7-f50b-4926-8b35-36815de65d6b-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/387/conversions/bdea19c7-f50b-4926-8b35-36815de65d6b-cover.png",
+      "https://lampatronics.com/storage/387/bdea19c7-f50b-4926-8b35-36815de65d6b.png"
+    ],
+    "imageAlt": "HOT AIR Gun Handle 4Wire + 1Wire Grounded For KADA Soldering Stations (Spare Part)",
+    "description": "850A Heat Gun Handle Welding station handle for 850A / 850B / 952 / 952B / 952C / 952V / 952D Tips: This handle is also suitable for replacing the digital display 5-wire handle of other soldering stations. If you have any questions, please contact customer service",
+    "specs": [
+      "If you have any questions, please contact customer service"
+    ]
+  },
+  {
+    "id": "prod-lmp-046694",
+    "name": "SUNSHINE Auto Digital Multimeter (DT-17N)",
+    "shortName": "SUNSHINE Auto Digital Multimeter (DT-17N)",
+    "slug": "lmp-sunshine-digital-multimeter-dt-17n",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1667,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10613/conversions/S16ee2601672a4d37bf8b75abdb59b07c5-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10613/conversions/S16ee2601672a4d37bf8b75abdb59b07c5-cover.jpg",
+      "https://lampatronics.com/storage/10613/S16ee2601672a4d37bf8b75abdb59b07c5.jpg",
+      "https://lampatronics.com/storage/10614/SUNSHINE-DT-17N-Auto-Range-LCD-Display-Multimeter-Digital-Multimeter-Automatic-Digital-Instrument-Tester-for-phone.jpg_-2.jpg",
+      "https://lampatronics.com/storage/10615/images111.jpg",
+      "https://lampatronics.com/storage/10617/H50dd4da5ffe54079a314831b0ba116a5Z.jpg"
+    ],
+    "imageAlt": "SUNSHINE Auto Digital Multimeter (DT-17N)",
+    "description": "The SUNSHINE DT-17N is a fully automatic, battery-powered digital multimeter (DMM). It is designed as a high-precision and highly reliable instrument, featuring a large 21mm LCD screen for clear reading and is equipped with a backlight that has a delay of about 15 seconds. This multimeter simplifies the measurement process with automatic ",
+    "specs": [
+      "The SUNSHINE DT-17N is a fully automatic, battery-powered digital multimeter (DMM)",
+      "This multimeter simplifies the measurement process with automatic"
+    ]
+  },
+  {
+    "id": "prod-lmp-21b7ff",
+    "name": "M&R Digital Voltmeter / Multimeter DT-9205A",
+    "shortName": "M&R Digital Voltmeter / Multimeter DT-9205A",
+    "slug": "lmp-m-r-digital-voltmeter-multimeter-dt-9205a",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 575,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10610/conversions/M&R-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10610/conversions/M&R-cover.png",
+      "https://lampatronics.com/storage/10610/M&R.png"
+    ],
+    "imageAlt": "M&R Digital Voltmeter / Multimeter DT-9205A",
+    "description": "Digital Multimeter 9205 , can measure AC & DC voltage Also AC & DC current , Also can measure capacitance and has a spacial function like continuity tester & diode. Features: One rotary switch operation Large 3 1/2 digit LCD display DC & AC Voltage, DC & AC Current, and Diode (hFE) measurement AC Voltage measurement From 200mV up to 750 V",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-5c183e",
+    "name": "Digital Voltmeter / Multimeter DT-9205A (New Version)",
+    "shortName": "Digital Voltmeter / Multimeter DT-9205A (New Version)",
+    "slug": "lmp-digital-voltmeter-multimeter-dt-9205a-new-version",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 460,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1235/conversions/2e5a1474-43ee-4871-9fbb-85b9b5e2eb1c-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1235/conversions/2e5a1474-43ee-4871-9fbb-85b9b5e2eb1c-cover.jpg",
+      "https://lampatronics.com/storage/1235/2e5a1474-43ee-4871-9fbb-85b9b5e2eb1c.jpg"
+    ],
+    "imageAlt": "Digital Voltmeter / Multimeter DT-9205A (New Version)",
+    "description": "Digital Multimeter 9205 , can measure AC & DC voltage Also AC & DC current , Also can measure capacitance and has a spacial function like continuity tester & diode. Features: One rotary switch operation Large 3 1/2 digit LCD display DC & AC Voltage, DC & AC Current, and Diode (hFE) measurement AC Voltage measurement From 200mV up to 750 V",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-81927d",
+    "name": "General Probe Test Leads For Any Digital Multimeter (1000V-10A)",
+    "shortName": "General Probe Test Leads For Any Digital Multimeter (1…",
+    "slug": "lmp-general-probe-test-leads-for-any-digital-multimeter-1000v-20a",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 52,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3796/conversions/256ebd91-3e88-4a86-b851-1462930458cd-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3796/conversions/256ebd91-3e88-4a86-b851-1462930458cd-cover.png",
+      "https://lampatronics.com/storage/3796/256ebd91-3e88-4a86-b851-1462930458cd.png"
+    ],
+    "imageAlt": "General Probe Test Leads For Any Digital Multimeter (1000V-10A)",
+    "description": "General Purpose Probes for any Multimeter.",
+    "specs": [
+      "General Purpose Probes for any Multimeter"
+    ]
+  },
+  {
+    "id": "prod-lmp-612616",
+    "name": "Digital Voltmeter / Multimeter DT-830D",
+    "shortName": "Digital Voltmeter / Multimeter DT-830D",
+    "slug": "lmp-digital-voltmeter-multimeter-dt-830d",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 230,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1306/conversions/22a9dfd0-2dd1-4f25-9a91-f568456ed7d7-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1306/conversions/22a9dfd0-2dd1-4f25-9a91-f568456ed7d7-cover.jpg",
+      "https://lampatronics.com/storage/1306/22a9dfd0-2dd1-4f25-9a91-f568456ed7d7.jpg",
+      "https://lampatronics.com/storage/1307/1244c74e-cd38-4a16-858d-54307b1440f9.jpg"
+    ],
+    "imageAlt": "Digital Voltmeter / Multimeter DT-830D",
+    "description": "Description DT830D Mini Digital Multimeter voltmeter Voltage Ampere Ohm Tester Buzzer Overload protection Safety Probe DC AC multi Test Feature: Digital LCD display, maximum display 1999 Low battery indication Max display: 1999 Overload Protection (0.5A/250V fuse, 10A no fuse) Diode and transistor testing, continuity and buzzer measuremen",
+    "specs": [
+      "5A/250V fuse, 10A no fuse) Diode and transistor testing, continuity and buzzer measuremen"
+    ]
+  },
+  {
+    "id": "prod-lmp-a868da",
+    "name": "Electrical Insulated Screwdriver Set for Professional Use 5Pcs",
+    "shortName": "Electrical Insulated Screwdriver Set for Professional …",
+    "slug": "lmp-electrical-insulated-screwdriver-set-for-professional-use-5pcs",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 253,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10149/conversions/5pcs-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10149/conversions/5pcs-cover.png",
+      "https://lampatronics.com/storage/10149/5pcs.png"
+    ],
+    "imageAlt": "Electrical Insulated Screwdriver Set for Professional Use 5Pcs",
+    "description": "5pcs Insulated Screwdriver Set 5pcs Insulated Screwdriver Set Includes: • Slotted screwdriver (4.0x100mm) x 1 • Slotted screwdriver(5.5x125mm) x 1 • Phillips screwdriver(PH1x100mm) x 1 • Phillips screwdriver(PH2x100mm) x 1 • Voltage Teater (AC100-500V) x1",
+    "specs": [
+      "5pcs Insulated Screwdriver Set 5pcs Insulated Screwdriver Set Includes:",
+      "Slotted screwdriver (4",
+      "0x100mm) x 1",
+      "Slotted screwdriver(5"
+    ]
+  },
+  {
+    "id": "prod-lmp-3f6df3",
+    "name": "Portable Wallet Screwdriver Set For Mobile Phones (25 in 1)",
+    "shortName": "Portable Wallet Screwdriver Set For Mobile Phones (25 …",
+    "slug": "lmp-portable-wallet-screwdriver-set-for-mobile-phones-25-in-1",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 144,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1195/conversions/e90c9099-ff86-41b4-b17e-a687051c3f03-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/1195/conversions/e90c9099-ff86-41b4-b17e-a687051c3f03-cover.png",
+      "https://lampatronics.com/storage/1195/e90c9099-ff86-41b4-b17e-a687051c3f03.png"
+    ],
+    "imageAlt": "Portable Wallet Screwdriver Set For Mobile Phones (25 in 1)",
+    "description": "25 in 1 Screwdriver Set Repair Tool Kits Torx Phillips Bit Sets Portable For PC Eyeglass Mobile Phone Repair Tool Kit",
+    "specs": [
+      "25 in 1 Screwdriver Set Repair Tool Kits Torx Phillips Bit Sets Portable For PC Eyeglass Mobile Phone Repair Tool Kit"
+    ]
+  },
+  {
+    "id": "prod-lmp-32f937",
+    "name": "Electric Test Pencil Screwdriver (-) (4x190mm) WADFOW - WTP2902",
+    "shortName": "Electric Test Pencil Screwdriver (-) (4x190mm) WADFOW …",
+    "slug": "lmp-electric-test-pencil-screwdriver-4x190mm-wadfow-wtp2902",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3296/conversions/b40e2bdc-7745-4182-934a-d4172c1d71b8-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3296/conversions/b40e2bdc-7745-4182-934a-d4172c1d71b8-cover.jpg",
+      "https://lampatronics.com/storage/3296/b40e2bdc-7745-4182-934a-d4172c1d71b8.jpg",
+      "https://lampatronics.com/storage/3297/fded411e-870e-40e4-b4ee-34f221ac4f06.jpg",
+      "https://lampatronics.com/storage/3298/3000a880-d307-4a91-a653-341d99ceab52.jpg"
+    ],
+    "imageAlt": "Electric Test Pencil Screwdriver (-) (4x190mm) WADFOW - WTP2902",
+    "description": "SPECIFICATION: ►Model: WTP2904 ►Test Voltage: AC 100-250V ►Slotted Size: 4x190mm ►Material: Plastic Metal ►Power Source Type: Corded Electric ►Packed by plastic bag FEATURES: ►Flathead screwdriver electric pen circuit tester pen comes with a clip on the back to meet the needs of work. It can be clipped in the pocket of the pants for easy ",
+    "specs": [
+      "It can be clipped in the pocket of the pants for easy"
+    ]
+  },
+  {
+    "id": "prod-lmp-e09fc1",
+    "name": "Screwdriver (+ & -) (PH2 & SL6.5) Soft Hand WADFOW - WSS45M3",
+    "shortName": "Screwdriver (+ & -) (PH2 & SL6.5) Soft Hand WADFOW - W…",
+    "slug": "lmp-screwdriver-ph2-sl6-5-soft-hand-wadfow-wss45m3",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3299/conversions/d32c6833-0704-49ef-b40a-4ddd46755de7-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3299/conversions/d32c6833-0704-49ef-b40a-4ddd46755de7-cover.jpg",
+      "https://lampatronics.com/storage/3299/d32c6833-0704-49ef-b40a-4ddd46755de7.jpg",
+      "https://lampatronics.com/storage/3300/924a9ed5-f351-425e-bc86-acad6eaecbc1.jpg",
+      "https://lampatronics.com/storage/3301/ebf36bc0-5401-4e5e-a9df-32c7e461400e.jpg",
+      "https://lampatronics.com/storage/3302/f5413875-5c6a-466b-a264-38c068d34f47.jpg"
+    ],
+    "imageAlt": "Screwdriver (+ & -) (PH2 & SL6.5) Soft Hand WADFOW - WSS45M3",
+    "description": "SPECIFICATION: ►Model: WSS45M3 ►Type: 2 In 1 Screwdriver Set ►Size: PH2 + SL6.5 ►Length: 130mm ►Shank Size: 6.35mm ►Shank Type: Hex ►Material: CR-V ►Blade can be inserted into the side of the handle to form a T-handle screwdriver FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long lasting nonslip fit that prevents s",
+    "specs": [
+      "SPECIFICATION: ►Model: WSS45M3 ►Type: 2 In 1 Screwdriver Set ►Size: PH2 + SL6",
+      "5 ►Length: 130mm ►Shank Size: 6"
+    ]
+  },
+  {
+    "id": "prod-lmp-67536b",
+    "name": "Screwdriver (-) (SL6.5x150mm) WADFOW - WSD5966",
+    "shortName": "Screwdriver (-) (SL6.5x150mm) WADFOW - WSD5966",
+    "slug": "lmp-screwdriver-sl6-5x150mm-wadfow-wsd5966",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3303/conversions/c2f8dd59-6151-4ea3-86b1-47894b53e5c6-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3303/conversions/c2f8dd59-6151-4ea3-86b1-47894b53e5c6-cover.jpg",
+      "https://lampatronics.com/storage/3303/c2f8dd59-6151-4ea3-86b1-47894b53e5c6.jpg"
+    ],
+    "imageAlt": "Screwdriver (-) (SL6.5x150mm) WADFOW - WSD5966",
+    "description": "SPECIFICATION: ►Model:WSD5966 ►Tip type: phillips ►Tip size: SL6.5 ►Round Shank ►Diameter: 6.0MM ►Length: 150MM ►Material: 45# Carbon Steel ►Magnetised tip FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long-lasting non-slip fit that prevents stripped or rundown screws. ►Each screwdriver bit in this screwdriver kit ",
+    "specs": [
+      "SPECIFICATION: ►Model:WSD5966 ►Tip type: phillips ►Tip size: SL6",
+      "5 ►Round Shank ►Diameter: 6",
+      "►Each screwdriver bit in this screwdriver kit"
+    ]
+  },
+  {
+    "id": "prod-lmp-46c0bb",
+    "name": "Screwdriver (-) (SL6.5x125mm) Plastic Hand WADFOW - WSD3265",
+    "shortName": "Screwdriver (-) (SL6.5x125mm) Plastic Hand WADFOW - WS…",
+    "slug": "lmp-screwdriver-sl6-5x125mm-plastic-hand-wadfow-wsd3265",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3304/conversions/df1eec41-ab9e-4622-ab18-5caa0ff6a9b4-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3304/conversions/df1eec41-ab9e-4622-ab18-5caa0ff6a9b4-cover.jpg",
+      "https://lampatronics.com/storage/3304/df1eec41-ab9e-4622-ab18-5caa0ff6a9b4.jpg",
+      "https://lampatronics.com/storage/3305/18830768-0be4-4fca-ac0f-6c6e5da31973.jpg"
+    ],
+    "imageAlt": "Screwdriver (-) (SL6.5x125mm) Plastic Hand WADFOW - WSD3265",
+    "description": "SPECIFICATION: ►Model:WSD3265 ►Tip type: phillips ►Tip size: SL6.5 ►Round Shank ►Diameter: 6.0MM ►Length: 125MM ►Material: 40CR-V Round Shank ►Blade finish: black tip ►Magnetised tip ►Plastic handle FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long lasting non slip fit that prevents stripped or rundown screws. ►Sl",
+    "specs": [
+      "SPECIFICATION: ►Model:WSD3265 ►Tip type: phillips ►Tip size: SL6",
+      "5 ►Round Shank ►Diameter: 6"
+    ]
+  },
+  {
+    "id": "prod-lmp-009ec3",
+    "name": "Screwdriver (+) (-) (PH2x100mm -SL6.5x100mm) Plastic Hand WADFOW - WSS2302",
+    "shortName": "Screwdriver (+) (-) (PH2x100mm -SL6.5x100mm) Plastic H…",
+    "slug": "lmp-screwdriver-ph2x100mm-sl6-5x100mm-plastic-hand-wadfow-wss2302",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 69,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3306/conversions/e872d055-ee8a-4c55-bb2a-0891cdc9420e-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3306/conversions/e872d055-ee8a-4c55-bb2a-0891cdc9420e-cover.jpg",
+      "https://lampatronics.com/storage/3306/e872d055-ee8a-4c55-bb2a-0891cdc9420e.jpg",
+      "https://lampatronics.com/storage/3307/15e34018-c6dc-4db5-9eaf-1999bb6bb76d.jpg"
+    ],
+    "imageAlt": "Screwdriver (+) (-) (PH2x100mm -SL6.5x100mm) Plastic Hand WADFOW - WSS2302",
+    "description": "SPECIFICATION: ►Model: WSS2302 ►Quantity: 2pcs/Set ►Material: Cr-V Steel ►Round Shank ►Handle Type: Plastic INCLUSIONS: ►SL6.5 x 100mm ►PH2 x 100mm FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long lasting non slip fit that prevents stripped or rundown screws. ►Each screwdriver bit in this screwdriver kit is made ",
+    "specs": [
+      "SPECIFICATION: ►Model: WSS2302 ►Quantity: 2pcs/Set ►Material: Cr-V Steel ►Round Shank ►Handle Type: Plastic INCLUSIONS: ►SL6",
+      "►Each screwdriver bit in this screwdriver kit is made"
+    ]
+  },
+  {
+    "id": "prod-lmp-9c59ff",
+    "name": "Screwdriver (+) (PH2x150mm) WADFOW - WSD6226",
+    "shortName": "Screwdriver (+) (PH2x150mm) WADFOW - WSD6226",
+    "slug": "lmp-screwdriver-ph2x150mm-wadfow-wsd6226",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3314/conversions/a811c116-d2b4-4c1e-9185-04340ae1d032-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3314/conversions/a811c116-d2b4-4c1e-9185-04340ae1d032-cover.jpg",
+      "https://lampatronics.com/storage/3314/a811c116-d2b4-4c1e-9185-04340ae1d032.jpg",
+      "https://lampatronics.com/storage/3315/10ef91a9-6cb2-400e-be58-5b906051c2fd.jpg"
+    ],
+    "imageAlt": "Screwdriver (+) (PH2x150mm) WADFOW - WSD6226",
+    "description": "SPECIFICATION: ►Model:WSD2226 ►Tip type: phillips ►Tip size: PH2 ►Round Shank ►Diameter: 6.0MM ►Length: 150MM ►Material: 45# Carbon Steel ►Magnetised tip FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long lasting nonslip fit that prevents stripped or rundown screws. ►Phillips Screwdriver is features of high hardnes",
+    "specs": [
+      "SPECIFICATION: ►Model:WSD2226 ►Tip type: phillips ►Tip size: PH2 ►Round Shank ►Diameter: 6",
+      "►Phillips Screwdriver is features of high hardnes"
+    ]
+  },
+  {
+    "id": "prod-lmp-97d110",
+    "name": "Screwdriver (+) (PH1x100mm) Plastic Hand WADFOW - WSD4214",
+    "shortName": "Screwdriver (+) (PH1x100mm) Plastic Hand WADFOW - WSD4…",
+    "slug": "lmp-screwdriver-ph1x100mm-plastic-hand-wadfow-wsd4214",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 25,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3320/conversions/9108d0df-fecb-4394-ba4c-8f9a6d222c14-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3320/conversions/9108d0df-fecb-4394-ba4c-8f9a6d222c14-cover.jpg",
+      "https://lampatronics.com/storage/3320/9108d0df-fecb-4394-ba4c-8f9a6d222c14.jpg",
+      "https://lampatronics.com/storage/3321/ffe165cd-f85c-487f-9daa-fdcc412386cb.jpg"
+    ],
+    "imageAlt": "Screwdriver (+) (PH1x100mm) Plastic Hand WADFOW - WSD4214",
+    "description": "SPECIFICATION: ►Model:WSD4214 ►Tip type: phillips ►Tip size: PH1 ►Round Shank ►Diameter: 5.0MM ►Length: 100MM ►Material: Cr-V steel ►Blade finish: black tip ►Magnetised tip ►Plastic handle FEATURES: ►Constructed of heat treated high hardened CR-V steel for a long lasting nonslip fit that prevents stripped or rundown screws. ►Phillips Scre",
+    "specs": [
+      "SPECIFICATION: ►Model:WSD4214 ►Tip type: phillips ►Tip size: PH1 ►Round Shank ►Diameter: 5",
+      "►Phillips Scre"
+    ]
+  },
+  {
+    "id": "prod-lmp-c13896",
+    "name": "Screwdriver Set 6PCS (CT04-8357)",
+    "shortName": "Screwdriver Set 6PCS (CT04-8357)",
+    "slug": "lmp-screwdriver-set-6pcs-ct04-8357",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 98,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3747/conversions/743dcded-260d-4a39-ab1f-24b60855bb98-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3747/conversions/743dcded-260d-4a39-ab1f-24b60855bb98-cover.webp",
+      "https://lampatronics.com/storage/3747/743dcded-260d-4a39-ab1f-24b60855bb98.webp",
+      "https://lampatronics.com/storage/3748/53e31f8e-f5a4-410e-b198-97419c27df81.jpg"
+    ],
+    "imageAlt": "Screwdriver Set 6PCS (CT04-8357)",
+    "description": "CT04 – 8357 6PCS Precision Screwdriver Main Features: With stainless steel and plastic material, effective rust protection Comfortable and non-slip grip handle, durable to use The ergonomic handle design can reduce the fatigue degree during your manipulation Easy to operate Specifications: 3 flat-type ( 17cm, 19cm, 24cm ), 3 cross-type ( ",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-027e4b",
+    "name": "T-shaped Screwdriver Set 24Pcs (JJ-202)",
+    "shortName": "T-shaped Screwdriver Set 24Pcs (JJ-202)",
+    "slug": "lmp-t-shaped-screwdriver-set-24pcs-jj-2021",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 109,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10007/conversions/screwdriver-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10007/conversions/screwdriver-cover.png",
+      "https://lampatronics.com/storage/10007/screwdriver.png",
+      "https://lampatronics.com/storage/10008/61GAYficUmL._AC_UL600_SR600600_1.jpg",
+      "https://lampatronics.com/storage/10009/images.jpeg",
+      "https://lampatronics.com/storage/10010/screw.jpg"
+    ],
+    "imageAlt": "T-shaped Screwdriver Set 24Pcs (JJ-202)",
+    "description": "This 24-Piece T-Shaped Socket and Bit Set JJ-202 is a versatile, entry-level toolkit designed for everyday household repairs, DIY projects, and light mechanical work. Its standout feature is the ergonomic T-handle, which allows for significantly higher torque compared to traditional straight screwdrivers, making it easier to loosen stubbo",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-6f4883",
+    "name": "Screwdriver Set 8 in 1 SW-6308A",
+    "shortName": "Screwdriver Set 8 in 1 SW-6308A",
+    "slug": "lmp-screwdriver-set-8-in-1-sw-6308a",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 81,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3749/conversions/ce6c3c98-14b5-45c8-99f4-728365d93e7b-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/3749/conversions/ce6c3c98-14b5-45c8-99f4-728365d93e7b-cover.webp",
+      "https://lampatronics.com/storage/3749/ce6c3c98-14b5-45c8-99f4-728365d93e7b.webp",
+      "https://lampatronics.com/storage/3750/10eddf84-d283-4a36-be4a-23102a5e7e97.webp",
+      "https://lampatronics.com/storage/3751/08c7a227-95f9-4de6-a262-4993b9999d23.webp",
+      "https://lampatronics.com/storage/3752/7d0e8b66-1261-4a1a-b880-ec9273900f7c.webp"
+    ],
+    "imageAlt": "Screwdriver Set 8 in 1 SW-6308A",
+    "description": "Description Professional screwdrivers allow you to open the cover of mobile phones easily and without damage to the phone cover. Anti-slip handle with magnetic tips. Great tool set for collecting or everyday use. Features Small, lightweight, easy to use, and durable. Safe to use Well-designed and customer-friendly Can be set in different ",
+    "specs": [
+      "Description Professional screwdrivers allow you to open the cover of mobile phones easily and without damage to the phone cover",
+      "Anti-slip handle with magnetic tips",
+      "Great tool set for collecting or everyday use",
+      "Features Small, lightweight, easy to use, and durable"
+    ]
+  },
+  {
+    "id": "prod-lmp-0994e6",
+    "name": "Mini Portable Electric Screwdriver Rechargeable Adjustable Position (TBK 008 )",
+    "shortName": "Mini Portable Electric Screwdriver Rechargeable Adjust…",
+    "slug": "lmp-mini-portable-electric-screwdriver-rechargeable-adjustable-position-tbk-008",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1897,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1098/conversions/84bc4a57-c303-4558-9343-4af50b9f5635-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1098/conversions/84bc4a57-c303-4558-9343-4af50b9f5635-cover.jpg",
+      "https://lampatronics.com/storage/1098/84bc4a57-c303-4558-9343-4af50b9f5635.jpg",
+      "https://lampatronics.com/storage/1099/3e8b50dd-e92b-4e36-a6fc-10785c89d134.jpg",
+      "https://lampatronics.com/storage/1100/ec5d6be0-ce4c-4341-b3c6-3ba7af87b2d1.jpg",
+      "https://lampatronics.com/storage/1101/5b77d0f8-0d79-45d0-8e8a-41507ebe4adb.jpg",
+      "https://lampatronics.com/storage/1102/faf78615-e1d1-441e-8952-5ac10afd5018.jpg"
+    ],
+    "imageAlt": "Mini Portable Electric Screwdriver Rechargeable Adjustable Position (TBK 008 )",
+    "description": "Description Tbk-008 Electric Mini Portable Dismantling Screwdriver Rechargeable Adjustable Position For Tablet Laptop Phone Repairing Features: Rotating clockwisely and conter-clockwisely A multi-function battery-rechargeable screwdriver with adjustable torque and automatic brake. Super torque without fear of big screws the max torque is ",
+    "specs": [
+      "Super torque without fear of big screws the max torque is"
+    ]
+  },
+  {
+    "id": "prod-lmp-eaf8d1",
+    "name": "Screwdriver Rotates Storage Seat 360° (TE-193)",
+    "shortName": "Screwdriver Rotates Storage Seat 360° (TE-193)",
+    "slug": "lmp-screwdriver-rotates-storage-seat-360-te-193",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 379,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/758/conversions/c9625a65-4aa1-4353-87d7-66ddd4334184-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/758/conversions/c9625a65-4aa1-4353-87d7-66ddd4334184-cover.png",
+      "https://lampatronics.com/storage/758/c9625a65-4aa1-4353-87d7-66ddd4334184.png",
+      "https://lampatronics.com/storage/759/c32857a9-40ed-4c86-be68-571802bf22a2.jpg",
+      "https://lampatronics.com/storage/760/50c19442-61c0-4b19-b594-66535cd40e31.jpg",
+      "https://lampatronics.com/storage/9535/S53e8e29a44134703b113875524ee9a81A.jpg",
+      "https://lampatronics.com/storage/9536/S777e6613d6b3455d82946a6c5d56efca2.jpg",
+      "https://lampatronics.com/storage/9537/Sa73ed52a73924117b94a561a1b46e342Z.jpg"
+    ],
+    "imageAlt": "Screwdriver Rotates Storage Seat 360° (TE-193)",
+    "description": "Description Screwdriver Rotates Storage Seat TE-193 Ergonomic Tool Organizer with Rotating Storage for Enhanced Efficiency and Comfort Notes : this just holder without Screwdriver Features: Strong magnetic base: Grooves with strong magnetic, preventing objects from falling out. Large capacity with 13 holes, built-in imported upper and low",
+    "specs": [
+      "Large capacity with 13 holes, built-in imported upper and low"
+    ]
+  },
+  {
+    "id": "prod-lmp-456340",
+    "name": "KATEX Screwdriver 1.5x25mm (+) (NO:658)",
+    "shortName": "KATEX Screwdriver 1.5x25mm (+) (NO:658)",
+    "slug": "lmp-katex-screwdriver-1-5x25mm-no658",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/480/conversions/57320ab3-c3b6-4a67-87fd-943da623688a-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/480/conversions/57320ab3-c3b6-4a67-87fd-943da623688a-cover.png",
+      "https://lampatronics.com/storage/480/57320ab3-c3b6-4a67-87fd-943da623688a.png",
+      "https://lampatronics.com/storage/481/22a67b8a-5640-4e5a-a840-f9d879383f1c.jpg",
+      "https://lampatronics.com/storage/482/59126e9e-8637-41fb-89dd-89fd746e5397.jpg",
+      "https://lampatronics.com/storage/483/dcf43441-0c39-4204-93af-c0acb9fc3af6.jpg"
+    ],
+    "imageAlt": "KATEX Screwdriver 1.5x25mm (+) (NO:658)",
+    "description": "Product description KATEX Brand New and High Quality Screwdriver . Applications: The Professional screwdriver is also ideal for fixing NS Switch Screen, Parts or Battery Replacement and other DIY Projects. Features: The magnetic screwdriver tips are very easy for holding tiny screws. The bits are made of supreme S2 steel e with good stren",
+    "specs": [
+      "Product description KATEX Brand New and High Quality Screwdriver",
+      "Features: The magnetic screwdriver tips are very easy for holding tiny screws",
+      "The bits are made of supreme S2 steel e with good stren"
+    ]
+  },
+  {
+    "id": "prod-lmp-0f1d42",
+    "name": "KATEX Screwdriver 0.8x25mm (Pentagram ☆ ) (NO:658)",
+    "shortName": "KATEX Screwdriver 0.8x25mm (Pentagram ☆ ) (NO:658)",
+    "slug": "lmp-katex-screwdriver-0-8x25mm-pentagram-no-658",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 46,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/475/conversions/0ec27019-9c44-48f8-89ec-023302c28f5e-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/475/conversions/0ec27019-9c44-48f8-89ec-023302c28f5e-cover.png",
+      "https://lampatronics.com/storage/475/0ec27019-9c44-48f8-89ec-023302c28f5e.png",
+      "https://lampatronics.com/storage/476/3a75ca61-2bf6-49d4-878b-c71a51c0aec3.jpg",
+      "https://lampatronics.com/storage/477/ba11b576-d956-4939-b9f7-96efd01de8f9.jpg",
+      "https://lampatronics.com/storage/478/2ca1493f-5c36-46a4-b16e-62254c7bc32d.jpg",
+      "https://lampatronics.com/storage/479/0475c240-e2bf-4caa-8e5e-59f07b36eb11.jpg"
+    ],
+    "imageAlt": "KATEX Screwdriver 0.8x25mm (Pentagram ☆ ) (NO:658)",
+    "description": "Product description KATEX Brand New and High Quality Screwdriver . Applications: The Professional screwdriver is also ideal for fixing NS Switch Screen, Parts or Battery Replacement and other DIY Projects. Features: The magnetic screwdriver tips are very easy for holding tiny screws. The bits are made of supreme S2 steel e with good stren",
+    "specs": [
+      "Product description KATEX Brand New and High Quality Screwdriver",
+      "Features: The magnetic screwdriver tips are very easy for holding tiny screws",
+      "The bits are made of supreme S2 steel e with good stren"
+    ]
+  },
+  {
+    "id": "prod-lmp-00300e",
+    "name": "Thermal Grease (HF-190) Heatsink Thermal Compound Paste",
+    "shortName": "Thermal Grease (HF-190) Heatsink Thermal Compound Paste",
+    "slug": "lmp-thermal-grease-hf-190-heatsink-thermal-compound-paste",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 29,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3683/conversions/05f3cf84-5725-4511-926c-6072e4151ede-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3683/conversions/05f3cf84-5725-4511-926c-6072e4151ede-cover.jpg",
+      "https://lampatronics.com/storage/3683/05f3cf84-5725-4511-926c-6072e4151ede.jpg",
+      "https://lampatronics.com/storage/3684/9e1f6d13-f78c-4cf2-b105-863d82f856f1.jpg",
+      "https://lampatronics.com/storage/3685/9accb780-5463-4b42-9fc5-ec64fd3a2cab.jpg"
+    ],
+    "imageAlt": "Thermal Grease (HF-190) Heatsink Thermal Compound Paste",
+    "description": "Thermal Grease (HF-190) Heatsink Thermal Compound Paste Welcome to our store! Here comes this HF-190 High-performance Thermal Grease White which features good condition to meet your need! Made of high-quality material and with fine workmanship, these thermal greases are durable in use. Featuring good heat conduction, high insulation, and ",
+    "specs": [
+      "Featuring good heat conduction, high insulation, and"
+    ]
+  },
+  {
+    "id": "prod-lmp-f6eaf9",
+    "name": "Thermal Grease (5g) Heatsink Thermal Compound Paste",
+    "shortName": "Thermal Grease (5g) Heatsink Thermal Compound Paste",
+    "slug": "lmp-thermal-grease-5g-heatsink-thermal-compound-paste",
+    "sku": "",
+    "categoryId": "parts-adhesives-tools",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 15,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2030/conversions/6835e152-72be-4134-a079-10ad193ab194-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2030/conversions/6835e152-72be-4134-a079-10ad193ab194-cover.jpg",
+      "https://lampatronics.com/storage/2030/6835e152-72be-4134-a079-10ad193ab194.jpg",
+      "https://lampatronics.com/storage/2031/9b7cc696-2a03-4bd4-b918-754e5570398d.jpg"
+    ],
+    "imageAlt": "Thermal Grease (5g) Heatsink Thermal Compound Paste",
+    "description": "Thermal Grease (5g) Heatsink Thermal Compound Paste Welcome to our store! Here comes this 5g High-performance Thermal Grease White which features good condition to meet your need! Made of high-quality material and with fine workmanship, these thermal greases are durable in use. Featuring good heat conduction, high insulation, and excellen",
+    "specs": [
+      "Featuring good heat conduction, high insulation, and excellen"
+    ]
+  },
+  {
+    "id": "prod-lmp-68e8db",
+    "name": "ON/OFF Rocker Switch 3Pins (16A-250VAC) with LED - KCD3",
+    "shortName": "ON/OFF Rocker Switch 3Pins (16A-250VAC) with LED - KCD3",
+    "slug": "lmp-onoff-rocker-switch-3pins-16a-250vac-with-led-kcd3",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7306/conversions/510AGuwR9cL._AC_UL495_SR435,495-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/7306/conversions/510AGuwR9cL._AC_UL495_SR435,495-cover.jpg",
+      "https://lampatronics.com/storage/7306/510AGuwR9cL._AC_UL495_SR435,495.jpg",
+      "https://lampatronics.com/storage/7307/3-TerminalPin_Red_Lamp_Rocker_Sw.jpg",
+      "https://lampatronics.com/storage/7308/Saeb9f40a77a54ad1bf5c68da54caba9.jpg",
+      "https://lampatronics.com/storage/7309/Sda7aabc7ca3a4125a60df0ec7d664b9.jpg"
+    ],
+    "imageAlt": "ON/OFF Rocker Switch 3Pins (16A-250VAC) with LED - KCD3",
+    "description": "The KCD3 ON/OFF Rocker Switch 3Pins 16A 250VAC 26mm x 10mm with LED is a compact and efficient solution for controlling power in a variety of electronic devices. Featuring a 3-pin SPST configuration, this switch ensures reliable operation with a rated capacity of 16A at 250VAC. Its snap-in mounting design allows for easy installation with",
+    "specs": [
+      "Featuring a 3-pin SPST configuration, this switch ensures reliable operation with a rated capacity of 16A at 250VAC",
+      "Its snap-in mounting design allows for easy installation with"
+    ]
+  },
+  {
+    "id": "prod-lmp-efce25",
+    "name": "Round Rocker Switch ON-OFF With Lamp 3Pin (Green)",
+    "shortName": "Round Rocker Switch ON-OFF With Lamp 3Pin (Green)",
+    "slug": "lmp-round-rocker-switch-on-off-with-lamp-3pin-green",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5879/conversions/ef0c015d-c31e-4da5-8da4-b6d1789d5179-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5879/conversions/ef0c015d-c31e-4da5-8da4-b6d1789d5179-cover.png",
+      "https://lampatronics.com/storage/5879/ef0c015d-c31e-4da5-8da4-b6d1789d5179.png",
+      "https://lampatronics.com/storage/5880/729d7b99-0902-4ee5-9f41-c47f87bd146e.png",
+      "https://lampatronics.com/storage/5881/4eadebed-3b65-437d-87a7-1c1e003f1c27.jpg"
+    ],
+    "imageAlt": "Round Rocker Switch ON-OFF With Lamp 3Pin (Green)",
+    "description": "Description Miniature SPST neon illuminated rocker switches, available in red or green. Panel cut out Ø20mm. Fitted with 4.8mm blade style terminals. Snap-in mounting, easy to install into panel. Nylon Housing with silver plated brass terminals. General Specification: Product Name: Rocker Switch. Lamp Color: Green Pole: Single Pole Double",
+    "specs": [
+      "Description Miniature SPST neon illuminated rocker switches, available in red or green",
+      "Panel cut out Ø20mm",
+      "Fitted with 4",
+      "8mm blade style terminals"
+    ]
+  },
+  {
+    "id": "prod-lmp-4e3925",
+    "name": "Rocker AC Switch ON/OFF/ON 6Pin (KCD4)",
+    "shortName": "Rocker AC Switch ON/OFF/ON 6Pin (KCD4)",
+    "slug": "lmp-rocker-ac-switch-on-off-on-6pin-kcd4",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5876/conversions/7fb57643-7d63-4bd4-b429-1fc23c06e635-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5876/conversions/7fb57643-7d63-4bd4-b429-1fc23c06e635-cover.png",
+      "https://lampatronics.com/storage/5876/7fb57643-7d63-4bd4-b429-1fc23c06e635.png",
+      "https://lampatronics.com/storage/5877/dc306bf6-c852-420f-bcdd-57a28fa45d67.jpg"
+    ],
+    "imageAlt": "Rocker AC Switch ON/OFF/ON 6Pin (KCD4)",
+    "description": "Position : 3 Position (ON)-OFF-(ON) Terminal : 6 Pins; Voltage/Current : 16A 250V AC,20A 125V AC(This switch can use 12V); Mechanical life : more than 80,000 cycles, Electrical life : more than 10,000 cycles Overall Size : 34 x 25 x 32mm/1.3\" x 1\" x 1.25\"(L*W*H); Mount Hole Size : 26 x 21mm / 1\"x 0.8\"（L * W） Color : Black; Material : Plas",
+    "specs": [
+      "3\" x 1\" x 1",
+      "25\"(L*W*H); Mount Hole Size : 26 x 21mm / 1\"x 0",
+      "8\"（L * W） Color : Black; Material : Plas"
+    ]
+  },
+  {
+    "id": "prod-lmp-7aa9df",
+    "name": "Round Rocker Switch ON-OFF 2Pin",
+    "shortName": "Round Rocker Switch ON-OFF 2Pin",
+    "slug": "lmp-round-rocker-switch-on-off-2pin",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5865/conversions/d6dbc4f3-5d62-4a47-815a-e96639006491-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5865/conversions/d6dbc4f3-5d62-4a47-815a-e96639006491-cover.png",
+      "https://lampatronics.com/storage/5865/d6dbc4f3-5d62-4a47-815a-e96639006491.png"
+    ],
+    "imageAlt": "Round Rocker Switch ON-OFF 2Pin",
+    "description": "Description Miniature SPST neon illuminated rocker switches, available in red or green. Panel cut out Ø20mm. Fitted with 4.8mm blade style terminals. Snap-in mounting, easy to install into panel. Nylon Housing with silver plated brass terminals. General Specification: Product Name: Rocker Switch. Lamp Color: Red Pole: Single Pole Double T",
+    "specs": [
+      "Description Miniature SPST neon illuminated rocker switches, available in red or green",
+      "Panel cut out Ø20mm",
+      "Fitted with 4",
+      "8mm blade style terminals"
+    ]
+  },
+  {
+    "id": "prod-lmp-9c37f3",
+    "name": "Round Rocker Switch ON-OFF With Lamp 3Pin",
+    "shortName": "Round Rocker Switch ON-OFF With Lamp 3Pin",
+    "slug": "lmp-round-rocker-switch-with-lamp-red-3pin",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5862/conversions/d70099ca-a524-4f7d-bae3-78349d1df228-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5862/conversions/d70099ca-a524-4f7d-bae3-78349d1df228-cover.png",
+      "https://lampatronics.com/storage/5862/d70099ca-a524-4f7d-bae3-78349d1df228.png",
+      "https://lampatronics.com/storage/5863/ffe83dba-cbe1-4496-a3f7-1c62a03734a6.png",
+      "https://lampatronics.com/storage/5864/0a3ec874-3631-41ad-9f04-6d088f748bed.jpg"
+    ],
+    "imageAlt": "Round Rocker Switch ON-OFF With Lamp 3Pin",
+    "description": "Description Miniature SPST neon illuminated rocker switches, available in red or green. Panel cut out Ø20mm. Fitted with 4.8mm blade style terminals. Snap-in mounting, easy to install into panel. Nylon Housing with silver plated brass terminals. General Specification: Product Name: Rocker Switch. Lamp Color: Red Pole: Single Pole Double T",
+    "specs": [
+      "Description Miniature SPST neon illuminated rocker switches, available in red or green",
+      "Panel cut out Ø20mm",
+      "Fitted with 4",
+      "8mm blade style terminals"
+    ]
+  },
+  {
+    "id": "prod-lmp-f958b5",
+    "name": "Rocker Switch ON-OFF-ON (6A,250VAC) (KCD1)",
+    "shortName": "Rocker Switch ON-OFF-ON (6A,250VAC) (KCD1)",
+    "slug": "lmp-rocker-switch-on-off-on-6a250vac-kcd1",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5494/conversions/03bb3f42-cc3f-4118-b9a9-69ee1933de11-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/5494/conversions/03bb3f42-cc3f-4118-b9a9-69ee1933de11-cover.jpg",
+      "https://lampatronics.com/storage/5494/03bb3f42-cc3f-4118-b9a9-69ee1933de11.jpg"
+    ],
+    "imageAlt": "Rocker Switch ON-OFF-ON (6A,250VAC) (KCD1)",
+    "description": "Item Mini ON OFF Rocker Switch Mterial PA66 /PC Rating 10A 125VAC/6A 250VAC Contact Resistance ≤50MΩ Insulation Resistance ≥500VDC100mΩ OperatingTemperature -25C~+85C Ambient Temperature -10ºC~+85 ºC Dielectric Strength 1500VAC,1 Minute Type ROCKER SWITCH Elactric life &gt;10000 Cycles Electrical Life &gt;50000 Cycles Terminals & Mid pins",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-b67b18",
+    "name": "[MD-305] Relay Module (5V-10A) 1Channel (Low level trigger)",
+    "shortName": "[MD-305] Relay Module (5V-10A) 1Channel (Low level tri…",
+    "slug": "lmp-md-305-relay-module-5v-10a-1channel-low-level-trigger",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2588/conversions/5db1d2b8-9cf7-4702-9f7d-f47810f56cd7-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2588/conversions/5db1d2b8-9cf7-4702-9f7d-f47810f56cd7-cover.jpg",
+      "https://lampatronics.com/storage/2588/5db1d2b8-9cf7-4702-9f7d-f47810f56cd7.jpg"
+    ],
+    "imageAlt": "[MD-305] Relay Module (5V-10A) 1Channel (Low level trigger)",
+    "description": "Product introduction: 1. This module conform international safety standard, the isolation groove between control areas and load area 2. With optical coupling isolation, triggering more reliable, more stable 3. The double FR-4 circuit board design 4. Have power and relay operation instructions.The LED will be lit when relay on 5. Signal in",
+    "specs": [
+      "Product introduction: 1",
+      "This module conform international safety standard, the isolation groove between control areas and load area 2",
+      "With optical coupling isolation, triggering more reliable, more stable 3",
+      "The double FR-4 circuit board design 4"
+    ]
+  },
+  {
+    "id": "prod-lmp-436169",
+    "name": "[MD-304] Relay Module (12V-10A) 4-Channel (Active High)",
+    "shortName": "[MD-304] Relay Module (12V-10A) 4-Channel (Active High)",
+    "slug": "lmp-md-304-relay-module-12v-10a-4-channel-active-high",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 161,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3431/conversions/e0cc6980-f7d7-45eb-a85e-2dfb892358a5-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3431/conversions/e0cc6980-f7d7-45eb-a85e-2dfb892358a5-cover.jpg",
+      "https://lampatronics.com/storage/3431/e0cc6980-f7d7-45eb-a85e-2dfb892358a5.jpg"
+    ],
+    "imageAlt": "[MD-304] Relay Module (12V-10A) 4-Channel (Active High)",
+    "description": "4-Channel relay module (12V) up to 10A rated current directly interfaced to a microcontroller or TTL logic. Features: Operating with 12VDC(300mA). The output of each relay can be used for current up to 10A (at 28Vdc or at 240Vac). Each relay with LED illuminates when the relay is enabled. Dimensions: 100 x 52 mm Easy to connect the wires ",
+    "specs": [
+      "4-Channel relay module (12V) up to 10A rated current directly interfaced to a microcontroller or TTL logic",
+      "Features: Operating with 12VDC(300mA)",
+      "The output of each relay can be used for current up to 10A (at 28Vdc or at 240Vac)",
+      "Each relay with LED illuminates when the relay is enabled"
+    ]
+  },
+  {
+    "id": "prod-lmp-4f22a6",
+    "name": "[RL-01] Relay 5pin (3VDC - 10A)",
+    "shortName": "[RL-01] Relay 5pin (3VDC - 10A)",
+    "slug": "lmp-rl-01-relay-5pin-3vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10256/conversions/3VDC-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10256/conversions/3VDC-cover.png",
+      "https://lampatronics.com/storage/10256/3VDC.png"
+    ],
+    "imageAlt": "[RL-01] Relay 5pin (3VDC - 10A)",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 5V DC/ 220V AC, 10A",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-b5e678",
+    "name": "[RL-02] Relay 5pin (5VDC - 10A)",
+    "shortName": "[RL-02] Relay 5pin (5VDC - 10A)",
+    "slug": "lmp-rl-02-relay-5pin-5vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2570/conversions/9722c420-c868-408a-a2bd-2e99e0b89d54-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2570/conversions/9722c420-c868-408a-a2bd-2e99e0b89d54-cover.png",
+      "https://lampatronics.com/storage/2570/9722c420-c868-408a-a2bd-2e99e0b89d54.png"
+    ],
+    "imageAlt": "[RL-02] Relay 5pin (5VDC - 10A)",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used. Model No.: SRD Parameter Rating: 5V DC/ 220V AC, 10",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-249ce2",
+    "name": "[RL-03] Relay 5pin (6VDC - 10A)",
+    "shortName": "[RL-03] Relay 5pin (6VDC - 10A)",
+    "slug": "lmp-rl-03-relay-5pin-6vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2571/conversions/3cdc9cfd-79b1-4b3f-ad84-c4469f5cc79e-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2571/conversions/3cdc9cfd-79b1-4b3f-ad84-c4469f5cc79e-cover.png",
+      "https://lampatronics.com/storage/2571/3cdc9cfd-79b1-4b3f-ad84-c4469f5cc79e.png"
+    ],
+    "imageAlt": "[RL-03] Relay 5pin (6VDC - 10A)",
+    "description": "[RL-03] Relay 5pin (6VDC - 10A) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a2f412",
+    "name": "[RL-04] Relay 5pin (9VDC / 10A)",
+    "shortName": "[RL-04] Relay 5pin (9VDC / 10A)",
+    "slug": "lmp-rl-04-relay-5pin-9vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2573/conversions/61da16e4-f49e-40a6-9059-6c18d53f1cef-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2573/conversions/61da16e4-f49e-40a6-9059-6c18d53f1cef-cover.png",
+      "https://lampatronics.com/storage/2573/61da16e4-f49e-40a6-9059-6c18d53f1cef.png"
+    ],
+    "imageAlt": "[RL-04] Relay 5pin (9VDC / 10A)",
+    "description": "[RL-04] Relay 5pin (9VDC / 10A) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-7ac455",
+    "name": "[RL-05] Relay 5pin (12VDC - 10A)",
+    "shortName": "[RL-05] Relay 5pin (12VDC - 10A)",
+    "slug": "lmp-rl-05-relay-5pin-12vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2575/conversions/5461c6ab-c574-4310-b02d-d51ebd43be0b-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2575/conversions/5461c6ab-c574-4310-b02d-d51ebd43be0b-cover.jpg",
+      "https://lampatronics.com/storage/2575/5461c6ab-c574-4310-b02d-d51ebd43be0b.jpg"
+    ],
+    "imageAlt": "[RL-05] Relay 5pin (12VDC - 10A)",
+    "description": "[RL-05] Relay 5pin (12VDC - 10A) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-7dd1a5",
+    "name": "[RL-06] Relay 5pin (24VDC - 10A)",
+    "shortName": "[RL-06] Relay 5pin (24VDC - 10A)",
+    "slug": "lmp-rl-06-relay-5pin-24vdc-10a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2576/conversions/234636b8-0679-4a0c-9050-1b64ea1cead2-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/2576/conversions/234636b8-0679-4a0c-9050-1b64ea1cead2-cover.png",
+      "https://lampatronics.com/storage/2576/234636b8-0679-4a0c-9050-1b64ea1cead2.png"
+    ],
+    "imageAlt": "[RL-06] Relay 5pin (24VDC - 10A)",
+    "description": "[RL-06] Relay 5pin (24VDC - 10A) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c34d23",
+    "name": "[RL-07] Relay 5pin (48VDC - 10A) SONGLE",
+    "shortName": "[RL-07] Relay 5pin (48VDC - 10A) SONGLE",
+    "slug": "lmp-rl-07-relay-5pin-48vdc-10a-songle",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3544/conversions/c0dcde96-d185-4d14-9aba-4049f930b764-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3544/conversions/c0dcde96-d185-4d14-9aba-4049f930b764-cover.png",
+      "https://lampatronics.com/storage/3544/c0dcde96-d185-4d14-9aba-4049f930b764.png"
+    ],
+    "imageAlt": "[RL-07] Relay 5pin (48VDC - 10A) SONGLE",
+    "description": "[RL-07] Relay 5pin (48VDC - 10A) SONGLE — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-8065ca",
+    "name": "[RL-08] Relay 5pin (3VDC - 10A) - 100Pcs",
+    "shortName": "[RL-08] Relay 5pin (3VDC - 10A) - 100Pcs",
+    "slug": "lmp-rl-08-relay-5pin-3vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1208,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10259/conversions/3v-1000-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10259/conversions/3v-1000-cover.png",
+      "https://lampatronics.com/storage/10259/3v-1000.png"
+    ],
+    "imageAlt": "[RL-08] Relay 5pin (3VDC - 10A) - 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 3V DC/ 220V AC, 10A",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-7af48b",
+    "name": "[RL-09] Relay 5pin (5VDC - 10A) - 100Pcs",
+    "shortName": "[RL-09] Relay 5pin (5VDC - 10A) - 100Pcs",
+    "slug": "lmp-rl-09-relay-5pin-5vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3221/conversions/d310eaa2-29b1-4483-bc6b-8855e44274b9-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3221/conversions/d310eaa2-29b1-4483-bc6b-8855e44274b9-cover.jpg",
+      "https://lampatronics.com/storage/3221/d310eaa2-29b1-4483-bc6b-8855e44274b9.jpg"
+    ],
+    "imageAlt": "[RL-09] Relay 5pin (5VDC - 10A) - 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used. Model No.: SRD Parameter Rating: 5V DC/ 220V AC, 10",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-410564",
+    "name": "[RL-10] Relay 5pin (6VDC - 10A) - 100Pcs",
+    "shortName": "[RL-10] Relay 5pin (6VDC - 10A) - 100Pcs",
+    "slug": "lmp-rl-10-relay-5pin-6vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3220/conversions/56a9ffaa-73ee-4199-8c5b-6a25b1ecb423-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3220/conversions/56a9ffaa-73ee-4199-8c5b-6a25b1ecb423-cover.jpg",
+      "https://lampatronics.com/storage/3220/56a9ffaa-73ee-4199-8c5b-6a25b1ecb423.jpg"
+    ],
+    "imageAlt": "[RL-10] Relay 5pin (6VDC - 10A) - 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 6V DC/ 220V AC, 10A",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-525fe7",
+    "name": "[RL-11] Relay 5pin (9VDC - 10A) - 100Pcs",
+    "shortName": "[RL-11] Relay 5pin (9VDC - 10A) - 100Pcs",
+    "slug": "lmp-rl-11-relay-5pin-9vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3219/conversions/79fd5f88-4288-4d35-98eb-7b4672e4ac04-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3219/conversions/79fd5f88-4288-4d35-98eb-7b4672e4ac04-cover.jpg",
+      "https://lampatronics.com/storage/3219/79fd5f88-4288-4d35-98eb-7b4672e4ac04.jpg"
+    ],
+    "imageAlt": "[RL-11] Relay 5pin (9VDC - 10A) - 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 9V DC/ 220V AC, 10A",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-8f7f24",
+    "name": "[RL-12] Relay 5pin (12VDC - 10A) - 100Pcs",
+    "shortName": "[RL-12] Relay 5pin (12VDC - 10A) - 100Pcs",
+    "slug": "lmp-rl-12-relay-5pin-12vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3218/conversions/83342de8-ed0c-4325-8870-5c547864f44d-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3218/conversions/83342de8-ed0c-4325-8870-5c547864f44d-cover.jpg",
+      "https://lampatronics.com/storage/3218/83342de8-ed0c-4325-8870-5c547864f44d.jpg"
+    ],
+    "imageAlt": "[RL-12] Relay 5pin (12VDC - 10A) - 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 12V DC/ 220V AC, 10",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-28640b",
+    "name": "[RL-13] Relay 5pin (24VDC - 10A) – 100Pcs",
+    "shortName": "[RL-13] Relay 5pin (24VDC - 10A) – 100Pcs",
+    "slug": "lmp-rl-13-relay-5pin-24vdc-10a-100pcs",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1035,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3217/conversions/dca9e561-82fd-4e96-b0a1-dc5a341373a9-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3217/conversions/dca9e561-82fd-4e96-b0a1-dc5a341373a9-cover.jpg",
+      "https://lampatronics.com/storage/3217/dca9e561-82fd-4e96-b0a1-dc5a341373a9.jpg"
+    ],
+    "imageAlt": "[RL-13] Relay 5pin (24VDC - 10A) – 100Pcs",
+    "description": "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures. With compact dimensions the relay is designed for use with printed circuit boards. The relay is widely used in monitor, domestic appliances, office machines and much more used.Model No.: SRD Parameter Rating: 24V DC/ 220V AC, 10",
+    "specs": [
+      "The relay made of durable plastic that can withstand and leads with chemical solutions up to high temperatures",
+      "With compact dimensions the relay is designed for use with printed circuit boards",
+      "The relay is widely used in monitor, domestic appliances, office machines and much more used",
+      "Model No"
+    ]
+  },
+  {
+    "id": "prod-lmp-05dc95",
+    "name": "Microwave Oven Fuse High Voltage 5KVA - 0.9A",
+    "shortName": "Microwave Oven Fuse High Voltage 5KVA - 0.9A",
+    "slug": "lmp-microwave-oven-fuse-high-voltage-5kva-08a-7zmhq",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10170/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10170/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+      "https://lampatronics.com/storage/10170/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860.jpg",
+      "https://lampatronics.com/storage/10171/HTB1vS_NX2fsK1RjSszbq6AqBXXa6.jpg"
+    ],
+    "imageAlt": "Microwave Oven Fuse High Voltage 5KVA - 0.9A",
+    "description": "Description: Microwave fuse, used in high voltage circuit of domestic microwave oven, When the circuit is abnormal (the current is too large due to short circuit and other reasons), the circuit can be permanently disconnected in time to protect the other components in the circuit. 5KV 0.9A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater",
+    "specs": [
+      "9A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater"
+    ]
+  },
+  {
+    "id": "prod-lmp-c0f22a",
+    "name": "Microwave Oven Fuse High Voltage 5KVA - 0.8A",
+    "shortName": "Microwave Oven Fuse High Voltage 5KVA - 0.8A",
+    "slug": "lmp-microwave-oven-fuse-high-voltage-5kva-075a-1b5qn",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10167/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10167/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+      "https://lampatronics.com/storage/10167/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860.jpg",
+      "https://lampatronics.com/storage/10168/HTB1vS_NX2fsK1RjSszbq6AqBXXa6.jpg"
+    ],
+    "imageAlt": "Microwave Oven Fuse High Voltage 5KVA - 0.8A",
+    "description": "Description: Microwave fuse, used in high voltage circuit of domestic microwave oven, When the circuit is abnormal (the current is too large due to short circuit and other reasons), the circuit can be permanently disconnected in time to protect the other components in the circuit. 5KV 0.8A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater",
+    "specs": [
+      "8A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater"
+    ]
+  },
+  {
+    "id": "prod-lmp-777fa7",
+    "name": "Microwave Oven Fuse High Voltage 5KVA - 0.75A",
+    "shortName": "Microwave Oven Fuse High Voltage 5KVA - 0.75A",
+    "slug": "lmp-microwave-oven-fuse-high-voltage-5kva-0-75a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10164/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10164/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+      "https://lampatronics.com/storage/10164/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860.jpg",
+      "https://lampatronics.com/storage/10165/HTB1vS_NX2fsK1RjSszbq6AqBXXa6.jpg"
+    ],
+    "imageAlt": "Microwave Oven Fuse High Voltage 5KVA - 0.75A",
+    "description": "Description: Microwave fuse, used in high voltage circuit of domestic microwave oven, When the circuit is abnormal (the current is too large due to short circuit and other reasons), the circuit can be permanently disconnected in time to protect the other components in the circuit. 5KV 0.75A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mate",
+    "specs": [
+      "75A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mate"
+    ]
+  },
+  {
+    "id": "prod-lmp-e459ca",
+    "name": "Microwave Oven Fuse High Voltage 5KVA - 0.7A",
+    "shortName": "Microwave Oven Fuse High Voltage 5KVA - 0.7A",
+    "slug": "lmp-microwave-oven-fuse-high-voltage-5kva-0-7a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10161/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10161/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+      "https://lampatronics.com/storage/10161/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860.jpg",
+      "https://lampatronics.com/storage/10162/HTB1vS_NX2fsK1RjSszbq6AqBXXa6.jpg"
+    ],
+    "imageAlt": "Microwave Oven Fuse High Voltage 5KVA - 0.7A",
+    "description": "Description: Microwave fuse, used in high voltage circuit of domestic microwave oven, When the circuit is abnormal (the current is too large due to short circuit and other reasons), the circuit can be permanently disconnected in time to protect the other components in the circuit. 5KV 0.7A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater",
+    "specs": [
+      "7A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mater"
+    ]
+  },
+  {
+    "id": "prod-lmp-73ed61",
+    "name": "Microwave Oven Fuse High Voltage 5KVA - 0.65A",
+    "shortName": "Microwave Oven Fuse High Voltage 5KVA - 0.65A",
+    "slug": "lmp-microwave-oven-fuse-high-voltage-5kva-0-65a",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 14,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10159/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10159/conversions/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860-cover.jpg",
+      "https://lampatronics.com/storage/10159/9a28f031694334f59cb1977e20fd9e9b__28996.1636356860.jpg",
+      "https://lampatronics.com/storage/10160/HTB1vS_NX2fsK1RjSszbq6AqBXXa6.jpg"
+    ],
+    "imageAlt": "Microwave Oven Fuse High Voltage 5KVA - 0.65A",
+    "description": "Description: Microwave fuse, used in high voltage circuit of domestic microwave oven, When the circuit is abnormal (the current is too large due to short circuit and other reasons), the circuit can be permanently disconnected in time to protect the other components in the circuit. 5KV 0.65A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mate",
+    "specs": [
+      "65A Microwave Oven Fuse Fuse Length: 40*6m Fuse Mate"
+    ]
+  },
+  {
+    "id": "prod-lmp-7cffb6",
+    "name": "[LD-40] LED RGB 5mm Diffused - Full Multi color Flashing - 2pin",
+    "shortName": "[LD-40] LED RGB 5mm Diffused - Full Multi color Flashi…",
+    "slug": "lmp-ld-40-led-rgb-5mm-diffused-full-multi-color-flashing-2pin",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8376/conversions/5mm-flash-diffused-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8376/conversions/5mm-flash-diffused-cover.png",
+      "https://lampatronics.com/storage/8376/5mm-flash-diffused.png"
+    ],
+    "imageAlt": "[LD-40] LED RGB 5mm Diffused - Full Multi color Flashing - 2pin",
+    "description": "[LD-40] LED RGB 5mm Diffused - Full Multi color Flashing - 2pin — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-7c7791",
+    "name": "[LD-42] RGB LED Diffused Common Cathode - 4Pin",
+    "shortName": "[LD-42] RGB LED Diffused Common Cathode - 4Pin",
+    "slug": "lmp-ld-42-rgb-led-diffused-common-cathode-4pin",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/8384/conversions/rgb-diffused---cathode-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/8384/conversions/rgb-diffused---cathode-cover.png",
+      "https://lampatronics.com/storage/8384/rgb-diffused---cathode.png",
+      "https://lampatronics.com/storage/8385/rgb-diff.jpg"
+    ],
+    "imageAlt": "[LD-42] RGB LED Diffused Common Cathode - 4Pin",
+    "description": "4-pin Diffused Common Cathode RGB LED features a translucent (milky) lens that scatters light to blend colors smoothly and provide a wider viewing angle. Unlike clear LEDs that project sharp beams, the diffused version is ideal for indicators and ambient lighting because it hides individual color chips and reduces glare Technical Specific",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-6e18eb",
+    "name": "AC Power Socket Panel Mount Inlet With Fuse Holder And Switch (AC-01A)",
+    "shortName": "AC Power Socket Panel Mount Inlet With Fuse Holder And…",
+    "slug": "lmp-ac-power-socket-panel-mount-inlet-with-fuse-holder-and-switch",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 26,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5838/conversions/ef5097ce-6e4b-49a1-ae40-a59c80b53352-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5838/conversions/ef5097ce-6e4b-49a1-ae40-a59c80b53352-cover.png",
+      "https://lampatronics.com/storage/5838/ef5097ce-6e4b-49a1-ae40-a59c80b53352.png",
+      "https://lampatronics.com/storage/5839/0a9526c9-7b80-4578-a215-244772c53a38.png",
+      "https://lampatronics.com/storage/8309/AC-01-Socket-3-Pin-AC-Power-Sock.jpg"
+    ],
+    "imageAlt": "AC Power Socket Panel Mount Inlet With Fuse Holder And Switch (AC-01A)",
+    "description": "AC-04 New Integral 3 pin Electrical AC Power Socket IEC320 C14 rocker switch 10A fuse holder Socket Panle Screw Mounted Integral Design: Switch Combined to Socket Directly Rating: 10A 250VAC Inner Material: Copper Packing: 1pc socket (including rocker switch and 10A fuse)",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-22bf1e",
+    "name": "AC Power Socket 3Pins Plug Male Connector With Fuse – Panel Mount (AC-03)",
+    "shortName": "AC Power Socket 3Pins Plug Male Connector With Fuse – …",
+    "slug": "lmp-ac-power-socket-3pin-plug-male-connector-with-fuse-panel-mount-ac-03",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2456/conversions/65372882-bfed-488b-b5a1-c5f3bbd381cd-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2456/conversions/65372882-bfed-488b-b5a1-c5f3bbd381cd-cover.jpg",
+      "https://lampatronics.com/storage/2456/65372882-bfed-488b-b5a1-c5f3bbd381cd.jpg",
+      "https://lampatronics.com/storage/8306/AC-3-pin-socket-with-fuse-12.jpg",
+      "https://lampatronics.com/storage/8307/3-PIN-IEC-320-C14-Soket-Daya-Jan.jpg",
+      "https://lampatronics.com/storage/8308/ac-power-with-fuse-dimension.jpg"
+    ],
+    "imageAlt": "AC Power Socket 3Pins Plug Male Connector With Fuse – Panel Mount (AC-03)",
+    "description": "Features: Built-in Fuse Compartment: Includes a dedicated compartment for adding a fuse, providing extra protection to connected devices. High Current Rating: Supports up to 10A at 250V, ensuring it can handle standard household and industrial power requirements. Durable Construction: Made with high-quality plastic and metal materials for",
+    "specs": [
+      "High Current Rating: Supports up to 10A at 250V, ensuring it can handle standard household and industrial power requirements",
+      "Durable Construction: Made with high-quality plastic and metal materials for"
+    ]
+  },
+  {
+    "id": "prod-lmp-010089",
+    "name": "Automotive Car fuse holder Screw Type Wire For Fuse Size (T5x20) Black",
+    "shortName": "Automotive Car fuse holder Screw Type Wire For Fuse Si…",
+    "slug": "lmp-automotive-car-fuse-holder-screw-type-wire-for-fuse-size-t5x20-black",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7725/conversions/FUSE-POCKET-T5-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7725/conversions/FUSE-POCKET-T5-cover.png",
+      "https://lampatronics.com/storage/7725/FUSE-POCKET-T5.png",
+      "https://lampatronics.com/storage/7726/Inline-Fuse-Holder1_800x.jpg"
+    ],
+    "imageAlt": "Automotive Car fuse holder Screw Type Wire For Fuse Size (T5x20) Black",
+    "description": "Description Size: 5x20 for glass tube fuse with a spring sleeve An in-line automotive fuse holder incorporating a two part PVC assembly with safety strap DATE Rating:10A 250VAC Contact Resistance:≤20mΩ Insulation Resistance:≥500Ω Withstand Voltage :3000V(50Hz)/min Buming Proot Gfender:≥10000",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-2a05fe",
+    "name": "Automotive Car fuse holder Screw Type Wire For Fuse Size (T6x30)",
+    "shortName": "Automotive Car fuse holder Screw Type Wire For Fuse Si…",
+    "slug": "lmp-automotive-car-fuse-holder-screw-type-wire-for-fuse-size-t6x30",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7719/conversions/FUSE-POCKET-T6-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7719/conversions/FUSE-POCKET-T6-cover.png",
+      "https://lampatronics.com/storage/7719/FUSE-POCKET-T6.png",
+      "https://lampatronics.com/storage/1094/843e1ca8-46ec-404e-8f02-3193ab96fa41.png",
+      "https://lampatronics.com/storage/1095/9aa8304c-f30c-4ec8-9294-ac46b63bf5db.jpg"
+    ],
+    "imageAlt": "Automotive Car fuse holder Screw Type Wire For Fuse Size (T6x30)",
+    "description": "Description Size: 6x30 for glass tube fuse with a spring sleeve An in-line automotive fuse holder incorporating a two part PVC assembly with safety strap DATE Rating:10A 250VAC Contact Resistance:≤20mΩ Insulation Resistance:≥500Ω Withstand Voltage :3000V(50Hz)/min Buming Proot Gfender:≥10000",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-dc7342",
+    "name": "Fuse Pocket External For Fuse Size (T5x20)",
+    "shortName": "Fuse Pocket External For Fuse Size (T5x20)",
+    "slug": "lmp-fuse-pocket-external-for-fuse-size-t5x20",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 7,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7701/conversions/Fuse-Pocket-External-For-Fuse-Size-(T5x20)-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7701/conversions/Fuse-Pocket-External-For-Fuse-Size-(T5x20)-cover.png",
+      "https://lampatronics.com/storage/7701/Fuse-Pocket-External-For-Fuse-Size-(T5x20).png"
+    ],
+    "imageAlt": "Fuse Pocket External For Fuse Size (T5x20)",
+    "description": "The Fuse Pocket External for T5x20 (5mm x 20mm) is a secure, PCB-mountable, or panel-mount holder designed to house miniature glass fuses. Featuring a protective, often transparent cover, it provides insulated, durable, and easily inspectable circuit protection for electronics, DIY projects, and DIY-kits. Key Features and Specifications: ",
+    "specs": [
+      "Key Features and Specifications:"
+    ]
+  },
+  {
+    "id": "prod-lmp-b30e65",
+    "name": "Fuse Pocket External For Fuse Size (T6x30)",
+    "shortName": "Fuse Pocket External For Fuse Size (T6x30)",
+    "slug": "lmp-fuse-pocket-external-for-fuse-size-t6x30",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 10,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7700/conversions/Fuse-Pocket-External-For-Fuse-Size-(T6x20)-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7700/conversions/Fuse-Pocket-External-For-Fuse-Size-(T6x20)-cover.png",
+      "https://lampatronics.com/storage/7700/Fuse-Pocket-External-For-Fuse-Size-(T6x20).png",
+      "https://lampatronics.com/storage/5454/26af4ed5-5401-45aa-b443-510d7e002d52.jpg"
+    ],
+    "imageAlt": "Fuse Pocket External For Fuse Size (T6x30)",
+    "description": "The Fuse Pocket External for T6x30 (6x30mm) is a panel-mount socket designed for securing glass or ceramic cartridge fuses. Typically featuring a thermoplastic body with metal clips, these holders are used in DIY projects, Arduino, and electronics for easy, tool-free fuse replacement, supporting up to 30 amps in some designs Key Features ",
+    "specs": [
+      "The Fuse Pocket External for T6x30 (6x30mm) is a panel-mount socket designed for securing glass or ceramic cartridge fuses"
+    ]
+  },
+  {
+    "id": "prod-lmp-02ef8b",
+    "name": "Fuse Pocket on PCB For Fuse Size (T5x20) With Cover",
+    "shortName": "Fuse Pocket on PCB For Fuse Size (T5x20) With Cover",
+    "slug": "lmp-fuse-pocket-on-pcb-for-fuse-size-t5x20-with-cover",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5456/conversions/e78b3034-07aa-4b1e-bad2-294e3c0e6d53-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5456/conversions/e78b3034-07aa-4b1e-bad2-294e3c0e6d53-cover.png",
+      "https://lampatronics.com/storage/5456/e78b3034-07aa-4b1e-bad2-294e3c0e6d53.png",
+      "https://lampatronics.com/storage/7699/Fuse-Pocket-Holder-On-PCB-For-T5.jpg"
+    ],
+    "imageAlt": "Fuse Pocket on PCB For Fuse Size (T5x20) With Cover",
+    "description": "This is a high quality PCB Mountable Fuse Holder. It has cap on top, which is openable via a hinge. It is applicable to mount 20 x 5 mm Fuse. The max current Rating for the contacts is 6.3 A @ 250 V. Acceptable Fuse Size: 20 x 5 mm Fuse Holder Size: 28 x 18 x 9.5 mm PCB Hole Size: 1.2 mm",
+    "specs": [
+      "This is a high quality PCB Mountable Fuse Holder",
+      "It has cap on top, which is openable via a hinge",
+      "It is applicable to mount 20 x 5 mm Fuse",
+      "The max current Rating for the contacts is 6"
+    ]
+  },
+  {
+    "id": "prod-lmp-7ec718",
+    "name": "Glass Fuse 1A - 250V (Size T5x20mm)",
+    "shortName": "Glass Fuse 1A - 250V (Size T5x20mm)",
+    "slug": "lmp-glass-fuse-1a-250v-size-t5x20mm",
+    "sku": "",
+    "categoryId": "parts-components",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 1,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6528/conversions/591946fe-d9a7-4441-a607-fdd15800ea36-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6528/conversions/591946fe-d9a7-4441-a607-fdd15800ea36-cover.jpg",
+      "https://lampatronics.com/storage/6528/591946fe-d9a7-4441-a607-fdd15800ea36.jpg"
+    ],
+    "imageAlt": "Glass Fuse 1A - 250V (Size T5x20mm)",
+    "description": "A Glass Fuse 1A - 250V (Size T5x20mm) is a commonly used type of fuse in electronic circuits and devices to protect against overcurrent situations. Fuses are a type of safety device that \"blow\" or \"break\" the circuit when the current exceeds a specified level, helping to prevent damage to the circuit components. Key Specifications of the ",
+    "specs": [
+      "Key Specifications of the"
+    ]
+  },
+  {
+    "id": "prod-lmp-b676d8",
+    "name": "Mini HDMI to HDMI Cable 1.5Meter - Red Color - High-Quality",
+    "shortName": "Mini HDMI to HDMI Cable 1.5Meter - Red Color - High-Qu…",
+    "slug": "lmp-mini-hdmi-to-hdmi-cable-1-5meter-red-color-high-quality",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 86,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9429/conversions/HDMI-Mini-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9429/conversions/HDMI-Mini-cover.png",
+      "https://lampatronics.com/storage/9429/HDMI-Mini.png",
+      "https://lampatronics.com/storage/9430/MINI-Hdmi.png"
+    ],
+    "imageAlt": "Mini HDMI to HDMI Cable 1.5Meter - Red Color - High-Quality",
+    "description": "Description This Mini HDMI To HDMI Cable 1.5 Meter High-Quality Copper-Clad Steel Red is compatible with all previous HDMI standards. HDMI head is skidproof gold-plated plug head. silver coated copper wire inside to reduce interference. Cable cover has 4 layers shielding, high-precision standard polyethylene insulating material. Fully HDC",
+    "specs": [
+      "Description This Mini HDMI To HDMI Cable 1",
+      "5 Meter High-Quality Copper-Clad Steel Red is compatible with all previous HDMI standards",
+      "HDMI head is skidproof gold-plated plug head",
+      "silver coated copper wire inside to reduce interference"
+    ]
+  },
+  {
+    "id": "prod-lmp-6f35ad",
+    "name": "3in1 HDMI to HDMI/Mini/Micro HDMI Adaptor Cable Kit HD 1.5Meter For Tablet PC TV",
+    "shortName": "3in1 HDMI to HDMI/Mini/Micro HDMI Adaptor Cable Kit HD…",
+    "slug": "lmp-3in1-hdmi-to-hdmi-mini-micro-hdmi-adaptor-cable-kit-hd-1-5meter-for-tablet-pc-tv",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 155,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6313/conversions/a3437678-ad92-47a7-982f-1d5d794641bd-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/6313/conversions/a3437678-ad92-47a7-982f-1d5d794641bd-cover.jpg",
+      "https://lampatronics.com/storage/6313/a3437678-ad92-47a7-982f-1d5d794641bd.jpg",
+      "https://lampatronics.com/storage/8765/h3.jpg",
+      "https://lampatronics.com/storage/8766/h4.jpg"
+    ],
+    "imageAlt": "3in1 HDMI to HDMI/Mini/Micro HDMI Adaptor Cable Kit HD 1.5Meter For Tablet PC TV",
+    "description": "Specifications: 1.Gold plated pins and grounds connections. 2.Watch video, stream media, and view documents through your TV. 3.The cable gets the video signal out through HDMI standard output. 4.High speed HDMI cable capatible with mobile phone, computer, TV, gameplayer etc. 5.HDMI to HDMI Cable + HDMI to Mini HDMI Adaptor + HDMI to Micro",
+    "specs": [
+      "Specifications: 1",
+      "Gold plated pins and grounds connections",
+      "Watch video, stream media, and view documents through your TV",
+      "The cable gets the video signal out through HDMI standard output"
+    ]
+  },
+  {
+    "id": "prod-lmp-2d50b9",
+    "name": "HDMI To VGA Adapter Converter Cable With Audio Out",
+    "shortName": "HDMI To VGA Adapter Converter Cable With Audio Out",
+    "slug": "lmp-hdmi-to-vga-adapter-converter-cable-with-audio-out",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 103,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3866/conversions/c3e25978-9deb-4b50-9e17-446d9909aa5b-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3866/conversions/c3e25978-9deb-4b50-9e17-446d9909aa5b-cover.png",
+      "https://lampatronics.com/storage/3866/c3e25978-9deb-4b50-9e17-446d9909aa5b.png"
+    ],
+    "imageAlt": "HDMI To VGA Adapter Converter Cable With Audio Out",
+    "description": "Features: This HDMI Male to VGA Female adapter cable lets you connect standard analog monitor, projector, or LCD screen! Mirror a monitor to another one! How Amazing ! Share and enjoy videos and slideshows on the big high definition screen with your family and friends. Specifications: Power Input: No need extral Power,Power supply from HD",
+    "specs": [
+      "Specifications: Power Input: No need extral Power,Power supply from HD"
+    ]
+  },
+  {
+    "id": "prod-lmp-a6ec3a",
+    "name": "Audio & Video HDMI Socket 19Pin With Under insulation",
+    "shortName": "Audio & Video HDMI Socket 19Pin With Under insulation",
+    "slug": "lmp-audio-video-hdmi-socket-19pin-with-under-insulation",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2066/conversions/f1a959ae-1c6e-4321-b4c7-66e92df261a6-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2066/conversions/f1a959ae-1c6e-4321-b4c7-66e92df261a6-cover.jpg",
+      "https://lampatronics.com/storage/2066/f1a959ae-1c6e-4321-b4c7-66e92df261a6.jpg",
+      "https://lampatronics.com/storage/2067/e6acd942-1e0b-4134-bd90-1ef46bd85feb.jpg"
+    ],
+    "imageAlt": "Audio & Video HDMI Socket 19Pin With Under insulation",
+    "description": "Audio & Video HDMI Socket 19Pin With Under insulation — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c05392",
+    "name": "Audio & Video HDMI Socket 19Pin (10U) High Quality",
+    "shortName": "Audio & Video HDMI Socket 19Pin (10U) High Quality",
+    "slug": "lmp-audio-video-hdmi-socket-19pin-10u-high-quality",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2055/conversions/639f72e1-3733-46ed-b8ea-87e305ed8de8-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/2055/conversions/639f72e1-3733-46ed-b8ea-87e305ed8de8-cover.jpeg",
+      "https://lampatronics.com/storage/2055/639f72e1-3733-46ed-b8ea-87e305ed8de8.jpeg",
+      "https://lampatronics.com/storage/2056/ef3933f3-df38-45f1-8ebc-33b1fe1c24b3.jpeg",
+      "https://lampatronics.com/storage/2057/6f020f03-3c9b-4f07-a504-8c52cdd1f028.jpeg",
+      "https://lampatronics.com/storage/2058/1ef069ef-51ac-45c0-a8f4-5907384fb5ab.jpeg",
+      "https://lampatronics.com/storage/2059/e071862b-25b1-41f5-9fda-6f1ddcf47956.jpeg",
+      "https://lampatronics.com/storage/2060/735a9bfc-13b4-4508-8cac-c120500c1735.jpeg",
+      "https://lampatronics.com/storage/2061/3c0c209b-a2a8-4c06-a380-17fb32b196a1.jpeg",
+      "https://lampatronics.com/storage/2062/70b26685-c5a5-4ec2-a9ce-c839523e5ae6.jpeg",
+      "https://lampatronics.com/storage/2063/b030f5e7-eaa0-4913-a600-b23048fb1643.jpeg",
+      "https://lampatronics.com/storage/2064/affdebf2-03c0-4565-8576-b75866e648e7.jpeg",
+      "https://lampatronics.com/storage/2065/6d30e940-d395-457d-9b15-8fd03bc9a293.jpeg"
+    ],
+    "imageAlt": "Audio & Video HDMI Socket 19Pin (10U) High Quality",
+    "description": "Audio & Video HDMI Socket 19Pin (10U) High Quality — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-dd5b07",
+    "name": "Audio & Video HDMI Socket 19Pin (HD-A-F01)",
+    "shortName": "Audio & Video HDMI Socket 19Pin (HD-A-F01)",
+    "slug": "lmp-audio-video-hdmi-socket-19pin-hd-a-f01",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2053/conversions/8c4d47c5-04f5-4103-84c6-aa95d960feaa-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/2053/conversions/8c4d47c5-04f5-4103-84c6-aa95d960feaa-cover.jpg",
+      "https://lampatronics.com/storage/2053/8c4d47c5-04f5-4103-84c6-aa95d960feaa.jpg",
+      "https://lampatronics.com/storage/2054/b9ddd0fb-f92d-4763-927d-3d74b76fe7bf.jpg"
+    ],
+    "imageAlt": "Audio & Video HDMI Socket 19Pin (HD-A-F01)",
+    "description": "Audio & Video HDMI Socket 19Pin (HD-A-F01) — متوفر للطلب المباشر من Watch Point.",
+    "specs": [
+      "متوفر للتوريد والطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-81bdd5",
+    "name": "HDMI 4K High Speed HDTV 1.5meter Premium Cable",
+    "shortName": "HDMI 4K High Speed HDTV 1.5meter Premium Cable",
+    "slug": "lmp-hdmi-4k-high-speed-hdtv-1-5meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 103,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/245/conversions/fc3221f2-def1-46d8-95aa-65ac3b2224f1-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/245/conversions/fc3221f2-def1-46d8-95aa-65ac3b2224f1-cover.png",
+      "https://lampatronics.com/storage/245/fc3221f2-def1-46d8-95aa-65ac3b2224f1.png",
+      "https://lampatronics.com/storage/246/a97829aa-4718-4857-9996-738368804805.jpg"
+    ],
+    "imageAlt": "HDMI 4K High Speed HDTV 1.5meter Premium Cable",
+    "description": "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray... and more. HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD. Features Accord With HDTV2.0 Ification Requirement Adopting the Standard of Crude copper 19+1 Wire core + Ground Wire Support Dua",
+    "specs": [
+      "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray",
+      "and more",
+      "HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD",
+      "Features Accord With HDTV2"
+    ]
+  },
+  {
+    "id": "prod-lmp-32e8c6",
+    "name": "HDMI 4K High Speed HDTV 5meter Premium Cable",
+    "shortName": "HDMI 4K High Speed HDTV 5meter Premium Cable",
+    "slug": "lmp-hdmi-4k-high-speed-hdtv-5meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 207,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/243/conversions/1624f87e-ba00-4fc2-aa21-7ee595dea167-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/243/conversions/1624f87e-ba00-4fc2-aa21-7ee595dea167-cover.png",
+      "https://lampatronics.com/storage/243/1624f87e-ba00-4fc2-aa21-7ee595dea167.png",
+      "https://lampatronics.com/storage/244/e8215f16-dd69-4818-ba14-087d3ad4256d.jpg"
+    ],
+    "imageAlt": "HDMI 4K High Speed HDTV 5meter Premium Cable",
+    "description": "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray... and more. HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD. Features Accord With HDTV2.0 Ification Requirement Adopting the Standard of Crude copper 19+1 Wire core + Ground Wire Support Dua",
+    "specs": [
+      "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray",
+      "and more",
+      "HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD",
+      "Features Accord With HDTV2"
+    ]
+  },
+  {
+    "id": "prod-lmp-248d46",
+    "name": "HDMI 4K High Speed HDTV 10meter Premium Cable",
+    "shortName": "HDMI 4K High Speed HDTV 10meter Premium Cable",
+    "slug": "lmp-hdmi-4k-high-speed-hdtv-10meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 345,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/241/conversions/6c23e74f-1aaa-4eb7-ba87-ce36af04363e-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/241/conversions/6c23e74f-1aaa-4eb7-ba87-ce36af04363e-cover.png",
+      "https://lampatronics.com/storage/241/6c23e74f-1aaa-4eb7-ba87-ce36af04363e.png",
+      "https://lampatronics.com/storage/242/0ce0e5f1-aa28-4af5-9003-064066f9fee8.jpg"
+    ],
+    "imageAlt": "HDMI 4K High Speed HDTV 10meter Premium Cable",
+    "description": "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray... and more. HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD. Features Accord With HDTV2.0 Ification Requirement Adopting the Standard of Crude copper 19+1 Wire core + Ground Wire Support Dua",
+    "specs": [
+      "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray",
+      "and more",
+      "HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD",
+      "Features Accord With HDTV2"
+    ]
+  },
+  {
+    "id": "prod-lmp-5acb49",
+    "name": "HDMI 4K High Speed HDTV 20meter Premium Cable",
+    "shortName": "HDMI 4K High Speed HDTV 20meter Premium Cable",
+    "slug": "lmp-hdmi-4k-high-speed-hdtv-20meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 633,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/240/conversions/133b855e-0794-4125-9d90-1beae76673fa-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/240/conversions/133b855e-0794-4125-9d90-1beae76673fa-cover.png",
+      "https://lampatronics.com/storage/240/133b855e-0794-4125-9d90-1beae76673fa.png"
+    ],
+    "imageAlt": "HDMI 4K High Speed HDTV 20meter Premium Cable",
+    "description": "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray... and more. HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD. Features Accord With HDTV2.0 Ification Requirement Adopting the Standard of Crude copper 19+1 Wire core + Ground Wire Support Dua",
+    "specs": [
+      "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray",
+      "and more",
+      "HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD",
+      "Features Accord With HDTV2"
+    ]
+  },
+  {
+    "id": "prod-lmp-923d59",
+    "name": "HDMI 4K High Speed HDTV 30meter Premium Cable",
+    "shortName": "HDMI 4K High Speed HDTV 30meter Premium Cable",
+    "slug": "lmp-hdmi-4k-high-speed-hdtv-30meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 1438,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/239/conversions/d23055ef-86df-4f20-96d5-9ea98515b373-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/239/conversions/d23055ef-86df-4f20-96d5-9ea98515b373-cover.png",
+      "https://lampatronics.com/storage/239/d23055ef-86df-4f20-96d5-9ea98515b373.png"
+    ],
+    "imageAlt": "HDMI 4K High Speed HDTV 30meter Premium Cable",
+    "description": "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray... and more. HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD. Features Accord With HDTV2.0 Ification Requirement Adopting the Standard of Crude copper 19+1 Wire core + Ground Wire Support Dua",
+    "specs": [
+      "High Speed For Computer HDTV Interface Suitable for HDTV, Projector, Set-top box, Ps4, Bluray",
+      "and more",
+      "HDMI Cable 4k/2k High-Speed Upto 18GBPS HDTV Premium Support 4K@60Hz, Ultra HD 2160P, 4K Ultra 3D, UHD",
+      "Features Accord With HDTV2"
+    ]
+  },
+  {
+    "id": "prod-lmp-8f7a09",
+    "name": "HDMI 8K High Speed HDTV 15meter Premium Cable",
+    "shortName": "HDMI 8K High Speed HDTV 15meter Premium Cable",
+    "slug": "lmp-hdmi-8k-high-speed-hdtv-15meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 690,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/234/conversions/396f9029-c291-4c45-9b6e-1fc7c5b8676b-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/234/conversions/396f9029-c291-4c45-9b6e-1fc7c5b8676b-cover.png",
+      "https://lampatronics.com/storage/234/396f9029-c291-4c45-9b6e-1fc7c5b8676b.png",
+      "https://lampatronics.com/storage/235/298cbdeb-c06a-4b26-a325-2cd5fffa5741.jpg",
+      "https://lampatronics.com/storage/236/67a643ac-b4c9-4907-a85c-634958c251b5.webp"
+    ],
+    "imageAlt": "HDMI 8K High Speed HDTV 15meter Premium Cable",
+    "description": "Description High quality 4k 8k type A high definition cable connection of audio / video equipment that reproduce high definition signal LED or LCD TVs and high definition DVD players. 8K @ 60Hz HDMI 2.1 Cable - HDMI 8K version is the latest update to the HDMI specification that supports a range of higher video resolutions and refresh rate",
+    "specs": [
+      "8K @ 60Hz HDMI 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-9ebcce",
+    "name": "HDMI 8K High Speed HDTV 10meter Premium Cable",
+    "shortName": "HDMI 8K High Speed HDTV 10meter Premium Cable",
+    "slug": "lmp-hdmi-8k-high-speed-hdtv-10meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 575,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/231/conversions/8c8bf5c4-2aa5-4217-b6ae-c2ac8e4e4f3d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/231/conversions/8c8bf5c4-2aa5-4217-b6ae-c2ac8e4e4f3d-cover.png",
+      "https://lampatronics.com/storage/231/8c8bf5c4-2aa5-4217-b6ae-c2ac8e4e4f3d.png",
+      "https://lampatronics.com/storage/232/d8402492-8b60-47c2-abcf-6b45bdf17fb2.jpg",
+      "https://lampatronics.com/storage/233/741c319d-c1e1-4851-89ef-cf8ea8c62044.webp"
+    ],
+    "imageAlt": "HDMI 8K High Speed HDTV 10meter Premium Cable",
+    "description": "Description High quality 4k 8k type A high definition cable connection of audio / video equipment that reproduce high definition signal LED or LCD TVs and high definition DVD players. 8K @ 60Hz HDMI 2.1 Cable - HDMI 8K version is the latest update to the HDMI specification that supports a range of higher video resolutions and refresh rate",
+    "specs": [
+      "8K @ 60Hz HDMI 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-28a24b",
+    "name": "HDMI 8K High Speed HDTV 3meter Premium Cable",
+    "shortName": "HDMI 8K High Speed HDTV 3meter Premium Cable",
+    "slug": "lmp-hdmi-8k-high-speed-hdtv-3meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 288,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/228/conversions/a066c6a5-6522-44b2-bf39-9fee7be2c21d-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/228/conversions/a066c6a5-6522-44b2-bf39-9fee7be2c21d-cover.png",
+      "https://lampatronics.com/storage/228/a066c6a5-6522-44b2-bf39-9fee7be2c21d.png",
+      "https://lampatronics.com/storage/229/f07c24ad-f82a-41bf-a2da-bbc13d96c429.jpg",
+      "https://lampatronics.com/storage/230/16657163-4972-4b64-9330-a7874547d4bc.webp"
+    ],
+    "imageAlt": "HDMI 8K High Speed HDTV 3meter Premium Cable",
+    "description": "Description High quality 4k 8k type A high definition cable connection of audio / video equipment that reproduce high definition signal LED or LCD TVs and high definition DVD players. 8K @ 60Hz HDMI 2.1 Cable - HDMI 8K version is the latest update to the HDMI specification that supports a range of higher video resolutions and refresh rate",
+    "specs": [
+      "8K @ 60Hz HDMI 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-807566",
+    "name": "HDMI 8K High Speed HDTV 1.5meter Premium Cable",
+    "shortName": "HDMI 8K High Speed HDTV 1.5meter Premium Cable",
+    "slug": "lmp-hdmi-8k-high-speed-hdtv-1-5meter-premium-cable",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 230,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/225/conversions/29fc0200-99da-480a-805a-24bdd05537ea-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/225/conversions/29fc0200-99da-480a-805a-24bdd05537ea-cover.png",
+      "https://lampatronics.com/storage/225/29fc0200-99da-480a-805a-24bdd05537ea.png",
+      "https://lampatronics.com/storage/226/b8a61e33-49a5-4251-a294-040104160de9.jpg",
+      "https://lampatronics.com/storage/227/b6b5dec3-5450-46ff-97c1-4e1c54f09c45.webp"
+    ],
+    "imageAlt": "HDMI 8K High Speed HDTV 1.5meter Premium Cable",
+    "description": "Description High quality 4k 8k type A high definition cable connection of audio / video equipment that reproduce high definition signal LED or LCD TVs and high definition DVD players. 8K @ 60Hz HDMI 2.1 Cable - HDMI 8K version is the latest update to the HDMI specification that supports a range of higher video resolutions and refresh rate",
+    "specs": [
+      "8K @ 60Hz HDMI 2"
+    ]
+  },
+  {
+    "id": "prod-lmp-8e9548",
+    "name": "Stereo Mini Audio Cable 3.5mm Male to 3.5mm Male(1.5m)",
+    "shortName": "Stereo Mini Audio Cable 3.5mm Male to 3.5mm Male(1.5m)",
+    "slug": "lmp-stereo-mini-audio-cable-3-5mm-male-to-3-5mm-male1-5m",
+    "sku": "",
+    "categoryId": "gen-accessories",
+    "mainCategoryId": "general-electronics",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3790/conversions/009da2c5-c378-4f86-a4c4-ad5aef72375a-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3790/conversions/009da2c5-c378-4f86-a4c4-ad5aef72375a-cover.jpg",
+      "https://lampatronics.com/storage/3790/009da2c5-c378-4f86-a4c4-ad5aef72375a.jpg"
+    ],
+    "imageAlt": "Stereo Mini Audio Cable 3.5mm Male to 3.5mm Male(1.5m)",
+    "description": "The 35', 3.5mm Male to 3.5mm Male Stereo Mini Audio Cable by Kramer is constructed from high-quality, shielded-pair-style cable terminated with molded male 1/8\" stereo connectors on both ends. This cable works well with portable music players, projectors, and typical computer sound cards. It is also well suited for use with serial or IR r",
+    "specs": [
+      "The 35', 3",
+      "5mm Male to 3",
+      "This cable works well with portable music players, projectors, and typical computer sound cards",
+      "It is also well suited for use with serial or IR r"
+    ]
+  },
+  {
+    "id": "prod-lmp-176529",
+    "name": "USB Type B - 5Pin Female Connector DIP Pin For PCB",
+    "shortName": "USB Type B - 5Pin Female Connector DIP Pin For PCB",
+    "slug": "lmp-usb-type-b-5pin-female-connector-dip-pin-for-pcb",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 4,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/704/conversions/b13b53b9-eb7b-401b-8c37-280c38b74035-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/704/conversions/b13b53b9-eb7b-401b-8c37-280c38b74035-cover.jpg",
+      "https://lampatronics.com/storage/704/b13b53b9-eb7b-401b-8c37-280c38b74035.jpg",
+      "https://lampatronics.com/storage/705/31428145-1d0e-48cf-9483-8df0c26a6fbb.jpg",
+      "https://lampatronics.com/storage/706/bafbfb6b-19d7-4600-86db-fc8bf8e7985a.jpg",
+      "https://lampatronics.com/storage/707/43528a3a-ca90-4ba8-b925-333ac1edcebf.jpg",
+      "https://lampatronics.com/storage/708/5dece1b3-2b8b-40d4-97da-64b2021e1fa4.jpg"
+    ],
+    "imageAlt": "USB Type B - 5Pin Female Connector DIP Pin For PCB",
+    "description": "Female Mini-B USB Connector Right-Angle 5Pins Dip Solder This durable Mini USB Type‑B receptacle offers a reliable interface for USB 2.0 data (480 Mbps) and power (up to 1 A) in compact electronic devices. Featuring a through‑hole DIP design with 5 pins and robust metal housing, it resists over 5000 insertions and ensu",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-b6d4d4",
+    "name": "USB Mini Type B Female PCB SMD Connector 5Pin",
+    "shortName": "USB Mini Type B Female PCB SMD Connector 5Pin",
+    "slug": "lmp-usb-mini-type-b-female-pcb-smd-connector-5pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/709/conversions/68f74671-6293-4bb8-a960-9e9dbf41f398-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/709/conversions/68f74671-6293-4bb8-a960-9e9dbf41f398-cover.png",
+      "https://lampatronics.com/storage/709/68f74671-6293-4bb8-a960-9e9dbf41f398.png"
+    ],
+    "imageAlt": "USB Mini Type B Female PCB SMD Connector 5Pin",
+    "description": "Description: Female Mini-B type USB connector with 5 pins and surface mount terminal connections. Mini B type USB connectors are very often used in Storage devices, MP3 players and countless other development boards and USB devices. It has two small plastic dots in the botton to hold the whole thing properly on PCBs, 4",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-153548",
+    "name": "USB Type-A Male Plug 4-pin Connector Jack With Plastic Cover",
+    "shortName": "USB Type-A Male Plug 4-pin Connector Jack With Plastic…",
+    "slug": "lmp-usb-type-a-male-plug-4-pin-connector-jack-with-plastic-cover",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10210/conversions/type-A---Male-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10210/conversions/type-A---Male-cover.png",
+      "https://lampatronics.com/storage/10210/type-A---Male.png",
+      "https://lampatronics.com/storage/10212/5Pcs-USB-Type-A-Male-Plug-Female-Socket-4-Pin-Connector-With-Black-White-Plastic-Cover.jpg_640x640.jpg"
+    ],
+    "imageAlt": "USB Type-A Male Plug 4-pin Connector Jack With Plastic Cover",
+    "description": "USB Type-A Male Plug 4-pin Connector Jack With Plastic Cover",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c8f2f6",
+    "name": "USB Type-A Female Plug 4-pin Connector Jack With Plastic Cover",
+    "shortName": "USB Type-A Female Plug 4-pin Connector Jack With Plast…",
+    "slug": "lmp-usb-type-a-female-plug-4-pin-connector-jack-with-plastic-cover",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10205/conversions/type-A---Female-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10205/conversions/type-A---Female-cover.png",
+      "https://lampatronics.com/storage/10205/type-A---Female.png",
+      "https://lampatronics.com/storage/10206/67dee48a-7152-4f1b-b6b6-ac1e7e524d71.jpg"
+    ],
+    "imageAlt": "USB Type-A Female Plug 4-pin Connector Jack With Plastic Cover",
+    "description": "USB Type-A Female Plug 4-pin Connector Jack With Plastic Cover",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-f6f47c",
+    "name": "USB Connector SMD on PCB \"A\" Type Male",
+    "shortName": "USB Connector SMD on PCB \"A\" Type Male",
+    "slug": "lmp-usb-connector-smd-on-pcb-a-type-male",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/4565/conversions/51f6ddc9-8479-46c9-9bfd-8f89aae0d256-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/4565/conversions/51f6ddc9-8479-46c9-9bfd-8f89aae0d256-cover.png",
+      "https://lampatronics.com/storage/4565/51f6ddc9-8479-46c9-9bfd-8f89aae0d256.png",
+      "https://lampatronics.com/storage/4566/01466ef8-66d2-4630-be5e-ad1818e37cf5.png"
+    ],
+    "imageAlt": "USB Connector SMD on PCB \"A\" Type Male",
+    "description": "USB \"A\" type connector, SMD PCB mount..",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-d5115c",
+    "name": "Female USB Connector Type C - 2Pin",
+    "shortName": "Female USB Connector Type C - 2Pin",
+    "slug": "lmp-female-usb-connector-type-c-2pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10201/conversions/1-10Pcs-Type-C-2Pin-Horizontal-90-Plug-in-Board-Quick-Charging-Type-C-Female-USB.jpg_-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10201/conversions/1-10Pcs-Type-C-2Pin-Horizontal-90-Plug-in-Board-Quick-Charging-Type-C-Female-USB.jpg_-cover.jpg",
+      "https://lampatronics.com/storage/10201/1-10Pcs-Type-C-2Pin-Horizontal-90-Plug-in-Board-Quick-Charging-Type-C-Female-USB.jpg_.jpg"
+    ],
+    "imageAlt": "Female USB Connector Type C - 2Pin",
+    "description": "Specifications Attribute Value Category Connectors/USB Connectors RoHS Standard – Current Rating – Power (Max) 3A Number of Ports 1 umber of Contacts 2P Gender Female Operating Temperature Range -40℃~+85℃ Connector Type Type-C",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a2a564",
+    "name": "Female USB Connector (Type C ) SMD Vertical 2Pin",
+    "shortName": "Female USB Connector (Type C ) SMD Vertical 2Pin",
+    "slug": "lmp-female-usb-connector-type-c-smd-vertical-2pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/325/conversions/074b41ea-5144-4ec0-8146-c3125f4acddd-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/325/conversions/074b41ea-5144-4ec0-8146-c3125f4acddd-cover.jpg",
+      "https://lampatronics.com/storage/325/074b41ea-5144-4ec0-8146-c3125f4acddd.jpg"
+    ],
+    "imageAlt": "Female USB Connector (Type C ) SMD Vertical 2Pin",
+    "description": "Specifications Attribute Value Category Connectors/USB Connectors RoHS Standard – Current Rating – Power (Max) 3A Number of Ports 1 Mounting Style Surface Mount Number of Contacts 2P Gender Female Operating Temperature Range -40℃~+85℃ Connector Type Type-C",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-700f7c",
+    "name": "Female USB Connector (Type C ) SMD 6Pin",
+    "shortName": "Female USB Connector (Type C ) SMD 6Pin",
+    "slug": "lmp-female-usb-connector-type-c-smd-6pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7705/conversions/type-c-6pin.jpg-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7705/conversions/type-c-6pin.jpg-cover.png",
+      "https://lampatronics.com/storage/7705/type-c-6pin.jpg.png"
+    ],
+    "imageAlt": "Female USB Connector (Type C ) SMD 6Pin",
+    "description": "Specifications Current Rating – Power (Max) 3A Number of Ports 1 Mounting Style Surface Mount Number of Contacts 6P Gender Female Operating Temperature Range -40℃~+85℃ Connector Type Type-C",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a24e76",
+    "name": "Female USB Connector (Type C ) SMD 16Pin",
+    "shortName": "Female USB Connector (Type C ) SMD 16Pin",
+    "slug": "lmp-female-usb-connector-type-c-smd-16pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 5,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2046/conversions/5b0f0784-f6f9-47fd-bc88-0e9a9bd4ff3c-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/2046/conversions/5b0f0784-f6f9-47fd-bc88-0e9a9bd4ff3c-cover.webp",
+      "https://lampatronics.com/storage/2046/5b0f0784-f6f9-47fd-bc88-0e9a9bd4ff3c.webp",
+      "https://lampatronics.com/storage/2047/4510fa62-e827-4563-b155-15eb65c79d95.webp"
+    ],
+    "imageAlt": "Female USB Connector (Type C ) SMD 16Pin",
+    "description": "Specifications Current Rating – Power (Max) 3A Number of Ports 1 Mounting Style Surface Mount Number of Contacts 16P Gender Female Operating Temperature Range -40℃~+85℃ Connector Type Type-C",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-d3efa4",
+    "name": "GERLAX Type-C USB TO USB Data Cable 1Meter - D2T - 7A",
+    "shortName": "GERLAX Type-C USB TO USB Data Cable 1Meter - D2T - 7A",
+    "slug": "lmp-gerlax-type-c-usb-to-usb-data-cable-1meter-d2t-7a",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9697/conversions/TYPE-C-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9697/conversions/TYPE-C-cover.png",
+      "https://lampatronics.com/storage/9697/TYPE-C.png",
+      "https://lampatronics.com/storage/9698/D2T-3.jpg",
+      "https://lampatronics.com/storage/9699/D2T.jpg"
+    ],
+    "imageAlt": "GERLAX Type-C USB TO USB Data Cable 1Meter - D2T - 7A",
+    "description": "GERLAX Type-C USB TO USB Data Cable 1M D2T 7A Features: The Type-C USB cable supports a maximum 5V=7A fast charging. The USB cable is compatible with almost all devices with Type-C ports. It can also be used for hard drives, hand-held game consoles, e-readers, Stylus, and players. The sturdy construction has connectors",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-07f63f",
+    "name": "USB 3.1 Type C Male 24pin Connector with Plastic Housing (White)",
+    "shortName": "USB 3.1 Type C Male 24pin Connector with Plastic Housi…",
+    "slug": "lmp-usb-31-type-c-male-24pin-connector-with-plastic-housing-white",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7717/conversions/typec-white-1-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7717/conversions/typec-white-1-cover.png",
+      "https://lampatronics.com/storage/7717/typec-white-1.png",
+      "https://lampatronics.com/storage/7713/type-c-1.jpg",
+      "https://lampatronics.com/storage/7714/USB-3.1-Type-C-Male.jpg",
+      "https://lampatronics.com/storage/7718/typec-white.png"
+    ],
+    "imageAlt": "USB 3.1 Type C Male 24pin Connector with Plastic Housing (White)",
+    "description": "USB Type-C 24 Pin Male Plug with Enclosure - White The USB Type-C 24 Pin Male Plug with Enclosure in White is a high-quality and versatile connectivity solution designed for modern electronic devices. This USB Type-C plug is known for its reversible design and numerous capabilities, and the addition of an enclosure enh",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c42f33",
+    "name": "USB 3.1 Type C Male 24pin Connector with Plastic Housing (Black)",
+    "shortName": "USB 3.1 Type C Male 24pin Connector with Plastic Housi…",
+    "slug": "lmp-usb-31-type-c-male-24pin-connector-with-plastic-housing-black",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/7712/conversions/typec-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/7712/conversions/typec-cover.png",
+      "https://lampatronics.com/storage/7712/typec.png",
+      "https://lampatronics.com/storage/7710/type-c-1.jpg",
+      "https://lampatronics.com/storage/7711/USB-3.1-Type-C-Male.jpg"
+    ],
+    "imageAlt": "USB 3.1 Type C Male 24pin Connector with Plastic Housing (Black)",
+    "description": "USB Type-C 24 Pin Male Plug with Enclosure - BLACK The USB Type-C 24 Pin Male Plug with Enclosure in Black is a high-quality and versatile connectivity solution designed for modern electronic devices. This USB Type-C plug is known for its reversible design and numerous capabilities, and the addition of an enclosure enh",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a26dc0",
+    "name": "Female USB Connector on PCB Type B - DIP (4Pin)",
+    "shortName": "Female USB Connector on PCB Type B - DIP (4Pin)",
+    "slug": "lmp-female-usb-connector-on-pcb-type-b-dip-4pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/699/conversions/c3490510-4428-44e7-8261-f330dd02ae39-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/699/conversions/c3490510-4428-44e7-8261-f330dd02ae39-cover.png",
+      "https://lampatronics.com/storage/699/c3490510-4428-44e7-8261-f330dd02ae39.png",
+      "https://lampatronics.com/storage/7720/CN-USB-BF-2.jpg"
+    ],
+    "imageAlt": "Female USB Connector on PCB Type B - DIP (4Pin)",
+    "description": "USB Connector B -Type PCB mount Female, Right Angle, Receptacle This is a USB Type 'B' Female connector. The 4 connection pins have 1\" spacing allowing it to be inserted into development boards and perf boards with mild modification. Specifications : Shield & contacts Material : Copper Alloy Recommended Board thickness",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-844a17",
+    "name": "Female USB Connector on PCB Type A - DIP (4Pin)",
+    "shortName": "Female USB Connector on PCB Type A - DIP (4Pin)",
+    "slug": "lmp-female-usb-connector-on-pcb-type-a-dip-4pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/700/conversions/20ec7a48-991c-4165-87c0-5ee7244ecdae-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/700/conversions/20ec7a48-991c-4165-87c0-5ee7244ecdae-cover.webp",
+      "https://lampatronics.com/storage/700/20ec7a48-991c-4165-87c0-5ee7244ecdae.webp",
+      "https://lampatronics.com/storage/7729/c495cdcc-000e-4e6e-8a8d-0f61fdb59462_1.6d98b88d776a6e3bb4ce4c76220a5426-(1).jpeg"
+    ],
+    "imageAlt": "Female USB Connector on PCB Type A - DIP (4Pin)",
+    "description": "USB \"A\" type connector, right angle through hole PCB mount..",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c5f6a3",
+    "name": "Female USB Connector Type A (Vertical 180°) - DIP",
+    "shortName": "Female USB Connector Type A (Vertical 180°) - DIP",
+    "slug": "lmp-usb-connectors-type-a-female-usb-2-0-4pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5450/conversions/73e806e2-059a-4177-9a89-9f9d67b1ad43-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5450/conversions/73e806e2-059a-4177-9a89-9f9d67b1ad43-cover.png",
+      "https://lampatronics.com/storage/5450/73e806e2-059a-4177-9a89-9f9d67b1ad43.png"
+    ],
+    "imageAlt": "Female USB Connector Type A (Vertical 180°) - DIP",
+    "description": "Product Overview USB 2.0 type A socket with vertical mounting. USB 2.0 interface supports data transfer rate of up to 480Mbit/s. White colour polybutylene terephthalate insulator Rated current is 1.5A Rated voltage is 30VAC Maximum contact resistance is 20mohm Copper alloy with gold plated contacts Brass with nickel pl",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a60bf4",
+    "name": "Female USB Connector Type A - SMD",
+    "shortName": "Female USB Connector Type A - SMD",
+    "slug": "lmp-female-usb-connector-type-a-smd",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5449/conversions/80ede484-e878-4a25-98ea-1ec1ffc54df6-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5449/conversions/80ede484-e878-4a25-98ea-1ec1ffc54df6-cover.png",
+      "https://lampatronics.com/storage/5449/80ede484-e878-4a25-98ea-1ec1ffc54df6.png"
+    ],
+    "imageAlt": "Female USB Connector Type A - SMD",
+    "description": "USB \"A\" type connector, right angle through hole PCB mount SMD",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-259f31",
+    "name": "Female USB Connector Type A - Dip Short",
+    "shortName": "Female USB Connector Type A - Dip Short",
+    "slug": "lmp-female-usb-connector-type-a-dip-short",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5448/conversions/024ebfa9-6454-4154-97c2-23ff942f7b72-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5448/conversions/024ebfa9-6454-4154-97c2-23ff942f7b72-cover.png",
+      "https://lampatronics.com/storage/5448/024ebfa9-6454-4154-97c2-23ff942f7b72.png",
+      "https://lampatronics.com/storage/7732/1.jpg"
+    ],
+    "imageAlt": "Female USB Connector Type A - Dip Short",
+    "description": "Product Specification: Current Rating 1.5A/Contact Terminal Voltage Rating 30V DC Contact Resistance 30 Milliohms MAX Dielectnic Withstanding Voitage 500 Vac Sea Levol Lusulation Resistance 1000MEGA ohms MIN Contact Copper Alloy Terminal Retenion 1.2kgf(MIN) Material Housing UL94v-0,PBT Finish Shell Nickel Plating Mate",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-675864",
+    "name": "[MD-314] USB Type B Female to 2.54mm Header Breakout Module",
+    "shortName": "[MD-314] USB Type B Female to 2.54mm Header Breakout M…",
+    "slug": "lmp-md-314-usb-type-b-female-to-2-54mm-header-breakout-module",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/6136/conversions/552c9653-9269-4deb-8554-142caa395a68-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/6136/conversions/552c9653-9269-4deb-8554-142caa395a68-cover.png",
+      "https://lampatronics.com/storage/6136/552c9653-9269-4deb-8554-142caa395a68.png",
+      "https://lampatronics.com/storage/6137/3423a2d0-d9a5-46ec-b4b6-d3a287cf24bb.png",
+      "https://lampatronics.com/storage/6138/ecda820e-d5f9-4d8c-9a15-90dd5ae9d5bf.png"
+    ],
+    "imageAlt": "[MD-314] USB Type B Female to 2.54mm Header Breakout Module",
+    "description": "DESCRIPTION This is a USB Type B Female to 2.54mm (0.1″) header breakout adapter that can accept a printer style USB cable. PACKAGE INCLUDES: USB Type B Female to 2.54mm Header Adapter 1 x 5 male header KEY FEATURES OF USB TYPE B FEMALE TO 2.54MM HEADER ADAPTER: This connector is the same as you find on many Arduino bo",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-eea068",
+    "name": "Male USB Connector Type A - SMD",
+    "shortName": "Male USB Connector Type A - SMD",
+    "slug": "lmp-male-usb-connector-type-a-smd",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/5444/conversions/6d11bc37-6196-429b-9f10-856caebd348f-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/5444/conversions/6d11bc37-6196-429b-9f10-856caebd348f-cover.png",
+      "https://lampatronics.com/storage/5444/6d11bc37-6196-429b-9f10-856caebd348f.png",
+      "https://lampatronics.com/storage/5445/d7cf239e-a019-4016-8a56-6bfd9b8f9b65.jpeg",
+      "https://lampatronics.com/storage/5446/7295507f-702e-4392-8e1c-f85233a00aa7.jpeg",
+      "https://lampatronics.com/storage/5447/9ad065b9-5198-4e79-8465-9711f5af977a.jpeg"
+    ],
+    "imageAlt": "Male USB Connector Type A - SMD",
+    "description": "Description: High quality PCB USB connector Suitable for mini USB application: MP3 player,digital video and camera, PDAs, GPS, phone printer/frame, mouse, keyboard, flash drive or cable. PCB USB Connector SMT Surface Mounted Devices Type-A 2.0 Male Jack 180 Degree Pin Quantity: 4;Pin Distance: 2mm Dimension: 20.15 x 12",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-b1117b",
+    "name": "USB 2.0 Type-A Male to Male Cable – 1.5 Meter",
+    "shortName": "USB 2.0 Type-A Male to Male Cable – 1.5 Meter",
+    "slug": "lmp-470-ce-bch-smd-power-inductors-cd54",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 40,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1300/conversions/41977d4a-b465-41c8-8606-d6b7c56878c9-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1300/conversions/41977d4a-b465-41c8-8606-d6b7c56878c9-cover.jpg",
+      "https://lampatronics.com/storage/1300/41977d4a-b465-41c8-8606-d6b7c56878c9.jpg"
+    ],
+    "imageAlt": "USB 2.0 Type-A Male to Male Cable – 1.5 Meter",
+    "description": "🔌 USB 2.0 Type-A Male to Male Cable – 1.5 Meter Product Datasheet / Technical Overview 📌 General Description The USB 2.0 Type A Male to Male Cable is designed to connect two USB Type-A interfaces. This cable supports data transfer rates of up to 480 Mbps and can deliver power between connected devices. It is most oft",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-cc7a3c",
+    "name": "Female Type C Socket Connector With Led and Wire 2Pin Waterproof Jack Charging Port",
+    "shortName": "Female Type C Socket Connector With Led and Wire 2Pin …",
+    "slug": "lmp-female-type-c-socket-connector-with-led-and-wire-2pin-waterproof-jack-charging-p",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 23,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10085/conversions/type-c-with-led-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/10085/conversions/type-c-with-led-cover.png",
+      "https://lampatronics.com/storage/10085/type-c-with-led.png",
+      "https://lampatronics.com/storage/10086/images10.jpg",
+      "https://lampatronics.com/storage/10087/images11.jpg"
+    ],
+    "imageAlt": "Female Type C Socket Connector With Led and Wire 2Pin Waterproof Jack Charging Port",
+    "description": "Product description Features: brand new Material: Plastic Color: Transparent The waterproof material Lead specification: 24AWG, Red is positive, Black is negative. The contact impedance is less than 30 milliohm and the insulation impedance is greater than 1M ohm. The insertion force is 5-20N, the extraction force is 5-",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-307fad",
+    "name": "Round Female Type C Socket Connector With Wire 2Pin Waterproof Jack Charging Port (Black)",
+    "shortName": "Round Female Type C Socket Connector With Wire 2Pin Wa…",
+    "slug": "lmp-round-female-type-c-socket-connector-with-wire-2pin-waterproof-jack-charging-por",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10067/conversions/images0-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10067/conversions/images0-cover.jpg",
+      "https://lampatronics.com/storage/10067/images0.jpg",
+      "https://lampatronics.com/storage/10068/Se5bd3c1d3a1a4aa19d3e4c96e40e58ecI.jpg_960x960.jpg",
+      "https://lampatronics.com/storage/10069/images1.jpg",
+      "https://lampatronics.com/storage/10070/images.jpg"
+    ],
+    "imageAlt": "Round Female Type C Socket Connector With Wire 2Pin Waterproof Jack Charging Port (Black)",
+    "description": "Product description Round USB C Connector Type-C to Wire with Nut Locking Plate Waterproof Female USB Socket Current Fast Charging Port usb connector type c female Features: brand new The waterproof material is with 30° hardness,1PX5 waterproof The waterproof can be canceled. Lead specification: 1007 # 24AWG, Red is po",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-e76272",
+    "name": "Female Type C Socket Connector With Wire 2Pin Waterproof Jack Charging Port (Black)",
+    "shortName": "Female Type C Socket Connector With Wire 2Pin Waterpro…",
+    "slug": "lmp-female-type-c-socket-connector-with-wire-2pin-waterproof-jack-charging-port-blac",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 15,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/690/conversions/3fd69728-15a3-4eaa-8343-9f035ae2a650-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/690/conversions/3fd69728-15a3-4eaa-8343-9f035ae2a650-cover.jpg",
+      "https://lampatronics.com/storage/690/3fd69728-15a3-4eaa-8343-9f035ae2a650.jpg",
+      "https://lampatronics.com/storage/691/7a0ae1af-89de-497e-8065-8307302f3cff.jpg",
+      "https://lampatronics.com/storage/692/993863fc-4779-4609-8bf6-020f2aff810d.jpg"
+    ],
+    "imageAlt": "Female Type C Socket Connector With Wire 2Pin Waterproof Jack Charging Port (Black)",
+    "description": "Product description USB C Connector Type-C to Wire with Nut Locking Plate Waterproof Female USB Socket Current Fast Charging Port usb connector type c female Features: brand new The waterproof material is with 30° hardness,1PX5 waterproof The waterproof can be canceled. Lead specification: 1007 # 24AWG, Red is positive",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-fc731f",
+    "name": "RCA Female to F Type Male RF Connector Coaxial Adapter",
+    "shortName": "RCA Female to F Type Male RF Connector Coaxial Adapter",
+    "slug": "lmp-rca-female-to-f-type-male-rf-connector-coaxial-adapter",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 17,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/9437/conversions/RF-CONNECTER-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/9437/conversions/RF-CONNECTER-cover.png",
+      "https://lampatronics.com/storage/9437/RF-CONNECTER.png",
+      "https://lampatronics.com/storage/9438/51b051VSvyL._AC_SX466_.jpg",
+      "https://lampatronics.com/storage/9439/61dpYHDLX+L._AC_SX466_.jpg"
+    ],
+    "imageAlt": "RCA Female to F Type Male RF Connector Coaxial Adapter",
+    "description": "VCE F-Type Male to RCA Female Coax Adapter 1.The vce coax to rca adapter is to connect your old gaming console to a modern tv. 2.Nickel-plated adapter resist corrosion and increased conductivity between the RCA connector and Coax cable. Nickel-plated Crafts Nickel-plated housing Connector1: RCA Female Connector2: F-Typ",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c28003",
+    "name": "D-Sub 25Pin Connector FeMale (DB25) Solder Type",
+    "shortName": "D-Sub 25Pin Connector FeMale (DB25) Solder Type",
+    "slug": "lmp-d-sub-25pin-connector-female-db25-solder-type",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3050/conversions/e9fc0578-19d7-4cf7-8f91-c15700289782-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3050/conversions/e9fc0578-19d7-4cf7-8f91-c15700289782-cover.jpg",
+      "https://lampatronics.com/storage/3050/e9fc0578-19d7-4cf7-8f91-c15700289782.jpg"
+    ],
+    "imageAlt": "D-Sub 25Pin Connector FeMale (DB25) Solder Type",
+    "description": "D-Sub 25Pin Connector FeMale (DB25) Solder Type",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-f4184e",
+    "name": "D-Sub 15Pin Connector FeMale (DB15) Solder Type",
+    "shortName": "D-Sub 15Pin Connector FeMale (DB15) Solder Type",
+    "slug": "lmp-d-sub-15pin-connector-female-db15-solder-type",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3045/conversions/f9fffe04-5a6b-4247-9fdb-1a3a38ed501f-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3045/conversions/f9fffe04-5a6b-4247-9fdb-1a3a38ed501f-cover.png",
+      "https://lampatronics.com/storage/3045/f9fffe04-5a6b-4247-9fdb-1a3a38ed501f.png"
+    ],
+    "imageAlt": "D-Sub 15Pin Connector FeMale (DB15) Solder Type",
+    "description": "D-Sub 15 Pin Female",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-799ba2",
+    "name": "D-Sub 15Pin - 3 Raw VGA Connector FeMale (DB15) Solder Type",
+    "shortName": "D-Sub 15Pin - 3 Raw VGA Connector FeMale (DB15) Solder…",
+    "slug": "lmp-d-sub-15pin-3-raw-vga-connector-female-db15-solder-type",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 8,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3044/conversions/f35922a4-4e72-4581-868b-1989a6cd23b4-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/3044/conversions/f35922a4-4e72-4581-868b-1989a6cd23b4-cover.png",
+      "https://lampatronics.com/storage/3044/f35922a4-4e72-4581-868b-1989a6cd23b4.png"
+    ],
+    "imageAlt": "D-Sub 15Pin - 3 Raw VGA Connector FeMale (DB15) Solder Type",
+    "description": "D-Sub 15 Pin Female 3raw",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-9069fb",
+    "name": "D-Sub 9Pin Connector FeMale Right Angle (DB9) Solder Type",
+    "shortName": "D-Sub 9Pin Connector FeMale Right Angle (DB9) Solder T…",
+    "slug": "lmp-d-sub-9pin-connector-female-right-angle-db9-solder-type",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3041/conversions/9695a462-c9b2-460d-b6b6-0e6d2bb7a773-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3041/conversions/9695a462-c9b2-460d-b6b6-0e6d2bb7a773-cover.jpg",
+      "https://lampatronics.com/storage/3041/9695a462-c9b2-460d-b6b6-0e6d2bb7a773.jpg"
+    ],
+    "imageAlt": "D-Sub 9Pin Connector FeMale Right Angle (DB9) Solder Type",
+    "description": "D-Sub 9 Pin Female Right Angle",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-0973f4",
+    "name": "D-Sub 9Pin Connector FeMale (DB9) Solder Type",
+    "shortName": "D-Sub 9Pin Connector FeMale (DB9) Solder Type",
+    "slug": "lmp-d-sub-9pin-connector-female-db9-solder-type",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 6,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3039/conversions/391d9b82-4ece-402a-b258-48da14f9981c-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3039/conversions/391d9b82-4ece-402a-b258-48da14f9981c-cover.jpg",
+      "https://lampatronics.com/storage/3039/391d9b82-4ece-402a-b258-48da14f9981c.jpg"
+    ],
+    "imageAlt": "D-Sub 9Pin Connector FeMale (DB9) Solder Type",
+    "description": "D-Sub Connector Solder Type Female 9Pin",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-a73ad8",
+    "name": "D-Sub 9Pin Connector FeMale (DB9) Solder Type On Pcb",
+    "shortName": "D-Sub 9Pin Connector FeMale (DB9) Solder Type On Pcb",
+    "slug": "lmp-d-sub-9pin-connector-female-db9-solder-type-on-pcb",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 12,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/1390/conversions/4e41c2f0-b4a4-45ca-ad4a-d249b1465501-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/1390/conversions/4e41c2f0-b4a4-45ca-ad4a-d249b1465501-cover.jpg",
+      "https://lampatronics.com/storage/1390/4e41c2f0-b4a4-45ca-ad4a-d249b1465501.jpg",
+      "https://lampatronics.com/storage/1391/c964bcff-2ae4-40c3-aba5-ab3eb3dbeaf1.jpg"
+    ],
+    "imageAlt": "D-Sub 9Pin Connector FeMale (DB9) Solder Type On Pcb",
+    "description": "D-Sub 9Pin Connector FeMale (DB9) Solder Type",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c5b82f",
+    "name": "Vertical Dual USB 2.0 Jack Female 180 Degree USB Connector - 8PIN",
+    "shortName": "Vertical Dual USB 2.0 Jack Female 180 Degree USB Conne…",
+    "slug": "lmp-vertical-dual-usb-2-0-jack-female-180-degree-usb-connector-8pin",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 9,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/10365/conversions/C2833361-正面-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/10365/conversions/C2833361-正面-cover.jpg",
+      "https://lampatronics.com/storage/10365/C2833361-正面.jpg",
+      "https://lampatronics.com/storage/10366/C2833361-反面.jpg"
+    ],
+    "imageAlt": "Vertical Dual USB 2.0 Jack Female 180 Degree USB Connector - 8PIN",
+    "description": "Vertical Dual USB 2.0 Jack Female 180 Degree USB Connector Black/White Body 8PIN DIP Charging Socket Specifications: Model Number: Vertical Dual USB",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-038671",
+    "name": "[MD-460] USB Power Cable to Male Adapter Jack 5.5×2.1mm 5V to 12v",
+    "shortName": "[MD-460] USB Power Cable to Male Adapter Jack 5.5×2.1m…",
+    "slug": "lmp-md-460-usb-power-cable-to-male-adapter-jack-5-5-2-1mm-5v-to-12v",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 57,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2493/conversions/f3ceb027-ded4-4699-840f-000db42638d4-cover.jpeg",
+    "images": [
+      "https://lampatronics.com/storage/2493/conversions/f3ceb027-ded4-4699-840f-000db42638d4-cover.jpeg",
+      "https://lampatronics.com/storage/2493/f3ceb027-ded4-4699-840f-000db42638d4.jpeg"
+    ],
+    "imageAlt": "[MD-460] USB Power Cable to Male Adapter Jack 5.5×2.1mm 5V to 12v",
+    "description": "USB Power Cable to Male Adapter Jack 5.5×2.1mm 5V to 12v Status: In stock cable used to power a router from a power bank when there’s a power outage. You’re looking for a cable that can convert USB power (typically 5 volts) to a male adapter jack with a 5.5×2.1mm size and output 12 volts. To achieve this, you’d typical",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-c1e3cd",
+    "name": "Power Cable Male Jack DC 5.5/2.5mm to Bare Wires 1.2m",
+    "shortName": "Power Cable Male Jack DC 5.5/2.5mm to Bare Wires 1.2m",
+    "slug": "lmp-power-cable-male-jack-dc-5-5-2-5mm-to-bare-wires-1-2m",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 35,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/3604/conversions/3b057fbd-61d1-48f4-943f-7b3fd8ddf76d-cover.jpg",
+    "images": [
+      "https://lampatronics.com/storage/3604/conversions/3b057fbd-61d1-48f4-943f-7b3fd8ddf76d-cover.jpg",
+      "https://lampatronics.com/storage/3604/3b057fbd-61d1-48f4-943f-7b3fd8ddf76d.jpg"
+    ],
+    "imageAlt": "Power Cable Male Jack DC 5.5/2.5mm to Bare Wires 1.2m",
+    "description": "1 - DC 5.5x2.1mm power connector cable 2 - DC Power Plug Diameter (Outer/Inner): 5.5mm / 2.5mm 3- Maximum overcurrent: 3A, Maximum voltage: 300V 4- Maximum temperature: 80 degrees 5- High quality with magnetic ring 6- Length: around 1.2m 7- Usage: When your DC Cable of charger (the end connect of charger) is not okay, ",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-bcbf11",
+    "name": "Female DC Power Jack supply socket 5.5X2.1mm",
+    "shortName": "Female DC Power Jack supply socket 5.5X2.1mm",
+    "slug": "lmp-female-dc-power-jack-supply-socket-5-5x2-1mm",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 2,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/2819/conversions/b563080b-f5f4-41f8-97a8-53872b74c1bf-cover.webp",
+    "images": [
+      "https://lampatronics.com/storage/2819/conversions/b563080b-f5f4-41f8-97a8-53872b74c1bf-cover.webp",
+      "https://lampatronics.com/storage/2819/b563080b-f5f4-41f8-97a8-53872b74c1bf.webp",
+      "https://lampatronics.com/storage/2820/1ab48652-11ac-48d5-a3ee-7ebd6e2e4b6d.webp",
+      "https://lampatronics.com/storage/2821/6d975a2f-87ca-4dfa-9767-6b53f3c122d6.webp"
+    ],
+    "imageAlt": "Female DC Power Jack supply socket 5.5X2.1mm",
+    "description": "DC Power Jack Female Socket Connector 5.5×2.1mm DC Power Jack Supply Socket 5.5×2.1mm is a good quality power connector compatible with all 5.5 male power jack from different sources. It is a 2.1×5.5mm mountable jack widely used in DIY hobby projects as well as in many robotics applications for DC supply voltage connec",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
+    ]
+  },
+  {
+    "id": "prod-lmp-fd53f1",
+    "name": "Mini Female DC Power Jack Supply Socket 3.5x1.3mm (DC-003)",
+    "shortName": "Mini Female DC Power Jack Supply Socket 3.5x1.3mm (DC-…",
+    "slug": "lmp-mini-female-dc-power-jack-supply-socket-3-5x1-3mm-dc-003",
+    "sku": "",
+    "categoryId": "parts-sockets-connectors",
+    "mainCategoryId": "cat-electronics-parts",
+    "price": 3,
+    "oldPrice": null,
+    "priceCurrency": "EGP",
+    "badge": "",
+    "featured": false,
+    "image": "https://lampatronics.com/storage/593/conversions/a25fa552-1f8c-44eb-adfe-6ad589c4dab8-cover.png",
+    "images": [
+      "https://lampatronics.com/storage/593/conversions/a25fa552-1f8c-44eb-adfe-6ad589c4dab8-cover.png",
+      "https://lampatronics.com/storage/593/a25fa552-1f8c-44eb-adfe-6ad589c4dab8.png",
+      "https://lampatronics.com/storage/594/7b95246b-2829-4309-9605-c81abe5015d7.jpg"
+    ],
+    "imageAlt": "Mini Female DC Power Jack Supply Socket 3.5x1.3mm (DC-003)",
+    "description": "Mini DC-003 DC Connector 3.5 x 1.3mm DC Power Female Jack 3 Pin Panel Mount Socket Plug Connectors Adapter 3.5*1.3mm Black Model: DC-003 Color: Black Material: Plastic, Metal Pins: 3 Pin Gender: Female Size: Appr: 9x6x5mm / 0.35x0.24x0.2inch Rated load: DC 30V 0.5A Withstand voltage: 500V AC Contact resistance: ≤0.01Ω ",
+    "specs": [
+      "قطعة غيار أصلية متوفرة للطلب المباشر عبر Watch Point"
     ]
   }
 ];

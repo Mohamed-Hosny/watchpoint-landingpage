@@ -3752,73 +3752,150 @@
               </div>`
             : "";
 
-          const hotspotsHtml =
+          const getHotspotIconSvg = (hs, prod) => {
+            const label = String(hs.label || "").toLowerCase();
+            const hay = `${label} ${hs.sublabel || ""} ${hs.subcatId || ""} ${hs.categoryId || ""} ${(prod && prod.categoryId) || ""} ${(prod && prod.name) || ""}`.toLowerCase();
+            if (/ptz|متحرك|زووم|2ae|2de/.test(hay)) {
+              // PTZ Speed Dome Camera
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14M12 4v3M7 7h10v3a5 5 0 0 1-10 0V7z"/><circle cx="12" cy="11.5" r="2.2"/><path d="M9 17.5h6"/></svg>`;
+            }
+            if (/قفل|smartlock|lock|dl50|بصمة/.test(hay)) {
+              // Smart Door Lock
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><circle cx="12" cy="9" r="2"/><path d="M10 15h4M12 11v2"/></svg>`;
+            }
+            if (/إنتركم|انتركم|intercom|جرس/.test(hay)) {
+              // Video Intercom Screen
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><rect x="6" y="7" width="7" height="7" rx="1"/><circle cx="16.5" cy="9.5" r="1.2"/><path d="M15.5 13h2M8 20h8"/></svg>`;
+            }
+            if (/nvr|dvr|تسجيل|7616/.test(hay)) {
+              // NVR / DVR Recorder
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><circle cx="6.5" cy="12" r="1.2"/><circle cx="10" cy="12" r="1.2"/><path d="M14.5 12h4.5M6 17v2M18 17v2"/></svg>`;
+            }
+            if (/أكسيس\s*بوينت|access-point|مقوي/.test(hay)) {
+              // Ceiling Access Point / Wi-Fi Waves
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10.5a10 10 0 0 1 14 0M8 13.8a6 6 0 0 1 8 0"/><circle cx="12" cy="17.5" r="1.6"/></svg>`;
+            }
+            if (/راوتر|router|شبك|network|سويتش/.test(hay)) {
+              // Wi-Fi Router
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 13V6M17 13V6M5 4.5a3 3 0 0 1 4 0M15 4.5a3 3 0 0 1 4 0"/><circle cx="7.5" cy="16.5" r="1"/><circle cx="11.5" cy="16.5" r="1"/></svg>`;
+            }
+            if (/شاشات|شاشة\s*عرض|screens/.test(hay) && !/كاميرا/.test(label)) {
+              // Surveillance Monitor
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v3M8 20h8M12 4v13M2.5 10.5h19"/></svg>`;
+            }
+            if (!/كاميرا|camera|2ce|2cd/.test(label) && /صوتيات|سماعات|audio|speaker/.test(hay)) {
+              // Audio / Speaker (ONLY when hotspot is NOT a camera with built-in audio!)
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>`;
+            }
+            if (/داخلي|داخلية|dome|صالة|كلر\s*فيو/.test(label)) {
+              // Indoor Dome Camera
+              return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v2a8 8 0 0 1-16 0V8z"/><path d="M3 8h18"/><circle cx="12" cy="12.5" r="2.6"/></svg>`;
+            }
+            // Default: Outdoor Bullet CCTV Camera
+            return `<svg class="hs-prod-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 15 5.5l4 3.5-2.5 5.5-11.5-1.5L3 8.5z"/><path d="M16.5 14.5 19 16.5M7 13.5v4.5H4"/></svg>`;
+          };
+
+          const shortHotspotLabel = (hs) => {
+            const raw = String(hs.label || "").trim();
+            if (/ptz/i.test(raw)) return "كاميرا PTZ";
+            if (/خارجية\s*3k/i.test(raw)) return "كاميرا خارجية 3K";
+            if (/خارجية\s*ليلية/i.test(raw)) return "كاميرا ليلية";
+            if (/كلر\s*فيو/i.test(raw)) return "كاميرا ColorVu";
+            if (/الصالة|داخلية/.test(raw)) return "كاميرا داخلية";
+            if (/nvr/i.test(raw)) return "جهاز NVR 4K";
+            if (/قفل/.test(raw)) return "قفل ذكي 3D";
+            if (/إنتركم|انتركم/.test(raw)) return "إنتركم فيديو";
+            if (/راوتر/.test(raw)) return "راوتر Wi-Fi";
+            if (/أكسيس/.test(raw)) return "أكسيس بوينت";
+            if (/شاش/.test(raw)) return "شاشات مراقبة";
+            if (/صوت/.test(raw)) return "أنظمة صوتيات";
+            return raw.split("—")[0].trim().slice(0, 22);
+          };
+
+          const resolvedHotspots =
             slotKey === "main" && Array.isArray(item.hotspots) && item.hotspots.length
-              ? `<span class="promo-main-caption">
-                   <span class="promo-main-caption-dot" aria-hidden="true"></span>
-                   <span>اضغط على أي نقطة مضيئة بالمنزل للانتقال للقطعة المخصصة</span>
-                 </span>
-                 <div class="promo-hotspots-layer">
-                  ${item.hotspots
-                    .map((hs) => {
-                      const x = Number(hs.x) || 50;
-                      const y = Number(hs.y) || 50;
-                      const edgeClasses = [
-                        x > 72 ? "is-edge-right" : "",
-                        x < 28 ? "is-edge-left" : "",
-                        y < 28 ? "is-edge-top" : ""
-                      ]
-                        .filter(Boolean)
-                        .join(" ");
+              ? item.hotspots.map((hs) => {
+                  const x = Number(hs.x) || 50;
+                  const y = Number(hs.y) || 50;
+                  const edgeClasses = [
+                    x > 72 ? "is-edge-right" : "",
+                    x < 28 ? "is-edge-left" : "",
+                    y < 28 ? "is-edge-top" : ""
+                  ]
+                    .filter(Boolean)
+                    .join(" ");
 
-                      let matchedProduct = null;
-                      if (hs.productId) {
-                        matchedProduct = allProducts.find((p) => p.id === hs.productId);
-                      } else if (hs.subcatId) {
-                        matchedProduct = allProducts.find((p) => p.categoryId === hs.subcatId);
-                      } else if (hs.categoryId) {
-                        matchedProduct = allProducts.find(
-                          (p) => p.mainCategoryId === hs.categoryId || p.categoryId === hs.categoryId
-                        );
-                      }
+                  let matchedProduct = null;
+                  if (hs.productId) {
+                    matchedProduct = allProducts.find((p) => p.id === hs.productId);
+                  } else if (hs.subcatId) {
+                    matchedProduct = allProducts.find((p) => p.categoryId === hs.subcatId);
+                  } else if (hs.categoryId) {
+                    matchedProduct = allProducts.find(
+                      (p) => p.mainCategoryId === hs.categoryId || p.categoryId === hs.categoryId
+                    );
+                  }
 
-                      const hsBannerLink = matchedProduct
-                        ? "#product:" + matchedProduct.id
-                        : hs.link || (hs.categoryId ? "#cat:" + hs.categoryId : "#store");
-                      const hsHref = matchedProduct
-                        ? getProductDetailsUrl(matchedProduct)
-                        : hsBannerLink;
-                      const priceInfo = matchedProduct
-                        ? formatCleanCardPrice(matchedProduct.price, matchedProduct.priceCurrency)
-                        : null;
+                  const hsBannerLink = matchedProduct
+                    ? "#product:" + matchedProduct.id
+                    : hs.link || (hs.categoryId ? "#cat:" + hs.categoryId : "#store");
+                  const hsHref = matchedProduct
+                    ? getProductDetailsUrl(matchedProduct)
+                    : hsBannerLink;
+                  const priceInfo = matchedProduct
+                    ? formatCleanCardPrice(matchedProduct.price, matchedProduct.priceCurrency)
+                    : null;
+                  const iconSvg = getHotspotIconSvg(hs, matchedProduct);
+                  return { hs, x, y, edgeClasses, matchedProduct, hsBannerLink, hsHref, priceInfo, iconSvg };
+                })
+              : [];
 
-                      return `
-                        <a href="${escapeHtml(hsHref)}" class="promo-hotspot ${matchedProduct ? "promo-hotspot--product" : ""} ${edgeClasses}" style="left:${x}%;top:${y}%;" data-banner-link="${escapeHtml(hsBannerLink)}" aria-label="${escapeHtml(hs.label || "استكشف القطعة")}">
-                          <span class="promo-hotspot-dot"></span>
-                          <span class="promo-hotspot-tooltip">
-                            ${
-                              matchedProduct && matchedProduct.image
-                                ? `<img class="hs-thumb" src="${escapeHtml(resolveImage(matchedProduct.image))}" alt="" width="44" height="44" onerror="this.onerror=null;this.src='${escapeHtml(productFallbackImage(matchedProduct))}'">`
-                                : ""
-                            }
-                            <span class="hs-info">
-                              <strong class="hs-title">${escapeHtml(hs.label || (matchedProduct && matchedProduct.name) || "")}</strong>
-                              <span class="hs-sub">${escapeHtml(hs.sublabel || (matchedProduct && matchedProduct.description) || "")}</span>
-                              <span class="hs-foot">
-                                ${
-                                  priceInfo
-                                    ? `<span class="hs-price" dir="ltr">${escapeHtml(priceInfo)}</span>`
-                                    : ""
-                                }
-                                <span class="promo-hotspot-cta">${matchedProduct ? "افتح القطعة ←" : "تصفح القسم ←"}</span>
-                              </span>
+          const hotspotsHtml = resolvedHotspots.length
+            ? `<span class="promo-main-caption">
+                 <span class="promo-main-caption-dot" aria-hidden="true"></span>
+                 <span>اضغط على أي أيقونة منتج بالمنزل لاستعراضه فورًا</span>
+               </span>
+               <div class="promo-hotspots-layer">
+                ${resolvedHotspots
+                  .map(
+                    ({ hs, x, y, edgeClasses, matchedProduct, hsBannerLink, hsHref, priceInfo, iconSvg }) => `
+                      <a href="${escapeHtml(hsHref)}" class="promo-hotspot promo-hotspot--icon ${matchedProduct ? "promo-hotspot--product" : ""} ${edgeClasses}" style="left:${x}%;top:${y}%;" data-banner-link="${escapeHtml(hsBannerLink)}" aria-label="${escapeHtml(hs.label || "استكشف القطعة")}">
+                        <span class="promo-hotspot-icon-wrap" aria-hidden="true">${iconSvg}</span>
+                        <span class="promo-hotspot-tooltip">
+                          ${
+                            matchedProduct && matchedProduct.image
+                              ? `<img class="hs-thumb" src="${escapeHtml(resolveImage(matchedProduct.image))}" alt="" width="44" height="44" onerror="this.onerror=null;this.src='${escapeHtml(productFallbackImage(matchedProduct))}'">`
+                              : ""
+                          }
+                          <span class="hs-info">
+                            <strong class="hs-title">${escapeHtml(hs.label || (matchedProduct && matchedProduct.name) || "")}</strong>
+                            <span class="hs-sub">${escapeHtml(hs.sublabel || (matchedProduct && matchedProduct.description) || "")}</span>
+                            <span class="hs-foot">
+                              ${
+                                priceInfo
+                                  ? `<span class="hs-price" dir="ltr">${escapeHtml(priceInfo)}</span>`
+                                  : ""
+                              }
+                              <span class="promo-hotspot-cta">${matchedProduct ? "افتح القطعة ←" : "تصفح القسم ←"}</span>
                             </span>
                           </span>
-                        </a>`;
-                    })
-                    .join("")}
-                </div>`
-              : "";
+                        </span>
+                      </a>`
+                  )
+                  .join("")}
+              </div>
+              <div class="promo-mobile-icons-bar" aria-label="اختصار أجهزة المنزل الذكي">
+                ${resolvedHotspots
+                  .map(
+                    ({ hs, hsBannerLink, hsHref, iconSvg }) => `
+                      <a href="${escapeHtml(hsHref)}" class="promo-mobile-icon-chip" data-banner-link="${escapeHtml(hsBannerLink)}">
+                        <span class="pmic-ico" aria-hidden="true">${iconSvg}</span>
+                        <span class="pmic-lbl">${escapeHtml(shortHotspotLabel(hs))}</span>
+                      </a>`
+                  )
+                  .join("")}
+              </div>`
+            : "";
 
           return `
             <div class="promo-slide${idx === 0 ? " is-active" : ""}" data-slide-index="${idx}">
@@ -4630,16 +4707,14 @@
         clientsGrid.innerHTML = clients
           .map(
             (cl) => `
-            <article class="partner-card">
-              <div class="partner-logo-box">
-                <img src="${escapeHtml(resolveImage(cl.logo))}"
-                     alt="${escapeHtml(cl.name)}"
-                     loading="lazy" decoding="async"
-                     onerror="this.onerror=null;this.src='assets/images/brand-mark.webp'">
-              </div>
-              <strong class="partner-name">${escapeHtml(cl.name)}</strong>
-              ${cl.sector ? `<span class="partner-sector">${escapeHtml(cl.sector)}</span>` : ""}
-            </article>`
+            <div class="partner-item">
+              <img class="partner-logo"
+                   src="${escapeHtml(resolveImage(cl.logo))}"
+                   alt="${escapeHtml(cl.name)}"
+                   loading="lazy" decoding="async"
+                   onerror="this.onerror=null;this.src='assets/images/brand-mark.webp'">
+              <span class="partner-name">${escapeHtml(cl.name)}</span>
+            </div>`
           )
           .join("");
       } else {
