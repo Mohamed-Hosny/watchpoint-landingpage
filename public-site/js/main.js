@@ -2303,10 +2303,12 @@
     }
 
     renderTopTicker();
+    applySectionVisibility();
     loadSavedToolsState();
     renderPromoBanners();
     initProductTools();
     initProductCardActions();
+    renderProjects();
     initProjectsFilter();
     initStickyCategoryBar();
     initQuickViewModal();
@@ -2912,6 +2914,115 @@
         closeCompareModal();
       }
     });
+  }
+
+  function applySectionVisibility() {
+    const sections = window.WP_SECTIONS || {};
+    const hidePackages = sections.showPackages === false;
+    const hideProjects = sections.showProjects === false;
+
+    const toggleSectionAndLinks = (sectionId, shouldHide) => {
+      const sec = document.getElementById(sectionId);
+      if (sec) sec.hidden = shouldHide;
+      $$(`a[href="#${sectionId}"], a[href$="#${sectionId}"]`).forEach((link) => {
+        if (link.closest(".section-head, .cta-band")) return;
+        const parentLi = link.parentElement && link.parentElement.tagName === "LI" ? link.parentElement : null;
+        if (parentLi) parentLi.hidden = shouldHide;
+        else link.hidden = shouldHide;
+      });
+    };
+
+    toggleSectionAndLinks("packages", hidePackages);
+    toggleSectionAndLinks("projects", hideProjects);
+  }
+
+  function renderProjects() {
+    const projectsSec = $("#projects");
+    const grid = $("#projects-grid");
+    const filterBar = $(".projects-filter-bar");
+    if (!grid || !Array.isArray(window.WP_PROJECTS)) return;
+
+    const sections = window.WP_SECTIONS || {};
+    const list = window.WP_PROJECTS;
+    if (sections.showProjects === false || !list.length) {
+      if (projectsSec) projectsSec.hidden = true;
+      return;
+    }
+    if (projectsSec) projectsSec.hidden = false;
+
+    const catLabels = {
+      control: "غرف تحكم وشاشات",
+      networks: "شبكات وراكات PoE",
+      cctv: "كاميرات وفيلات",
+      access: "إنتركم وأكسيس",
+      smart: "منزل ذكي Smart Home",
+      audio: "صوتيات وإذاعة داخلية"
+    };
+
+    if (filterBar) {
+      const presentCats = [];
+      list.forEach((p) => {
+        const c = p.category || "cctv";
+        if (!presentCats.includes(c)) presentCats.push(c);
+      });
+      filterBar.innerHTML = [
+        `<button type="button" class="project-filter-btn is-active" data-project-filter="all">جميع المشاريع (${list.length})</button>`,
+        ...presentCats.map(
+          (c) => `<button type="button" class="project-filter-btn" data-project-filter="${escapeHtml(c)}">${escapeHtml(catLabels[c] || c)}</button>`
+        )
+      ].join("");
+    }
+
+    grid.innerHTML = list
+      .map((proj) => {
+        const rawImgs = [];
+        const pushImg = (u) => {
+          const r = resolveImage(u);
+          if (r && !rawImgs.includes(r)) rawImgs.push(r);
+        };
+        if (proj.image) pushImg(proj.image);
+        if (Array.isArray(proj.images)) proj.images.forEach(pushImg);
+        if (!rawImgs.length) pushImg("assets/images/brand-mark.webp");
+
+        const cover = rawImgs[0];
+        const highlights = Array.isArray(proj.highlights) ? proj.highlights : [];
+        const tagText = proj.tag || catLabels[proj.category] || "مشروع منفّذ";
+        return `
+          <article class="project-card reveal is-visible" data-project-cat="${escapeHtml(proj.category || "cctv")}">
+            <div class="project-media project-media--gallery" data-product-gallery data-active-index="0" data-images="${escapeHtml(JSON.stringify(rawImgs))}">
+              <div class="project-media-stage" data-pg-stage title="${rawImgs.length > 1 ? "اضغط لتصفح كل صور المشروع" : "اضغط لتكبير الصورة"}">
+                <img class="pg-main-img" src="${escapeHtml(cover)}" alt="${escapeHtml(proj.title)}" width="800" height="550" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/brand-mark.webp'">
+                <span class="project-tag">${escapeHtml(tagText)}</span>
+                ${
+                  rawImgs.length > 1
+                    ? `<span class="project-photos-badge" aria-label="${rawImgs.length} صور">📷 ${rawImgs.length} صور</span>`
+                    : ""
+                }
+              </div>
+            </div>
+            <div class="project-body">
+              ${
+                proj.location
+                  ? `<span class="project-location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> ${escapeHtml(proj.location)}</span>`
+                  : ""
+              }
+              <h3 class="project-name">${escapeHtml(proj.title)}</h3>
+              <p class="project-desc">${escapeHtml(proj.description || "")}</p>
+              ${
+                highlights.length
+                  ? `<ul class="project-highlights">${highlights
+                      .map((h) => `<li><svg class="icon" aria-hidden="true"><use href="#icon-check-circle"/></svg> ${escapeHtml(h)}</li>`)
+                      .join("")}</ul>`
+                  : ""
+              }
+              <a class="btn btn--outline btn--sm btn--block" href="#contact" data-project-quote="${escapeHtml(proj.title)}">
+                طلب معاينة ودراسة مماثلة
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+              </a>
+            </div>
+          </article>`;
+      })
+      .join("");
   }
 
   function initProjectsFilter() {

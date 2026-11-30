@@ -9692,3 +9692,34 @@ input[type="search"]::-webkit-search-results-decoration {
   .product-grid--cols-3 .p-badge { font-size: 0.6rem; padding: 1px 5px; }
   .cart-float-pill { display: none !important; }
 }
+
+/* Section visibility & Project multi-photo Lightbox trigger */
+.section[hidden] {
+  display: none !important;
+}
+.project-media--gallery,
+.project-media-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+}
+.project-media-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.project-photos-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(11, 27, 51, 0.86);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}

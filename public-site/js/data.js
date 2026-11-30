@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-30T09:17:47.398Z
+   آخر تحديث: 2026-11-30T09:33:29.524Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -57128,3 +57128,107 @@ window.WP_CLIENTS = [
     "logo": "assets/images/uploads/1796030267397-7908b2cb.png"
   }
 ];
+
+window.WP_PROJECTS = [
+  {
+    "id": "proj-control-room",
+    "title": "غرفة تحكم ومراقبة مركزية متعددة الشاشات",
+    "category": "control",
+    "tag": "غرف تحكم ومراقبة",
+    "location": "القرية الذكية — 6 أكتوبر",
+    "description": "تجهيز جدار شاشات Video Wall بدقة 4K مع ربط 64 كاميرا مراقبة وسيرفرات NVR مركزية للتشغيل والتحكم على مدار الساعة.",
+    "highlights": [
+      "متابعة حية 24/7 دون انقطاع",
+      "سيرفرات NVR وسعة تخزين عملاقة"
+    ],
+    "image": "assets/images/projects/project-control-room.webp",
+    "images": [
+      "assets/images/projects/project-control-room.webp"
+    ]
+  },
+  {
+    "id": "proj-rack-network",
+    "title": "تنظيم وتمديد راك شبكات وسيرفرات PoE",
+    "category": "networks",
+    "tag": "بنية تحتية وشبكات PoE",
+    "location": "مبنى إداري — التجمع الخامس",
+    "description": "تصميم وتركيب راك شبكة احترافي 42U مع سويتشات جيجابت PoE وباتش بانل منظم بالكامل يخدم 80 نقطة شبكة وكاميرا.",
+    "highlights": [
+      "كابلات Cat6 معتمدة وترقيم منظم",
+      "حماية من انقطاع التيار بـ UPS"
+    ],
+    "image": "assets/images/projects/project-rack-network.webp",
+    "images": [
+      "assets/images/projects/project-rack-network.webp"
+    ]
+  },
+  {
+    "id": "proj-villa-outdoor",
+    "title": "تأمين محيط وسور فيلا سكنية فاخرة",
+    "category": "cctv",
+    "tag": "فيلات ومحيط خارجي",
+    "location": "كومباوند بالشيخ زايد",
+    "description": "تركيب كاميرات خارجية PTZ ذكية بخاصية التتبع التلقائي بالأشعة تحت الحمراء والإضاءة الملونة لتغطية كافة المداخل والأسوار.",
+    "highlights": [
+      "إنذار ذكي وكشف حركة الأشخاص والسيارات",
+      "ربط كامل بتطبيق الموبايل للعائلة"
+    ],
+    "image": "assets/images/projects/project-villa-outdoor.webp",
+    "images": [
+      "assets/images/projects/project-villa-outdoor.webp"
+    ]
+  },
+  {
+    "id": "proj-indoor-colorvu",
+    "title": "نظام مراقبة داخلي بتقنية ColorVu الملونة",
+    "category": "cctv",
+    "tag": "شركات ومعارض",
+    "location": "مقر شركة استثمار — المعادي",
+    "description": "تغطية قاعات الاجتماعات والمكاتب والمداخل بكاميرات توريت مدمجة بصوت ثنائي الاتجاه وتصوير ملون فائق الدقة طوال اليوم.",
+    "highlights": [
+      "ميكروفونات مدمجة عالية الحساسية",
+      "تركيب ديكوري مخفي للكابلات"
+    ],
+    "image": "assets/images/projects/project-indoor-colorvu.webp",
+    "images": [
+      "assets/images/projects/project-indoor-colorvu.webp"
+    ]
+  },
+  {
+    "id": "proj-smart-access",
+    "title": "منظومة أكسيس كنترول وقفل ذكي ببصمة الوجه",
+    "category": "access",
+    "tag": "أقفال وإنتركم مرئي",
+    "location": "فيلا خاصة — الشروق",
+    "description": "تركيب قفل ذكي للباب الرئيسي يتعرف على الوجه ثلاثي الأبعاد مع إنتركم فيديو يتيح التحدث مع الزوار وفتح الباب من الهاتف.",
+    "highlights": [
+      "7 طرق أمان لفتح الباب",
+      "تسجيل لحظي لصور وتوقيتات الدخول"
+    ],
+    "image": "assets/images/projects/project-smart-access.webp",
+    "images": [
+      "assets/images/projects/project-smart-access.webp"
+    ]
+  },
+  {
+    "id": "proj-sound-system",
+    "title": "نظام صوتيات وإذاعة داخلية متعدد الزونات",
+    "category": "control",
+    "tag": "صوتيات وإذاعة داخلية",
+    "location": "مجمع تجاري — مدينة نصر",
+    "description": "توزيع متوازن لسماعات سقفية مدمجة مع أمبليفيرات تحكم مستقلة لكل طابق لدعم الإعلانات الداخلية والموسيقى الهادئة.",
+    "highlights": [
+      "تحكم منفصل في صوت كل منطقة (Multi-Zone)",
+      "نقاء صوتي بدون صدى أو تشويش"
+    ],
+    "image": "assets/images/projects/project-sound-system.webp",
+    "images": [
+      "assets/images/projects/project-sound-system.webp"
+    ]
+  }
+];
+
+window.WP_SECTIONS = {
+  "showProjects": true,
+  "showPackages": true
+};
