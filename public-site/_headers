@@ -8,6 +8,12 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
+/
+  Cache-Control: no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, must-revalidate
+
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
@@ -21,6 +27,10 @@
   Cache-Control: public, max-age=3600, must-revalidate
 
 /js/config.js
+  ! Cache-Control
+  Cache-Control: no-cache, must-revalidate
+
+/js/data.js
   ! Cache-Control
   Cache-Control: no-cache, must-revalidate
 
