@@ -44,7 +44,7 @@ window.WP_CONFIG = {
 
     email: "watchpoint2026@gmail.com",
     address: "",
-    serviceArea: "مصر",
+    serviceArea: "العاصمة الإدارية - الكيان سيتى - القاهرة الكبرى و التجمع",
     workingHours: "",
     responseNote:
       "نرد على الاستفسارات وننسّق موعد المعاينة حسب ساعات العمل والمنطقة."
