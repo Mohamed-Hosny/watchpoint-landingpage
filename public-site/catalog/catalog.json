@@ -645,31 +645,6 @@
   ],
   "products": [
     {
-      "id": "prod-mw6vy71w-a67d0c",
-      "slug": "4-button-metal-villa-door-station",
-      "categoryId": "intercom-audio",
-      "mainCategoryId": "intercom",
-      "brandId": "brand-mw43andh-49dc5b",
-      "name": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
-      "shortName": "4 Button Metal Villa Door Station",
-      "description": "SIP / H.264",
-      "image": "assets/images/uploads/1794085105459-7fef302e.jpg",
-      "images": [
-        "assets/images/uploads/1794085105459-7fef302e.jpg"
-      ],
-      "imageAlt": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
-      "specs": [
-        "SIP / H.264"
-      ],
-      "price": 4850,
-      "oldPrice": 5250,
-      "priceCurrency": "EGP",
-      "availability": "in_stock",
-      "featured": false,
-      "demo": false,
-      "keywords": []
-    },
-    {
       "id": "prod-mw6vv1gy-60fa6f",
       "slug": "2-mp-acusense-built-in-mic-fixed-cube-network-camera",
       "categoryId": "cctv-wifi",
@@ -38273,7 +38248,7 @@
       "brandId": "brand-ruijie",
       "name": "رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة",
       "shortName": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point بضمان وتركيب احترافي",
-      "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
+      "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي، تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
       "image": "assets/images/brand-mark.webp",
       "images": [
         "assets/images/brand-mark.webp"
@@ -38285,7 +38260,7 @@
       ],
       "price": 38850,
       "priceCurrency": "EGP",
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "featured": false,
       "demo": false,
       "keywords": []

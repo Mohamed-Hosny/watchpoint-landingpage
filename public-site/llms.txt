@@ -26,7 +26,6 @@
 - [catalog/screens.html](https://watchpoint-67s.pages.dev/catalog/screens.html)
 - [catalog/general-electronics.html](https://watchpoint-67s.pages.dev/catalog/general-electronics.html)
 - [catalog/electronics-parts.html](https://watchpoint-67s.pages.dev/catalog/electronics-parts.html)
-- [catalog/product-4-button-metal-villa-door-station.html](https://watchpoint-67s.pages.dev/catalog/product-4-button-metal-villa-door-station.html)
 - [catalog/product-2-mp-acusense-built-in-mic-fixed-cube-network-camera.html](https://watchpoint-67s.pages.dev/catalog/product-2-mp-acusense-built-in-mic-fixed-cube-network-camera.html)
 - [catalog/product-zigbee.html](https://watchpoint-67s.pages.dev/catalog/product-zigbee.html)
 - [catalog/product-4k.html](https://watchpoint-67s.pages.dev/catalog/product-4k.html)

@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    هذا الملف مُولَّد تلقائيًا من لوحة التحكم (admin).
    لا تعدّله يدويًا؛ استخدم اللوحة ثم اضغط "نشر التغييرات".
-   آخر تحديث: 2026-11-30T19:22:47.049Z
+   آخر تحديث: 2026-11-30T21:19:52.982Z
    ========================================================================== */
 
 window.WP_CATEGORIES = [
@@ -649,31 +649,6 @@ window.WP_CATEGORIES = [
 ];
 
 window.WP_PRODUCTS = [
-  {
-    "id": "prod-mw6vy71w-a67d0c",
-    "slug": "4-button-metal-villa-door-station",
-    "categoryId": "intercom-audio",
-    "mainCategoryId": "intercom",
-    "brandId": "brand-mw43andh-49dc5b",
-    "name": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
-    "shortName": "4 Button Metal Villa Door Station",
-    "description": "SIP / H.264",
-    "image": "assets/images/uploads/1794085105459-7fef302e.jpg",
-    "images": [
-      "assets/images/uploads/1794085105459-7fef302e.jpg"
-    ],
-    "imageAlt": "DS-KV8413-WME1(C)/UHK) (AUDIO ONLY)",
-    "specs": [
-      "SIP / H.264"
-    ],
-    "price": 4850,
-    "oldPrice": 5250,
-    "priceCurrency": "EGP",
-    "availability": "in_stock",
-    "featured": false,
-    "demo": false,
-    "keywords": []
-  },
   {
     "id": "prod-mw6vv1gy-60fa6f",
     "slug": "2-mp-acusense-built-in-mic-fixed-cube-network-camera",
@@ -38278,7 +38253,7 @@ window.WP_PRODUCTS = [
     "brandId": "brand-ruijie",
     "name": "رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة",
     "shortName": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point بضمان وتركيب احترافي",
-    "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي. تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
+    "description": "اشتري رويجي سويتش 48 بورت PoE+ كلاود للمشاريع الكبيرة (موديل RG-NBS3100-48GT4SFP-P-V2) من Watch Point مع توصيل وتركيب احترافي، تواصل معنا عبر واتساب Watch Point لطلب عرض السعر والتركيب.",
     "image": "assets/images/brand-mark.webp",
     "images": [
       "assets/images/brand-mark.webp"
@@ -38290,7 +38265,7 @@ window.WP_PRODUCTS = [
     ],
     "price": 38850,
     "priceCurrency": "EGP",
-    "availability": "in_stock",
+    "availability": "out_of_stock",
     "featured": false,
     "demo": false,
     "keywords": []
