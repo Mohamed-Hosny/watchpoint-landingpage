@@ -4508,17 +4508,32 @@
     const clientsGrid = $("#clients-logos-grid");
 
     const clients = window.WP_CLIENTS || [];
-    if (clientsWrap && clientsGrid && clients.length) {
-      clientsWrap.hidden = false;
-      clientsGrid.innerHTML = clients
-        .map(
-          (cl) => `
-          <div class="client-logo-tile">
-            <img src="${escapeHtml(resolveImage(cl.logo))}" alt="${escapeHtml(cl.name)}" loading="lazy" decoding="async">
-            <span>${escapeHtml(cl.name)}</span>
-          </div>`
-        )
-        .join("");
+    const partnersCount = $("#partners-count-pill");
+    if (clientsWrap && clientsGrid) {
+      if (clients.length) {
+        clientsWrap.hidden = false;
+        if (partnersCount) {
+          partnersCount.textContent = `${clients.length} ${clients.length === 1 ? "شريك نجاح" : "شركاء نجاح"}`;
+          partnersCount.hidden = false;
+        }
+        clientsGrid.innerHTML = clients
+          .map(
+            (cl) => `
+            <article class="partner-card">
+              <div class="partner-logo-box">
+                <img src="${escapeHtml(resolveImage(cl.logo))}"
+                     alt="${escapeHtml(cl.name)}"
+                     loading="lazy" decoding="async"
+                     onerror="this.onerror=null;this.src='assets/images/brand-mark.webp'">
+              </div>
+              <strong class="partner-name">${escapeHtml(cl.name)}</strong>
+              ${cl.sector ? `<span class="partner-sector">${escapeHtml(cl.sector)}</span>` : ""}
+            </article>`
+          )
+          .join("");
+      } else {
+        clientsWrap.hidden = true;
+      }
     }
 
     const reviews = window.WP_REVIEWS || [];
