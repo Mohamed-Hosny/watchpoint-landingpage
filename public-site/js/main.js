@@ -4046,10 +4046,11 @@
     const grid = $("#brands-grid");
     if (!grid) return;
 
-    const brands =
+    const brands = (
       (state.catalog && state.catalog.brands && state.catalog.brands.length)
         ? state.catalog.brands
-        : (window.WP_BRANDS || []);
+        : (window.WP_BRANDS || [])
+    ).filter((b) => b && b.showInStrip !== false);
 
     if (!brands.length) {
       grid.innerHTML = "";

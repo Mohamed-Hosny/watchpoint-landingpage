@@ -9508,6 +9508,120 @@ input[type="search"]::-webkit-search-results-decoration {
   position: relative;
 }
 
+/* ---------- #10 Cross-Sell ("قد تحتاج مع هذا المنتج") ---------- */
+.cross-sell-section {
+  margin: 2rem 0;
+  padding: 1.35rem;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  border: 1.5px solid #dbeafe;
+}
+.cross-sell-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-bottom: 1rem;
+}
+.cross-sell-head h2 {
+  margin: 0 !important;
+  font-size: 1.2rem;
+  color: #0b1b33;
+}
+.cross-sell-head span {
+  font-size: 0.82rem;
+  color: #64748b;
+}
+.cross-sell-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.cross-sell-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.cross-sell-card:hover {
+  transform: translateY(-2px);
+  border-color: #93c5fd;
+  box-shadow: 0 10px 24px rgba(11, 27, 51, 0.08);
+}
+.cross-sell-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  background: #f8fafc;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.cross-sell-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cross-sell-tag {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(11, 27, 51, 0.82);
+  color: #fff;
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+.cross-sell-body {
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+.cross-sell-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0f1f36;
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.4;
+}
+.cross-sell-title:hover { color: #1d4ed8; }
+.cross-sell-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.cross-sell-price {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #0b1b33;
+}
+.btn--xs {
+  padding: 0.36rem 0.6rem !important;
+  font-size: 0.76rem !important;
+  border-radius: 8px !important;
+  width: 100%;
+  justify-content: center;
+}
+@media (max-width: 960px) {
+  .cross-sell-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .cross-sell-section { padding: 1rem 0.8rem; }
+  .cross-sell-grid { gap: 0.6rem; }
+  .cross-sell-body { padding: 0.55rem; }
+}
+
 .product-sku-pill {
   display: inline-flex;
   align-items: center;
